@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} ಮತಗಳು)",
+  "imdb.only.one": "IMDb {score}, ಇದುವರೆಗೆ ಕೇವಲ {n} ಮತ",
+  "imdb.only.other": "IMDb {score}, ಇದುವರೆಗೆ ಕೇವಲ {n} ಮತಗಳು",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ಕೆಲವೇ ಮತಗಳು",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

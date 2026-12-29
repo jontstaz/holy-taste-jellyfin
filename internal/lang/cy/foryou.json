@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Awgrymiadau newydd",
+  "you.answered": "{name}, wedi'i hateb",
+  "you.done": "Dyna'r cyfan am y tro",
+  "you.done_rows": "Mae rhagor o gyfresi bob amser yn y rhesi isod.",
+  "you.done_rows.movie": "Mae rhagor o ffilmiau bob amser yn y rhesi isod.",
+  "you.done_tomorrow": "Daw awgrymiadau newydd yfory.",
+  "you.building": "Un eiliad",
+  "you.empty": "Dim awgrymiadau eto",
+  "you.empty_how": "Rhowch sgôr i ragor o gyfresi rydych wedi'u gweld, er mwyn cael sail i'r awgrymiadau.",
+  "you.empty_how.movie": "Rhowch sgôr i ragor o ffilmiau rydych wedi'u gweld, er mwyn cael sail i'r awgrymiadau.",
+  "you.empty_away": "All HolyArrs ddim chwilio am gyfresi ar hyn o bryd. Daw eich awgrymiadau pan fydd yn gallu.",
+  "you.empty_away.movie": "All HolyArrs ddim chwilio am ffilmiau ar hyn o bryd. Daw eich awgrymiadau pan fydd yn gallu.",
+  "you.empty_go": "Mynd i Fy nghyfresi",
+  "you.empty_go.movie": "Mynd i Fy ffilmiau",
+  "you.list": "Dewis o restr"
+}

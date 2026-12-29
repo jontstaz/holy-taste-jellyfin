@@ -1,0 +1,205 @@
+{
+ "tmdb_id": "129",
+ "kind": "movie",
+ "name": "Spirited Away",
+ "year": 2001,
+ "overview": "A stand-in for what Spirited Away is about. Here it would mention witch, parent child relationship, darkness, bath house. There is more to say on magic, spirit, parallel world, amusement park. Then come youkai, japanese mythology, anime, witch.",
+ "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+ "genres": [
+  "Animation",
+  "Family",
+  "Fantasy",
+  "Adventure"
+ ],
+ "keywords": [
+  "witch",
+  "parent child relationship",
+  "darkness",
+  "bath house",
+  "magic",
+  "spirit",
+  "parallel world",
+  "amusement park",
+  "youkai",
+  "japanese mythology",
+  "anime"
+ ],
+ "runtime_minutes": 125,
+ "status": "Released",
+ "score": 8.5,
+ "votes": 19501,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1538497",
+   "kind": "movie",
+   "name": "Hexed",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "573683",
+   "kind": "movie",
+   "name": "The Wonderland",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/psWXyFQfIvcKYx1tzJaqVlHXXzH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hs83YRbjzi5JFaLbyxZti5q4ZPi.jpg",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "100271",
+   "kind": "movie",
+   "name": "A Letter to Momo",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/uH4c5t3Wzzv41Wq9ws2Q47N1Dzo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2vc5hXc4pMXcKOOsOuyI2MQ1AdK.jpg",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Animation",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "10882",
+   "kind": "movie",
+   "name": "Sleeping Beauty",
+   "year": 1959,
+   "poster": "https://image.tmdb.org/t/p/w342/pO9YMLSmj3essVSWSGygjGxX6Kw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/me67dwJnUBt3O9NqZaBdEQ6i4vM.jpg",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Romance",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "683127",
+   "kind": "movie",
+   "name": "Earwig and the Witch",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/9oK820JieICOcfUhI6mkpFrcA9m.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qMxpGzmmnY1jLd4p7EhhoW43wWF.jpg",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Family",
+    "Music",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "202575",
+   "kind": "movie",
+   "name": "The House of Magic",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/3R13g2XgblynIrQGF8geFZJPNvR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sPU9KWoPYt9z8ZbI6iLlF6Xvsje.jpg",
+   "genres": [
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "430447",
+   "kind": "movie",
+   "name": "Mary and The Witch's Flower",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/lq3OJQiJ8hlCr23LAdHbeU3eqBF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yPRnoFEhj09i824pqmE2cwfedsN.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "116711",
+   "kind": "movie",
+   "name": "Epic",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/81cSsWzjTfR3cJSqnTiHwy1eyPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zFyuN8vF2XNSzxIdACES0IyNrhK.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "10144",
+   "kind": "movie",
+   "name": "The Little Mermaid",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/plcZXvI310FkbwIptvd6rqk63LP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qGZXYHvWR1TYOU9raCaEABrj9m7.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "152042",
+   "kind": "movie",
+   "name": "Puella Magi Madoka Magica the Movie Part I: Beginnings",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/kJjtXLRR1mV7kEUuSnCKDEmN94G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4YbVJmtXjRL3tmbVHbhZoHqCOka.jpg",
+   "genres": [
+    "Thriller",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "21481",
+   "kind": "movie",
+   "name": "Twitches",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/iPt2aBGFEoT6J8msKWQ6wrzEOOb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cu00bZ1hg3Zw9lfDdtMFtvqDTzF.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "Fantasy",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "79707",
+   "kind": "movie",
+   "name": "Children Who Chase Lost Voices",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/8RE7Zz9oTzOeMcahqm74AWkOVpV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gB8eFFUw6UA97A7TzrNVrc3D08o.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy",
+    "Family"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Tvoj zadnji klik možda nije spremljen. Pritisni „Nastavi” i provjeri.",
+  "line.search_away": "Pretraga nije dobila odgovor. Pokušaj ponovno za koji trenutak.",
+  "line.search_off": "Serije su isključene u aplikaciji HolyArrs.",
+  "line.search_off.movie": "Filmovi su isključeni u aplikaciji HolyArrs.",
+  "line.undo_late": "U međuvremenu je spremljeno nešto drugo pa se ovo ovdje više ne može poništiti.",
+  "line.no_name": "Serija {id} na TMDB-u",
+  "line.no_name.movie": "Film {id} na TMDB-u"
+}

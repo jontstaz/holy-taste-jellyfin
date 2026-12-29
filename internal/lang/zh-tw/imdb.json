@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score}（{votes} 人評分）",
+  "imdb.only.other": "IMDb {score}，目前只有 {n} 人評分",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}，評分人少",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

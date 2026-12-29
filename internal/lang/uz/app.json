@@ -1,0 +1,20 @@
+{
+  "app.description": "Sizga nima yoqishini oʻrganib, shunga oʻxshashlarini topib beradi.",
+  "app.recovered": "Saqlangan javoblaringiz buzilgan edi, shuning uchun {app} biroz oldingi nusxaga qaytdi. Oxirgi javob yoʻqolgan boʻlishi mumkin.",
+  "app.lost": "Saqlangan javoblaringizni tiklab boʻlmadi, shuning uchun {app} boshidan boshlaydi. Buzilgan fayllar hali ham uning maʼlumotlar jildida turibdi.",
+  "app.trouble": "Bu ish bermadi. Qayta urinib koʻring.",
+  "app.carry_on": "Davom etish",
+  "app.starting": "{app} sizga yoqishi mumkin boʻlgan seriallarni qidiryapti.",
+  "app.starting.movie": "{app} sizga yoqishi mumkin boʻlgan filmlarni qidiryapti.",
+  "tab.you": "Siz uchun",
+  "tab.want": "Koʻrmoqchiman",
+  "tab.mine": "Seriallarim",
+  "tab.mine.movie": "Filmlarim",
+  "side.label": "Seriallar yoki filmlar",
+  "side.show": "Seriallar",
+  "side.movie": "Filmlar",
+  "kind.show": "Serial",
+  "kind.movie": "Film",
+  "say.undo": "Qaytarish",
+  "say.close": "Yopish"
+}

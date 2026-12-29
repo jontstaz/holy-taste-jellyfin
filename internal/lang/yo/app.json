@@ -1,0 +1,20 @@
+{
+  "app.description": "Ó ń mọ ohun tí o gbádùn, ó sì ń wá irú rẹ̀ sí i fún ọ.",
+  "app.recovered": "Àwọn ìdáhùn tí o fi pamọ́ bàjẹ́, nítorí náà {app} padà sí ẹ̀dà tó ṣáájú rẹ̀. Ìdáhùn tó kẹ́yìn lè má sí níbẹ̀.",
+  "app.lost": "Àwọn ìdáhùn tí o fi pamọ́ bàjẹ́ kọjá àtúnṣe, nítorí náà {app} bẹ̀rẹ̀ lọ́tun. Àwọn fáìlì tó bàjẹ́ ṣì wà nínú fódà dátà rẹ̀.",
+  "app.trouble": "Ìyẹn kò ṣiṣẹ́. Tún gbìyànjú.",
+  "app.carry_on": "Máa bá a lọ",
+  "app.starting": "{app} ń wá àwọn eré tí o lè gbádùn.",
+  "app.starting.movie": "{app} ń wá àwọn fíìmù tí o lè gbádùn.",
+  "tab.you": "Fún ọ",
+  "tab.want": "Mo fẹ́ wò",
+  "tab.mine": "Eré mi",
+  "tab.mine.movie": "Fíìmù mi",
+  "side.label": "Eré TV tàbí fíìmù",
+  "side.show": "Eré TV",
+  "side.movie": "Fíìmù",
+  "kind.show": "Eré",
+  "kind.movie": "Fíìmù",
+  "say.undo": "Dá padà",
+  "say.close": "Pa dé"
+}

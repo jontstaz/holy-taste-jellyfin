@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Mostra nuovi consigli",
+  "you.answered": "{name}, hai già risposto",
+  "you.done": "Per ora è tutto",
+  "you.done_rows": "Nelle righe qui sotto trovi sempre altre serie.",
+  "you.done_rows.movie": "Nelle righe qui sotto trovi sempre altri film.",
+  "you.done_tomorrow": "Domani arrivano nuovi consigli.",
+  "you.building": "Un momento",
+  "you.empty": "Ancora nessun consiglio",
+  "you.empty_how": "Vota qualche altra serie che hai visto, così c'è qualcosa su cui basarsi.",
+  "you.empty_how.movie": "Vota qualche altro film che hai visto, così c'è qualcosa su cui basarsi.",
+  "you.empty_away": "Al momento HolyArrs non riesce a cercare serie. I consigli arriveranno appena potrà.",
+  "you.empty_away.movie": "Al momento HolyArrs non riesce a cercare film. I consigli arriveranno appena potrà.",
+  "you.empty_go": "Vai a «Le mie serie»",
+  "you.empty_go.movie": "Vai a «I miei film»",
+  "you.list": "Scegli da una lista"
+}

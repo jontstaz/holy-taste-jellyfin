@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "ہو سکتا ہے آپ کا آخری کلک محفوظ نہ ہوا ہو۔ “آگے بڑھیں” دبا کر دیکھ لیں۔",
+  "line.search_away": "تلاش کا کوئی جواب نہیں آیا۔ تھوڑی دیر میں دوبارہ کوشش کریں۔",
+  "line.search_off": "HolyArrs میں شوز بند ہیں۔",
+  "line.search_off.movie": "HolyArrs میں فلمیں بند ہیں۔",
+  "line.undo_late": "اس کے بعد کچھ اور محفوظ ہو چکا ہے، اس لیے اب یہ یہاں سے واپس نہیں ہو سکتا۔",
+  "line.no_name": "TMDB پر شو {id}",
+  "line.no_name.movie": "TMDB پر فلم {id}"
+}

@@ -1,0 +1,20 @@
+{
+  "app.description": "Sužino, kas jums patinka, ir randa daugiau panašių serialų ir filmų.",
+  "app.recovered": "Išsaugoti atsakymai buvo sugadinti, todėl {app} grįžo prie ankstesnės kopijos. Paskutinio atsakymo gali trūkti.",
+  "app.lost": "Išsaugoti atsakymai nepataisomai sugadinti, todėl {app} pradeda iš naujo. Sugadinti failai tebėra priedo duomenų aplanke.",
+  "app.trouble": "Nepavyko. Bandykite dar kartą.",
+  "app.carry_on": "Tęsti",
+  "app.starting": "{app} ieško serialų, kurie jums galėtų labai patikti.",
+  "app.starting.movie": "{app} ieško filmų, kurie jums galėtų labai patikti.",
+  "tab.you": "Jums",
+  "tab.want": "Noriu pažiūrėti",
+  "tab.mine": "Mano serialai",
+  "tab.mine.movie": "Mano filmai",
+  "side.label": "TV serialai ar filmai",
+  "side.show": "TV serialai",
+  "side.movie": "Filmai",
+  "kind.show": "Serialas",
+  "kind.movie": "Filmas",
+  "say.undo": "Anuliuoti",
+  "say.close": "Uždaryti"
+}

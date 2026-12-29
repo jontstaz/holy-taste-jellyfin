@@ -1,0 +1,139 @@
+{
+ "tmdb_id": "32868",
+ "kind": "show",
+ "name": "Nikita",
+ "year": 2010,
+ "overview": "A stand-in for what Nikita is about. Here it would mention spy, strong woman, secret government organization, female spy.",
+ "poster": "https://image.tmdb.org/t/p/w500/762vNuJRCKv4Dw27cSza77YTvJz.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/v26LJqvONINHfmUVuIGZyllbCIO.jpg",
+ "genres": [
+  "Drama",
+  "Action & Adventure"
+ ],
+ "keywords": [
+  "spy",
+  "strong woman",
+  "secret government organization",
+  "female spy",
+  "bring down organization"
+ ],
+ "votes": 568,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 23
+  },
+  {
+   "number": 3,
+   "episode_count": 22
+  },
+  {
+   "number": 4,
+   "episode_count": 6
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  },
+  {
+   "tmdb_id": "167",
+   "kind": "show",
+   "name": "La Femme Nikita",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/pFao5i4giBsGl7QQBXi7oMUPzCn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8OapOjQUbA52qDdog8GGIIy8bdh.jpg"
+  },
+  {
+   "tmdb_id": "1403",
+   "kind": "show",
+   "name": "Marvel's Agents of S.H.I.E.L.D.",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/cXiETfFK1BTLest5fhTLfDLRdL6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iWopHyAvuIDjGX10Yc3nn6UEebW.jpg"
+  },
+  {
+   "tmdb_id": "4297",
+   "kind": "show",
+   "name": "The Equalizer",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/7nrKPxGJWYe5cacNN9AV9bVplNZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iq7kBdJfpbyt9hMZUaF6B0osr3v.jpg"
+  },
+  {
+   "tmdb_id": "45576",
+   "kind": "show",
+   "name": "Hunted",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/f7xmk6fNp0hXcGI9k0vXeX69Afq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1dlu0v3C1Qln9SIEel3KyIzCKi4.jpg"
+  },
+  {
+   "tmdb_id": "95439",
+   "kind": "show",
+   "name": "El final del paraíso",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/1B2upXyWC74tRmg6UEtuvIm08rQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nz2awazfRX9NpG9wps9IZgv6Bxo.jpg"
+  },
+  {
+   "tmdb_id": "99799",
+   "kind": "show",
+   "name": "Alex Rider",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qAaOTF6zEujZDY5Qn7671Wjtnk4.jpg"
+  },
+  {
+   "tmdb_id": "2321",
+   "kind": "show",
+   "name": "The Unit",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/ftwhXqizcVRo4pgqFnTysR9tAIM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5BIY5hMbVDbe5SjkIDD9TI7hPCI.jpg"
+  },
+  {
+   "tmdb_id": "2046",
+   "kind": "show",
+   "name": "Alias",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/Dl3KIxWlSEvnXogNHxdXA4pbAk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4eufRkflTkrmmONcswo02A4S6en.jpg"
+  },
+  {
+   "tmdb_id": "60611",
+   "kind": "show",
+   "name": "Believe",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/1h1txgv70Rl0b4OrNIJi6korazk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/p4zxZJCQNTPYlMok9MCU4ai2gOf.jpg"
+  },
+  {
+   "tmdb_id": "113962",
+   "kind": "show",
+   "name": "Lioness",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg"
+  },
+  {
+   "tmdb_id": "4046",
+   "kind": "show",
+   "name": "Spooks",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/5kODxCYihuM49oQWke6GfHdsRT6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w0PRJ5uOsfSGVrwxUhPmc6qIO8t.jpg"
+  }
+ ]
+}

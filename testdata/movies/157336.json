@@ -1,0 +1,210 @@
+{
+ "tmdb_id": "157336",
+ "kind": "movie",
+ "name": "Interstellar",
+ "year": 2014,
+ "overview": "A stand-in for what Interstellar is about. Here it would mention spacecraft, race against time, artificial intelligence (a.i.), nasa. There is more to say on time warp, dystopia, expedition, time travel.",
+ "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+ "genres": [
+  "Adventure",
+  "Drama",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "spacecraft",
+  "race against time",
+  "artificial intelligence (a.i.)",
+  "nasa",
+  "time warp",
+  "dystopia",
+  "expedition",
+  "time travel",
+  "space travel",
+  "wormhole",
+  "famine",
+  "hibernation",
+  "black hole",
+  "quantum mechanics",
+  "family relationships",
+  "space",
+  "planet",
+  "astronaut",
+  "scientist",
+  "single father",
+  "space station",
+  "gravity",
+  "space adventure",
+  "time-manipulation",
+  "cryonics",
+  "father daughter relationship",
+  "2060s",
+  "audacious",
+  "enthusiastic"
+ ],
+ "runtime_minutes": 169,
+ "status": "Released",
+ "score": 8.5,
+ "votes": 42451,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "670292",
+   "kind": "movie",
+   "name": "The Creator",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kjQBrc00fB2RjHZB3PGR4w9ibpz.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "858035",
+   "kind": "movie",
+   "name": "Klara and the Sun",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "559581",
+   "kind": "movie",
+   "name": "Stowaway",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cBGQMVohebbWfmEGdezjyOdW7MO.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "871",
+   "kind": "movie",
+   "name": "Planet of the Apes",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5t6ImiTApy90YJ2QgYOCkjeav58.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Drama",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "13475",
+   "kind": "movie",
+   "name": "Star Trek",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/lV5OpzAss1z06YNagOVap1I35mH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "2103",
+   "kind": "movie",
+   "name": "Solaris",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/drdrB1hEZmzFlK1xtW5HMxK3LUJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/avjG5EPgWXyLvsUId6hEn0iqT4A.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "14337",
+   "kind": "movie",
+   "name": "Primer",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/xEoq2WmDzpzxhkHEsmOYOg6BPg6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/blSQbKAreIqcu2AWGDNjR8k3fAy.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "777443",
+   "kind": "movie",
+   "name": "The Electric State",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/tn6gDIrQMwHSivF01igLfbggmYD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2n7lYEeIbucsEQCswRcVB6ZYmMP.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "299534",
+   "kind": "movie",
+   "name": "Avengers: Endgame",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "75612",
+   "kind": "movie",
+   "name": "Oblivion",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "644",
+   "kind": "movie",
+   "name": "A.I. Artificial Intelligence",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "339964",
+   "kind": "movie",
+   "name": "Valerian and the City of a Thousand Planets",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/vlc95gl3PtrjxSEuM8RhTtSm2xU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ]
+  }
+ ]
+}

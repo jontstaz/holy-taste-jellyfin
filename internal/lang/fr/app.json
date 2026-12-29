@@ -1,0 +1,20 @@
+{
+  "app.description": "Apprend à connaître vos goûts et vous trouve d’autres coups de cœur.",
+  "app.recovered": "Vos réponses enregistrées étaient abîmées, {app} a donc repris la copie précédente. La dernière réponse manque peut-être.",
+  "app.lost": "Vos réponses enregistrées étaient irrécupérables, {app} repart donc de zéro. Les fichiers abîmés sont toujours dans son dossier de données.",
+  "app.trouble": "Ça n’a pas marché. Réessayez.",
+  "app.carry_on": "Continuer",
+  "app.starting": "{app} cherche des séries que vous pourriez adorer.",
+  "app.starting.movie": "{app} cherche des films que vous pourriez adorer.",
+  "tab.you": "Pour vous",
+  "tab.want": "À voir",
+  "tab.mine": "Mes séries",
+  "tab.mine.movie": "Mes films",
+  "side.label": "Séries ou films",
+  "side.show": "Séries",
+  "side.movie": "Films",
+  "kind.show": "Série",
+  "kind.movie": "Film",
+  "say.undo": "Annuler",
+  "say.close": "Fermer"
+}

@@ -1,0 +1,145 @@
+{
+ "tmdb_id": "31631",
+ "kind": "show",
+ "name": "Covert Affairs",
+ "year": 2010,
+ "overview": "A stand-in for what Covert Affairs is about. Here it would mention Action & Adventure, Drama, spy, central intelligence agency (cia). There is more to say on undercover agent, people, places, Action & Adventure. Then come Drama, spy, central intelligence agency (cia), undercover agent. Here it would mention people, places, Action & Adventure, Drama. There is more to say on spy, central intelligence agency (cia), undercover agent, people.",
+ "poster": "https://image.tmdb.org/t/p/w500/6Ah50e4b1OcAdEnt5nNlvBUO8my.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/rOigzdLeQedRF4ebFQMHELjfINC.jpg",
+ "genres": [
+  "Action & Adventure",
+  "Drama"
+ ],
+ "keywords": [
+  "spy",
+  "central intelligence agency (cia)",
+  "undercover agent"
+ ],
+ "votes": 286,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 11
+  },
+  {
+   "number": 1,
+   "episode_count": 11
+  },
+  {
+   "number": 2,
+   "episode_count": 16
+  },
+  {
+   "number": 3,
+   "episode_count": 16
+  },
+  {
+   "number": 4,
+   "episode_count": 16
+  },
+  {
+   "number": 5,
+   "episode_count": 16
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "1465",
+   "kind": "show",
+   "name": "Danger Man",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/5wCJ8Rt9PA1j6jzzmUQg0EjsxwV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4HERsyJqaAIH6gPyArFnc9Njvol.jpg"
+  },
+  {
+   "tmdb_id": "10360",
+   "kind": "show",
+   "name": "The New Avengers",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/bk1J1bvfBVbvchK3RFSpHO9eXcg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8XDVqIrQuXbxbZy8ThfzqCGI5e.jpg"
+  },
+  {
+   "tmdb_id": "5314",
+   "kind": "show",
+   "name": "The Company",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/rxBchxWLVuqjG4kk1IhDAUMghr9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/teW3dySMOVftuidz3TpVBUXYow9.jpg"
+  },
+  {
+   "tmdb_id": "2919",
+   "kind": "show",
+   "name": "Burn Notice",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/o2fnD3SNiQjGVgA2C3ezaeh2HK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jwFJrUXj0SEAVpZsgvRUBi5trLL.jpg"
+  },
+  {
+   "tmdb_id": "758",
+   "kind": "show",
+   "name": "The Sweeney",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/8dIJo5P3d1soSxKJvjkxDX1816H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7ylyCKeVsRJLgMKTttCp4fh0ViU.jpg"
+  },
+  {
+   "tmdb_id": "10020",
+   "kind": "show",
+   "name": "Police Woman",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/eKqO6PMfSW4YUJYhZrB82TSjwor.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zwQ67ZUddRQz1JNTsOxSq0Edodo.jpg"
+  },
+  {
+   "tmdb_id": "6550",
+   "kind": "show",
+   "name": "Wiseguy",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/pDKRxvfp5vB3FrHZ0g3oHvnHQKG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aeJjEI77LBvtQTmQKK0jYhHZ3sR.jpg"
+  },
+  {
+   "tmdb_id": "9855",
+   "kind": "show",
+   "name": "Police Story",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wfhiGakYfjk8XeDKRpya9P4tNu9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2HpWmKDi4eglwcj3DAKgg2j0gsT.jpg"
+  },
+  {
+   "tmdb_id": "1532",
+   "kind": "show",
+   "name": "Starsky & Hutch",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/aBj5oTi1uibVcXDoCJeKseJNY2d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9GEghzkUfxWNQ65BbRwfysKOVoS.jpg"
+  },
+  {
+   "tmdb_id": "99121",
+   "kind": "show",
+   "name": "Walker",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/9uW1W9q0zKPzPdRwIcL3eCDJsfw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lBxDdmpCNIIfrPgNQcr7cbVDI6X.jpg"
+  },
+  {
+   "tmdb_id": "4003",
+   "kind": "show",
+   "name": "The Mod Squad",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/c5HaIPOSZitasqNlLRp8ZzuUsSn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/46aFk5gKSZaV44iV6iLwuhwtswt.jpg"
+  },
+  {
+   "tmdb_id": "11174",
+   "kind": "show",
+   "name": "The Professionals",
+   "year": 1977,
+   "poster": "https://image.tmdb.org/t/p/w342/dcWbH33uUGk8pKmIgqX3hRkBNeN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wYUVlnKgWCLIelFd8XSaSnKEltB.jpg"
+  }
+ ]
+}

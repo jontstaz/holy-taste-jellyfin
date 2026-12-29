@@ -1,0 +1,9 @@
+{
+  "who.title": "Nor zara?",
+  "who.about": "Hemen bakoitzak bere orria du. Sakatu zure izena zurea irekitzeko.",
+  "who.again": "Orri hauetako bi une berean ireki dira, eta {app} ez dago ziur zein den zurea. Sakatu zure izena beste behin.",
+  "who.not_you": "Ez zara zu?",
+  "who.missing": "Ez zaude zerrendan? Ireki berriro orri hau minutu bat barru.",
+  "who.unknown": "Galdetu zerbitzari honen jabeari",
+  "who.no_names": "HolyArrsek ez ditu hemengo pertsonen izenak eman, eta {app} gehigarriak ezin du jakin nor zaren. Saiatu berriro minutu bat barru. Horrek balio ez badu, jabeak azter dezake."
+}

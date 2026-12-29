@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Baka hindi nai-save ang huli mong pindot. Pindutin ang \"Magpatuloy\" at tingnan.",
+  "line.search_away": "Walang sagot ang paghahanap. Subukan ulit maya-maya.",
+  "line.search_off": "Naka-off ang mga show sa HolyArrs.",
+  "line.search_off.movie": "Naka-off ang mga pelikula sa HolyArrs.",
+  "line.undo_late": "May iba nang nai-save mula noon, kaya hindi na ito maa-undo rito.",
+  "line.no_name": "Show {id} sa TMDB",
+  "line.no_name.movie": "Pelikula {id} sa TMDB"
+}

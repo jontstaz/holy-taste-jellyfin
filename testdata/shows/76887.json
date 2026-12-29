@@ -1,0 +1,133 @@
+{
+ "tmdb_id": "76887",
+ "kind": "show",
+ "name": "The Little Drummer Girl",
+ "year": 2018,
+ "overview": "A stand-in for what The Little Drummer Girl is about. Here it would mention spy, based on novel or book, mossad, suitcase. There is more to say on espionage, politics, remake, miniseries. Then come female spy, bombing, stage actress, spy.",
+ "poster": "https://image.tmdb.org/t/p/w500/8Y137iEKnlBtfBWHRi7aAODdD9Z.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/76g6z9OQpa6ULJexBxvbdlRfMc7.jpg",
+ "genres": [
+  "Drama",
+  "War & Politics"
+ ],
+ "keywords": [
+  "spy",
+  "based on novel or book",
+  "mossad",
+  "suitcase",
+  "espionage",
+  "politics",
+  "remake",
+  "miniseries",
+  "female spy",
+  "bombing",
+  "stage actress"
+ ],
+ "votes": 245,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 6
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "91725",
+   "kind": "show",
+   "name": "The Spy",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/d1JhyWMGdIFM5GNvtCKNnMX1qzA.jpg"
+  },
+  {
+   "tmdb_id": "294607",
+   "kind": "show",
+   "name": "Trinity",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
+  },
+  {
+   "tmdb_id": "61859",
+   "kind": "show",
+   "name": "The Night Manager",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg"
+  },
+  {
+   "tmdb_id": "129398",
+   "kind": "show",
+   "name": "The Sympathizer",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/zAxObqiOEooIuQtH338b8zOaFEu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yBYkOSSNwd5Vrh0rF18RlJbyooF.jpg"
+  },
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  },
+  {
+   "tmdb_id": "138624",
+   "kind": "show",
+   "name": "A Spy Among Friends",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/jWB27W5tuNiRBJbVIbxI68q0buP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bZeDPJdtN0QSeZoTPj4c3JZafZC.jpg"
+  },
+  {
+   "tmdb_id": "225385",
+   "kind": "show",
+   "name": "Black Doves",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg"
+  },
+  {
+   "tmdb_id": "129552",
+   "kind": "show",
+   "name": "The Night Agent",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gklrevVndG98GHGDwfm8y8kxESo.jpg"
+  },
+  {
+   "tmdb_id": "222766",
+   "kind": "show",
+   "name": "The Day of the Jackal",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg"
+  },
+  {
+   "tmdb_id": "71146",
+   "kind": "show",
+   "name": "Condor",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fc9ebsTmVCvv6jjD2qT7rWazaej.jpg"
+  },
+  {
+   "tmdb_id": "95480",
+   "kind": "show",
+   "name": "Slow Horses",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg"
+  },
+  {
+   "tmdb_id": "93870",
+   "kind": "show",
+   "name": "SAS Rogue Heroes",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/Tc1mRuP5QrGaetGKcitZkhTU9g.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hGdTq9BX3DB2gwGGFMLTdipCBPk.jpg"
+  }
+ ]
+}

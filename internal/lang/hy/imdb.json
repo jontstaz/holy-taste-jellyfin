@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} ձայն)",
+  "imdb.only.one": "IMDb {score}, առայժմ ընդամենը {n} ձայն",
+  "imdb.only.other": "IMDb {score}, առայժմ ընդամենը {n} ձայն",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, քիչ ձայներ",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

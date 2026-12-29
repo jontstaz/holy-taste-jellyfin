@@ -1,0 +1,20 @@
+{
+  "app.description": "Lernt, was du liebst, und findet mehr davon für dich.",
+  "app.recovered": "Deine gespeicherten Antworten waren beschädigt, deshalb hat {app} die Kopie von kurz davor genommen. Vielleicht fehlt die letzte Antwort.",
+  "app.lost": "Deine gespeicherten Antworten waren nicht mehr zu retten, deshalb fängt {app} neu an. Die beschädigten Dateien liegen noch im Datenordner.",
+  "app.trouble": "Das hat nicht geklappt. Versuch es noch einmal.",
+  "app.carry_on": "Weitermachen",
+  "app.starting": "{app} sucht Serien, die du lieben könntest.",
+  "app.starting.movie": "{app} sucht Filme, die du lieben könntest.",
+  "tab.you": "Für dich",
+  "tab.want": "Will ich sehen",
+  "tab.mine": "Meine Serien",
+  "tab.mine.movie": "Meine Filme",
+  "side.label": "Serien oder Filme",
+  "side.show": "Serien",
+  "side.movie": "Filme",
+  "kind.show": "Serie",
+  "kind.movie": "Film",
+  "say.undo": "Rückgängig",
+  "say.close": "Schließen"
+}

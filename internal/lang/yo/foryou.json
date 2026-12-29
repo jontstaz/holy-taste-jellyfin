@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Fi àwọn àbá tuntun hàn",
+  "you.answered": "{name}, o ti dáhùn",
+  "you.done": "Ìyẹn ni gbogbo rẹ̀ fún báyìí",
+  "you.done_rows": "Àwọn eré míì wà nínú àwọn ìlà ìsàlẹ̀.",
+  "you.done_rows.movie": "Àwọn fíìmù míì wà nínú àwọn ìlà ìsàlẹ̀.",
+  "you.done_tomorrow": "Àwọn àbá tuntun yóò dé lọ́la.",
+  "you.building": "Dúró díẹ̀",
+  "you.empty": "Kò tíì sí àbá",
+  "you.empty_how": "Díwọ̀n àwọn eré díẹ̀ sí i tí o ti wò, kí àbá lè ní ibi tó ti máa bẹ̀rẹ̀.",
+  "you.empty_how.movie": "Díwọ̀n àwọn fíìmù díẹ̀ sí i tí o ti wò, kí àbá lè ní ibi tó ti máa bẹ̀rẹ̀.",
+  "you.empty_away": "HolyArrs kò lè wá àwọn eré báyìí. Àwọn àbá rẹ yóò dé nígbà tó bá ti lè ṣe é.",
+  "you.empty_away.movie": "HolyArrs kò lè wá àwọn fíìmù báyìí. Àwọn àbá rẹ yóò dé nígbà tó bá ti lè ṣe é.",
+  "you.empty_go": "Lọ sí Eré mi",
+  "you.empty_go.movie": "Lọ sí Fíìmù mi",
+  "you.list": "Yan láti inú àtòkọ"
+}

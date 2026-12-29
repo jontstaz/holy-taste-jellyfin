@@ -1,0 +1,155 @@
+{
+ "tmdb_id": "3137",
+ "kind": "show",
+ "name": "Babylon 5",
+ "year": 1994,
+ "overview": "A stand-in for what Babylon 5 is about. Here it would mention prophecy, space colony, transformation, time travel. There is more to say on space station, space opera, future war, alien civilization. Then come mental telepathy, dramatic, critical, advanced ancient civilization. Here it would mention prophecy, space colony, transformation, time travel. There is more to say on space station, space opera, future war, alien civilization. Then come mental telepathy, dramatic, critical, advanced ancient civilization. Here it would mention prophecy, space colony, transformation, time travel. There is more to say on space station, space opera, future war, alien civilization. Then come mental telepathy, dramatic, critical, advanced ancient civilization.",
+ "poster": "https://image.tmdb.org/t/p/w500/igMma1RWBO1dhCFFKqpKnvJGqMn.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/ymdCZck7hy7EDxUTR4Uq1MisfyX.jpg",
+ "genres": [
+  "Drama",
+  "Sci-Fi & Fantasy",
+  "Action & Adventure"
+ ],
+ "keywords": [
+  "prophecy",
+  "space colony",
+  "transformation",
+  "time travel",
+  "space station",
+  "space opera",
+  "future war",
+  "alien civilization",
+  "mental telepathy",
+  "dramatic",
+  "critical",
+  "advanced ancient civilization"
+ ],
+ "votes": 651,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 87
+  },
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 22
+  },
+  {
+   "number": 4,
+   "episode_count": 22
+  },
+  {
+   "number": 5,
+   "episode_count": 22
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "580",
+   "kind": "show",
+   "name": "Star Trek: Deep Space Nine",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/vE6138ykaEXQkCSEHyuBIgfGlUZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cm3srKkyVn8zUK40ox8ZNjRJRdE.jpg"
+  },
+  {
+   "tmdb_id": "2120",
+   "kind": "show",
+   "name": "Crusade",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/nro8P92M0XFA4sxwD7xy1h6yFIy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/47eKN7qf7einF1rkRBNL55HjQyZ.jpg"
+  },
+  {
+   "tmdb_id": "1473",
+   "kind": "show",
+   "name": "Earth 2",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/xJLHPptrbYimwuk8e7Q54LqVT0y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8cASqqcoZ6hkoAu08hfsCLSNlGT.jpg"
+  },
+  {
+   "tmdb_id": "2290",
+   "kind": "show",
+   "name": "Stargate Atlantis",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/l0JYr2iqwId6VOmCV8dHzlIM6Wd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/SLAPI1h9SWBMLTCO8ULvTGiP9G.jpg"
+  },
+  {
+   "tmdb_id": "2840",
+   "kind": "show",
+   "name": "Earth: Final Conflict",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/xOcw7r57ppfPHdaTIauMnE64Npz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rRLwVEle5bKWhMXvG7eAjmwyFzJ.jpg"
+  },
+  {
+   "tmdb_id": "1855",
+   "kind": "show",
+   "name": "Star Trek: Voyager",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/gNS5tRSG3UlXodCxznKKOKweqxh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7YFranrnnIcCrgsLYQsoq8aE3Ir.jpg"
+  },
+  {
+   "tmdb_id": "1437",
+   "kind": "show",
+   "name": "Firefly",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/te4VJNMipsFQofCkiytuyswGDlV.jpg"
+  },
+  {
+   "tmdb_id": "501",
+   "kind": "show",
+   "name": "Battlestar Galactica",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/27jl4H9PauenZlmVBbOO1pr1lGf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/88sdvwvX91VOYqGJUY1XQO84XIb.jpg"
+  },
+  {
+   "tmdb_id": "2985",
+   "kind": "show",
+   "name": "Andromeda",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/wJHCks9QrBOcxyYx1H8dvEjQE7E.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rY4HsR1MLlddyrotCDskeC4ROXb.jpg"
+  },
+  {
+   "tmdb_id": "121",
+   "kind": "show",
+   "name": "Doctor Who",
+   "year": 1963,
+   "poster": "https://image.tmdb.org/t/p/w342/xinqAmYrZ1TEwowcQhgTkZVtVE0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8VWgyQjExeMgeg6Qzv6agduMU1A.jpg"
+  },
+  {
+   "tmdb_id": "3534",
+   "kind": "show",
+   "name": "Space: Above and Beyond",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/1nE5C8ivFXhwMgLOpFPvbXKpDnB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1ZvSCCJALZPDWfB9lCV9Fg3uS3v.jpg"
+  },
+  {
+   "tmdb_id": "83867",
+   "kind": "show",
+   "name": "Andor",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/khZqmwHQicTYoS7Flreb9EddFZC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "tmdb_id": "2048",
+ "kind": "movie",
+ "name": "I, Robot",
+ "year": 2004,
+ "overview": "A stand-in for what I, Robot is about. Here it would mention chicago, illinois, future, man vs machine, hero. There is more to say on artificial intelligence (a.i.), based on novel or book, grandparent grandchild relationship, homicide. Then come detective, dystopia, hologram, murder.",
+ "poster": "https://image.tmdb.org/t/p/w500/efwv6F2lGaghjPpBRSINHtoEiZB.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/jpFcZH2eyh6gcoxCa637TrGe4bT.jpg",
+ "genres": [
+  "Action",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "chicago, illinois",
+  "future",
+  "man vs machine",
+  "hero",
+  "artificial intelligence (a.i.)",
+  "based on novel or book",
+  "grandparent grandchild relationship",
+  "homicide",
+  "detective",
+  "dystopia",
+  "hologram",
+  "murder",
+  "robot as menace",
+  "car accident",
+  "robot",
+  "grandmother",
+  "humanity",
+  "futuristic city",
+  "robotics",
+  "humanoid robot",
+  "talking robot",
+  "anxious",
+  "self-driving car",
+  "homicide investigation",
+  "2030s",
+  "serious",
+  "robot companion",
+  "old robot",
+  "new robot",
+  "tense"
+ ],
+ "runtime_minutes": 115,
+ "status": "Released",
+ "score": 7,
+ "votes": 13354,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "777443",
+   "kind": "movie",
+   "name": "The Electric State",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/tn6gDIrQMwHSivF01igLfbggmYD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2n7lYEeIbucsEQCswRcVB6ZYmMP.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "19959",
+   "kind": "movie",
+   "name": "Surrogates",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/v3Z0Hbl0oe57njrrIPh0fJPFoo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AhxG7gHPFD5xbXRnjsVxM00K6yd.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "670292",
+   "kind": "movie",
+   "name": "The Creator",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kjQBrc00fB2RjHZB3PGR4w9ibpz.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "97020",
+   "kind": "movie",
+   "name": "RoboCop",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/gM5ql3BKYmHG3WtZ0buKXN7xY8O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xACuC5FwpCdayrcCsJPxYzrl8BO.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "262543",
+   "kind": "movie",
+   "name": "Automata",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/h7SEtIWOfLsuCWhQgflev7ppRPq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kVChi7qHX9UMcpAh7J6fGBCCH2c.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "644",
+   "kind": "movie",
+   "name": "A.I. Artificial Intelligence",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "87101",
+   "kind": "movie",
+   "name": "Terminator Genisys",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "438590",
+   "kind": "movie",
+   "name": "A-X-L",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/9kB56ZdMB6RgY5QtX9Bar45jCeI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2PCcEJ1lUJgir598yMGXkluJa6y.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "91314",
+   "kind": "movie",
+   "name": "Transformers: Age of Extinction",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/jyzrfx2WaeY60kYZpPYepSjGz4S.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "4965",
+   "kind": "movie",
+   "name": "Impostor",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/7Uy4JbalP0mEyKnFW2IorQDmbBa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dv4tLF2gISz3w1e9YK3rK1jxpLj.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "39254",
+   "kind": "movie",
+   "name": "Real Steel",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/4GIeI5K5YdDUkR3mNQBoScpSFEf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2t8uXcm5CuChOoX5gEKl918yv6I.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "505948",
+   "kind": "movie",
+   "name": "I Am Mother",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/ayPSqlpYIbeq1RiDekx6W9WUqrL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xHL8KdLavIQ3kNrOk9S1av4Qxh.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  }
+ ]
+}

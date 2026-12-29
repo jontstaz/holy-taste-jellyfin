@@ -1,0 +1,20 @@
+{
+  "app.description": "Õpib tundma, mis sulle väga meeldib, ja leiab sulle sellist veel.",
+  "app.recovered": "Sinu salvestatud vastused olid rikutud, seega taastas {app} vahetult varasema koopia. Viimane vastus võib puududa.",
+  "app.lost": "Sinu salvestatud vastused olid parandamatult rikutud, seega alustab {app} puhtalt lehelt. Rikutud failid on endiselt selle andmekaustas.",
+  "app.trouble": "See ei õnnestunud. Proovi uuesti.",
+  "app.carry_on": "Jätka",
+  "app.starting": "{app} otsib sarju, mis võiksid sulle väga meeldida.",
+  "app.starting.movie": "{app} otsib filme, mis võiksid sulle väga meeldida.",
+  "tab.you": "Sulle",
+  "tab.want": "Tahan vaadata",
+  "tab.mine": "Minu sarjad",
+  "tab.mine.movie": "Minu filmid",
+  "side.label": "Telesarjad või filmid",
+  "side.show": "Telesarjad",
+  "side.movie": "Filmid",
+  "kind.show": "Sari",
+  "kind.movie": "Film",
+  "say.undo": "Võta tagasi",
+  "say.close": "Sulge"
+}

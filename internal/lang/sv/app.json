@@ -1,0 +1,20 @@
+{
+  "app.description": "Lär sig vad du älskar och hittar mer av det åt dig.",
+  "app.recovered": "Dina sparade svar var skadade, så {app} gick tillbaka till kopian från strax innan. Det senaste svaret kan saknas.",
+  "app.lost": "Dina sparade svar var så skadade att de inte gick att rädda, så {app} börjar om från början. De skadade filerna finns kvar i tilläggets datamapp.",
+  "app.trouble": "Det gick inte. Försök igen.",
+  "app.carry_on": "Fortsätt",
+  "app.starting": "{app} letar efter serier som du kanske kommer att älska.",
+  "app.starting.movie": "{app} letar efter filmer som du kanske kommer att älska.",
+  "tab.you": "För dig",
+  "tab.want": "Vill se",
+  "tab.mine": "Mina serier",
+  "tab.mine.movie": "Mina filmer",
+  "side.label": "Serier eller filmer",
+  "side.show": "TV-serier",
+  "side.movie": "Filmer",
+  "kind.show": "Serie",
+  "kind.movie": "Film",
+  "say.undo": "Ångra",
+  "say.close": "Stäng"
+}

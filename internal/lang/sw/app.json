@@ -1,0 +1,20 @@
+{
+  "app.description": "Inajifunza unachopenda, na kukutafutia zaidi kama hicho.",
+  "app.recovered": "Majibu yako yaliyohifadhiwa yaliharibika, kwa hivyo {app} imerudi kwenye nakala ya muda mfupi kabla ya hapo. Huenda jibu la mwisho halipo.",
+  "app.lost": "Majibu yako yaliyohifadhiwa yaliharibika kiasi cha kutorekebishika, kwa hivyo {app} inaanza upya. Faili zilizoharibika bado zimo kwenye folda yake ya data.",
+  "app.trouble": "Imeshindikana. Jaribu tena.",
+  "app.carry_on": "Endelea",
+  "app.starting": "{app} inakutafutia mifululizo ambayo huenda ukaipenda sana.",
+  "app.starting.movie": "{app} inakutafutia filamu ambazo huenda ukazipenda sana.",
+  "tab.you": "Kwa ajili yako",
+  "tab.want": "Nataka kutazama",
+  "tab.mine": "Mifululizo yangu",
+  "tab.mine.movie": "Filamu zangu",
+  "side.label": "Vipindi vya TV au filamu",
+  "side.show": "Vipindi vya TV",
+  "side.movie": "Filamu",
+  "kind.show": "Mfululizo",
+  "kind.movie": "Filamu",
+  "say.undo": "Tendua",
+  "say.close": "Funga"
+}

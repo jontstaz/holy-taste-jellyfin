@@ -1,0 +1,203 @@
+{
+ "tmdb_id": "329865",
+ "kind": "movie",
+ "name": "Arrival",
+ "year": 2016,
+ "overview": "A stand-in for what Arrival is about. Here it would mention spacecraft, extraterrestrial technology, loss, time. There is more to say on alien, language, female protagonist, scientist.",
+ "poster": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+ "genres": [
+  "Drama",
+  "Science Fiction",
+  "Mystery"
+ ],
+ "keywords": [
+  "spacecraft",
+  "extraterrestrial technology",
+  "loss",
+  "time",
+  "alien",
+  "language",
+  "female protagonist",
+  "scientist",
+  "heartbreak",
+  "based on short story",
+  "alien contact",
+  "military",
+  "alien language",
+  "linguist",
+  "first contact",
+  "communication",
+  "linguistics",
+  "time-manipulation",
+  "complex",
+  "determinism",
+  "science fiction",
+  "wistful",
+  "incredulous",
+  "hopeful"
+ ],
+ "runtime_minutes": 116,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 20480,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "2103",
+   "kind": "movie",
+   "name": "Solaris",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/drdrB1hEZmzFlK1xtW5HMxK3LUJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/avjG5EPgWXyLvsUId6hEn0iqT4A.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "17431",
+   "kind": "movie",
+   "name": "Moon",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "686",
+   "kind": "movie",
+   "name": "Contact",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aOzTr5FxlS06ppd5a5KaqKwOPgx.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "639771",
+   "kind": "movie",
+   "name": "Cosmos",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/kDAr2tO1hfZKeDBunuK6hnBFSPY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/anlGttJ4JYluG98pPptBNvjJRXn.jpg",
+   "genres": [
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "559581",
+   "kind": "movie",
+   "name": "Stowaway",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cBGQMVohebbWfmEGdezjyOdW7MO.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "522402",
+   "kind": "movie",
+   "name": "Finch",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uoc358GH6Yl7TufbUKHkETPu64B.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "157336",
+   "kind": "movie",
+   "name": "Interstellar",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "644",
+   "kind": "movie",
+   "name": "A.I. Artificial Intelligence",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "14337",
+   "kind": "movie",
+   "name": "Primer",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/xEoq2WmDzpzxhkHEsmOYOg6BPg6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/blSQbKAreIqcu2AWGDNjR8k3fAy.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "75612",
+   "kind": "movie",
+   "name": "Oblivion",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "2577",
+   "kind": "movie",
+   "name": "Code 46",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/ijayvLrCAwOVizi9OY8LZWq5SRW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8BsZeEl8gArwpYIBXyJ2WdreF8I.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "395814",
+   "kind": "movie",
+   "name": "Rememory",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/qz3mvkpTOQOEqzxenvaaObOMarj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3vSrGsnMjzAycIU80udh7NFAJkP.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Mystery"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (ƙuri'u: {votes})",
+  "imdb.only.one": "IMDb {score}, ƙuri'a {n} kacal zuwa yanzu",
+  "imdb.only.other": "IMDb {score}, ƙuri'u {n} kacal zuwa yanzu",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ƙuri'u kaɗan",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

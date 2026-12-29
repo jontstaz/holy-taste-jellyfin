@@ -1,0 +1,188 @@
+{
+ "tmdb_id": "198184",
+ "kind": "movie",
+ "name": "Chappie",
+ "year": 2015,
+ "overview": "A stand-in for what Chappie is about. Here it would mention future, android, artificial intelligence (a.i.), dystopia. There is more to say on johannesburg, south africa, robot, robot cop, cyber thriller. Then come future, android, artificial intelligence (a.i.), dystopia. Here it would mention johannesburg, south africa, robot, robot cop, cyber thriller. There is more to say on future, android, artificial intelligence (a.i.), dystopia.",
+ "poster": "https://image.tmdb.org/t/p/w500/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+ "genres": [
+  "Crime",
+  "Action",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "future",
+  "android",
+  "artificial intelligence (a.i.)",
+  "dystopia",
+  "johannesburg, south africa",
+  "robot",
+  "robot cop",
+  "cyber thriller"
+ ],
+ "runtime_minutes": 120,
+ "status": "Released",
+ "score": 6.8,
+ "votes": 8889,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "500664",
+   "kind": "movie",
+   "name": "Upgrade",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oiPUcD1IIZrYGTSIpvTmd3dRmPo.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "534",
+   "kind": "movie",
+   "name": "Terminator Salvation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "280",
+   "kind": "movie",
+   "name": "Terminator 2: Judgment Day",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "218",
+   "kind": "movie",
+   "name": "The Terminator",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "775996",
+   "kind": "movie",
+   "name": "Outside the Wire",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/6XYLiMxHAaCsoyrVo38LBWMw2p8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lOSdUkGQmbAl5JQ3QoHqBZUbZhC.jpg",
+   "genres": [
+    "Thriller",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "5549",
+   "kind": "movie",
+   "name": "RoboCop 2",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cT0YCYCtAQC8wi56VWK1JRGgk3a.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "296",
+   "kind": "movie",
+   "name": "Terminator 3: Rise of the Machines",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/voVkSwgFYv9GOpRNfUAwj6qYRTL.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "23535",
+   "kind": "movie",
+   "name": "Class of 1999",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/yz5dyOHrJ5SdzWrue6ofkdX6cXI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aSNagpdVCD9UFI1PWrH8jOLnRN1.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "932420",
+   "kind": "movie",
+   "name": "Code 8 Part II",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/h89INyaoH16CdlT7q7BtKikIFRy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ekRp1sEA8pnuzVHQkUESTgNSKdW.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "624860",
+   "kind": "movie",
+   "name": "The Matrix Resurrections",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "733317",
+   "kind": "movie",
+   "name": "Monsters of Man",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/sENLgxCVtZqCMQIeuLep8FmdInr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cxwImFWajltfkBhsTEy8ZXiQ9NP.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "396806",
+   "kind": "movie",
+   "name": "Anon",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xhBTO9n3fxy3HJt7WlR9h9vvVmk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uugcOIfnh8Gz0nxUbduWCoxjWct.jpg",
+   "genres": [
+    "Science Fiction",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

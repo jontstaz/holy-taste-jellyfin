@@ -1,0 +1,79 @@
+/* The shared look. Colours, fonts and corners come from the person's HolyArrs theme. */
+:root{color-scheme:dark;--bg:var(--ha-bg,#0b0b0c);--s1:var(--ha-surface,#161618);--s2:var(--ha-surface-2,#1e1e21);--s3:var(--ha-surface-3,#2a2a2e);--line:var(--ha-line,rgb(255 255 255/.09));--line2:var(--ha-line-strong,rgb(255 255 255/.2));--text:var(--ha-text,#f5f5f7);--muted:var(--ha-text-muted,#a9a9af);--accent:var(--ha-accent,#ff453a);--fill:var(--ha-accent-fill,#d42d24);--on:var(--ha-on-accent,#fff);--ok:color-mix(in srgb,var(--ha-good,#4cc46a),var(--text) 20%);--warn:var(--ha-warn,#f0a030);--r:var(--ha-radius,12px);--veil:11 11 12;--side:90deg}
+/* Right to left: everything turns around by itself, because the styles say start and end. --side turns what CSS has no word for. Letters that join must not be spaced. */
+[dir=rtl]{--side:-90deg}[dir=rtl] *{letter-spacing:0!important}
+:root[data-ha-mode=light],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+/* Room for the scrollbar also where a tab is too short for one, or the switch at the end would move. */
+html{scrollbar-gutter:stable}
+body{margin:0;color:var(--text);font:15px/1.5 var(--ha-font,Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif)}
+#page{padding:22px clamp(16px,3vw,40px) 110px;min-height:100vh}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--ha-font-title,inherit)}
+[hidden]{display:none!important}
+.tabs{display:flex;align-items:center;gap:6px;margin:-4px -4px 16px;padding:4px;overflow-x:auto;scrollbar-width:none} /* the padding is room for the ring of the keyboard */
+.tabs button{flex:none;display:grid;align-content:center;justify-items:center;border:0;background:none;padding:7px 14px;min-height:44px;border-radius:999px;color:var(--muted);white-space:nowrap}
+.tabs button::after{content:attr(data-room);height:0;overflow:hidden;visibility:hidden;font-weight:600;white-space:pre}
+.tabs .on{background:var(--text);color:var(--bg);font-weight:600}
+/* The switch between shows and movies: HolyArrs' own, as on Explore. Its buttons can be pressed a little above and below, too. */
+.sides{flex:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-inline-start:auto;padding:3px;border-radius:calc(var(--r)*.85);background:var(--s2)}
+.sides button{position:relative;min-height:30px;padding:4px 14px;border-radius:calc(var(--r)*.85 - 3px);font-size:14px;line-height:1.2}.sides button::before{content:"";position:absolute;inset:-7px 0}
+.sides button:hover{color:var(--text)}.sides [aria-current]{color:var(--text);font-weight:600;background:color-mix(in srgb,var(--s2),var(--text) 28%);box-shadow:0 1px 2px rgb(0 0 0/.12)}
+[data-ha-mode=light] .sides [aria-current],[data-theme=light] .sides [aria-current]{background:var(--s1)}
+/* While the other side is on its way. */
+.view{transition:opacity .2s}.view[inert]{opacity:.6;transition-delay:.3s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:calc(var(--r)*.85);padding:0 18px;min-height:46px;background:var(--s3);font-weight:600;white-space:nowrap}
+.btn:hover{background:color-mix(in srgb,var(--s3),var(--text) 12%)}
+.btn.main{background:var(--fill);color:var(--on)}.btn.main:hover{background:color-mix(in srgb,var(--fill),#fff 12%)}
+.btn.quiet{background:transparent}.btn.quiet:hover{background:color-mix(in srgb,transparent,var(--text) 10%)}
+/* What is pressed has the colours of the text and the page changed over. HolyArrs sets background-color, color, border-color and
+   outline-color of such buttons itself and always wins, so this uses other properties. A poster (.pc) has its own tick. */
+[aria-pressed=true]:not(.pc){background-image:linear-gradient(var(--text) 0 0)!important;-webkit-text-fill-color:var(--bg)}[aria-pressed=true]:not(.pc) svg{color:var(--bg)}
+button[aria-pressed=true]:not(.pc):focus-visible{outline:0;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn svg,.x svg{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.turn{transform:rotate(180deg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.meta{color:var(--muted);font-size:14px}.q{font-size:20px;line-height:1.4;max-width:32em;text-wrap:pretty}.ov{max-width:58ch}
+.because{display:flex;flex-wrap:wrap;gap:8px}
+.because>span{display:flex;align-items:center;gap:10px;background:var(--s2);border-radius:10px;padding:5px;padding-inline-end:14px;font-weight:600;font-size:14px}
+.because small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+.because img,.because .nopic{width:34px;height:51px;object-fit:cover;border-radius:6px}
+.nopic{display:grid;place-items:center;background:var(--s3);color:var(--muted);font-weight:600}
+/* Browsers draw a thin frame around a picture that has no address yet. */
+img[data-pic]:not([src]){clip-path:inset(2px)}
+/* A rating on IMDb, and the room for the longest one. */
+.imdb{display:inline-grid;align-content:start;min-height:1.5em;vertical-align:top;white-space:pre}.imdb::after{content:attr(data-wide);height:0;overflow:hidden;visibility:hidden}.imdb[data-short]::after{content:attr(data-slim)}
+/* The way to HolyArrs' page of a show: high enough for a finger, but it takes no more room than its words. */
+button.more{justify-self:start;min-height:44px;margin:-14px 0;border:0;padding:0;background:none;color:var(--muted);font-size:14px;text-align:start;text-decoration:underline;text-decoration-color:color-mix(in srgb,transparent,currentColor 45%);text-underline-offset:3px}button.more:hover{color:var(--text)}
+/* A poster with its name. The small line is always there, so nothing shifts when it changes. */
+.pc{display:grid;gap:6px;align-content:start;text-align:start;background:none;border:0;padding:0;border-radius:var(--r)}
+.pc>img,.pc>.nopic{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:var(--r);background:var(--s2);display:grid;font-size:34px}
+.pc h3{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}.pc small{color:var(--muted);font-size:13px;min-height:1.5em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pc small.good{color:var(--ok)}.pc small.new{color:var(--ha-accent-text,var(--accent))}
+.pc.off>img,.pc.off>.nopic{opacity:.35}
+.posters{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:20px 14px}
+/* The window */
+dialog{border:0;padding:0;width:min(720px,calc(100vw - 32px));max-height:calc(100dvh - 32px);background:var(--s1);color:var(--text);border-radius:calc(var(--r)*1.5);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgb(0 0 0/.66)}
+dialog .bg{display:block;width:100%;aspect-ratio:16/8;object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+dialog .bg.nopic{display:grid;font-size:80px}
+/* The room for the way to HolyArrs, so that the buttons stay as high up as without it. */
+dialog .bg{margin-top:-28px}
+dialog .body{display:grid;gap:12px;padding:0 26px 26px;margin-top:-54px;position:relative}dialog .body.plain{margin:0;padding-top:26px}dialog .body.plain h1{padding-inline-end:50px}
+dialog h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere}
+.x{position:absolute;z-index:2;top:12px;inset-inline-end:12px;width:44px;height:44px;border:0;border-radius:50%;background:rgb(0 0 0/.6);color:#fff;display:grid;place-items:center}
+.note{display:grid;gap:6px;margin-top:8px}.note label{color:var(--muted);font-size:14px}
+textarea{width:100%;min-height:76px;border:1px solid var(--line2);background:var(--bg);border-radius:10px;padding:10px 12px;resize:vertical}
+/* The message */
+.toast{position:fixed;z-index:8;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;width:max-content;max-width:calc(100vw - 32px);background:var(--text);color:var(--bg);border-radius:12px;padding:8px 10px;padding-inline-start:18px;box-shadow:0 10px 40px rgb(0 0 0/.5)}
+.toast button{border:0;background:color-mix(in srgb,var(--text),var(--bg) 14%);border-radius:8px;min-height:44px;padding:0 14px;font-weight:600}
+@media(max-height:640px){.toast{top:12px;bottom:auto}}
+@media(max-width:820px){
+ #page{padding:16px 16px 90px}
+ .toast{top:12px;bottom:auto;inset-inline:16px;width:auto;max-width:none;transform:none;justify-content:space-between;padding-inline-start:14px}
+ dialog .body{padding:0 16px 16px;margin-top:-40px}
+ .btn{padding:0 10px;line-height:1.2;white-space:normal}.tabs{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:10px 2px}.tabs button{min-width:min-content;padding:7px 8px;line-height:1.2;white-space:normal}.tabs button::after{white-space:pre-line}.sides{grid-area:1/1/auto/-1;margin:0}.sides button{min-height:38px}.acts{display:grid;grid-template-columns:1fr 1fr}.acts.one{grid-template-columns:1fr}
+ .acts.rate{grid-template-columns:1fr 1fr 1fr}.acts.rate .btn{flex-direction:column;padding:8px 3px;gap:4px;font-size:14px}.acts.rate svg{width:18px;height:18px}.pc small{font-size:12px}.acts.rate .quiet{grid-column:1/-1}
+ .posters{grid-template-columns:repeat(3,1fr);gap:16px 10px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

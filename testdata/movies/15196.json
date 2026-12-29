@@ -1,0 +1,197 @@
+{
+ "tmdb_id": "15196",
+ "kind": "movie",
+ "name": "Clue",
+ "year": 1985,
+ "overview": "A stand-in for what Clue is about. Here it would mention blackmail, butler, board game, mansion. There is more to say on whodunit, maid, old house, one by one. Then come secret passageway, murder mystery, murder weapon, dinner guest. Here it would mention multiple endings, audacious, based on board game, silly.",
+ "poster": "https://image.tmdb.org/t/p/w500/aRxbYOYHS8T73nzR8hsLousoplR.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/rsclb1vtH6IkxmVBuCC37biEBT.jpg",
+ "genres": [
+  "Comedy",
+  "Crime",
+  "Mystery"
+ ],
+ "keywords": [
+  "blackmail",
+  "butler",
+  "board game",
+  "mansion",
+  "whodunit",
+  "maid",
+  "old house",
+  "one by one",
+  "secret passageway",
+  "murder mystery",
+  "murder weapon",
+  "dinner guest",
+  "multiple endings",
+  "audacious",
+  "based on board game",
+  "silly"
+ ],
+ "runtime_minutes": 94,
+ "status": "Released",
+ "score": 7.2,
+ "votes": 2188,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "6037",
+   "kind": "movie",
+   "name": "Murder by Death",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/7YGYam05qzHy0ZSzfjBSDkVvvU7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/frM7pCS0vWnT1Utb81YyErmohmg.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "546554",
+   "kind": "movie",
+   "name": "Knives Out",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "744653",
+   "kind": "movie",
+   "name": "The Thursday Murder Club",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/jbnazCHr8S2l2glyvjPTpa4NbEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4KN06gns94rQFoYQWDGunK7Cob4.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "1594",
+   "kind": "movie",
+   "name": "A Shot in the Dark",
+   "year": 1964,
+   "poster": "https://image.tmdb.org/t/p/w342/pR6tNqNLYIbRRYC5TFKWVWaVvvK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/26O2JCu4cyR7U3ga1GT7BhTj888.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "829400",
+   "kind": "movie",
+   "name": "Psych 3: This Is Gus",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/9tJRcfdQKmq8krlxeJcQB33lvKA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x55HTVEkwqWB6TZ5HP6lSlpZjZg.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "61105",
+   "kind": "movie",
+   "name": "The Honey Pot",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/wMuxOddbhc9tESDKdQtrkzAMPQ6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mRCh7Pq1i0jLuS54ojD0HZEc2wU.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "519473",
+   "kind": "movie",
+   "name": "Nancy Drew and the Hidden Staircase",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/g805FevFI8BkmvorvyITZ1kGJcr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ufR7swazdtum3kL5nUmpWKZxHuG.jpg",
+   "genres": [
+    "Crime",
+    "Family",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "17681",
+   "kind": "movie",
+   "name": "Scooby-Doo! and the Witch's Ghost",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/ljEEGImypBFGoXU7eZSTo4vE9nC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h84z0EDepDePgaoiW9QSj8RjXED.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Family",
+    "Fantasy",
+    "Animation"
+   ]
+  },
+  {
+   "tmdb_id": "13534",
+   "kind": "movie",
+   "name": "How to Rob a Bank",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A8hw3Crc3kUTFAtaJMfXK62yeaP.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "766475",
+   "kind": "movie",
+   "name": "See How They Run",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/r3rpSAi2yukZwr9H2km0WKGODWo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cn9GQzCaeYylEV2hymVR8bskRMJ.jpg",
+   "genres": [
+    "Mystery",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "11219",
+   "kind": "movie",
+   "name": "The Trouble with Harry",
+   "year": 1955,
+   "poster": "https://image.tmdb.org/t/p/w342/uUXLq7fEG3hI46ZFMZzgHj11S6S.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i5MaRm0FsJIpXVLAvrMsMt5YQ5p.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "6103",
+   "kind": "movie",
+   "name": "Thirteen at Dinner",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/id2wDf7mKgI5oHIRefIz31hhrXC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7OUMUPYW1EZ34WdY6mnCWpV0jZd.jpg",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "tmdb_id": "9377",
+ "kind": "movie",
+ "name": "Ferris Bueller's Day Off",
+ "year": 1986,
+ "overview": "A stand-in for what Ferris Bueller's Day Off is about. Here it would mention chicago, illinois, high school, independence, coming of age. There is more to say on caper, breaking the fourth wall, teen movie, school. Then come fantasy sequence, car theft, skipping school, aftercreditsstinger.",
+ "poster": "https://image.tmdb.org/t/p/w500/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/jehzP4JKiFzgTWIaASLFOJocJke.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "chicago, illinois",
+  "high school",
+  "independence",
+  "coming of age",
+  "caper",
+  "breaking the fourth wall",
+  "teen movie",
+  "school",
+  "fantasy sequence",
+  "car theft",
+  "skipping school",
+  "aftercreditsstinger",
+  "duringcreditsstinger",
+  "driving",
+  "truancy",
+  "day in a life",
+  "irreverent",
+  "cars",
+  "teenager",
+  "optimistic",
+  "sincere"
+ ],
+ "runtime_minutes": 103,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 5744,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "76489",
+   "kind": "movie",
+   "name": "The Three Stooges",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/b0nNQCL90RGTwjxLEFsFFLQZKNe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pCPXnddyDtsHAZVzVumuRpDN1vO.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "673593",
+   "kind": "movie",
+   "name": "Mean Girls",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/fbbj3viSUDEGT1fFFMNpHP1iUjw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/accTIUygtg24TM7wT7uQMMdvYUW.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "352186",
+   "kind": "movie",
+   "name": "Good Kids",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/9R3hZnqFNyFmG10qwKzaUntlUbg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8k7hVAUsMuJqZIRtd6T4Ewo8vfq.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "37735",
+   "kind": "movie",
+   "name": "Easy A",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/v5f1qO6NJnxWgONgkYg21TW39DT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/30rvmoEBqovm723agDJ3QddWXcY.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "10985",
+   "kind": "movie",
+   "name": "The New Guy",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/aekXSzkn3zry6aummMl7AU4rSa8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bF8cXquHdctJgTGfHkjdUwGqwZx.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "11814",
+   "kind": "movie",
+   "name": "Weird Science",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/jaEauZd2joSAKn42D83gm3S0y3F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2oaTLhpbnX8kfrlJTostT27uL5j.jpg",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "287947",
+   "kind": "movie",
+   "name": "Shazam!",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/o7JVhqMmrex1TPbmuxl8YXVlcfl.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "17927",
+   "kind": "movie",
+   "name": "Fired Up!",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/ifTjxzY6ZlFOVEypy1B9FFpiZUp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vitMfWMWdOSCqD3DqKQC1h8Cphy.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1035259",
+   "kind": "movie",
+   "name": "The Naked Gun",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1wi1hcbl6KYqARjdQ4qrBWZdiau.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "8872",
+   "kind": "movie",
+   "name": "Wayne's World",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/fHwZnFNWR7PaS9t5EBwTvGPeoYQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lAvf5zzyOgTZmpRBRJFa7IVVqCK.jpg",
+   "genres": [
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "tmdb_id": "109418",
+   "kind": "movie",
+   "name": "Grown Ups 2",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/hT6ijOtjtYrnyDhN7VA2QWyGFAm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "621876",
+   "kind": "movie",
+   "name": "Flora & Ulysses",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/syobJCxZcIJl0OpjNroZSQKa1kW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tHjoTxM4SMgazi3Y2X8mmAtONVL.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Fantasy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "tmdb_id": "644",
+ "kind": "movie",
+ "name": "A.I. Artificial Intelligence",
+ "year": 2001,
+ "overview": "A stand-in for what A.I. Artificial Intelligence is about. Here it would mention android, new york city, prostitute, artificial intelligence (a.i.). There is more to say on new jersey, prophecy, loss of loved one, extraterrestrial technology. Then come fairy tale, dystopia, adoption, ice age.",
+ "poster": "https://image.tmdb.org/t/p/w500/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+ "genres": [
+  "Drama",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "keywords": [
+  "android",
+  "new york city",
+  "prostitute",
+  "artificial intelligence (a.i.)",
+  "new jersey",
+  "prophecy",
+  "loss of loved one",
+  "extraterrestrial technology",
+  "fairy tale",
+  "dystopia",
+  "adoption",
+  "ice age",
+  "prosecution",
+  "gigolo",
+  "hologram",
+  "alien",
+  "robot",
+  "destiny",
+  "capture",
+  "doppelgänger",
+  "humanoid robot",
+  "human android relationship",
+  "robot boy",
+  "psychological drama",
+  "advanced technology"
+ ],
+ "runtime_minutes": 146,
+ "status": "Released",
+ "score": 7.1,
+ "votes": 7100,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "586707",
+   "kind": "movie",
+   "name": "Life Like",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/uOVGbT6TR8qiZiruX66yBRXq9Nv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mrvhoKAEm0zAXIJUksDFsmyk4vQ.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "670292",
+   "kind": "movie",
+   "name": "The Creator",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kjQBrc00fB2RjHZB3PGR4w9ibpz.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "858035",
+   "kind": "movie",
+   "name": "Klara and the Sun",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "777443",
+   "kind": "movie",
+   "name": "The Electric State",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/tn6gDIrQMwHSivF01igLfbggmYD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2n7lYEeIbucsEQCswRcVB6ZYmMP.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "157336",
+   "kind": "movie",
+   "name": "Interstellar",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "522402",
+   "kind": "movie",
+   "name": "Finch",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uoc358GH6Yl7TufbUKHkETPu64B.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "860",
+   "kind": "movie",
+   "name": "WarGames",
+   "year": 1983,
+   "poster": "https://image.tmdb.org/t/p/w342/zZ1rN4LoPxKNfAp67Xl300WxVeD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qtamfYGFfDLfGRcucx1zNwohRts.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "15785",
+   "kind": "movie",
+   "name": "Cherry 2000",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/t3uds00MHLsibhKLCL0BbCEGxXb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2EUOCvS8VcvP45JuSfdY6zFOJ9J.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "329865",
+   "kind": "movie",
+   "name": "Arrival",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "438590",
+   "kind": "movie",
+   "name": "A-X-L",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/9kB56ZdMB6RgY5QtX9Bar45jCeI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2PCcEJ1lUJgir598yMGXkluJa6y.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "871",
+   "kind": "movie",
+   "name": "Planet of the Apes",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5t6ImiTApy90YJ2QgYOCkjeav58.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Drama",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "157353",
+   "kind": "movie",
+   "name": "Transcendence",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/i3JqPtiJWnidaif3UA2K2Eng0hp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ypuD6ZsupyVV1ElNSIPz2BooIlX.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Drama",
+    "Mystery"
+   ]
+  }
+ ]
+}

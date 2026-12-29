@@ -1,0 +1,9 @@
+{
+  "who.title": "Siapakah anda?",
+  "who.about": "Setiap orang di sini ada halaman sendiri. Ketik nama anda untuk membuka halaman anda.",
+  "who.again": "Dua halaman seperti ini dibuka serentak, jadi {app} tidak pasti yang mana satu milik anda. Ketik nama anda sekali lagi.",
+  "who.not_you": "Bukan anda?",
+  "who.missing": "Tiada dalam senarai? Buka halaman ini semula sebentar lagi.",
+  "who.unknown": "Tanya pemilik pelayan ini",
+  "who.no_names": "HolyArrs tidak memberikan nama orang di sini, jadi {app} tidak tahu siapa anda. Cuba lagi sebentar nanti. Jika masih tidak berjaya, pemilik boleh memeriksanya."
+}

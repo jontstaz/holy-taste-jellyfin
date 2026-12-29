@@ -1,0 +1,20 @@
+{
+  "app.description": "Apprend ce que vous adorez et vous en trouve d'autres.",
+  "app.recovered": "Vos réponses enregistrées étaient endommagées, alors {app} a repris la copie précédente. La dernière réponse pourrait manquer.",
+  "app.lost": "Vos réponses enregistrées étaient trop endommagées pour être réparées, alors {app} repart à zéro. Les fichiers endommagés sont toujours dans son dossier de données.",
+  "app.trouble": "Ça n'a pas fonctionné. Réessayez.",
+  "app.carry_on": "Continuer",
+  "app.starting": "{app} cherche des séries que vous pourriez adorer.",
+  "app.starting.movie": "{app} cherche des films que vous pourriez adorer.",
+  "tab.you": "Pour vous",
+  "tab.want": "À voir",
+  "tab.mine": "Mes séries",
+  "tab.mine.movie": "Mes films",
+  "side.label": "Séries ou films",
+  "side.show": "Séries télé",
+  "side.movie": "Films",
+  "kind.show": "Série",
+  "kind.movie": "Film",
+  "say.undo": "Annuler",
+  "say.close": "Fermer"
+}

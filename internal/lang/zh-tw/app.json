@@ -1,0 +1,20 @@
+{
+  "app.description": "摸清你的喜好，幫你找到更多愛看的。",
+  "app.recovered": "你儲存的回答損壞了，所以 {app} 改用前一刻的備份。最後一個回答可能不見了。",
+  "app.lost": "你儲存的回答損壞到無法修復，所以 {app} 會從頭開始。損壞的檔案還保留在它的資料夾裡。",
+  "app.trouble": "沒有成功，請再試一次。",
+  "app.carry_on": "繼續",
+  "app.starting": "{app} 正在找你可能會超愛的影集。",
+  "app.starting.movie": "{app} 正在找你可能會超愛的電影。",
+  "tab.you": "為你推薦",
+  "tab.want": "想看",
+  "tab.mine": "我的影集",
+  "tab.mine.movie": "我的電影",
+  "side.label": "影集或電影",
+  "side.show": "影集",
+  "side.movie": "電影",
+  "kind.show": "影集",
+  "kind.movie": "電影",
+  "say.undo": "復原",
+  "say.close": "關閉"
+}

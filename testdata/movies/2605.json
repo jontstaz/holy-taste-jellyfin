@@ -1,0 +1,226 @@
+{
+ "tmdb_id": "2605",
+ "kind": "movie",
+ "name": "Short Circuit",
+ "year": 1986,
+ "overview": "A stand-in for what Short Circuit is about. Here it would mention artificial intelligence (a.i.), lightning, oregon, usa, robot. There is more to say on military, childlike, artificial intelligence (a.i.), lightning. Then come oregon, usa, robot, military, childlike. Here it would mention artificial intelligence (a.i.), lightning, oregon, usa, robot.",
+ "poster": "https://image.tmdb.org/t/p/w500/e3eimdUK6lLe0iaSlLrYVQF3yeL.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/dUdEMa1TlflzssbeqtJyoNrrVKo.jpg",
+ "genres": [
+  "Science Fiction",
+  "Comedy",
+  "Family"
+ ],
+ "keywords": [
+  "artificial intelligence (a.i.)",
+  "lightning",
+  "oregon, usa",
+  "robot",
+  "military",
+  "childlike"
+ ],
+ "runtime_minutes": 98,
+ "status": "Released",
+ "score": 6.7,
+ "votes": 1748,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "86347",
+  "name": "Short Circuit Collection",
+  "parts": [
+   {
+    "tmdb_id": "2605",
+    "kind": "movie",
+    "name": "Short Circuit",
+    "year": 1986,
+    "poster": "https://image.tmdb.org/t/p/w342/e3eimdUK6lLe0iaSlLrYVQF3yeL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dUdEMa1TlflzssbeqtJyoNrrVKo.jpg",
+    "genres": [
+     "Science Fiction",
+     "Comedy",
+     "Family"
+    ]
+   },
+   {
+    "tmdb_id": "11966",
+    "kind": "movie",
+    "name": "Short Circuit 2",
+    "year": 1988,
+    "poster": "https://image.tmdb.org/t/p/w342/vXzkNsPEA59EON5PMVXsURe8o67.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/yHiu96qz7EFf4O7YcnLHdxQp1jD.jpg",
+    "genres": [
+     "Comedy",
+     "Family",
+     "Science Fiction",
+     "Drama"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "16248",
+   "kind": "movie",
+   "name": "D.A.R.Y.L.",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/87huhTOQijJy0pLhusZfest1MoZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6Ld4ivkOa2tmvP2F0Fo4eRiuMkz.jpg",
+   "genres": [
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "84329",
+   "kind": "movie",
+   "name": "Robot & Frank",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/602vUwe1GPmaRvcrT3OQWqH1Nm1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mV2UZZHYiWPKH0AwtMSil1T7DUH.jpg",
+   "genres": [
+    "Science Fiction",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "393877",
+   "kind": "movie",
+   "name": "A.R.C.H.I.E.",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/nYEEmFFlT5jVbe8xfCP6WVwhKN2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w1JRQogNHtpXLLWCM6mJJgQVsfl.jpg",
+   "genres": [
+    "Family",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "438590",
+   "kind": "movie",
+   "name": "A-X-L",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/9kB56ZdMB6RgY5QtX9Bar45jCeI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2PCcEJ1lUJgir598yMGXkluJa6y.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "698687",
+   "kind": "movie",
+   "name": "Transformers One",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "19378",
+   "kind": "movie",
+   "name": "The Cat from Outer Space",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/jspJBPlYGuMlwLbSSo0hdgfbnY0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wrtByjLIqkTFlChOMFPxYfmnJzC.jpg",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1857",
+   "kind": "movie",
+   "name": "The Transformers: The Movie",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/xJ5W0mOAWCVaXmU0pBZh4NjSRv2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/e0djmN1YD6NcbLX6T0nSNKIvrrT.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "119738",
+   "kind": "movie",
+   "name": "Thunderstruck",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jxeIgOEY5pbl9aMRExGawV6xkyO.jpg",
+   "genres": [
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "1327819",
+   "kind": "movie",
+   "name": "Hoppers",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/pBDLAQTS2dvQ2lWMLX1NXXnWU0t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "482321",
+   "kind": "movie",
+   "name": "Ron's Gone Wrong",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/plzgQAXIEHm4Y92ktxU6fedUc0x.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sdL37sfUBth7mdkAolI83bXAl7L.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "26266",
+   "kind": "movie",
+   "name": "Spymate",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/kIH7SSDDLgqShwtPo78WkIRSd1G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lnbeZkVX3A4gdJeha8McFjVPPeq.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "15512",
+   "kind": "movie",
+   "name": "Monsters vs Aliens",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/hpHarddVj34j53T7NsoUGdKj4mP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fbxZeJEcyf76oEQIGmotlclwmiH.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Science Fiction"
+   ]
+  }
+ ]
+}

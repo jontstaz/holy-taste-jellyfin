@@ -1,0 +1,20 @@
+{
+  "app.description": "Ifunda okuthandayo, bese ikutholela okunye okufana nakho.",
+  "app.recovered": "Izimpendulo zakho ezigciniwe bezonakele, ngakho i-{app} ibuyele ekhophini yangaphambi nje kwalokho. Kungenzeka impendulo yokugcina ayikho.",
+  "app.lost": "Izimpendulo zakho ezigciniwe zonakele ngendlela engenakulungiseka, ngakho i-{app} iqala kabusha. Amafayela onakele asekhona kufolda yedatha yayo.",
+  "app.trouble": "Lokho akuphumelelanga. Zama futhi.",
+  "app.carry_on": "Qhubeka",
+  "app.starting": "I-{app} ifuna izinhlelo ongase uzithande kakhulu.",
+  "app.starting.movie": "I-{app} ifuna amafilimu ongase uwathande kakhulu.",
+  "tab.you": "Okwakho",
+  "tab.want": "Ngifuna ukubuka",
+  "tab.mine": "Izinhlelo zami",
+  "tab.mine.movie": "Amafilimu ami",
+  "side.label": "Imibukiso ye-TV noma ama-movie",
+  "side.show": "Imibukiso ye-TV",
+  "side.movie": "Ama-movie",
+  "kind.show": "Uhlelo",
+  "kind.movie": "Ifilimu",
+  "say.undo": "Hlehlisa",
+  "say.close": "Vala"
+}

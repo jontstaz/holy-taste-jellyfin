@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Nowe propozycje",
+  "you.answered": "{name}, już odpowiedziałeś",
+  "you.done": "To wszystko na teraz",
+  "you.done_rows": "W rzędach poniżej zawsze jest więcej seriali.",
+  "you.done_rows.movie": "W rzędach poniżej zawsze jest więcej filmów.",
+  "you.done_tomorrow": "Nowe propozycje pojawią się jutro.",
+  "you.building": "Chwileczkę",
+  "you.empty": "Jeszcze nic do zaproponowania",
+  "you.empty_how": "Oceń jeszcze kilka seriali, które widziałeś, żeby było się na czym oprzeć.",
+  "you.empty_how.movie": "Oceń jeszcze kilka filmów, które widziałeś, żeby było się na czym oprzeć.",
+  "you.empty_away": "HolyArrs nie może teraz wyszukiwać seriali. Propozycje pojawią się, gdy to wróci.",
+  "you.empty_away.movie": "HolyArrs nie może teraz wyszukiwać filmów. Propozycje pojawią się, gdy to wróci.",
+  "you.empty_go": "Otwórz Moje seriale",
+  "you.empty_go.movie": "Otwórz Moje filmy",
+  "you.list": "Wybierz z listy"
+}

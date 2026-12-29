@@ -1,0 +1,196 @@
+{
+ "tmdb_id": "612",
+ "kind": "movie",
+ "name": "Munich",
+ "year": 2005,
+ "overview": "A stand-in for what Munich is about. Here it would mention hotel room, israel, mossad, assassination. There is more to say on paris, france, hostage, olympic games, 1970s. Then come intelligence, munich, germany, ailul al aswad, plo terrorist group. Here it would mention bomb constructor, olympian village, revenge, terrorism.",
+ "poster": "https://image.tmdb.org/t/p/w500/iUekaw96QLInZpsNwRTlRKrZgwm.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/titl6uMe5u974sLAA2Zy1kFi4sC.jpg",
+ "genres": [
+  "Drama",
+  "History",
+  "Thriller"
+ ],
+ "keywords": [
+  "hotel room",
+  "israel",
+  "mossad",
+  "assassination",
+  "paris, france",
+  "hostage",
+  "olympic games",
+  "1970s",
+  "intelligence",
+  "munich, germany",
+  "ailul al aswad",
+  "plo terrorist group",
+  "bomb constructor",
+  "olympian village",
+  "revenge",
+  "terrorism",
+  "terrorist group"
+ ],
+ "runtime_minutes": 164,
+ "status": "Released",
+ "score": 7.1,
+ "votes": 3203,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "493551",
+   "kind": "movie",
+   "name": "Operation Finale",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/nlIdPeH5IrR1qRErschnVQeZAQu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9WRt9quV6ZGJ05tfRQeGWyjK3Bm.jpg",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "43434",
+   "kind": "movie",
+   "name": "Carlos",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/ee6EiUOXdvr7DvnBBEG691TNSKh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bYCj7U89sVREvaxFKpnk2kbnxnF.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "347984",
+   "kind": "movie",
+   "name": "6 Days",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/yRbC0uRj1RDmF0JLon83il2dkR0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qk8iVAEHdx4Rd6hnB7PyVrbvmRS.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "50374",
+   "kind": "movie",
+   "name": "Black Sunday",
+   "year": 1977,
+   "poster": "https://image.tmdb.org/t/p/w342/kLPRiWRXTfN6gSTgzlvXYCB8mvh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yuPXKynGLm1WDidnmC5Oyo7Y8IJ.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "476678",
+   "kind": "movie",
+   "name": "Backstabbing for Beginners",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/WVaq7KNnittRDkgmb58DaDEnK3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wnZIPnZHnHjdNuH4LEumkrDsuHr.jpg",
+   "genres": [
+    "Thriller",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "48289",
+   "kind": "movie",
+   "name": "The Debt",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/zlavkPAIzIIQppcU9vcQrKZjfmb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zKK43d0ilNFmhmLUARWow5WlHVr.jpg",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "97630",
+   "kind": "movie",
+   "name": "Zero Dark Thirty",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/wNSdSSxowM3WIqmPJNg3RagYbwP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/evPzxMacNWsjkUKQO4NXKe5Rl6a.jpg",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "615115",
+   "kind": "movie",
+   "name": "The Secrets We Keep",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/nI9tlSTnSn3YWIQl8ir3I0CgNnz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2ldAA1P4byx3aUdKDBT4mmSwYsK.jpg",
+   "genres": [
+    "Thriller",
+    "History",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "502425",
+   "kind": "movie",
+   "name": "Escape from Pretoria",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/8GGS0jkFFCnmdStvZED6NL6V7gd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vwbmp3vvX4U0VjinaQktYOBt5kW.jpg",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "4836",
+   "kind": "movie",
+   "name": "Layer Cake",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/rDOxXteqxALBaSa3V3zTjGJuyWB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fcAVJkXnvqxOrk7skr06CbWfgpQ.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "848439",
+   "kind": "movie",
+   "name": "Firebrand",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/kXAc1LaxL64udWr9SOAHQwOBEG0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fGJ3XKgnmA8xvl1VUjYAUWNhTRv.jpg",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "446791",
+   "kind": "movie",
+   "name": "All the Money in the World",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/q6nE9Hf0ezszjI4DbCxwzQ73MMy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wJLTRnFKAVDDD7ci2L1eVnNJ7aI.jpg",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ]
+  }
+ ]
+}

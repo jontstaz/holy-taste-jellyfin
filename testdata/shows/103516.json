@@ -1,0 +1,155 @@
+{
+ "tmdb_id": "103516",
+ "kind": "show",
+ "name": "Star Trek: Strange New Worlds",
+ "year": 2022,
+ "overview": "A stand-in for what Star Trek: Strange New Worlds is about. Here it would mention exploration, prequel, space, alien. There is more to say on cynical, space adventure, ship's crew, domineering.",
+ "poster": "https://image.tmdb.org/t/p/w500/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/fZJs6xgU9dqIg9phIXjZAZOInzy.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Drama"
+ ],
+ "keywords": [
+  "exploration",
+  "prequel",
+  "space",
+  "alien",
+  "cynical",
+  "space adventure",
+  "ship's crew",
+  "domineering",
+  "explore",
+  "authoritarian",
+  "cliché",
+  "cruel",
+  "mean spirited"
+ ],
+ "votes": 907,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 31
+  },
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 6
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "580",
+   "kind": "show",
+   "name": "Star Trek: Deep Space Nine",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/vE6138ykaEXQkCSEHyuBIgfGlUZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cm3srKkyVn8zUK40ox8ZNjRJRdE.jpg"
+  },
+  {
+   "tmdb_id": "5148",
+   "kind": "show",
+   "name": "Stargate Universe",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/nq9ga7YkixdXx0QgDEJ0U19bSR8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tK8eRUWVY8AVdDUPUxSzrmlLb0R.jpg"
+  },
+  {
+   "tmdb_id": "2985",
+   "kind": "show",
+   "name": "Andromeda",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/wJHCks9QrBOcxyYx1H8dvEjQE7E.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rY4HsR1MLlddyrotCDskeC4ROXb.jpg"
+  },
+  {
+   "tmdb_id": "4271",
+   "kind": "show",
+   "name": "Farscape",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/fCJx7cCXKOEkmCVIIyP8qk0Pb7Y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uo4wPlubpUwjlLm39PF8BxXCqLm.jpg"
+  },
+  {
+   "tmdb_id": "1437",
+   "kind": "show",
+   "name": "Firefly",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/te4VJNMipsFQofCkiytuyswGDlV.jpg"
+  },
+  {
+   "tmdb_id": "239770",
+   "kind": "show",
+   "name": "Doctor Who",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/2JP6NSmBwxg75uTcIHiv5R8PpPi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gDtZQmfzvErZpeXOVeCBQE9WkSF.jpg"
+  },
+  {
+   "tmdb_id": "83867",
+   "kind": "show",
+   "name": "Andor",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/khZqmwHQicTYoS7Flreb9EddFZC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg"
+  },
+  {
+   "tmdb_id": "114461",
+   "kind": "show",
+   "name": "Ahsoka",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg"
+  },
+  {
+   "tmdb_id": "82856",
+   "kind": "show",
+   "name": "The Mandalorian",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg"
+  },
+  {
+   "tmdb_id": "106159",
+   "kind": "show",
+   "name": "Debris",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/cILrZGHgsIEpZ6VKEB3VwC2CadB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yQLk5oVP5usR6R1RBBExrcUYdr7.jpg"
+  },
+  {
+   "tmdb_id": "47663",
+   "kind": "show",
+   "name": "The Ark",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/6pGiYwbSAscG6YyNzxTR6FNtLnO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nUEcobWsTpvOh23US0MRZXIU8jt.jpg"
+  },
+  {
+   "tmdb_id": "202879",
+   "kind": "show",
+   "name": "Star Wars: Skeleton Crew",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/srQbJhLRKoAwRrNN5ga7webPHbC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fciU7RVyfcdsTeksTnBXGPmkKg2.jpg"
+  }
+ ]
+}

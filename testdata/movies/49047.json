@@ -1,0 +1,186 @@
+{
+ "tmdb_id": "49047",
+ "kind": "movie",
+ "name": "Gravity",
+ "year": 2013,
+ "overview": "A stand-in for what Gravity is about. Here it would mention space mission, loss, space, astronaut. There is more to say on space station, trapped in space, space mission, loss. Then come space, astronaut, space station, trapped in space.",
+ "poster": "https://image.tmdb.org/t/p/w500/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+ "genres": [
+  "Science Fiction",
+  "Thriller",
+  "Drama"
+ ],
+ "keywords": [
+  "space mission",
+  "loss",
+  "space",
+  "astronaut",
+  "space station",
+  "trapped in space"
+ ],
+ "runtime_minutes": 91,
+ "status": "Released",
+ "score": 7.2,
+ "votes": 17070,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "559581",
+   "kind": "movie",
+   "name": "Stowaway",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cBGQMVohebbWfmEGdezjyOdW7MO.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2103",
+   "kind": "movie",
+   "name": "Solaris",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/drdrB1hEZmzFlK1xtW5HMxK3LUJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/avjG5EPgWXyLvsUId6hEn0iqT4A.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "419704",
+   "kind": "movie",
+   "name": "Ad Astra",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/duengnNbJdTdjR329SmAAJO4stC.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1023915",
+   "kind": "movie",
+   "name": "2073",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/721p2lNSGp2iSlUUukZwCzEKrnn.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "52615",
+   "kind": "movie",
+   "name": "Meltdown: Days of Destruction",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/bsCYTME9KGpzPuH9uzGCzun9jta.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vHoaiCnl6XyJdvScaT1SeZUnSOK.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Science Fiction",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "317182",
+   "kind": "movie",
+   "name": "Doctor Who: Last Christmas",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/a5XHo7MQgX3V7nNlEnl5gwZURDL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A0h4y7TdMJOQN3C4G9D8qNJlnom.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "9341",
+   "kind": "movie",
+   "name": "The Core",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/iMPR3OFhKNVvJw4eZoRhf9RzfHJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xvWba8xKqTWn0Z1i17pObQMYmE7.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "157336",
+   "kind": "movie",
+   "name": "Interstellar",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "17431",
+   "kind": "movie",
+   "name": "Moon",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "201",
+   "kind": "movie",
+   "name": "Star Trek: Nemesis",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/cldAwhvBmOv9jrd3bXWuqRHoXyq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6z9w8eidKWDDXwZNSVNaRolAYEP.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "274855",
+   "kind": "movie",
+   "name": "Geostorm",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/nrsx0jEaBgXq4PWo7SooSnYJTv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u6QKT8EqpPHoPUng7aE90mWXigX.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "17803",
+   "kind": "movie",
+   "name": "12:01",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/xK3d7mT6D7v2y8jp5Kv7c9FXzen.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jZBJfWHHGw9kbRQs2hnY1n1bQpm.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller",
+    "TV Movie"
+   ]
+  }
+ ]
+}

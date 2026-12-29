@@ -1,0 +1,9 @@
+{
+  "who.title": "Hvem er du?",
+  "who.about": "Alle her har deres egen side. Tryk på dit navn for at åbne din.",
+  "who.again": "To af de her sider blev åbnet på samme tid, så {app} ved ikke helt, hvilken der er din. Tryk på dit navn en gang til.",
+  "who.not_you": "Ikke dig?",
+  "who.missing": "Står du ikke på listen? Åbn siden igen om et minut.",
+  "who.unknown": "Spørg ejeren af serveren",
+  "who.no_names": "HolyArrs oplyste ikke navnene på personerne her, så {app} kan ikke se, hvem du er. Prøv igen om et minut. Hvis det ikke hjælper, kan ejeren se på det."
+}

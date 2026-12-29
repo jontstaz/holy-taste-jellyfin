@@ -1,0 +1,20 @@
+{
+  "app.description": "Spozna, kaj obožuješ, in ti najde še več tega.",
+  "app.recovered": "Tvoji shranjeni odgovori so bili poškodovani, zato {app} zdaj uporablja kopijo od tik pred tem. Zadnji odgovor morda manjka.",
+  "app.lost": "Tvoji shranjeni odgovori so bili nepopravljivo poškodovani, zato {app} začenja znova. Poškodovane datoteke so še vedno v mapi s podatki.",
+  "app.trouble": "Ni uspelo. Poskusi znova.",
+  "app.carry_on": "Nadaljuj",
+  "app.starting": "{app} išče serije, ki bi jih lahko oboževal.",
+  "app.starting.movie": "{app} išče filme, ki bi jih lahko oboževal.",
+  "tab.you": "Zate",
+  "tab.want": "Želim gledati",
+  "tab.mine": "Moje serije",
+  "tab.mine.movie": "Moji filmi",
+  "side.label": "Serije ali filmi",
+  "side.show": "TV-serije",
+  "side.movie": "Filmi",
+  "kind.show": "Serija",
+  "kind.movie": "Film",
+  "say.undo": "Razveljavi",
+  "say.close": "Zapri"
+}

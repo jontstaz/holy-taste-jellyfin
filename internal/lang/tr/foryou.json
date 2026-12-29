@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Yeni öneriler göster",
+  "you.answered": "{name}, yanıtlandı",
+  "you.done": "Şimdilik bu kadar",
+  "you.done_rows": "Aşağıdaki sıralarda her zaman daha fazla dizi var.",
+  "you.done_rows.movie": "Aşağıdaki sıralarda her zaman daha fazla film var.",
+  "you.done_tomorrow": "Yeni öneriler yarın gelecek.",
+  "you.building": "Bir saniye",
+  "you.empty": "Henüz öneri yok",
+  "you.empty_how": "İzlediğin birkaç diziyi daha puanla ki yola çıkacak bir şey olsun.",
+  "you.empty_how.movie": "İzlediğin birkaç filmi daha puanla ki yola çıkacak bir şey olsun.",
+  "you.empty_away": "HolyArrs şu anda dizileri arayamıyor. Önerilerin, arayabildiğinde gelecek.",
+  "you.empty_away.movie": "HolyArrs şu anda filmleri arayamıyor. Önerilerin, arayabildiğinde gelecek.",
+  "you.empty_go": "Dizilerim sekmesine git",
+  "you.empty_go.movie": "Filmlerim sekmesine git",
+  "you.list": "Listeden seç"
+}

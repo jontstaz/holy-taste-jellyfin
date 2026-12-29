@@ -1,0 +1,153 @@
+{
+ "tmdb_id": "2919",
+ "kind": "show",
+ "name": "Burn Notice",
+ "year": 2007,
+ "overview": "A stand-in for what Burn Notice is about. Here it would mention miami, florida, espionage, caper, private investigator.",
+ "poster": "https://image.tmdb.org/t/p/w500/o2fnD3SNiQjGVgA2C3ezaeh2HK.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/jwFJrUXj0SEAVpZsgvRUBi5trLL.jpg",
+ "genres": [
+  "Action & Adventure",
+  "Drama",
+  "Crime"
+ ],
+ "keywords": [
+  "miami, florida",
+  "espionage",
+  "caper",
+  "private investigator",
+  "ex spy",
+  "informative"
+ ],
+ "votes": 640,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 12
+  },
+  {
+   "number": 2,
+   "episode_count": 16
+  },
+  {
+   "number": 3,
+   "episode_count": 16
+  },
+  {
+   "number": 4,
+   "episode_count": 18
+  },
+  {
+   "number": 5,
+   "episode_count": 18
+  },
+  {
+   "number": 6,
+   "episode_count": 18
+  },
+  {
+   "number": 7,
+   "episode_count": 13
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "45388",
+   "kind": "show",
+   "name": "Missing",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/5RdCx8fplh39dYh3YkwI7x3zSda.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/q3d36UDKGDoq4m2SR9uQwOMpVYs.jpg"
+  },
+  {
+   "tmdb_id": "758",
+   "kind": "show",
+   "name": "The Sweeney",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/8dIJo5P3d1soSxKJvjkxDX1816H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7ylyCKeVsRJLgMKTttCp4fh0ViU.jpg"
+  },
+  {
+   "tmdb_id": "31631",
+   "kind": "show",
+   "name": "Covert Affairs",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/6Ah50e4b1OcAdEnt5nNlvBUO8my.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rOigzdLeQedRF4ebFQMHELjfINC.jpg"
+  },
+  {
+   "tmdb_id": "100383",
+   "kind": "show",
+   "name": "Almost Paradise",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/wtmV4qF9ADKn8BQ1nHq3eTFjuaS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/shBcxf091CylOBTDQ0ifZIrAKYg.jpg"
+  },
+  {
+   "tmdb_id": "9855",
+   "kind": "show",
+   "name": "Police Story",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wfhiGakYfjk8XeDKRpya9P4tNu9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2HpWmKDi4eglwcj3DAKgg2j0gsT.jpg"
+  },
+  {
+   "tmdb_id": "1532",
+   "kind": "show",
+   "name": "Starsky & Hutch",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/aBj5oTi1uibVcXDoCJeKseJNY2d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9GEghzkUfxWNQ65BbRwfysKOVoS.jpg"
+  },
+  {
+   "tmdb_id": "1465",
+   "kind": "show",
+   "name": "Danger Man",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/5wCJ8Rt9PA1j6jzzmUQg0EjsxwV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4HERsyJqaAIH6gPyArFnc9Njvol.jpg"
+  },
+  {
+   "tmdb_id": "14666",
+   "kind": "show",
+   "name": "The Listener",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/8408RJvs3zRjA0e69I1zJTRxQye.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h6GA4qaV6WUpULdAl0NdYKtXsUL.jpg"
+  },
+  {
+   "tmdb_id": "6550",
+   "kind": "show",
+   "name": "Wiseguy",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/pDKRxvfp5vB3FrHZ0g3oHvnHQKG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aeJjEI77LBvtQTmQKK0jYhHZ3sR.jpg"
+  },
+  {
+   "tmdb_id": "79593",
+   "kind": "show",
+   "name": "Magnum P.I.",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/hN7DKusbmKPqSZnMG5hemioMAiE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x40yXVPV8tPbuWAjSPGAGauDrhj.jpg"
+  },
+  {
+   "tmdb_id": "10360",
+   "kind": "show",
+   "name": "The New Avengers",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/bk1J1bvfBVbvchK3RFSpHO9eXcg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8XDVqIrQuXbxbZy8ThfzqCGI5e.jpg"
+  },
+  {
+   "tmdb_id": "4614",
+   "kind": "show",
+   "name": "NCIS",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg"
+  }
+ ]
+}

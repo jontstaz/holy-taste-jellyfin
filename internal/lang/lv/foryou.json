@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Rādīt jaunus ieteikumus",
+  "you.answered": "{name}, atbildēts",
+  "you.done": "Pagaidām tas ir viss",
+  "you.done_rows": "Rindās zemāk vienmēr atradīsi vēl seriālus.",
+  "you.done_rows.movie": "Rindās zemāk vienmēr atradīsi vēl filmas.",
+  "you.done_tomorrow": "Jauni ieteikumi būs rīt.",
+  "you.building": "Mirklīti",
+  "you.empty": "Ieteikumu vēl nav",
+  "you.empty_how": "Novērtē vēl dažus redzētus seriālus, lai būtu, no kā vadīties.",
+  "you.empty_how.movie": "Novērtē vēl dažas redzētas filmas, lai būtu, no kā vadīties.",
+  "you.empty_away": "HolyArrs šobrīd nevar sameklēt seriālus. Ieteikumi parādīsies, kad tas būs iespējams.",
+  "you.empty_away.movie": "HolyArrs šobrīd nevar sameklēt filmas. Ieteikumi parādīsies, kad tas būs iespējams.",
+  "you.empty_go": "Atvērt „Mani seriāli”",
+  "you.empty_go.movie": "Atvērt „Manas filmas”",
+  "you.list": "Izvēlēties no saraksta"
+}

@@ -1,0 +1,229 @@
+{
+ "tmdb_id": "829",
+ "kind": "movie",
+ "name": "Chinatown",
+ "year": 1974,
+ "overview": "A stand-in for what Chinatown is about. Here it would mention dying and death, sea, pedophilia, rape. There is more to say on mistake in person, river, chinatown, barrage. Then come femme fatale, conspiracy, whodunit, los angeles, california. Here it would mention private detective, neo-noir, bitter, dying and death. There is more to say on sea, pedophilia, rape, mistake in person.",
+ "poster": "https://image.tmdb.org/t/p/w500/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+ "genres": [
+  "Crime",
+  "Mystery",
+  "Thriller"
+ ],
+ "keywords": [
+  "dying and death",
+  "sea",
+  "pedophilia",
+  "rape",
+  "mistake in person",
+  "river",
+  "chinatown",
+  "barrage",
+  "femme fatale",
+  "conspiracy",
+  "whodunit",
+  "los angeles, california",
+  "private detective",
+  "neo-noir",
+  "bitter"
+ ],
+ "runtime_minutes": 130,
+ "status": "Released",
+ "score": 7.9,
+ "votes": 4582,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "359005",
+  "name": "The Jake Gittes Collection",
+  "parts": [
+   {
+    "tmdb_id": "829",
+    "kind": "movie",
+    "name": "Chinatown",
+    "year": 1974,
+    "poster": "https://image.tmdb.org/t/p/w342/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+    "genres": [
+     "Crime",
+     "Mystery",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "32669",
+    "kind": "movie",
+    "name": "The Two Jakes",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w342/49DSKcjPUdLjzyMpf8OIKep0cLN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kXGdcYuCpT5mep4tYk8XSbhShB1.jpg",
+    "genres": [
+     "Crime",
+     "Drama",
+     "Mystery",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "402",
+   "kind": "movie",
+   "name": "Basic Instinct",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7FRraud59N3s10bbf9bfYjvwx3v.jpg",
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "1598",
+   "kind": "movie",
+   "name": "Cape Fear",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/meJZAAuVcjic2ipvbOPz5UlE4P9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ntgpger7OwFNlEldxuvvFHDKzjW.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "11074",
+   "kind": "movie",
+   "name": "Striking Distance",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A1OL7rbcgFs5NbK4GeuEGGRqD9r.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "793",
+   "kind": "movie",
+   "name": "Blue Velvet",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/s1CBwblInR0ZBIv59CSko2QdLD3.jpg",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "11644",
+   "kind": "movie",
+   "name": "Blow Out",
+   "year": 1981,
+   "poster": "https://image.tmdb.org/t/p/w342/eaX40QqDv5uKeM8ZI9EAPN3yU87.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nk87CtgZ7wd86W37oJHGYAJbmLz.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1029281",
+   "kind": "movie",
+   "name": "Strange Darling",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/I4ofwq3XfmwXAETUs5pjubcMJ0.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "13252",
+   "kind": "movie",
+   "name": "Cleaner",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z6ueaizIb3vH3l1l4xSr2bET2Am.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "11507",
+   "kind": "movie",
+   "name": "Body Double",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/lRFm5P2AdOGpELwm3HHhmUz6k5I.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h5QkdbRmG2VodOCSB0QMhSGcCkI.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "8224",
+   "kind": "movie",
+   "name": "8MM",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/mhr9xRpjOBqlBjgDwtiOx6FsLvV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eEP8pyCmldfbnml0SFMvPK7kE4x.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "13389",
+   "kind": "movie",
+   "name": "Righteous Kill",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/29zDvVtGcJSzGTocSHqHDSNCQMW.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "26204",
+   "kind": "movie",
+   "name": "Tony Rome",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/5QQjTAxHBAY8RiHdeZcVZ3T0tVk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hT5Zkm1s8E6duzUKdIZQ025Y071.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "13250",
+   "kind": "movie",
+   "name": "Butterfly on a Wheel",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/qcjjYcMaaSKD2C8xn0hy6o6yj2L.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7al64Hp3RPaMNB5AWTdFH7RggnG.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ ]
+}

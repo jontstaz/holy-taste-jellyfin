@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Có thể lần nhấn vừa rồi chưa được lưu. Hãy nhấn “Tiếp tục” và kiểm tra lại.",
+  "line.search_away": "Tìm kiếm không có phản hồi. Hãy thử lại sau giây lát.",
+  "line.search_off": "Phim bộ đang bị tắt trong HolyArrs.",
+  "line.search_off.movie": "Phim đang bị tắt trong HolyArrs.",
+  "line.undo_late": "Sau đó đã có thay đổi khác được lưu, nên không hoàn tác ở đây được nữa.",
+  "line.no_name": "Phim bộ số {id} trên TMDB",
+  "line.no_name.movie": "Phim số {id} trên TMDB"
+}

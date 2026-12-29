@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} lượt bình chọn)",
+  "imdb.only.other": "IMDb {score}, mới có {n} lượt bình chọn",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ít bình chọn",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

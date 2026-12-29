@@ -1,0 +1,17 @@
+{
+  "you.fresh": "አዲስ ጥቆማዎች አሳይ",
+  "you.answered": "{name}፣ መልስ ተሰጥቶበታል",
+  "you.done": "ለአሁን ይኸው ነው",
+  "you.done_rows": "ከታች ባሉት ረድፎች ሁልጊዜ ተጨማሪ ተከታታዮች አሉ።",
+  "you.done_rows.movie": "ከታች ባሉት ረድፎች ሁልጊዜ ተጨማሪ ፊልሞች አሉ።",
+  "you.done_tomorrow": "አዳዲስ ጥቆማዎች ነገ ይመጣሉ።",
+  "you.building": "አንድ አፍታ",
+  "you.empty": "ገና ጥቆማ የለም",
+  "you.empty_how": "መነሻ እንዲኖር ላዩአቸው ጥቂት ተጨማሪ ተከታታዮች ደረጃ ይስጡ።",
+  "you.empty_how.movie": "መነሻ እንዲኖር ላዩአቸው ጥቂት ተጨማሪ ፊልሞች ደረጃ ይስጡ።",
+  "you.empty_away": "HolyArrs አሁን ተከታታዮችን መፈለግ አልቻለም። ሲችል ጥቆማዎችዎ ይመጣሉ።",
+  "you.empty_away.movie": "HolyArrs አሁን ፊልሞችን መፈለግ አልቻለም። ሲችል ጥቆማዎችዎ ይመጣሉ።",
+  "you.empty_go": "ወደ ተከታታዮቼ ሂድ",
+  "you.empty_go.movie": "ወደ ፊልሞቼ ሂድ",
+  "you.list": "ከዝርዝር ምረጥ"
+}

@@ -1,0 +1,277 @@
+{
+ "tmdb_id": "771",
+ "kind": "movie",
+ "name": "Home Alone",
+ "year": 1990,
+ "overview": "A stand-in for what Home Alone is about. Here it would mention fight, burglar, holiday, home. There is more to say on affectation, tricks, big family, alone. Then come family relationships, slapstick comedy, little boy, snow.",
+ "poster": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+ "genres": [
+  "Comedy",
+  "Family"
+ ],
+ "keywords": [
+  "fight",
+  "burglar",
+  "holiday",
+  "home",
+  "affectation",
+  "tricks",
+  "big family",
+  "alone",
+  "family relationships",
+  "slapstick comedy",
+  "little boy",
+  "snow",
+  "home invasion",
+  "family",
+  "precocious child",
+  "booby trap",
+  "home alone",
+  "suburban chicago",
+  "mischievous child",
+  "forgotten",
+  "trouble",
+  "christmas",
+  "trickery",
+  "kids on their own",
+  "child rescue",
+  "burglars",
+  "kid",
+  "trip",
+  "joyous",
+  "comedy",
+  "amused",
+  "cheerful",
+  "enthusiastic",
+  "wet bandits",
+  "plane"
+ ],
+ "runtime_minutes": 103,
+ "status": "Released",
+ "score": 7.5,
+ "votes": 13524,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "9888",
+  "name": "Home Alone Collection",
+  "parts": [
+   {
+    "tmdb_id": "771",
+    "kind": "movie",
+    "name": "Home Alone",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   },
+   {
+    "tmdb_id": "772",
+    "kind": "movie",
+    "name": "Home Alone 2: Lost in New York",
+    "year": 1992,
+    "poster": "https://image.tmdb.org/t/p/w342/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "genres": [
+     "Comedy",
+     "Family",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "9714",
+    "kind": "movie",
+    "name": "Home Alone 3",
+    "year": 1997,
+    "poster": "https://image.tmdb.org/t/p/w342/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/oHsiqHajO9v8YTuonvcMCkxtpSq.jpg",
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   },
+   {
+    "tmdb_id": "12536",
+    "kind": "movie",
+    "name": "Home Alone 4",
+    "year": 2002,
+    "poster": "https://image.tmdb.org/t/p/w342/qRktvMOO2QaCL7gvNyvZDoxPOZj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/171wf8HVXZAIScPf9zJyrXpxgRB.jpg",
+    "genres": [
+     "Comedy",
+     "Family",
+     "TV Movie"
+    ]
+   },
+   {
+    "tmdb_id": "1832995",
+    "kind": "movie",
+    "name": "Untitled Home Alone Film",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "772",
+   "kind": "movie",
+   "name": "Home Alone 2: Lost in New York",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "18147",
+   "kind": "movie",
+   "name": "Unaccompanied Minors",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/7yhaXxwxs1fIOyuPv3YuE2fea0t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fFaZpmns0dS95fCv8AYimTObcPM.jpg",
+   "genres": [
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "9279",
+   "kind": "movie",
+   "name": "Jingle All the Way",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/vhdLrQ3P2JxlxsTREUsr2nbtnjS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+   "genres": [
+    "Family",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "936059",
+   "kind": "movie",
+   "name": "The Naughty Nine",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/5JoTI5Nrh2U639WfwUk0Akum7fQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gOJJjBB1aj6vqzuJLspERcwZuPQ.jpg",
+   "genres": [
+    "Family",
+    "Adventure",
+    "Comedy",
+    "TV Movie",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "250535",
+   "kind": "movie",
+   "name": "Get Santa",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/gW4FX4DFRnKlGINzB4UdZJnSdgE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/51Rslb4Lg3Y3NjDUEoqWfwHljUY.jpg",
+   "genres": [
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "1137888",
+   "kind": "movie",
+   "name": "The Man with the Bag",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Action",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "74723",
+   "kind": "movie",
+   "name": "Dog Gone",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/1ndojRuuCbKfqt9YgHotJ8aP4gP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/leCGUh1p0PZQvYvrp2UsnVjY5r5.jpg",
+   "genres": [
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "870358",
+   "kind": "movie",
+   "name": "Merry Little Batman",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/2J70guF8wcErbYbRgZUBcvShgI1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t4I3Zsbuk6G9yOL8Gn6dOWIbqJm.jpg",
+   "genres": [
+    "Animation",
+    "Action",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "33871",
+   "kind": "movie",
+   "name": "Merry Christmas, Drake & Josh",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1f0G7KtLFHwDMFVsvx48WfPVoA9.jpg",
+   "genres": [
+    "Comedy",
+    "Family",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "13673",
+   "kind": "movie",
+   "name": "Christmas with the Kranks",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/q866vL3KhAjbkZH1enT7AoxmRHx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uhtHazVJrD5IW7lb7KCsoGgSQ0X.jpg",
+   "genres": [
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "554241",
+   "kind": "movie",
+   "name": "Playing with Fire",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/nBLPIpReSatt1zcgVzSVzq5e581.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5ukCAyXdRYmQEZ3CbSD695Y70Zz.jpg",
+   "genres": [
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "9641",
+   "kind": "movie",
+   "name": "Cheaper by the Dozen 2",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/wD68dEtcKuboxd8bhbqiTTxn6cX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/20KvYMRLJwFDDX6vbjZbCVzUPv5.jpg",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  }
+ ]
+}

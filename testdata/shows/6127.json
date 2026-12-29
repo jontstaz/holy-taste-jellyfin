@@ -1,0 +1,145 @@
+{
+ "tmdb_id": "6127",
+ "kind": "show",
+ "name": "Agatha Christie's Marple",
+ "year": 2004,
+ "overview": "A stand-in for what Agatha Christie's Marple is about. Here it would mention Drama, Crime, Mystery, based on novel or book. There is more to say on murder mystery, people, places, Drama. Then come Crime, Mystery, based on novel or book, murder mystery. Here it would mention people, places, Drama, Crime. There is more to say on Mystery, based on novel or book, murder mystery, people. Then come places, Drama, Crime, Mystery.",
+ "poster": "https://image.tmdb.org/t/p/w500/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/1lBEfsnzUkxtxzvFwimENpM6bEP.jpg",
+ "genres": [
+  "Drama",
+  "Crime",
+  "Mystery"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "murder mystery"
+ ],
+ "votes": 156,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 4
+  },
+  {
+   "number": 2,
+   "episode_count": 4
+  },
+  {
+   "number": 3,
+   "episode_count": 4
+  },
+  {
+   "number": 4,
+   "episode_count": 4
+  },
+  {
+   "number": 5,
+   "episode_count": 4
+  },
+  {
+   "number": 6,
+   "episode_count": 3
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "130273",
+   "kind": "show",
+   "name": "Annika",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8jRoGLyOnTMyLhWajG0ye6KKw0h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/quVbFfkM3vV6FrbS7INnqNL9hRy.jpg"
+  },
+  {
+   "tmdb_id": "74430",
+   "kind": "show",
+   "name": "Ordeal by Innocence",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/fCNgaOIViqrFyo9duHUd76h50BZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pbiH13zw34FPkZm396zFliiqiBU.jpg"
+  },
+  {
+   "tmdb_id": "256711",
+   "kind": "show",
+   "name": "The Rainmaker",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg"
+  },
+  {
+   "tmdb_id": "241549",
+   "kind": "show",
+   "name": "Murder in a Small Town",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5puZfo53LmwAkqOGObg59X3qmC7.jpg"
+  },
+  {
+   "tmdb_id": "34235",
+   "kind": "show",
+   "name": "Thorne",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/xMScM80AWrQHpl2nDiyHmXbKK5i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6kaYUMElGwmVQNH0atpPYQBwhuo.jpg"
+  },
+  {
+   "tmdb_id": "85586",
+   "kind": "show",
+   "name": "Coroner",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/7zEVxcNEDxVtRf29zvjjy6cazm4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i46T9MnizqIYuRHINZfr8enXsot.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "62823",
+   "kind": "show",
+   "name": "Scream: The TV Series",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/cb2WD75HjajBmFtPzfU5ukGqfeo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lnfbHiwVRiPddWstI3XOQelh1Jx.jpg"
+  },
+  {
+   "tmdb_id": "75944",
+   "kind": "show",
+   "name": "Mosaic",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/kTmUn0TS1TW1hFB7IGwZDpwFWaS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lXbDlJGnFe5T5mu7JzWBKAWDbYM.jpg"
+  },
+  {
+   "tmdb_id": "130766",
+   "kind": "show",
+   "name": "Magpie Murders",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/79L8AHJdoDtxtwyBNqNM1HRJ8q5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ppL1z45EO6jgUX83WTeQ598Myku.jpg"
+  },
+  {
+   "tmdb_id": "4177",
+   "kind": "show",
+   "name": "Perry Mason",
+   "year": 1957,
+   "poster": "https://image.tmdb.org/t/p/w342/sK6JvgNFP1ClT4aF4nPAZiDpAdk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iq4BjyVsDxzg24XnjoGP0Xi2Tz5.jpg"
+  },
+  {
+   "tmdb_id": "5273",
+   "kind": "show",
+   "name": "Alfred Hitchcock Presents",
+   "year": 1955,
+   "poster": "https://image.tmdb.org/t/p/w342/lmbBSG3jRVjxdovpdhOf2LF1voZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aiZEtOKUfUY0zEeLupeLhnJlW7u.jpg"
+  }
+ ]
+}

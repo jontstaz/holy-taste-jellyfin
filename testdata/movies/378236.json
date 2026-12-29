@@ -1,0 +1,194 @@
+{
+ "tmdb_id": "378236",
+ "kind": "movie",
+ "name": "The Emoji Movie",
+ "year": 2017,
+ "overview": "A stand-in for what The Emoji Movie is about. Here it would mention villain, parody, 3d animation, emoji.",
+ "poster": "https://image.tmdb.org/t/p/w500/60bTx5z9zL1AqCjZ0gmWoRMJ6Bb.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/kTrgxhRSj2sun89bDbnGCPBiey6.jpg",
+ "genres": [
+  "Animation",
+  "Family",
+  "Comedy"
+ ],
+ "keywords": [
+  "villain",
+  "parody",
+  "3d animation",
+  "emoji"
+ ],
+ "runtime_minutes": 86,
+ "status": "Released",
+ "score": 5.3,
+ "votes": 3448,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "22582",
+   "kind": "movie",
+   "name": "Tom and Jerry: The Movie",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/k68ZB5trRKcEJSQdPiY6jtxVq14.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yEzr2mtAwutZyByQ2XnEK4zNhHP.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "823609",
+   "kind": "movie",
+   "name": "Monster Family 2",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/fD3w59S1e3otqTMQDzxLq24khUf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9OE62lhp5FPNJMfKXodegVLjHUA.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "9907",
+   "kind": "movie",
+   "name": "Barnyard",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/qB9jFInwUEb2VLhMeKQX17Vdrnp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gwX3SeLU9vX3NYJPDW79Vn8bEJN.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "343977",
+   "kind": "movie",
+   "name": "Tom and Jerry: Spy Quest",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/5tCVbv0OlEdhBSnK0f7xO39uLwn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vOjJf8avUb0yZbnpUBYq3y13wYj.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "324852",
+   "kind": "movie",
+   "name": "Despicable Me 3",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ftRkFtAGuHngHnLiOxktq0aCVMF.jpg",
+   "genres": [
+    "Action",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1022787",
+   "kind": "movie",
+   "name": "Elio",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/7z8jDiTZZco9moIKpTUImFtTy7o.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Science Fiction",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "41394",
+   "kind": "movie",
+   "name": "The Looney, Looney, Looney Bugs Bunny Movie",
+   "year": 1981,
+   "poster": "https://image.tmdb.org/t/p/w342/2hsUFCUVvURJCvxofQaqMN9noDU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nGYx6cCKsx8ZR31DUIncHxKemj4.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "454699",
+   "kind": "movie",
+   "name": "Monster Family",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/gjDbd43e7o2Ssn7P1l50Bv0rtIl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jFSwrtsYJ0QesgPrvShQNOTn8aV.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "9928",
+   "kind": "movie",
+   "name": "Robots",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/fnKCh67l2DDG9NxxIlk9IpsXQ99.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8p4gCdDT55PMY3UMDvo6ybzMrai.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "385103",
+   "kind": "movie",
+   "name": "Scoob!",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/jHo2M1OiH9Re33jYtUQdfzPeUkx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sJjuXNHNT7PfzcgkqM3oSIkVOXB.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "481084",
+   "kind": "movie",
+   "name": "The Addams Family",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/q1epO0eO8DWu8Vo8tPfvVlzW48T.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/grY5sfuT9YeXWlp4JYCmRZVqjk0.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "597316",
+   "kind": "movie",
+   "name": "My Little Pony: A New Generation",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/uvbj8puRj37Pc8FS4rIfVeReYFF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ugukqzx4gSzBd1yzmbWEHLkpGaS.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Comedy",
+    "Adventure"
+   ]
+  }
+ ]
+}

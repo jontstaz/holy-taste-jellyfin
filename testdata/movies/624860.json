@@ -1,0 +1,251 @@
+{
+ "tmdb_id": "624860",
+ "kind": "movie",
+ "name": "The Matrix Resurrections",
+ "year": 2021,
+ "overview": "A stand-in for what The Matrix Resurrections is about. Here it would mention future, man vs machine, underground world, artificial intelligence (a.i.).",
+ "poster": "https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "keywords": [
+  "future",
+  "man vs machine",
+  "underground world",
+  "artificial intelligence (a.i.)",
+  "computer",
+  "virtual reality",
+  "prophecy",
+  "dystopia",
+  "sequel",
+  "cyberpunk",
+  "aftercreditsstinger",
+  "dream world",
+  "woman director",
+  "gnosticism",
+  "grand"
+ ],
+ "runtime_minutes": 148,
+ "status": "Released",
+ "score": 6.3,
+ "votes": 6996,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "2344",
+  "name": "The Matrix Collection",
+  "parts": [
+   {
+    "tmdb_id": "603",
+    "kind": "movie",
+    "name": "The Matrix",
+    "year": 1999,
+    "poster": "https://image.tmdb.org/t/p/w342/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "604",
+    "kind": "movie",
+    "name": "The Matrix Reloaded",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "605",
+    "kind": "movie",
+    "name": "The Matrix Revolutions",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "624860",
+    "kind": "movie",
+    "name": "The Matrix Resurrections",
+    "year": 2021,
+    "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Adventure"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "603",
+   "kind": "movie",
+   "name": "The Matrix",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "605",
+   "kind": "movie",
+   "name": "The Matrix Revolutions",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "280",
+   "kind": "movie",
+   "name": "Terminator 2: Judgment Day",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1685",
+   "kind": "movie",
+   "name": "Beneath the Planet of the Apes",
+   "year": 1970,
+   "poster": "https://image.tmdb.org/t/p/w342/szHCeYwi4ubewuYnlnz0YGqWnQC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gxz2lWaekGbVu8ODCi2qeZyBX1g.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "76341",
+   "kind": "movie",
+   "name": "Mad Max: Fury Road",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1738",
+   "kind": "movie",
+   "name": "Next",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/wtBOCJBCP0MWNjmBwjMAzbwgtTK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1uPcQNsgZIMRZl07rbIuw7EEtwX.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1119449",
+   "kind": "movie",
+   "name": "Good Luck, Have Fun, Don't Die",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "198184",
+   "kind": "movie",
+   "name": "Chappie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "2362",
+   "kind": "movie",
+   "name": "Westworld",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/qNt29HzxwZ4jGTgSRxdA34ino9Q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/m9K8LWrIuujCvYW9c7SgIOSOOj1.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Western"
+   ]
+  },
+  {
+   "tmdb_id": "534",
+   "kind": "movie",
+   "name": "Terminator Salvation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "310135",
+   "kind": "movie",
+   "name": "Turbo Kid",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/ArUqADkwycYtNVuXSoSXVrdJ8iJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/21fNILK2g4tzsY6IHWXc7Plujne.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "10366",
+   "kind": "movie",
+   "name": "Universal Soldier: The Return",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/qlcPJK0Me8aUtDPwk3TqN2RdKH4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7mTsm6R2LAOxOsQ1BooJ27WwzAl.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ]
+  }
+ ]
+}

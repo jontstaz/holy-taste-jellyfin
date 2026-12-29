@@ -1,0 +1,18 @@
+{
+  "app.name": "Holy Taste",
+  "app.description": "Learns what you love, and finds you more of it.",
+  "app.recovered": "Your saved answers were damaged, so {app} went back to the copy from just before. The last answer may be missing.",
+  "app.lost": "Your saved answers were damaged beyond repair, so {app} starts fresh. The damaged files are still in its data folder.",
+  "app.trouble": "That didn't work. Try again.",
+  "app.carry_on": "Carry on",
+  "app.starting": "{app} is looking for shows you might love.",
+  "app.starting.movie": "{app} is looking for movies you might love.",
+  "tab.you": "For you", "tab.want": "Want to watch", "tab.mine": "My shows",
+  "tab.mine.movie": "My movies",
+  "side.label": "Shows or movies",
+  "side.show": "Shows",
+  "side.movie": "Movies",
+  "kind.show": "Show",
+  "kind.movie": "Movie",
+  "say.undo": "Undo", "say.close": "Close"
+}

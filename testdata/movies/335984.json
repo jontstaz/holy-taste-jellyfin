@@ -1,0 +1,225 @@
+{
+ "tmdb_id": "335984",
+ "kind": "movie",
+ "name": "Blade Runner 2049",
+ "year": 2017,
+ "overview": "A stand-in for what Blade Runner 2049 is about. Here it would mention future, android, bounty hunter, artificial intelligence (a.i.). There is more to say on dystopia, sequel, cyberpunk, transhumanism. Then come los angeles, california, las vegas, tech noir, cyber thriller. Here it would mention humanoid robot, blade runner, 2040s, slow burn.",
+ "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+ "genres": [
+  "Science Fiction",
+  "Drama"
+ ],
+ "keywords": [
+  "future",
+  "android",
+  "bounty hunter",
+  "artificial intelligence (a.i.)",
+  "dystopia",
+  "sequel",
+  "cyberpunk",
+  "transhumanism",
+  "los angeles, california",
+  "las vegas",
+  "tech noir",
+  "cyber thriller",
+  "humanoid robot",
+  "blade runner",
+  "2040s",
+  "slow burn"
+ ],
+ "runtime_minutes": 164,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 16327,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "422837",
+  "name": "Blade Runner Collection",
+  "parts": [
+   {
+    "tmdb_id": "78",
+    "kind": "movie",
+    "name": "Blade Runner",
+    "year": 1982,
+    "poster": "https://image.tmdb.org/t/p/w342/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+    "genres": [
+     "Science Fiction",
+     "Drama",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "335984",
+    "kind": "movie",
+    "name": "Blade Runner 2049",
+    "year": 2017,
+    "poster": "https://image.tmdb.org/t/p/w342/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+    "genres": [
+     "Science Fiction",
+     "Drama"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "78",
+   "kind": "movie",
+   "name": "Blade Runner",
+   "year": 1982,
+   "poster": "https://image.tmdb.org/t/p/w342/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "500664",
+   "kind": "movie",
+   "name": "Upgrade",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oiPUcD1IIZrYGTSIpvTmd3dRmPo.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "2789",
+   "kind": "movie",
+   "name": "The Chronicles of Riddick",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/bVO1r90diKfFLzvZ5D3qK6Z558O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lt3NqorBMWn786m9bzqM0OLdMS8.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "198184",
+   "kind": "movie",
+   "name": "Chappie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "534",
+   "kind": "movie",
+   "name": "Terminator Salvation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "5549",
+   "kind": "movie",
+   "name": "RoboCop 2",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cT0YCYCtAQC8wi56VWK1JRGgk3a.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "733317",
+   "kind": "movie",
+   "name": "Monsters of Man",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/sENLgxCVtZqCMQIeuLep8FmdInr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cxwImFWajltfkBhsTEy8ZXiQ9NP.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "218",
+   "kind": "movie",
+   "name": "The Terminator",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "290859",
+   "kind": "movie",
+   "name": "Terminator: Dark Fate",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/a6cDxdwaQIFjSkXf7uskg78ZyTq.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "280",
+   "kind": "movie",
+   "name": "Terminator 2: Judgment Day",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "174675",
+   "kind": "movie",
+   "name": "The Machine",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/nNHAZaTrFVOjwLhkMYm4syUjNw8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A4s2K7dunF1IhtapkZnK1OmsrDT.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1001835",
+   "kind": "movie",
+   "name": "Wifelike",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3xvdNyZ9WsVJpyeGhm85fukeZz4.jpg",
+   "genres": [
+    "Science Fiction",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

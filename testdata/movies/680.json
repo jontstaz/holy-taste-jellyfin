@@ -1,0 +1,192 @@
+{
+ "tmdb_id": "680",
+ "kind": "movie",
+ "name": "Pulp Fiction",
+ "year": 1994,
+ "overview": "A stand-in for what Pulp Fiction is about. Here it would mention drug dealer, drug crime, gangster, dark comedy. There is more to say on stolen money, crime boss, redemption, los angeles, california. Then come theft, couple, nonlinear timeline, multiple storylines.",
+ "poster": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+ "genres": [
+  "Thriller",
+  "Crime",
+  "Comedy"
+ ],
+ "keywords": [
+  "drug dealer",
+  "drug crime",
+  "gangster",
+  "dark comedy",
+  "stolen money",
+  "crime boss",
+  "redemption",
+  "los angeles, california",
+  "theft",
+  "couple",
+  "nonlinear timeline",
+  "multiple storylines",
+  "disturbed",
+  "aggressive",
+  "neo-noir"
+ ],
+ "runtime_minutes": 154,
+ "status": "Released",
+ "score": 8.5,
+ "votes": 31690,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "11018",
+   "kind": "movie",
+   "name": "Year of the Dragon",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/c8SfIgwR5mfu0c0qTBKbsvBfecJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cPzjtSL8Z2gC1Sn8kAjv7S9gSSD.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9558",
+   "kind": "movie",
+   "name": "King of New York",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/1MyH4MJAJZJbb6wDVeOc2bTECtK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4SqkcTDow3cgXUsN2DC2RETbhAZ.jpg",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "7516",
+   "kind": "movie",
+   "name": "Smokin' Aces",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/nrdnN8WqvyOt8Bnl3hgWcZD6ZyM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/swLWMlUCAIoof8m05E8y7MwYPqt.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "534490",
+   "kind": "movie",
+   "name": "Avengement",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/rXPxSAYf3FdQktnOtQnvhUPMhFp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/glNHP57gEZqm42ybpToCV9oZ1AP.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1007427",
+   "kind": "movie",
+   "name": "Night Train",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aRd95psLUVBQcnBAu65qeBKcquq.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "31583",
+   "kind": "movie",
+   "name": "Kill Me Again",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/vuYSteL8OqGLXhXfnnBVtxjxyuN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7SLDr3SA3NSpl6il6uIhR2VuDrH.jpg",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "33152",
+   "kind": "movie",
+   "name": "Who Is Cletis Tout?",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/udHRTgyZa1Fh2ryrUbInDviJl6T.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9d824Md86ERGEahIyavuAxEeFzR.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "13054",
+   "kind": "movie",
+   "name": "Rise of the Footsoldier",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/k8lbsM0Nl0c1Qp7NnARWjS6TTRA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/omalLKaiwcLE1H9K22T6rLXmxtg.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "512239",
+   "kind": "movie",
+   "name": "The Corrupted",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/elf6HOIOAwMlxc4ZBsprEc5VQHc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vfXQtrT70gauTsFHldxwx78iiLW.jpg",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "227300",
+   "kind": "movie",
+   "name": "Stretch",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/pLmIFQu2fFB6YkYuYzBotKMFGqZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9aXeUmNuClqe6pzEHt22N1Ah053.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "367462",
+   "kind": "movie",
+   "name": "68 Kill",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/80ifMmWcNMQ8uD4DTyMFEuJbEJG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tv0ylbCoN9UTiCd4aFahF5gjRl3.jpg",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "10877",
+   "kind": "movie",
+   "name": "Exit Wounds",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/tGIJhBejmredgUZRNdteZyiahag.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4oYN6hr7AjMhmgaZ0tWjVOkfX75.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  }
+ ]
+}

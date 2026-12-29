@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Témbongkeun saran anyar",
+  "you.answered": "{name}, geus dijawab",
+  "you.done": "Sakitu heula ayeuna mah",
+  "you.done_rows": "Di jajaran handap mah salawasna aya séri séjénna.",
+  "you.done_rows.movie": "Di jajaran handap mah salawasna aya pilem séjénna.",
+  "you.done_tomorrow": "Saran anyar datang isukan.",
+  "you.building": "Sakedap",
+  "you.empty": "Can aya saran",
+  "you.empty_how": "Béré peunteun sababaraha séri deui nu geus dilalajoan, sangkan aya cecekelanana.",
+  "you.empty_how.movie": "Béré peunteun sababaraha pilem deui nu geus dilalajoan, sangkan aya cecekelanana.",
+  "you.empty_away": "Ayeuna HolyArrs teu bisa néangan séri. Saran keur anjeun datang mun geus bisa.",
+  "you.empty_away.movie": "Ayeuna HolyArrs teu bisa néangan pilem. Saran keur anjeun datang mun geus bisa.",
+  "you.empty_go": "Buka Séri kuring",
+  "you.empty_go.movie": "Buka Pilem kuring",
+  "you.list": "Pilih tina daptar"
+}

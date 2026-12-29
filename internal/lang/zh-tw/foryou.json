@@ -1,0 +1,17 @@
+{
+  "you.fresh": "換一批推薦",
+  "you.answered": "{name}，已回答",
+  "you.done": "今天就先到這裡",
+  "you.done_rows": "下面各列還有看不完的影集。",
+  "you.done_rows.movie": "下面各列還有看不完的電影。",
+  "you.done_tomorrow": "明天會有新的推薦。",
+  "you.building": "請稍候",
+  "you.empty": "還沒有推薦",
+  "you.empty_how": "再幫幾部看過的影集評分，才有推薦的依據。",
+  "you.empty_how.movie": "再幫幾部看過的電影評分，才有推薦的依據。",
+  "you.empty_away": "HolyArrs 目前無法查詢影集，恢復後就會送上推薦。",
+  "you.empty_away.movie": "HolyArrs 目前無法查詢電影，恢復後就會送上推薦。",
+  "you.empty_go": "前往「我的影集」",
+  "you.empty_go.movie": "前往「我的電影」",
+  "you.list": "從清單中挑選"
+}

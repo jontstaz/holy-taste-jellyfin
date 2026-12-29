@@ -1,0 +1,20 @@
+{
+  "app.description": "Mae'n dysgu beth sydd wrth eich bodd, ac yn dod o hyd i fwy o'r un math i chi.",
+  "app.recovered": "Roedd eich atebion wedi'u difrodi, felly aeth {app} yn ôl i'r copi blaenorol. Efallai fod yr ateb olaf ar goll.",
+  "app.lost": "Roedd eich atebion wedi'u difrodi y tu hwnt i'w trwsio, felly mae {app} yn dechrau o'r newydd. Mae'r ffeiliau a ddifrodwyd yn dal yn ei ffolder data.",
+  "app.trouble": "Wnaeth hynny ddim gweithio. Rhowch gynnig arall arni.",
+  "app.carry_on": "Parhau",
+  "app.starting": "Mae {app} yn chwilio am gyfresi a allai fod wrth eich bodd.",
+  "app.starting.movie": "Mae {app} yn chwilio am ffilmiau a allai fod wrth eich bodd.",
+  "tab.you": "I chi",
+  "tab.want": "Eisiau gwylio",
+  "tab.mine": "Fy nghyfresi",
+  "tab.mine.movie": "Fy ffilmiau",
+  "side.label": "Sioeau teledu neu ffilmiau",
+  "side.show": "Sioeau teledu",
+  "side.movie": "Ffilmiau",
+  "kind.show": "Cyfres",
+  "kind.movie": "Ffilm",
+  "say.undo": "Dadwneud",
+  "say.close": "Cau"
+}

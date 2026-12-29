@@ -1,0 +1,290 @@
+{
+ "tmdb_id": "280",
+ "kind": "movie",
+ "name": "Terminator 2: Judgment Day",
+ "year": 1991,
+ "overview": "A stand-in for what Terminator 2: Judgment Day is about. Here it would mention man vs machine, artificial intelligence (a.i.), cyborg, shotgun. There is more to say on dystopia, moral ambiguity, post-apocalyptic future, villain. Then come time travel, sequel, mental institution, juvenile delinquent.",
+ "poster": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+ "genres": [
+  "Action",
+  "Thriller",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "man vs machine",
+  "artificial intelligence (a.i.)",
+  "cyborg",
+  "shotgun",
+  "dystopia",
+  "moral ambiguity",
+  "post-apocalyptic future",
+  "villain",
+  "time travel",
+  "sequel",
+  "mental institution",
+  "juvenile delinquent",
+  "fictional war",
+  "urban setting",
+  "troubled teen",
+  "morphing",
+  "nuclear weapons",
+  "shape shifter",
+  "savior",
+  "catch phrase",
+  "action hero",
+  "good versus evil"
+ ],
+ "runtime_minutes": 137,
+ "status": "Released",
+ "score": 8.2,
+ "votes": 15441,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "528",
+  "name": "The Terminator Collection",
+  "parts": [
+   {
+    "tmdb_id": "218",
+    "kind": "movie",
+    "name": "The Terminator",
+    "year": 1984,
+    "poster": "https://image.tmdb.org/t/p/w342/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "280",
+    "kind": "movie",
+    "name": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "poster": "https://image.tmdb.org/t/p/w342/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "296",
+    "kind": "movie",
+    "name": "Terminator 3: Rise of the Machines",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/voVkSwgFYv9GOpRNfUAwj6qYRTL.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "534",
+    "kind": "movie",
+    "name": "Terminator Salvation",
+    "year": 2009,
+    "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "87101",
+    "kind": "movie",
+    "name": "Terminator Genisys",
+    "year": 2015,
+    "poster": "https://image.tmdb.org/t/p/w342/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "290859",
+    "kind": "movie",
+    "name": "Terminator: Dark Fate",
+    "year": 2019,
+    "poster": "https://image.tmdb.org/t/p/w342/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/a6cDxdwaQIFjSkXf7uskg78ZyTq.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Adventure",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "218",
+   "kind": "movie",
+   "name": "The Terminator",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "296",
+   "kind": "movie",
+   "name": "Terminator 3: Rise of the Machines",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/voVkSwgFYv9GOpRNfUAwj6qYRTL.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "500664",
+   "kind": "movie",
+   "name": "Upgrade",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oiPUcD1IIZrYGTSIpvTmd3dRmPo.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "534",
+   "kind": "movie",
+   "name": "Terminator Salvation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "5549",
+   "kind": "movie",
+   "name": "RoboCop 2",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cT0YCYCtAQC8wi56VWK1JRGgk3a.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "290859",
+   "kind": "movie",
+   "name": "Terminator: Dark Fate",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/a6cDxdwaQIFjSkXf7uskg78ZyTq.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "8452",
+   "kind": "movie",
+   "name": "The 6th Day",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/nlbB47qp1oxEtts9Ik3UYAwKWHM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pf5xJlqKLPSCXnyn3KlbAuxcklZ.jpg",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "198184",
+   "kind": "movie",
+   "name": "Chappie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "624860",
+   "kind": "movie",
+   "name": "The Matrix Resurrections",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1400940",
+   "kind": "movie",
+   "name": "Clayface",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "31867",
+   "kind": "movie",
+   "name": "Repo Men",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/1ZA5kEKuA6HgbyzZXXlyU4piNI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wQLcXBc0b4yNT542qxcZfb0KM40.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "461130",
+   "kind": "movie",
+   "name": "Code 8",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/izGX7npHEopDQvngYcxMJEfcFbj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gqbgCJUZyy4NEdk5m0qxaNOvAqq.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Crime"
+   ]
+  }
+ ]
+}

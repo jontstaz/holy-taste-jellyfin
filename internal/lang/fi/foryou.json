@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Näytä uudet ehdotukset",
+  "you.answered": "{name}, vastattu",
+  "you.done": "Siinä kaikki tältä erää",
+  "you.done_rows": "Alla olevilta riveiltä löytyy aina lisää sarjoja.",
+  "you.done_rows.movie": "Alla olevilta riveiltä löytyy aina lisää elokuvia.",
+  "you.done_tomorrow": "Uudet ehdotukset tulevat huomenna.",
+  "you.building": "Hetkinen",
+  "you.empty": "Ei vielä ehdotuksia",
+  "you.empty_how": "Arvioi vielä muutama näkemäsi sarja, niin ehdotuksille saadaan pohjaa.",
+  "you.empty_how.movie": "Arvioi vielä muutama näkemäsi elokuva, niin ehdotuksille saadaan pohjaa.",
+  "you.empty_away": "HolyArrs ei juuri nyt pysty hakemaan sarjoja. Saat ehdotuksesi, kun se taas onnistuu.",
+  "you.empty_away.movie": "HolyArrs ei juuri nyt pysty hakemaan elokuvia. Saat ehdotuksesi, kun se taas onnistuu.",
+  "you.empty_go": "Avaa Omat sarjat",
+  "you.empty_go.movie": "Avaa Omat elokuvat",
+  "you.list": "Valitse listalta"
+}

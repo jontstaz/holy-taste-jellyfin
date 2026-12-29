@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Vis nye forslag",
+  "you.answered": "{name}, besvaret",
+  "you.done": "Det var alt for nu",
+  "you.done_rows": "Der er altid flere serier i rækkerne nedenfor.",
+  "you.done_rows.movie": "Der er altid flere film i rækkerne nedenfor.",
+  "you.done_tomorrow": "Der kommer nye forslag i morgen.",
+  "you.building": "Et øjeblik",
+  "you.empty": "Ingen forslag endnu",
+  "you.empty_how": "Bedøm et par serier mere, som du har set, så der er noget at gå ud fra.",
+  "you.empty_how.movie": "Bedøm et par film mere, som du har set, så der er noget at gå ud fra.",
+  "you.empty_away": "HolyArrs kan ikke slå serier op lige nu. Dine forslag kommer, når det går igen.",
+  "you.empty_away.movie": "HolyArrs kan ikke slå film op lige nu. Dine forslag kommer, når det går igen.",
+  "you.empty_go": "Gå til Mine serier",
+  "you.empty_go.movie": "Gå til Mine film",
+  "you.list": "Vælg fra en liste"
+}

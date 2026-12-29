@@ -1,0 +1,20 @@
+{
+  "app.description": "Ọ na-amụta ihe na-amasị gị, wee chọtakwuoro gị ụdị ya.",
+  "app.recovered": "Azịza gị ndị e chekwara mebiri, ya mere {app} laghachiri na nke e chekwara tupu ya. Azịza ikpeazụ nwere ike ịfu.",
+  "app.lost": "Azịza gị ndị e chekwara mebiri nke na a pụghị idozi ha, ya mere {app} na-amalite ọhụrụ. Faịlụ ndị mebiri emebi ka dị na folda data ya.",
+  "app.trouble": "Nke ahụ arụghị ọrụ. Nwaa ọzọ.",
+  "app.carry_on": "Gaa n'ihu",
+  "app.starting": "{app} na-achọ usoro TV ndị nwere ike ịmasị gị nke ukwuu.",
+  "app.starting.movie": "{app} na-achọ ihe nkiri ndị nwere ike ịmasị gị nke ukwuu.",
+  "tab.you": "Maka gị",
+  "tab.want": "Achọrọ m ilele",
+  "tab.mine": "Usoro TV m",
+  "tab.mine.movie": "Ihe nkiri m",
+  "side.label": "Usoro TV ma ọ bụ ihe nkiri",
+  "side.show": "Usoro TV",
+  "side.movie": "Ihe nkiri",
+  "kind.show": "Usoro TV",
+  "kind.movie": "Ihe nkiri",
+  "say.undo": "Kagbuo",
+  "say.close": "Mechie"
+}

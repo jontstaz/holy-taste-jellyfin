@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} swara)",
+  "imdb.only.other": "IMDb {score}, lagi {n} swara",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, swara sithik",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (kura: {votes})",
+  "imdb.only.one": "IMDb {score}, kura {n} tu hadi sasa",
+  "imdb.only.other": "IMDb {score}, kura {n} tu hadi sasa",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, kura chache",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

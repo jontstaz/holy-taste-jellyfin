@@ -1,0 +1,520 @@
+package pages
+
+import (
+	"cmp"
+	"context"
+	"crypto/rand"
+	"errors"
+	"log"
+	"maps"
+	"slices"
+	"sync"
+	"time"
+
+	"taste/internal/lang"
+	"taste/internal/model"
+	"taste/internal/plex"
+	"taste/internal/store"
+)
+
+// problem turns an error into what is wrong with Plex.
+func problem(err error) plex.Problem {
+	p := plex.Away
+	errors.As(err, &p)
+	return p
+}
+
+// wrong is problem for one server, knowing what is kept about it. HolyArrs says the same about a server that is switched
+// off as about one that isn't allowed. One that answered before was allowed then, so most likely it is only off.
+func wrong(had model.Server, err error) plex.Problem {
+	if p := problem(err); p != plex.Blocked || had.ID == "" {
+		return p
+	}
+	return plex.Away
+}
+
+// plexServer is one address of the setting, as the page shows it.
+type plexServer struct {
+	Name    string `json:"name"`    // name and port
+	Allow   string `json:"allow"`   // the name and port that HolyArrs has to allow for what is wrong now
+	Problem string `json:"problem"` // a plex.Problem, or nothing
+	Checked string `json:"checked"` // empty before the first time
+}
+
+// Problems that only others see. They can't set anything up, so they aren't told how.
+const (
+	askOwner = "ask"                    // of a server: the owner has something to do
+	allAsk   = "plex.problem.ask"       // the same for all of them
+	noAccess = "plex.problem.no_access" // their account can use none
+)
+
+// plexState is what someone's page says about Plex.
+func (s *Pages) plexState(p model.Profile, who string) plexState {
+	out := plexState{Configured: s.Plex != nil, Connected: s.Plex != nil && p.Plex.Token != "", Problem: p.Plex.Problem, Unmatched: p.Plex.Unmatched, Checked: stamp(p.Plex.Checked), Servers: s.plexServers(p, who)}
+	if who != store.Owner && out.Connected && len(p.Plex.Servers) > 0 {
+		out.Problem = theirProblem(out.Servers)
+	}
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	if pin := s.at(who).pin; pin != nil {
+		out.Code = pin.Code
+	}
+	return out
+}
+
+// plexServers gives each server with its state. Others don't see those their account can't use, nor what the owner would have to do.
+func (s *Pages) plexServers(p model.Profile, who string) []plexServer {
+	out := []plexServer{}
+	if s.Plex == nil {
+		return out
+	}
+	s.mu.Lock()
+	looked := s.at(who).looked
+	s.mu.Unlock()
+	for _, a := range s.Plex.Servers() {
+		had := p.Plex.Servers[a]
+		x := plexServer{Name: plex.Name(a), Allow: plex.Name(a), Problem: had.Problem, Checked: stamp(had.Checked)}
+		if now, there := looked[a]; there {
+			x.Problem = now
+		}
+		if x.Problem == string(plex.Secure) {
+			x.Allow = plex.Name(had.Way)
+		}
+		if who != store.Owner {
+			x.Allow = ""
+			switch plex.Problem(x.Problem) {
+			case plex.NoAccess:
+				continue
+			case "", plex.SignIn, plex.Service, plex.Away:
+			default:
+				x.Problem = askOwner
+			}
+		}
+		out = append(out, x)
+	}
+	return out
+}
+
+// theirProblem says in one text key what is wrong, for others: with the servers their account can use.
+func theirProblem(servers []plexServer) string {
+	var wrong []string
+	for _, x := range servers {
+		if x.Problem != "" {
+			wrong = append(wrong, x.Problem)
+		}
+	}
+	switch {
+	case len(servers) == 0:
+		return noAccess
+	case len(wrong) == 0:
+		return ""
+	case len(wrong) < len(servers):
+		return "plex.problem.some"
+	case slices.Contains(wrong, string(plex.SignIn)):
+		return "plex.problem.signin"
+	case slices.Contains(wrong, askOwner):
+		return allAsk
+	}
+	return "plex.problem." + wrong[0]
+}
+
+func stamp(t time.Time) string {
+	if t.IsZero() {
+		return ""
+	}
+	return t.UTC().Format(time.RFC3339)
+}
+
+// inStep makes the servers that are kept those of the setting. One that was taken out goes, with its token.
+// The version for a single server didn't say which address it was about, so that is taken to be the first.
+func (s *Pages) inStep(p *model.Plex) {
+	old := p.Servers
+	if old == nil {
+		old = map[string]model.Server{}
+	}
+	now := map[string]model.Server{}
+	if s.Plex != nil {
+		for i, a := range s.Plex.Servers() {
+			if now[a] = old[a]; i == 0 && p.Servers == nil {
+				now[a] = model.Server{Token: p.ServerToken, ID: p.ServerID, Checked: p.Checked, Unmatched: p.Unmatched}
+			}
+		}
+	}
+	p.Servers, p.ServerToken, p.ServerID = now, "", ""
+}
+
+// keepServers does that once: HolyArrs starts the program again when the setting changes. It is for everyone, also for those
+// who haven't been here for long: nobody's token stays for a server that is gone.
+func (s *Pages) keepServers() {
+	for _, who := range s.Store.People() {
+		s.keepServersOf(who)
+	}
+}
+
+func (s *Pages) keepServersOf(who string) {
+	p, err := s.Store.Read(who)
+	if err != nil {
+		return
+	}
+	now := p.Plex
+	if s.inStep(&now); now.Token == "" && len(p.Plex.Servers) == 0 || p.Plex.ServerToken+p.Plex.ServerID == "" && maps.EqualFunc(now.Servers, p.Plex.Servers, func(_, _ model.Server) bool { return true }) {
+		return
+	}
+	// Forget, so that the copy on disk holds no token of a server that is gone.
+	if _, err := s.Store.Forget(who, "", func(p *model.Profile) error { s.inStep(&p.Plex); return nil }); err != nil {
+		log.Printf("could not save which Plex servers there are: %v", err)
+	}
+}
+
+func (s *Pages) setPin(who string, p *plex.Pin) {
+	s.mu.Lock()
+	s.at(who).pin = p
+	s.mu.Unlock()
+}
+
+func identity(p model.Profile) plex.Identity {
+	return plex.Identity{ClientID: p.Plex.ClientID, Product: lang.T("app.name", nil)}
+}
+
+func (s *Pages) startPlex(ctx context.Context, who string, p model.Profile) reply {
+	if s.Plex == nil {
+		return no("app.trouble") // the page shows how to set it up and doesn't ask
+	}
+	if p.Plex.ClientID == "" {
+		p.Plex.ClientID = rand.Text()
+		if r := s.save(who, "", func(now *model.Profile) { now.Plex.ClientID = p.Plex.ClientID }); !r.ok {
+			return r
+		}
+	}
+	s.setPin(who, nil)
+	cx, stop := context.WithTimeout(ctx, s.patience)
+	defer stop()
+	if !s.findServers(cx, who, p) {
+		return yes // without a code: the state says what is wrong with each server
+	}
+	pin, err := s.Plex.StartLink(cx, identity(p))
+	if err != nil {
+		return no("plex.problem.service")
+	}
+	s.setPin(who, &pin)
+	return yes
+}
+
+// findServers asks at every address whether Plex is there, and says whether it is at any. A code is no use before that.
+func (s *Pages) findServers(ctx context.Context, who string, p model.Profile) bool {
+	cx, stop := context.WithTimeout(ctx, s.patience/2) // the rest is for the code
+	defer stop()
+	addresses := s.Plex.Servers()
+	found := make([]string, len(addresses))
+	var all sync.WaitGroup
+	for i, a := range addresses {
+		all.Go(func() {
+			if err := s.Plex.Check(cx, identity(p), a); err != nil {
+				found[i] = string(wrong(p.Plex.Servers[a], err))
+			}
+		})
+	}
+	all.Wait()
+	looked := map[string]string{}
+	for i, a := range addresses {
+		looked[a] = found[i]
+	}
+	s.setLooked(who, looked)
+	return slices.Contains(found, "")
+}
+
+func (s *Pages) setLooked(who string, l map[string]string) {
+	s.mu.Lock()
+	s.at(who).looked = l
+	s.mu.Unlock()
+}
+
+// checkPlex looks whether the code was typed. The page asks every few seconds until the code is gone.
+func (s *Pages) checkPlex(ctx context.Context, who string, p model.Profile) reply {
+	s.mu.Lock()
+	pin := s.at(who).pin
+	s.mu.Unlock()
+	if s.Plex == nil || pin == nil {
+		return yes
+	}
+	cx, stop := context.WithTimeout(ctx, s.patience)
+	defer stop()
+	token, err := s.Plex.CheckLink(cx, identity(p), *pin)
+	if err != nil && problem(err) == plex.SignIn || token == "" && !pin.Until.IsZero() && s.now().After(pin.Until) {
+		s.setPin(who, nil) // the code ran out
+		return yes
+	}
+	if err != nil || token == "" {
+		return yes // not yet
+	}
+	given := true
+	r := s.save(who, "", func(now *model.Profile) {
+		if given = s.isPin(who, pin); !given { // the person pressed Disconnect, or asked for another code, meanwhile
+			return
+		}
+		now.Plex.Token, now.Plex.Problem = token, ""
+		s.inStep(&now.Plex)
+		for a, x := range now.Plex.Servers { // the keys were for the account of before
+			x.Token, x.Way, x.Problem = "", "", ""
+			now.Plex.Servers[a] = x
+		}
+	})
+	if !r.ok || !given {
+		return r
+	}
+	s.setLooked(who, nil)
+	if p, err = s.Store.Read(who); err == nil {
+		// What is wrong is good to know right away. Who only didn't answer in this short time is asked again below.
+		servers := slices.DeleteFunc(s.openServers(cx, p), func(x opened) bool {
+			return x.err == nil || cx.Err() != nil && (x.err == plex.Away || x.err == plex.Service)
+		})
+		if len(servers) > 0 {
+			_, _ = s.keepReading(who, token, servers, nil)
+		}
+	}
+	if s.isPin(who, pin) {
+		s.setPin(who, nil)
+	}
+	s.wantPlex(who)
+	return yes
+}
+
+func (s *Pages) isPin(who string, p *plex.Pin) bool {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return s.at(who).pin == p
+}
+
+// disconnect forgets the sign-in: a code that is being checked no longer counts, and a reading ends. Of each server only the
+// titles stay that this account had watched or rated there. The next account may be another one, and only so its first
+// reading can tell what to take back.
+func (s *Pages) disconnect(op, who string) reply {
+	s.setPin(who, nil)
+	s.setLooked(who, nil)
+	_, err := s.Store.Forget(who, op, func(p *model.Profile) error {
+		had := p.Plex.Servers
+		p.Plex = model.Plex{ClientID: p.Plex.ClientID, Servers: map[string]model.Server{}}
+		for a, x := range had {
+			p.Plex.Servers[a] = model.Server{Shows: x.Shows}
+		}
+		return nil
+	})
+	s.mu.Lock()
+	stop := s.at(who).stopReading
+	s.mu.Unlock()
+	stop()
+	return saved(err)
+}
+
+// opened is one server, with the key for it or what is wrong.
+type opened struct {
+	address string
+	plex.Access
+	err error
+}
+
+// openServers finds the key for every server. It asks each time whose server is at an address, because that can change.
+func (s *Pages) openServers(ctx context.Context, p model.Profile) []opened {
+	addresses := s.Plex.Servers()
+	out := make([]opened, len(addresses))
+	var all sync.WaitGroup
+	for i, a := range addresses {
+		all.Go(func() {
+			had := p.Plex.Servers[a]
+			got, err := s.Plex.ServerToken(ctx, identity(p), a, p.Plex.Token)
+			if err != nil && problem(err) == plex.Service && got.ID != "" && got.ID == had.ID && had.Token != "" && had.Way != "" {
+				// Only the sign-in service is away. The key we have may still go to its own server, the way it went before.
+				got, err = plex.Access{Token: had.Token, ID: had.ID, Way: had.Way}, nil
+			}
+			if err != nil {
+				err = wrong(had, err)
+			}
+			out[i] = opened{a, got, err}
+		})
+	}
+	all.Wait()
+	return out
+}
+
+// keepReading saves the keys and what the servers said, as long as the person is still signed in with token. It gives the
+// sides with much that is new: all of them when a server was read for the first time and had something to tell, else a side
+// a server knew nothing of before. So the first movies are news after an update from a version that read only shows.
+func (s *Pages) keepReading(who, token string, servers []opened, said map[string]plex.Reading) (news []string, err error) {
+	now := s.now()
+	_, err = s.Store.Change(who, "", func(p *model.Profile) error {
+		if p.Plex.Token != token {
+			return errGone
+		}
+		if p.Plex.Servers == nil {
+			p.Plex.Servers = map[string]model.Server{}
+		}
+		before, first := maps.Clone(p.Plex.Servers), false
+		var read []plex.Reading
+		for _, x := range servers {
+			had, r := p.Plex.Servers[x.address], said[x.address]
+			if r.Address = x.address; x.err != nil {
+				r.Err = x.err
+			}
+			first = first || r.Err == nil && len(r.Shows) > 0 && had.Checked.IsZero()
+			switch x.err {
+			case nil, plex.Secure, plex.Unsafe, plex.NoAccess: // plex.tv answered, and only its last word counts
+				had.Token, had.Way, had.ID = x.Token, x.Way, cmp.Or(x.ID, had.ID)
+			}
+			p.Plex.Servers[x.address] = had
+			read = append(read, r)
+		}
+		moveOn(p, func() { s.Plex.Apply(p, read, now) })
+		news = slices.DeleteFunc(slices.Clone(model.Sides), func(side string) bool {
+			for a, x := range p.Plex.Servers {
+				if first || knows(x, side) && !knows(before[a], side) {
+					return false
+				}
+			}
+			return true
+		})
+		return nil
+	})
+	if err != nil {
+		return nil, err
+	}
+	return news, nil
+}
+
+// knows says whether a server told anything the person watched or rated on this side.
+func knows(x model.Server, side string) bool {
+	for id := range x.Shows {
+		if model.Kind(id) == side {
+			return true
+		}
+	}
+	return false
+}
+
+// wantPlex wishes for someone's Plex to be read as soon as possible.
+func (s *Pages) wantPlex(who string) {
+	s.mu.Lock()
+	s.at(who).plexWanted = true
+	s.mu.Unlock()
+	wake(s.plexNow)
+}
+
+// abreast is how many people's Plex is read at once. HolyArrs allows an addon 64 connections, and one reading takes up to 3
+// for each server.
+const abreast = 8
+
+// followPlex reads Plex for everyone who is active every half hour, and for one person when asked to. People are read side by
+// side, so that a slow server holds up only those who use it, but nobody twice at the same time.
+func (s *Pages) followPlex(ctx context.Context) {
+	s.keepServers()
+	room := make(chan struct{}, abreast)
+	var all sync.WaitGroup
+	defer all.Wait()
+	read := func(who string) {
+		s.mu.Lock()
+		one := s.at(who)
+		busy := one.reading
+		one.reading, one.plexWanted = true, true
+		s.mu.Unlock()
+		if busy {
+			return // it is read once more right after
+		}
+		all.Go(func() {
+			select {
+			case room <- struct{}{}:
+				s.readPlex(ctx, who)
+				<-room
+			case <-ctx.Done():
+			}
+			s.mu.Lock()
+			defer s.mu.Unlock()
+			if one.reading = false; one.plexWanted {
+				wake(s.plexNow)
+			}
+		})
+	}
+	for {
+		s.others(ctx) // an account that is gone is left alone
+		for _, who := range s.active() {
+			read(who)
+		}
+		for next := time.After(30 * time.Minute); next != nil; {
+			select {
+			case <-ctx.Done():
+				return
+			case <-s.plexNow:
+				for _, who := range s.wantingPlex() {
+					read(who)
+				}
+			case <-next:
+				next = nil
+			}
+		}
+	}
+}
+
+func (s *Pages) wantingPlex() (out []string) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	for who, one := range s.people {
+		if one.plexWanted {
+			out = append(out, who)
+		}
+	}
+	return out
+}
+
+var errGone = errors.New("signed out or signed in anew meanwhile")
+
+func (s *Pages) readPlex(ctx context.Context, who string) {
+	cx, stop := context.WithTimeout(ctx, 10*time.Minute)
+	defer stop()
+	s.mu.Lock()
+	s.at(who).plexWanted = false
+	s.at(who).stopReading = stop // before the sign-in is looked up, so that no Disconnect falls in between
+	s.mu.Unlock()
+	p, err := s.Store.Read(who)
+	if err != nil || s.Plex == nil || p.Plex.Token == "" {
+		return
+	}
+	s.mu.Lock()
+	s.at(who).plexTried = s.now()
+	s.mu.Unlock()
+	servers := s.openServers(cx, p)
+	var keys []plex.Key
+	for _, x := range servers {
+		if x.err == nil {
+			keys = append(keys, plex.Key{Address: x.address, Way: x.Way, Token: x.Token})
+		}
+	}
+	said := map[string]plex.Reading{}
+	if len(keys) > 0 {
+		for _, r := range s.Plex.Read(cx, identity(p), keys) {
+			said[r.Address] = r
+		}
+	}
+	if ctx.Err() != nil {
+		return
+	}
+	s.mu.Lock()
+	s.at(who).looked = nil
+	for _, r := range said {
+		for _, x := range r.Shows {
+			if x.TMDB != "" {
+				s.names[x.TMDB] = x.Name
+			}
+		}
+	}
+	s.mu.Unlock()
+	news, err := s.keepReading(who, p.Plex.Token, servers, said)
+	if err != nil {
+		if !errors.Is(err, errGone) {
+			log.Printf("could not save what Plex says: %v", err)
+		}
+		return
+	}
+	sides := s.sides()
+	if news = slices.DeleteFunc(news, func(side string) bool { return !slices.Contains(sides, side) }); len(news) > 0 {
+		s.news(who, news...)
+	}
+	wake(s.warm)
+}

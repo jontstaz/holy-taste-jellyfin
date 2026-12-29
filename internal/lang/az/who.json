@@ -1,0 +1,9 @@
+{
+  "who.title": "Kim baxır?",
+  "who.about": "Burada hər kəsin öz səhifəsi var. Özünüzünkünü açmaq üçün adınıza toxunun.",
+  "who.again": "Bu səhifələrdən ikisi eyni anda açıldı, ona görə {app} hansının sizin olduğunu dəqiq bilmir. Adınıza bir daha toxunun.",
+  "who.not_you": "Siz deyilsiniz?",
+  "who.missing": "Siyahıda yoxsunuz? Bu səhifəni bir dəqiqədən sonra yenidən açın.",
+  "who.unknown": "Bu serverin sahibindən soruşun",
+  "who.no_names": "HolyArrs buradakı insanların adlarını vermədi, ona görə {app} kim olduğunuzu müəyyən edə bilmir. Bir dəqiqədən sonra yenidən cəhd edin. Kömək etməsə, sahib buna baxa bilər."
+}

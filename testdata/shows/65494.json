@@ -1,0 +1,160 @@
+{
+ "tmdb_id": "65494",
+ "kind": "show",
+ "name": "The Crown",
+ "year": 2016,
+ "overview": "A stand-in for what The Crown is about. Here it would mention england, queen, prince, dynasty. There is more to say on royal family, princess, based on true story, royalty. Then come based on play or musical, british politics, british history, palace intrigue. Here it would mention historical drama, thoughtful, british royal family, british monarchy. There is more to say on political, power, intimate, england. Then come queen, prince, dynasty, royal family.",
+ "poster": "https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/8VXhcrl5z2I1zEU9X3pkkNrZlD.jpg",
+ "genres": [
+  "Drama"
+ ],
+ "keywords": [
+  "england",
+  "queen",
+  "prince",
+  "dynasty",
+  "royal family",
+  "princess",
+  "based on true story",
+  "royalty",
+  "based on play or musical",
+  "british politics",
+  "british history",
+  "palace intrigue",
+  "historical drama",
+  "thoughtful",
+  "british royal family",
+  "british monarchy",
+  "political",
+  "power",
+  "intimate"
+ ],
+ "votes": 2525,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 10
+  },
+  {
+   "number": 6,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "2942",
+   "kind": "show",
+   "name": "The Tudors",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/7pdeNK1CUqj1yuG9VMDeynnq9xK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cKsmzu5YpayNxc6Gs9KD8wyJV8M.jpg"
+  },
+  {
+   "tmdb_id": "70215",
+   "kind": "show",
+   "name": "The White Princess",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/8urYFWrEd8ue94Fm4JpHccQg3M7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/grvFqMDH0etc168uZAe9ol6LWyp.jpg"
+  },
+  {
+   "tmdb_id": "64353",
+   "kind": "show",
+   "name": "Versailles",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/fMqCRNpc2FadD0n7vJLRmlS0aEt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cWe83yD8s7B1OZ71ntIS5fCeqWC.jpg"
+  },
+  {
+   "tmdb_id": "198085",
+   "kind": "show",
+   "name": "Becoming Elizabeth",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/84fIwd3uL6AIs4PcvBFCqI2noV0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2yGQciaRwKjg8N5iJ7997VrU3mB.jpg"
+  },
+  {
+   "tmdb_id": "91239",
+   "kind": "show",
+   "name": "Bridgerton",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/uXTg565ahu9RwonCX1V2Hex1NU6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6umsRLI7t0ydFwCl0JNEIO0q2LH.jpg"
+  },
+  {
+   "tmdb_id": "57092",
+   "kind": "show",
+   "name": "The White Queen",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/lPuA5WjF4Xwzfp6kynq4tNf2Obp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yMNYyc5PBy4e70AcLsARvJW8NS3.jpg"
+  },
+  {
+   "tmdb_id": "196454",
+   "kind": "show",
+   "name": "Queen Charlotte: A Bridgerton Story",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/kFSaVIlBRycGNfrLzJZX7dgSQ1o.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/92R2R75gIiVo32dIm0JUaIytpij.jpg"
+  },
+  {
+   "tmdb_id": "214257",
+   "kind": "show",
+   "name": "Blood, Sex & Royalty",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9gtKys4JhxDGJyRnRL0W0hRdn7Y.jpg"
+  },
+  {
+   "tmdb_id": "48865",
+   "kind": "show",
+   "name": "Reign",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/epNfFs0gPyrpekecpzyX0XTkZgI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/psWVLZDfiCA4qqoKaN2fpnzkNDs.jpg"
+  },
+  {
+   "tmdb_id": "86428",
+   "kind": "show",
+   "name": "The Spanish Princess",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/eRa9wsrvRiutt1xocfX2Wzf47sN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eqOAW52GkgbMDGIzpqlz8zwTIiO.jpg"
+  },
+  {
+   "tmdb_id": "63333",
+   "kind": "show",
+   "name": "The Last Kingdom",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg"
+  },
+  {
+   "tmdb_id": "69541",
+   "kind": "show",
+   "name": "Harlots",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/w6F93B2ZUCEUhRpgCS1cU82htqz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rIlzpqYjgnLl0GkUIVNzw6c9dWa.jpg"
+  }
+ ]
+}

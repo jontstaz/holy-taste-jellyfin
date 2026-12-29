@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} (голосов: {votes})",
+  "imdb.only.one": "IMDb {score}, пока только {n} голос",
+  "imdb.only.few": "IMDb {score}, пока только {n} голоса",
+  "imdb.only.many": "IMDb {score}, пока только {n} голосов",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, мало голосов",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

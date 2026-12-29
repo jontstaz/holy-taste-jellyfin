@@ -1,0 +1,8 @@
+[
+  {"name": "nothing before 1990", "takes": {"from": 1990}},
+  {"name": "loves old shows", "takes": {"to": 1989}},
+  {"name": "no animation", "takes": {"animated": false}},
+  {"name": "only short shows", "takes": {"seasons": 3}},
+  {"name": "only what is rated high", "takes": {"rating": 7.8}},
+  {"name": "doesn't care", "takes": {}}
+]

@@ -1,0 +1,202 @@
+{
+ "tmdb_id": "686",
+ "kind": "movie",
+ "name": "Contact",
+ "year": 1997,
+ "overview": "A stand-in for what Contact is about. Here it would mention based on novel or book, nasa, extraterrestrial technology, new mexico. There is more to say on prime number, radio wave, wormhole, fanatic. Then come spirituality, religion, scientist, sabotage. Here it would mention ham radio, astronomy, alien contact, mechanical engineering.",
+ "poster": "https://image.tmdb.org/t/p/w500/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/aOzTr5FxlS06ppd5a5KaqKwOPgx.jpg",
+ "genres": [
+  "Drama",
+  "Science Fiction",
+  "Mystery"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "nasa",
+  "extraterrestrial technology",
+  "new mexico",
+  "prime number",
+  "radio wave",
+  "wormhole",
+  "fanatic",
+  "spirituality",
+  "religion",
+  "scientist",
+  "sabotage",
+  "ham radio",
+  "astronomy",
+  "alien contact",
+  "mechanical engineering",
+  "observatory",
+  "eccentric man",
+  "radio telescope",
+  "defiant"
+ ],
+ "runtime_minutes": 150,
+ "status": "Released",
+ "score": 7.5,
+ "votes": 5401,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "565743",
+   "kind": "movie",
+   "name": "The Vast of Night",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/q2P9lYkctl5Ory71HEBMaFxbVlD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lVSMgZUBE4XTVaPBEBAczre4f1W.jpg",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "639771",
+   "kind": "movie",
+   "name": "Cosmos",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/kDAr2tO1hfZKeDBunuK6hnBFSPY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/anlGttJ4JYluG98pPptBNvjJRXn.jpg",
+   "genres": [
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "329865",
+   "kind": "movie",
+   "name": "Arrival",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "10547",
+   "kind": "movie",
+   "name": "The Arrival",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/4H3VwvIQC1dsMFb2DEGZpbS0JiI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dbFQUKS3jBOR61dQ3VDOk7FJff8.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "152",
+   "kind": "movie",
+   "name": "Star Trek: The Motion Picture",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rPaOAtK6OpnHQ9r61WPM4WWNxaH.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "286217",
+   "kind": "movie",
+   "name": "The Martian",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "15613",
+   "kind": "movie",
+   "name": "Fire in the Sky",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/rTFrjAp1YV49DSTUGCyKSkaEHC8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rG8rGUrK3Ur6N2DuTVvjrtpV44l.jpg",
+   "genres": [
+    "Science Fiction",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "11935",
+   "kind": "movie",
+   "name": "Capricorn One",
+   "year": 1977,
+   "poster": "https://image.tmdb.org/t/p/w342/bxsCARg2rxQ2PzFW5ZsADLT9e9c.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/d4qAHbs8wLBnRatYCPvtp3F48bO.jpg",
+   "genres": [
+    "Drama",
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "559581",
+   "kind": "movie",
+   "name": "Stowaway",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cBGQMVohebbWfmEGdezjyOdW7MO.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2103",
+   "kind": "movie",
+   "name": "Solaris",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/drdrB1hEZmzFlK1xtW5HMxK3LUJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/avjG5EPgWXyLvsUId6hEn0iqT4A.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "157353",
+   "kind": "movie",
+   "name": "Transcendence",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/i3JqPtiJWnidaif3UA2K2Eng0hp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ypuD6ZsupyVV1ElNSIPz2BooIlX.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "14337",
+   "kind": "movie",
+   "name": "Primer",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/xEoq2WmDzpzxhkHEsmOYOg6BPg6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/blSQbKAreIqcu2AWGDNjR8k3fAy.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ ]
+}

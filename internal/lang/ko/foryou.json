@@ -1,0 +1,17 @@
+{
+  "you.fresh": "새 추천 보기",
+  "you.answered": "{name}, 답변함",
+  "you.done": "오늘은 여기까지예요",
+  "you.done_rows": "아래 줄에 더 많은 시리즈가 있습니다.",
+  "you.done_rows.movie": "아래 줄에 더 많은 영화가 있습니다.",
+  "you.done_tomorrow": "새 추천은 내일 올라옵니다.",
+  "you.building": "잠시만요",
+  "you.empty": "아직 추천이 없습니다",
+  "you.empty_how": "참고할 수 있도록 본 시리즈를 몇 개 더 평가해 주세요.",
+  "you.empty_how.movie": "참고할 수 있도록 본 영화를 몇 개 더 평가해 주세요.",
+  "you.empty_away": "지금은 HolyArrs에서 시리즈를 검색할 수 없습니다. 검색이 가능해지면 추천이 표시됩니다.",
+  "you.empty_away.movie": "지금은 HolyArrs에서 영화를 검색할 수 없습니다. 검색이 가능해지면 추천이 표시됩니다.",
+  "you.empty_go": "내 시리즈로 이동",
+  "you.empty_go.movie": "내 영화로 이동",
+  "you.list": "목록에서 고르기"
+}

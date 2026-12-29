@@ -1,0 +1,201 @@
+{
+ "tmdb_id": "11423",
+ "kind": "movie",
+ "name": "Memories of Murder",
+ "year": 2003,
+ "overview": "A stand-in for what Memories of Murder is about. Here it would mention assassin, police brutality, rape, corruption. There is more to say on police, detective, investigation, victim. Then come based on true story, based on play or musical, murder, serial killer. Here it would mention torture, brutality, killer, neo-noir.",
+ "poster": "https://image.tmdb.org/t/p/w500/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/6Kn6qW3an3DkPl3MahWemTzrjCt.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Thriller"
+ ],
+ "keywords": [
+  "assassin",
+  "police brutality",
+  "rape",
+  "corruption",
+  "police",
+  "detective",
+  "investigation",
+  "victim",
+  "based on true story",
+  "based on play or musical",
+  "murder",
+  "serial killer",
+  "torture",
+  "brutality",
+  "killer",
+  "neo-noir",
+  "frantic",
+  "1980s",
+  "anxious",
+  "south korea",
+  "杀人回忆"
+ ],
+ "runtime_minutes": 131,
+ "status": "Released",
+ "score": 8.1,
+ "votes": 5074,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "13855",
+   "kind": "movie",
+   "name": "The Chaser",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/hy49xJiKN1nakkN1ZmKuOf6vQYR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/urBBFQrrVxy7T8uytrn7dOoHqZn.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "619803",
+   "kind": "movie",
+   "name": "The Roundup",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/wg9oh3IRDOkdDRRygBNO1ylXskQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vwY0AvqRMomG8zNlLBsArVQE5AL.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "581528",
+   "kind": "movie",
+   "name": "The Gangster, the Cop, the Devil",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/oHlM4abRm6BzrRcz9Nup1uidw9H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jJJQ1PPXUEchqyZ9YyWzgSNU39Z.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "575754",
+   "kind": "movie",
+   "name": "The Beast",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/aspGoLIV8QU1dVcdLVxPeqeguqb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x4sWIpK2EeI9bxwpMzV6yOQWPXN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "544627",
+   "kind": "movie",
+   "name": "Dark Figure of Crime",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/uWislqbyIFvR02uN4n20zjDnAm2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9p0vq4f44SioluXmb6JhuS3Gi6t.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "89501",
+   "kind": "movie",
+   "name": "Nameless Gangster",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/3ppxP6yFoKxkA3jQkDdv3E9u1tc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rQv4rZfOtSmRsf7u9ZV5Ehrwbaq.jpg",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "13389",
+   "kind": "movie",
+   "name": "Righteous Kill",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/29zDvVtGcJSzGTocSHqHDSNCQMW.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "563103",
+   "kind": "movie",
+   "name": "Door Lock",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/aEz4ICXxflkqHodgsqjNpnTI7qf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/joVyZRCxd22LFQWFKecyxQCaoYi.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "96599",
+   "kind": "movie",
+   "name": "Eden",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/6MWSeVg9KESHpS3wXz4uwSlpd3f.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/phUPfeWUxoaW5AylEby4kcuva1r.jpg",
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "1020662",
+   "kind": "movie",
+   "name": "Inside Man",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vtC95HTCprx42YkjvAQ90eGixk0.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "955555",
+   "kind": "movie",
+   "name": "The Roundup: No Way Out",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/n7qqzqhxBn4eiJLb0cVQjSnXjGy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2cCSGcoomsqaVvBM32HSOcYITqV.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "793",
+   "kind": "movie",
+   "name": "Blue Velvet",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/s1CBwblInR0ZBIv59CSko2QdLD3.jpg",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Crime"
+   ]
+  }
+ ]
+}

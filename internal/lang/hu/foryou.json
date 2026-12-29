@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Új ajánlások",
+  "you.answered": "{name}, megválaszolva",
+  "you.done": "Egyelőre ennyi",
+  "you.done_rows": "Az alábbi sorokban mindig van még több sorozat.",
+  "you.done_rows.movie": "Az alábbi sorokban mindig van még több film.",
+  "you.done_tomorrow": "Holnap új ajánlások jönnek.",
+  "you.building": "Egy pillanat",
+  "you.empty": "Még nincsenek ajánlások",
+  "you.empty_how": "Értékelj még néhány sorozatot, amit láttál, hogy legyen miből kiindulni.",
+  "you.empty_how.movie": "Értékelj még néhány filmet, amit láttál, hogy legyen miből kiindulni.",
+  "you.empty_away": "A HolyArrs most nem tud sorozatokat keresni. Az ajánlások akkor jönnek, amikor újra tud.",
+  "you.empty_away.movie": "A HolyArrs most nem tud filmeket keresni. Az ajánlások akkor jönnek, amikor újra tud.",
+  "you.empty_go": "Irány a Sorozataim",
+  "you.empty_go.movie": "Irány a Filmjeim",
+  "you.list": "Választás listából"
+}

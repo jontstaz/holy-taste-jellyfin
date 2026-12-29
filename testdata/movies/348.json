@@ -1,0 +1,253 @@
+{
+ "tmdb_id": "348",
+ "kind": "movie",
+ "name": "Alien",
+ "year": 1979,
+ "overview": "A stand-in for what Alien is about. Here it would mention android, spacecraft, space marine, biology. There is more to say on dystopia, countdown, space suit, beheading. Then come space travel, cowardice, alien, space. Here it would mention female protagonist, parasite, space opera, cosmos. There is more to say on android, spacecraft, space marine, biology. Then come dystopia, countdown, space suit, beheading. Here it would mention space travel, cowardice, alien, space.",
+ "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+ "genres": [
+  "Horror",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "android",
+  "spacecraft",
+  "space marine",
+  "biology",
+  "dystopia",
+  "countdown",
+  "space suit",
+  "beheading",
+  "space travel",
+  "cowardice",
+  "alien",
+  "space",
+  "female protagonist",
+  "parasite",
+  "space opera",
+  "cosmos"
+ ],
+ "runtime_minutes": 117,
+ "status": "Released",
+ "score": 8.2,
+ "votes": 17391,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "8091",
+  "name": "Alien Collection",
+  "parts": [
+   {
+    "tmdb_id": "348",
+    "kind": "movie",
+    "name": "Alien",
+    "year": 1979,
+    "poster": "https://image.tmdb.org/t/p/w342/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+    "genres": [
+     "Horror",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "679",
+    "kind": "movie",
+    "name": "Aliens",
+    "year": 1986,
+    "poster": "https://image.tmdb.org/t/p/w342/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "8077",
+    "kind": "movie",
+    "name": "Alien³",
+    "year": 1992,
+    "poster": "https://image.tmdb.org/t/p/w342/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mqmQWkg8djY2G7v2xTmW9csE3K.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Horror"
+    ]
+   },
+   {
+    "tmdb_id": "8078",
+    "kind": "movie",
+    "name": "Alien Resurrection",
+    "year": 1997,
+    "poster": "https://image.tmdb.org/t/p/w342/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dNuNqjLVfapuv0bZG55R06TQD4Z.jpg",
+    "genres": [
+     "Science Fiction",
+     "Horror",
+     "Action"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "126889",
+   "kind": "movie",
+   "name": "Alien: Covenant",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/zecMELPbU5YMQpC81Z8ImaaXuf9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/agdo4KNe15yYQWyieUITpp4hppC.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "679",
+   "kind": "movie",
+   "name": "Aliens",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "70981",
+   "kind": "movie",
+   "name": "Prometheus",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6xGxoirKbAq3LIdwHWT4MjqJzxV.jpg",
+   "genres": [
+    "Science Fiction",
+    "Mystery",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "945961",
+   "kind": "movie",
+   "name": "Alien: Romulus",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/2uSWRTtCG336nuBiG8jOTEUKSy8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1272",
+   "kind": "movie",
+   "name": "Sunshine",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/oKGGeJ8qvm0UmClz43VJ31fzPP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5AIAnucJKZ3sHpm7r1ykFVIoUHK.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "19898",
+   "kind": "movie",
+   "name": "Pandorum",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/mNMfa6r3pl0EzFIKEkVcxyr6Rc7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2M5V8VcK02o4R5cxe7Ew1ltaxKr.jpg",
+   "genres": [
+    "Action",
+    "Horror",
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9102",
+   "kind": "movie",
+   "name": "Screamers",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/oDGJGbzBkNXhCZfZMR6gjtKkKkI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7LMy4tZggDRa31ycv5ccnPtLspV.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "8077",
+   "kind": "movie",
+   "name": "Alien³",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mqmQWkg8djY2G7v2xTmW9csE3K.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "2787",
+   "kind": "movie",
+   "name": "Pitch Black",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/3AnlxZ5CZnhKKzjgFyY6EHxmOyl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bMJdVmo6QqoUHpUsjWyei6MN02x.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "16320",
+   "kind": "movie",
+   "name": "Serenity",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3aGsZdB5ud6LmU9lppwTLh2fqH1.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1116201",
+   "kind": "movie",
+   "name": "Iron Lung",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/sIwakdbMGS1krtgendTWpxTY9Hw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "8413",
+   "kind": "movie",
+   "name": "Event Horizon",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/qfluaDXv0cIdLwgQWzNB2piHL2q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nByMcYBhChTs2TF9fEFcTSsjme5.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Mystery"
+   ]
+  }
+ ]
+}

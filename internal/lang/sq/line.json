@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Klikimi yt i fundit mund të mos jetë ruajtur. Shtyp «Vazhdo» dhe kontrollo.",
+  "line.search_away": "Kërkimi nuk mori përgjigje. Provo sërish pas pak.",
+  "line.search_off": "Serialet janë çaktivizuar në HolyArrs.",
+  "line.search_off.movie": "Filmat janë çaktivizuar në HolyArrs.",
+  "line.undo_late": "Që atëherë është ruajtur diçka tjetër, ndaj kjo nuk mund të zhbëhet më këtu.",
+  "line.no_name": "Seriali {id} në TMDB",
+  "line.no_name.movie": "Filmi {id} në TMDB"
+}

@@ -1,0 +1,20 @@
+{
+  "app.description": "Ngulik karesep anjeun, tuluy néangan nu sarupa keur anjeun.",
+  "app.recovered": "Jawaban anjeun nu disimpen ruksak, jadi {app} balik deui ka salinan saméméhna. Jawaban nu pangahirna bisa jadi leungit.",
+  "app.lost": "Jawaban anjeun nu disimpen ruksak sarta teu bisa dibenerkeun, jadi {app} mimiti ti enol deui. File nu ruksakna masih aya dina folder datana.",
+  "app.trouble": "Teu hasil. Coba deui.",
+  "app.carry_on": "Teruskeun",
+  "app.starting": "{app} keur néangan séri nu bakal dipikaresep ku anjeun.",
+  "app.starting.movie": "{app} keur néangan pilem nu bakal dipikaresep ku anjeun.",
+  "tab.you": "Keur anjeun",
+  "tab.want": "Hayang lalajo",
+  "tab.mine": "Séri kuring",
+  "tab.mine.movie": "Pilem kuring",
+  "side.label": "Séri TV atawa pilem",
+  "side.show": "Séri TV",
+  "side.movie": "Pilem",
+  "kind.show": "Séri",
+  "kind.movie": "Pilem",
+  "say.undo": "Bolaykeun",
+  "say.close": "Tutup"
+}

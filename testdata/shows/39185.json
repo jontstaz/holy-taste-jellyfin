@@ -1,0 +1,195 @@
+{
+ "tmdb_id": "39185",
+ "kind": "show",
+ "name": "Vera",
+ "year": 2011,
+ "overview": "A stand-in for what Vera is about. Here it would mention england, detective, kidnapping, northern england. There is more to say on police, murder, criminal, police detective. Then come criminal investigation, forensic science, female detective, crime investigation.",
+ "poster": "https://image.tmdb.org/t/p/w500/yeYImRVVEX6LM2151oEkmNUKLVR.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/wR5x19DbeD2FiwU2fbYvXVtx1we.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Mystery"
+ ],
+ "keywords": [
+  "england",
+  "detective",
+  "kidnapping",
+  "northern england",
+  "police",
+  "murder",
+  "criminal",
+  "police detective",
+  "criminal investigation",
+  "forensic science",
+  "female detective",
+  "crime investigation",
+  "northumberland",
+  "hardboiled detective",
+  "police procedural",
+  "cosy crime"
+ ],
+ "votes": 187,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 2
+  },
+  {
+   "number": 1,
+   "episode_count": 4
+  },
+  {
+   "number": 2,
+   "episode_count": 4
+  },
+  {
+   "number": 3,
+   "episode_count": 4
+  },
+  {
+   "number": 4,
+   "episode_count": 4
+  },
+  {
+   "number": 5,
+   "episode_count": 4
+  },
+  {
+   "number": 6,
+   "episode_count": 4
+  },
+  {
+   "number": 7,
+   "episode_count": 4
+  },
+  {
+   "number": 8,
+   "episode_count": 4
+  },
+  {
+   "number": 9,
+   "episode_count": 4
+  },
+  {
+   "number": 10,
+   "episode_count": 4
+  },
+  {
+   "number": 11,
+   "episode_count": 6
+  },
+  {
+   "number": 12,
+   "episode_count": 5
+  },
+  {
+   "number": 13,
+   "episode_count": 3
+  },
+  {
+   "number": 14,
+   "episode_count": 2
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "764",
+   "kind": "show",
+   "name": "Midsomer Murders",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg"
+  },
+  {
+   "tmdb_id": "39276",
+   "kind": "show",
+   "name": "Unforgettable",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/AvbMRqe3wSe4DBzIYl56CBlcalw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xadC4VMl6UPRdBINAUgTBmYL7BF.jpg"
+  },
+  {
+   "tmdb_id": "2343",
+   "kind": "show",
+   "name": "Lewis",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/etyCA64joFB2jGJFWZPUYczVbvf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hpEz9LVpzXTV6o1ZVi120WyTQSJ.jpg"
+  },
+  {
+   "tmdb_id": "1167",
+   "kind": "show",
+   "name": "The Inspector Lynley Mysteries",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/d68bISjO6e6cOtgeygJO471FUIh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bWTk5MoSYmtr34EQWXsEAFBeNiS.jpg"
+  },
+  {
+   "tmdb_id": "3216",
+   "kind": "show",
+   "name": "Baretta",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wixjwQv8aPfIwbc7euj0fPPsMjT.jpg"
+  },
+  {
+   "tmdb_id": "3876",
+   "kind": "show",
+   "name": "Dalziel and Pascoe",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/xZT5YjP5ELKQu2ONZYKL8dAZmoF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nMJiIufYXzOvqg3WuLu8z6Tmuvw.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "34235",
+   "kind": "show",
+   "name": "Thorne",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/xMScM80AWrQHpl2nDiyHmXbKK5i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6kaYUMElGwmVQNH0atpPYQBwhuo.jpg"
+  },
+  {
+   "tmdb_id": "45194",
+   "kind": "show",
+   "name": "Dragnet",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/tvozcbojiCAHIFar7kdaGfwSWew.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/k7w3VSy1F4pW5HeoZjk2wn73AXS.jpg"
+  },
+  {
+   "tmdb_id": "6554",
+   "kind": "show",
+   "name": "Murder in Suburbia",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/vr71Fj5nNtLXlWhS0LDocefUuZu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/22rfjnlUJjG9Ups86pI6imeJ6IK.jpg"
+  },
+  {
+   "tmdb_id": "790",
+   "kind": "show",
+   "name": "Agatha Christie's Poirot",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg"
+  },
+  {
+   "tmdb_id": "39551",
+   "kind": "show",
+   "name": "Scott & Bailey",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/2WD6BxjA2ZE1DejMXenZXnlm1Fz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lMSiidH9VijMxgUOnKtfvg7ys5Y.jpg"
+  }
+ ]
+}

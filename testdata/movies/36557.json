@@ -1,0 +1,552 @@
+{
+ "tmdb_id": "36557",
+ "kind": "movie",
+ "name": "Casino Royale",
+ "year": 2006,
+ "overview": "A stand-in for what Casino Royale is about. Here it would mention banker, casino, based on novel or book, poker. There is more to say on italy, spy, money, torture. Then come terrorism, mi6, british secret service, montenegro. Here it would mention dramatic, suspenseful, earnest, james bond. There is more to say on banker, casino, based on novel or book, poker. Then come italy, spy, money, torture. Here it would mention terrorism, mi6, british secret service, montenegro.",
+ "poster": "https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/mXFmGlMCgTIOyHaGmQG1Hb6Rv2m.jpg",
+ "genres": [
+  "Action",
+  "Crime",
+  "Thriller"
+ ],
+ "keywords": [
+  "banker",
+  "casino",
+  "based on novel or book",
+  "poker",
+  "italy",
+  "spy",
+  "money",
+  "torture",
+  "terrorism",
+  "mi6",
+  "british secret service",
+  "montenegro",
+  "dramatic",
+  "suspenseful",
+  "earnest",
+  "james bond"
+ ],
+ "runtime_minutes": 144,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 12424,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "645",
+  "name": "James Bond Collection",
+  "parts": [
+   {
+    "tmdb_id": "646",
+    "kind": "movie",
+    "name": "Dr. No",
+    "year": 1962,
+    "poster": "https://image.tmdb.org/t/p/w342/9zCOLJmLNst0sCPZlkW1IRoH65E.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/srgq7bzZsuDw7NoGXdazRXp7Hl6.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "657",
+    "kind": "movie",
+    "name": "From Russia with Love",
+    "year": 1963,
+    "poster": "https://image.tmdb.org/t/p/w342/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "658",
+    "kind": "movie",
+    "name": "Goldfinger",
+    "year": 1964,
+    "poster": "https://image.tmdb.org/t/p/w342/hsHVGBINg9bactVjE91wFBgd51J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mM4WeXqJd2tu1gCF5GYyAZf2Npl.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "660",
+    "kind": "movie",
+    "name": "Thunderball",
+    "year": 1965,
+    "poster": "https://image.tmdb.org/t/p/w342/xqwIF0mOCoXUr5HAGXSOLisrMUj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7DLCXCQx52YLle1qTokrjROTwVV.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "667",
+    "kind": "movie",
+    "name": "You Only Live Twice",
+    "year": 1967,
+    "poster": "https://image.tmdb.org/t/p/w342/fdRbvRcEXcf2rC4ghLFZzCWPSmB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cpZAXIYA0lkZMpAt7d1MmH8ojNV.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "668",
+    "kind": "movie",
+    "name": "On Her Majesty's Secret Service",
+    "year": 1969,
+    "poster": "https://image.tmdb.org/t/p/w342/yVzJLLhBwuWJBR9BYEMurShu2WT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1kdyLiE2Mqt7cxnivdPX3qckvfW.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "681",
+    "kind": "movie",
+    "name": "Diamonds Are Forever",
+    "year": 1971,
+    "poster": "https://image.tmdb.org/t/p/w342/ooDT0eKrWCxJCsn9JehPkD0QYNj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pyTDtQCn5sG8gi2zkM5ZylSNmtJ.jpg",
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "253",
+    "kind": "movie",
+    "name": "Live and Let Die",
+    "year": 1973,
+    "poster": "https://image.tmdb.org/t/p/w342/39qkrjqMZs6utwNmihVImC3ghas.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/v28YYcN5p9hD8PKGAeWLz0ugsfX.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "682",
+    "kind": "movie",
+    "name": "The Man with the Golden Gun",
+    "year": 1974,
+    "poster": "https://image.tmdb.org/t/p/w342/xVkbKwGnBVNQ122GN5bCTMyPbWz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vcj47nTm1fDlkxUwDb2GgYbKDDW.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "691",
+    "kind": "movie",
+    "name": "The Spy Who Loved Me",
+    "year": 1977,
+    "poster": "https://image.tmdb.org/t/p/w342/3ZxHKFxMYvAko680DsRgAZKWcLi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lhPq8R8qgoyLNWvVTiqZSkYGLPX.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "698",
+    "kind": "movie",
+    "name": "Moonraker",
+    "year": 1979,
+    "poster": "https://image.tmdb.org/t/p/w342/6LrJdXNmu5uHOVALZxVYd44Lva0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mrDC5DLx2wljt4HZGwgkmqlzfcF.jpg",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "699",
+    "kind": "movie",
+    "name": "For Your Eyes Only",
+    "year": 1981,
+    "poster": "https://image.tmdb.org/t/p/w342/xV4Nnr6DjjERlqNikqDQX8LUgua.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/z7Jp7HAsY7MqXzPYzTjJnmOQk2r.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "700",
+    "kind": "movie",
+    "name": "Octopussy",
+    "year": 1983,
+    "poster": "https://image.tmdb.org/t/p/w342/yoosZitM9igSk3Sd0sBXIhKlAh1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/xTS1qCmhzH3vq7cuextO5vQA6eW.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "36670",
+    "kind": "movie",
+    "name": "Never Say Never Again",
+    "year": 1983,
+    "poster": "https://image.tmdb.org/t/p/w342/d2PHP7mhZ1t4cfYqvWuBvL1IJSd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/45uCcAUB8Ljz3uKb1y1JHtT5aCT.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "707",
+    "kind": "movie",
+    "name": "A View to a Kill",
+    "year": 1985,
+    "poster": "https://image.tmdb.org/t/p/w342/arJF829RP9cYvh0NU70dC5TtXSa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hvGWyyC8wER1I8ExSXNtFBs7Mgd.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "708",
+    "kind": "movie",
+    "name": "The Living Daylights",
+    "year": 1987,
+    "poster": "https://image.tmdb.org/t/p/w342/1oRlmWX9hewpn2B44wawBjHd7dx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ebaq0ecL1Tu39rIExfHwE4ToFl2.jpg",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "709",
+    "kind": "movie",
+    "name": "Licence to Kill",
+    "year": 1989,
+    "poster": "https://image.tmdb.org/t/p/w342/8nzJve63EXA79HGAyidZwivZrQ2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/p6VFbg5lhWj0RCgXf5dj6IDMPvt.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "710",
+    "kind": "movie",
+    "name": "GoldenEye",
+    "year": 1995,
+    "poster": "https://image.tmdb.org/t/p/w342/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fIWsCpYR9iGDMSbMTSAzy8L7Kg5.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "714",
+    "kind": "movie",
+    "name": "Tomorrow Never Dies",
+    "year": 1997,
+    "poster": "https://image.tmdb.org/t/p/w342/gZm002w7q9yLOkltxT76TWGfdZX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fesAgiKA0pc04vScDTAQe1f9nd4.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "36643",
+    "kind": "movie",
+    "name": "The World Is Not Enough",
+    "year": 1999,
+    "poster": "https://image.tmdb.org/t/p/w342/wCb2msgoZPK01WIqry24M4xsM73.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/n2jVDMcBEWsLFooO7W1ZkcMUtWS.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "36669",
+    "kind": "movie",
+    "name": "Die Another Day",
+    "year": 2002,
+    "poster": "https://image.tmdb.org/t/p/w342/bZmGqOhMhaLn8AoFMvFDct4tbrL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/orI5mvpksYIlhJqzdmeipys6sHQ.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "36557",
+    "kind": "movie",
+    "name": "Casino Royale",
+    "year": 2006,
+    "poster": "https://image.tmdb.org/t/p/w342/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mXFmGlMCgTIOyHaGmQG1Hb6Rv2m.jpg",
+    "genres": [
+     "Action",
+     "Crime",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "10764",
+    "kind": "movie",
+    "name": "Quantum of Solace",
+    "year": 2008,
+    "poster": "https://image.tmdb.org/t/p/w342/e3DXXLJHGqMx9yYpXsql1XNljmM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uGs5Z7dMguf7kxWubGFcp9EhKcy.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "37724",
+    "kind": "movie",
+    "name": "Skyfall",
+    "year": 2012,
+    "poster": "https://image.tmdb.org/t/p/w342/d0IVecFQvsGdSbnMAHqiYsNYaJT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wkA622CCN2X0uwpgqYEOnUYEDf5.jpg",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "206647",
+    "kind": "movie",
+    "name": "Spectre",
+    "year": 2015,
+    "poster": "https://image.tmdb.org/t/p/w342/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/aP6Hzwi2hqPGvX9sF4GliCy55yA.jpg",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "370172",
+    "kind": "movie",
+    "name": "No Time to Die",
+    "year": 2021,
+    "poster": "https://image.tmdb.org/t/p/w342/iUgygt3fscRoKWCV1d0C7FbM9TP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/18Eca3pEMrdk6GkmKWdf02jWpmo.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "1184696",
+    "kind": "movie",
+    "name": "Untitled James Bond Film",
+    "poster": "https://image.tmdb.org/t/p/w342/8OMvscwPobsdsfcqrl6pQ3SuaBz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2YFb5544lY4y2jXkg4kLK3yWTgC.jpg",
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "646",
+   "kind": "movie",
+   "name": "Dr. No",
+   "year": 1962,
+   "poster": "https://image.tmdb.org/t/p/w342/9zCOLJmLNst0sCPZlkW1IRoH65E.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/srgq7bzZsuDw7NoGXdazRXp7Hl6.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "658",
+   "kind": "movie",
+   "name": "Goldfinger",
+   "year": 1964,
+   "poster": "https://image.tmdb.org/t/p/w342/hsHVGBINg9bactVjE91wFBgd51J.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mM4WeXqJd2tu1gCF5GYyAZf2Npl.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "206647",
+   "kind": "movie",
+   "name": "Spectre",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aP6Hzwi2hqPGvX9sF4GliCy55yA.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "298093",
+   "kind": "movie",
+   "name": "Poker Night",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/xMwrmcAxJ2CpDnPXZVXTRiw7tsv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gYhho9k4wM72JivOQfySzRLmfuf.jpg",
+   "genres": [
+    "Thriller",
+    "Action",
+    "Crime",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "253",
+   "kind": "movie",
+   "name": "Live and Let Die",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/39qkrjqMZs6utwNmihVImC3ghas.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v28YYcN5p9hD8PKGAeWLz0ugsfX.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "4281",
+   "kind": "movie",
+   "name": "Appointment with Death",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/fnHtgkOgYznDOh9lmK5MLiJpxVU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6dvsiXD3FrKLWlodqH5OvfZQqv7.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "657",
+   "kind": "movie",
+   "name": "From Russia with Love",
+   "year": 1963,
+   "poster": "https://image.tmdb.org/t/p/w342/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "36670",
+   "kind": "movie",
+   "name": "Never Say Never Again",
+   "year": 1983,
+   "poster": "https://image.tmdb.org/t/p/w342/d2PHP7mhZ1t4cfYqvWuBvL1IJSd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/45uCcAUB8Ljz3uKb1y1JHtT5aCT.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "682",
+   "kind": "movie",
+   "name": "The Man with the Golden Gun",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/xVkbKwGnBVNQ122GN5bCTMyPbWz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vcj47nTm1fDlkxUwDb2GgYbKDDW.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "36643",
+   "kind": "movie",
+   "name": "The World Is Not Enough",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/wCb2msgoZPK01WIqry24M4xsM73.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/n2jVDMcBEWsLFooO7W1ZkcMUtWS.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "15394",
+   "kind": "movie",
+   "name": "Owning Mahowny",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/xQYKqpN6fD7Dc7Vu8xnShHPKDwe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/EZzC6VIaZDHLmtLv80kcQFWDa4.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1087891",
+   "kind": "movie",
+   "name": "The Amateur",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/SNEoUInCa5fAgwuEBMIMBGvkkh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aD7FXrm2GErTmzrIFBntPyhAqS9.jpg",
+   "genres": [
+    "Thriller",
+    "Action"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Proposamen berriak",
+  "you.answered": "{name}, erantzunda",
+  "you.done": "Hori da dena oraingoz",
+  "you.done_rows": "Beheko errenkadetan beti daude telesail gehiago.",
+  "you.done_rows.movie": "Beheko errenkadetan beti daude film gehiago.",
+  "you.done_tomorrow": "Bihar proposamen berriak izango dituzu.",
+  "you.building": "Itxaron une bat",
+  "you.empty": "Oraindik ez dago proposamenik",
+  "you.empty_how": "Baloratu ikusi dituzun beste telesail batzuk, proposamenek abiapuntu bat izan dezaten.",
+  "you.empty_how.movie": "Baloratu ikusi dituzun beste film batzuk, proposamenek abiapuntu bat izan dezaten.",
+  "you.empty_away": "HolyArrsek ezin du orain telesailik bilatu. Ahal duenean iritsiko dira zure proposamenak.",
+  "you.empty_away.movie": "HolyArrsek ezin du orain filmik bilatu. Ahal duenean iritsiko dira zure proposamenak.",
+  "you.empty_go": "Joan Nire telesailak atalera",
+  "you.empty_go.movie": "Joan Nire filmak atalera",
+  "you.list": "Aukeratu zerrenda batetik"
+}

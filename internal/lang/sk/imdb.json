@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} (hlasy: {votes})",
+  "imdb.only.one": "IMDb {score}, zatiaľ len {n} hlas",
+  "imdb.only.few": "IMDb {score}, zatiaľ len {n} hlasy",
+  "imdb.only.other": "IMDb {score}, zatiaľ len {n} hlasov",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, málo hlasov",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

@@ -1,0 +1,166 @@
+{
+ "tmdb_id": "44217",
+ "kind": "show",
+ "name": "Vikings",
+ "year": 2013,
+ "overview": "A stand-in for what Vikings is about. Here it would mention scandinavia, vikings (norsemen), royalty, historical fiction. There is more to say on king, battle, historical, middle ages (476-1453). Then come dark ages, norse mythology, historical drama, warrior. Here it would mention 8th century, period piece, violence, sword and sandal. There is more to say on exciting, action, violent, scandinavia.",
+ "poster": "https://image.tmdb.org/t/p/w500/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/13kblIK8DnxMurcRDkeyy2sGR7v.jpg",
+ "genres": [
+  "Action & Adventure",
+  "Drama",
+  "War & Politics"
+ ],
+ "keywords": [
+  "scandinavia",
+  "vikings (norsemen)",
+  "royalty",
+  "historical fiction",
+  "king",
+  "battle",
+  "historical",
+  "middle ages (476-1453)",
+  "dark ages",
+  "norse mythology",
+  "historical drama",
+  "warrior",
+  "8th century",
+  "period piece",
+  "violence",
+  "sword and sandal",
+  "exciting",
+  "action",
+  "violent"
+ ],
+ "votes": 8122,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 31
+  },
+  {
+   "number": 1,
+   "episode_count": 9
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 20
+  },
+  {
+   "number": 5,
+   "episode_count": 20
+  },
+  {
+   "number": 6,
+   "episode_count": 20
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "116135",
+   "kind": "show",
+   "name": "Vikings: Valhalla",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/uCr7Ov7Rpzx0c0EPqbPcoEruTYl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/k47JEUTQsSMN532HRg6RCzZKBdB.jpg"
+  },
+  {
+   "tmdb_id": "63333",
+   "kind": "show",
+   "name": "The Last Kingdom",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg"
+  },
+  {
+   "tmdb_id": "1399",
+   "kind": "show",
+   "name": "Game of Thrones",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg"
+  },
+  {
+   "tmdb_id": "7704",
+   "kind": "show",
+   "name": "Legend of the Seeker",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/ibclBUwEjsvfi8hpdO2i9jdOMUI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4XKzTeqiZOvmvs8iSh6GK4l3Hii.jpg"
+  },
+  {
+   "tmdb_id": "73117",
+   "kind": "show",
+   "name": "Knightfall",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/5T3VJOF4ti3ep6JXqSgyzSGdv0h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aKYAuHyDIGnIAd35UAv1cpYWPWL.jpg"
+  },
+  {
+   "tmdb_id": "240459",
+   "kind": "show",
+   "name": "Spartacus: House of Ashur",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/vNByuzy60v31nmUVPMA8oAtneUK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c78kbj781ddvmSn5mgLWFQbC7di.jpg"
+  },
+  {
+   "tmdb_id": "235685",
+   "kind": "show",
+   "name": "The Pendragon Cycle: Rise of the Merlin",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg"
+  },
+  {
+   "tmdb_id": "94997",
+   "kind": "show",
+   "name": "House of the Dragon",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg"
+  },
+  {
+   "tmdb_id": "2321",
+   "kind": "show",
+   "name": "The Unit",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/ftwhXqizcVRo4pgqFnTysR9tAIM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5BIY5hMbVDbe5SjkIDD9TI7hPCI.jpg"
+  },
+  {
+   "tmdb_id": "120911",
+   "kind": "show",
+   "name": "The Terminal List",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg"
+  },
+  {
+   "tmdb_id": "47665",
+   "kind": "show",
+   "name": "Black Sails",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/mZcSwrDdw6cdOVgXm496DgwrQcQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A7lo83g09i3cDmLRKtDiiYN8w0z.jpg"
+  },
+  {
+   "tmdb_id": "80752",
+   "kind": "show",
+   "name": "See",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/lKDIhc9FQibDiBQ57n3ELfZCyZg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u5N8tXgGDY6jS7R8Xn42LDeL0Dk.jpg"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "tmdb_id": "1400",
+ "kind": "show",
+ "name": "Seinfeld",
+ "year": 1989,
+ "overview": "A stand-in for what Seinfeld is about. Here it would mention new york city, observational comedy, manhattan, new york city, sitcom. There is more to say on domineering, stand-up comedian, irreverent, sharp.",
+ "poster": "https://image.tmdb.org/t/p/w500/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "new york city",
+  "observational comedy",
+  "manhattan, new york city",
+  "sitcom",
+  "domineering",
+  "stand-up comedian",
+  "irreverent",
+  "sharp"
+ ],
+ "votes": 2586,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 163
+  },
+  {
+   "number": 1,
+   "episode_count": 5
+  },
+  {
+   "number": 2,
+   "episode_count": 12
+  },
+  {
+   "number": 3,
+   "episode_count": 23
+  },
+  {
+   "number": 4,
+   "episode_count": 24
+  },
+  {
+   "number": 5,
+   "episode_count": 22
+  },
+  {
+   "number": 6,
+   "episode_count": 24
+  },
+  {
+   "number": 7,
+   "episode_count": 24
+  },
+  {
+   "number": 8,
+   "episode_count": 22
+  },
+  {
+   "number": 9,
+   "episode_count": 24
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "1964",
+   "kind": "show",
+   "name": "The Jeffersons",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/iFjIaWr9qDKMLnnh8tHwO6Tzp6D.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/JdMKUtYVUKUqXaMh2ZzlxAphR8.jpg"
+  },
+  {
+   "tmdb_id": "4454",
+   "kind": "show",
+   "name": "Will & Grace",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/aEaYdyHcpHN3fIXHhXHtXOs8Rtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
+  },
+  {
+   "tmdb_id": "48891",
+   "kind": "show",
+   "name": "Brooklyn Nine-Nine",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9AeiA1XtP5sel2tAf9LaGeUjhDb.jpg"
+  },
+  {
+   "tmdb_id": "4277",
+   "kind": "show",
+   "name": "Archie Bunker's Place",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/kjNp6j9XIfUtNrIJWOC9uzfvZN4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/azDlPDaWs0d7yxVA4Kr3ka8l2kE.jpg"
+  },
+  {
+   "tmdb_id": "2299",
+   "kind": "show",
+   "name": "Nick Cannon Presents: Wild 'N Out",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/desDFpjZHiBc4ENHIPs3NLWctWS.jpg"
+  },
+  {
+   "tmdb_id": "4477",
+   "kind": "show",
+   "name": "Becker",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/w8qCJKotfqh5M2oMsbFNt5xuWP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5PD0MeGsoKFGZBn6BSc3VaMlEAN.jpg"
+  },
+  {
+   "tmdb_id": "62999",
+   "kind": "show",
+   "name": "The Jim Gaffigan Show",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/fIs7LLODtiowheV17UXycFM7DSV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1dHRGHco08jw2xI5U3cke00OT4d.jpg"
+  },
+  {
+   "tmdb_id": "39340",
+   "kind": "show",
+   "name": "2 Broke Girls",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/wW1SDEoZ6pDfnSkVQuXwOo8ICep.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u04AvxFIDgL9JSd9xoVNK3BoBEd.jpg"
+  },
+  {
+   "tmdb_id": "162",
+   "kind": "show",
+   "name": "Night Court",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/bpEVtr4NCkbmTdponemKSjt9POc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bNYJxbtslqHdbNfIT9XXjbwEZuX.jpg"
+  },
+  {
+   "tmdb_id": "1668",
+   "kind": "show",
+   "name": "Friends",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg"
+  },
+  {
+   "tmdb_id": "2548",
+   "kind": "show",
+   "name": "Second City Television",
+   "year": 1976,
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lgKx2elyFNo28chTgMQwfzPB0gM.jpg"
+  },
+  {
+   "tmdb_id": "9895",
+   "kind": "show",
+   "name": "Rowan & Martin's Laugh-In",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1kcLaXTPbQkf0HP2pv1xeBLGUKf.jpg"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "tmdb_id": "1542",
+ "kind": "movie",
+ "name": "Office Space",
+ "year": 1999,
+ "overview": "A stand-in for what Office Space is about. Here it would mention work, waitress, printer, bad boss. There is more to say on satire, dallas, texas, suburbia, co-workers relationship. Then come corporate world, downsizing, embezzlement, software engineer.",
+ "poster": "https://image.tmdb.org/t/p/w500/iEmTwOkUaLziMQCUZii5wPQBIAO.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/g7o5O6xRWkMiwHXiYMPC690YEL4.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "work",
+  "waitress",
+  "printer",
+  "bad boss",
+  "satire",
+  "dallas, texas",
+  "suburbia",
+  "co-workers relationship",
+  "corporate world",
+  "downsizing",
+  "embezzlement",
+  "software engineer",
+  "burnout",
+  "stapler",
+  "duringcreditsstinger",
+  "business rivalry"
+ ],
+ "runtime_minutes": 90,
+ "status": "Released",
+ "score": 7.4,
+ "votes": 3682,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "51540",
+   "kind": "movie",
+   "name": "Horrible Bosses",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/uQkUwgyFHAm0jGQERPG6Z9o9Zbj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9fkYHcOtaz4cKmlDWw7tqUr5TUt.jpg",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "19494",
+   "kind": "movie",
+   "name": "Nine to Five",
+   "year": 1980,
+   "poster": "https://image.tmdb.org/t/p/w342/wndwKY8WnSfhCUn7iSXI37dE7yo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5nPdiQPru77rqQXHbtNDZIPmZlC.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "20306",
+   "kind": "movie",
+   "name": "Swimming with Sharks",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/eMRiIJIEyMLjWjktIqjNfzs9jGX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nVTPAbTaExg00eoTHJnDJPkZKZT.jpg",
+   "genres": [
+    "Crime",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "2292",
+   "kind": "movie",
+   "name": "Clerks",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/9IiSgiq4h4siTIS9H3o4nZ3h5L9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sjfbZVKRGh84lNxhqvuhdvovh18.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "7553",
+   "kind": "movie",
+   "name": "Waiting...",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/h3NJDiaaliUH35ApXPu8PFKZwWz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jaegX6b1InnSSUAagdr0NE2ABBS.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "19833",
+   "kind": "movie",
+   "name": "In the Loop",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/jL6txnziFSeEifQkqnPBtaPaiXU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/baRFkHjBNSEF2frf0Gh8dZBFewl.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "12569",
+   "kind": "movie",
+   "name": "Extract",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/cjen0vxjybwItQPH3NNCJuME2MY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vSUz6gjbK0x9LfaDxZcIKk84Dxs.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "323676",
+   "kind": "movie",
+   "name": "The Boss",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/f43EUrZvE9bV0EmuqgtPgWVXnUc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bJyNlaNe1Pex0cvYG6RC9qGnGIh.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1368881",
+   "kind": "movie",
+   "name": "Ladies First",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z1hekwU7a7FUP6XvqDwJjxAbrXJ.jpg",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "2295",
+   "kind": "movie",
+   "name": "Clerks II",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/cLSW0nW94XT0DmBS69ublcLfQ9c.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9qaTlXgurqg85Ya5AW4Ab8RixqD.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "11959",
+   "kind": "movie",
+   "name": "UHF",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/wxx5YQLKVH1WMSRXQAUnC76r4iY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dAz8vPSI2daM4ZVrHSKnpNLUvDM.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "595813",
+   "kind": "movie",
+   "name": "Barb & Star Go to Vista Del Mar",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/m0kQFuMSe6ImokuyG9xfRPtWLQ4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mvxR0mbDVQkQp3K1OhEU9iDbGcA.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  }
+ ]
+}

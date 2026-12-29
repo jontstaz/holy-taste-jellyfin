@@ -1,0 +1,170 @@
+{
+ "tmdb_id": "1396",
+ "kind": "show",
+ "name": "Breaking Bad",
+ "year": 2008,
+ "overview": "A stand-in for what Breaking Bad is about. Here it would mention new mexico, drug dealer, narcissism, psychopath. There is more to say on terminal illness, outlaw, dark comedy, cancer. Then come tragedy, drugs, criminal, meth lab. Here it would mention drug lord, high school teacher, dea agent, neo-western. There is more to say on albuquerque, new mexico, criminal lawyer, fall from grace, cartel.",
+ "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+ "genres": [
+  "Drama",
+  "Crime"
+ ],
+ "keywords": [
+  "new mexico",
+  "drug dealer",
+  "narcissism",
+  "psychopath",
+  "terminal illness",
+  "outlaw",
+  "dark comedy",
+  "cancer",
+  "tragedy",
+  "drugs",
+  "criminal",
+  "meth lab",
+  "drug lord",
+  "high school teacher",
+  "dea agent",
+  "neo-western",
+  "albuquerque, new mexico",
+  "criminal lawyer",
+  "fall from grace",
+  "cartel",
+  "mexican cartel",
+  "crystal meth",
+  "dark",
+  "methamphetamine",
+  "thriller",
+  "audacious",
+  "excited",
+  "violent"
+ ],
+ "votes": 19417,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 9
+  },
+  {
+   "number": 1,
+   "episode_count": 7
+  },
+  {
+   "number": 2,
+   "episode_count": 13
+  },
+  {
+   "number": 3,
+   "episode_count": 13
+  },
+  {
+   "number": 4,
+   "episode_count": 13
+  },
+  {
+   "number": 5,
+   "episode_count": 16
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "60059",
+   "kind": "show",
+   "name": "Better Call Saul",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rfxryDIv8huejujg4JueDJx8zCz.jpg"
+  },
+  {
+   "tmdb_id": "80968",
+   "kind": "show",
+   "name": "Narcos: Mexico",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/aXwMx8OvRFMfI1RmkbJm6Bq1jVg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/64jEzC7YeKEpnn1YwjCGRo9ZvOX.jpg"
+  },
+  {
+   "tmdb_id": "71694",
+   "kind": "show",
+   "name": "Snowfall",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eEXwPg7nIERmRHC1yJoBf3Q5C7k.jpg"
+  },
+  {
+   "tmdb_id": "63351",
+   "kind": "show",
+   "name": "Narcos",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y9ekzkPFmWSqUU3Kj0wHmYUM8qu.jpg"
+  },
+  {
+   "tmdb_id": "66025",
+   "kind": "show",
+   "name": "Animal Kingdom",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/rzvdKrnSRKPFI0pgqMQknDPpRC9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eQJwfyMqSra10ck8HOoiCrbQR32.jpg"
+  },
+  {
+   "tmdb_id": "128904",
+   "kind": "show",
+   "name": "Dark Winds",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uNvpN37f9HbvsDBQFhHU5m2EnVo.jpg"
+  },
+  {
+   "tmdb_id": "66676",
+   "kind": "show",
+   "name": "Queen of the South",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/rzdC5EHkkKJE6OPVdh6gT1pR1c9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3NVXTxrzxm5x7MBaQlzeLZk9pRD.jpg"
+  },
+  {
+   "tmdb_id": "40008",
+   "kind": "show",
+   "name": "Hannibal",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mCwQJqyuCFlbFyJR5sWg3PqtHEN.jpg"
+  },
+  {
+   "tmdb_id": "81358",
+   "kind": "show",
+   "name": "Mr Inbetween",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2INMEKxee4z0mVYpHCS4AdPxgOb.jpg"
+  },
+  {
+   "tmdb_id": "194764",
+   "kind": "show",
+   "name": "The Penguin",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg"
+  },
+  {
+   "tmdb_id": "137893",
+   "kind": "show",
+   "name": "Griselda",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/nhEtK1lJKb3kqBtDBDXynGr3hJL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nj06Yo0yVzI7jx6novjyGOyNQKC.jpg"
+  },
+  {
+   "tmdb_id": "71715",
+   "kind": "show",
+   "name": "Good Girls",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/csOIulXwQxsuCFp3ZZ9cYkJmCwH.jpg"
+  }
+ ]
+}

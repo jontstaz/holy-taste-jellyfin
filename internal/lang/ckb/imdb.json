@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} دەنگ)",
+  "imdb.only.one": "IMDb {score}، تا ئێستا تەنیا {n} دەنگ",
+  "imdb.only.other": "IMDb {score}، تا ئێستا تەنیا {n} دەنگ",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}، دەنگی کەم",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

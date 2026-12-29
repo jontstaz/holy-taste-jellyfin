@@ -1,0 +1,20 @@
+{
+  "app.description": "Zjistí, co vás baví, a najde vám toho víc.",
+  "app.recovered": "Vaše uložené odpovědi se poškodily, a tak se {app} vrací ke kopii z doby těsně předtím. Poslední odpověď může chybět.",
+  "app.lost": "Vaše uložené odpovědi se poškodily tak, že nejdou opravit, a tak {app} začíná od začátku. Poškozené soubory zůstávají v datové složce doplňku.",
+  "app.trouble": "To se nepovedlo. Zkuste to znovu.",
+  "app.carry_on": "Pokračovat",
+  "app.starting": "{app} hledá seriály, které by vás mohly nadchnout.",
+  "app.starting.movie": "{app} hledá filmy, které by vás mohly nadchnout.",
+  "tab.you": "Pro vás",
+  "tab.want": "Chci vidět",
+  "tab.mine": "Moje seriály",
+  "tab.mine.movie": "Moje filmy",
+  "side.label": "Seriály, nebo filmy",
+  "side.show": "Seriály",
+  "side.movie": "Filmy",
+  "kind.show": "Seriál",
+  "kind.movie": "Film",
+  "say.undo": "Zpět",
+  "say.close": "Zavřít"
+}

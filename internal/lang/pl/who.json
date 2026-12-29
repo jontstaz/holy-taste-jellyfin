@@ -1,0 +1,9 @@
+{
+  "who.title": "Kto ogląda?",
+  "who.about": "Każdy ma tu własną stronę. Wybierz swoje imię, żeby otworzyć swoją.",
+  "who.again": "Dwie takie strony otworzyły się w tej samej chwili, więc {app} nie wie, która jest twoja. Wybierz swoje imię jeszcze raz.",
+  "who.not_you": "To nie ty?",
+  "who.missing": "Nie ma cię na liście? Otwórz tę stronę jeszcze raz za minutę.",
+  "who.unknown": "Poproś właściciela serwera",
+  "who.no_names": "HolyArrs nie podał nazw osób na tym serwerze, więc {app} nie wie, kim jesteś. Spróbuj ponownie za minutę. Jeśli to nie pomoże, właściciel może sprawdzić, co się dzieje."
+}

@@ -1,0 +1,221 @@
+{
+ "tmdb_id": "1416",
+ "kind": "show",
+ "name": "Grey's Anatomy",
+ "year": 2005,
+ "overview": "A stand-in for what Grey's Anatomy is about. Here it would mention seattle, washington, trauma, workplace, hospital.",
+ "poster": "https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+ "genres": [
+  "Drama"
+ ],
+ "keywords": [
+  "seattle, washington",
+  "trauma",
+  "workplace",
+  "hospital",
+  "doctor",
+  "medical student",
+  "surgical interns",
+  "medical drama"
+ ],
+ "votes": 11186,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 71
+  },
+  {
+   "number": 1,
+   "episode_count": 9
+  },
+  {
+   "number": 2,
+   "episode_count": 27
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  },
+  {
+   "number": 4,
+   "episode_count": 16
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 22
+  },
+  {
+   "number": 7,
+   "episode_count": 22
+  },
+  {
+   "number": 8,
+   "episode_count": 23
+  },
+  {
+   "number": 9,
+   "episode_count": 24
+  },
+  {
+   "number": 10,
+   "episode_count": 24
+  },
+  {
+   "number": 11,
+   "episode_count": 24
+  },
+  {
+   "number": 12,
+   "episode_count": 24
+  },
+  {
+   "number": 13,
+   "episode_count": 24
+  },
+  {
+   "number": 14,
+   "episode_count": 24
+  },
+  {
+   "number": 15,
+   "episode_count": 25
+  },
+  {
+   "number": 16,
+   "episode_count": 21
+  },
+  {
+   "number": 17,
+   "episode_count": 17
+  },
+  {
+   "number": 18,
+   "episode_count": 20
+  },
+  {
+   "number": 19,
+   "episode_count": 20
+  },
+  {
+   "number": 20,
+   "episode_count": 10
+  },
+  {
+   "number": 21,
+   "episode_count": 18
+  },
+  {
+   "number": 22,
+   "episode_count": 18
+  },
+  {
+   "number": 23,
+   "episode_count": 7
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "4588",
+   "kind": "show",
+   "name": "ER",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/fuS63AoFTkprf8PFeL1f8z68zJr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/en3zftWPQb5Ue6aA8W88RQbtqzd.jpg"
+  },
+  {
+   "tmdb_id": "99530",
+   "kind": "show",
+   "name": "Transplant",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/ukvqJZI0XctnLst0CTE2r0AC2eu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ajSETcBuftCMeloOxqHMkzdelpa.jpg"
+  },
+  {
+   "tmdb_id": "62650",
+   "kind": "show",
+   "name": "Chicago Med",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg"
+  },
+  {
+   "tmdb_id": "63418",
+   "kind": "show",
+   "name": "Code Black",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/3T1b6YK6vLrZoLZC5hd65ZuRLq8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AekZz93QCISOYFELhxyRCSzcAit.jpg"
+  },
+  {
+   "tmdb_id": "3172",
+   "kind": "show",
+   "name": "Private Practice",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/pW20ANAGdrgreYJExduUVaWos6H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2iYitemZYaZUcmSo0l2p3WHvj5J.jpg"
+  },
+  {
+   "tmdb_id": "250307",
+   "kind": "show",
+   "name": "The Pitt",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg"
+  },
+  {
+   "tmdb_id": "93749",
+   "kind": "show",
+   "name": "Dr. Death",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/pNnmxTSc2ixac4xk8T80wchec0r.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y8DjXCsyKFL1Ff0zGtpKIQ2MtoL.jpg"
+  },
+  {
+   "tmdb_id": "80350",
+   "kind": "show",
+   "name": "New Amsterdam",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9hfA9zMsyckwZ8WLMVQYKG8YSwY.jpg"
+  },
+  {
+   "tmdb_id": "5375",
+   "kind": "show",
+   "name": "Emergency!",
+   "year": 1972,
+   "poster": "https://image.tmdb.org/t/p/w342/or94yBr8bwDPYYY3n8OIu0Q32S3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8hMDtSWCZPtD5iZIDLDpNkGfaCi.jpg"
+  },
+  {
+   "tmdb_id": "125952",
+   "kind": "show",
+   "name": "Good Sam",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/3daYD4eYimoQaPyKIgCADKUovcJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wTQR8zMJM54fsT75HnkSdCybCh2.jpg"
+  },
+  {
+   "tmdb_id": "249695",
+   "kind": "show",
+   "name": "Doctor Odyssey",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/78KamrNZE0ZzPLBjEug16BASJ5M.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pGW53bLFTUG8Gjx5SDb3hpDQ5Yd.jpg"
+  },
+  {
+   "tmdb_id": "60866",
+   "kind": "show",
+   "name": "iZombie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/q4nqNwAhzVR7JuYctrWJvUWz3xR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tCjXy1iCsr2BVlNczafnkZ40LPn.jpg"
+  }
+ ]
+}

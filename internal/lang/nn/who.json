@@ -1,0 +1,9 @@
+{
+  "who.title": "Kven er du?",
+  "who.about": "Alle her har si eiga side. Trykk på namnet ditt for å opne di.",
+  "who.again": "To av desse sidene blei opna samtidig, så {app} er ikkje sikker på kva for ei som er di. Trykk på namnet ditt ein gong til.",
+  "who.not_you": "Ikkje deg?",
+  "who.missing": "Står du ikkje på lista? Opne sida på nytt om eit minutt.",
+  "who.unknown": "Spør eigaren av tenaren",
+  "who.no_names": "HolyArrs gav ikkje frå seg namna på folka her, så {app} veit ikkje kven du er. Prøv igjen om eit minutt. Hjelper ikkje det, kan eigaren sjå på det."
+}

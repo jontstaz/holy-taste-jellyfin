@@ -1,0 +1,20 @@
+{
+  "app.description": "Leer waarvan jy hou en kry vir jou nog daarvan.",
+  "app.recovered": "Jou gestoorde antwoorde was beskadig, daarom is {app} terug na die kopie van net tevore. Die laaste antwoord kan dalk weg wees.",
+  "app.lost": "Jou gestoorde antwoorde was onherstelbaar beskadig, daarom begin {app} van voor af. Die beskadigde lêers is nog in sy datavouer.",
+  "app.trouble": "Dit het nie gewerk nie. Probeer weer.",
+  "app.carry_on": "Gaan voort",
+  "app.starting": "{app} soek reekse waaroor jy mal kan wees.",
+  "app.starting.movie": "{app} soek flieks waaroor jy mal kan wees.",
+  "tab.you": "Vir jou",
+  "tab.want": "Wil kyk",
+  "tab.mine": "My reekse",
+  "tab.mine.movie": "My flieks",
+  "side.label": "TV-reekse of flieks",
+  "side.show": "TV-reekse",
+  "side.movie": "Flieks",
+  "kind.show": "Reeks",
+  "kind.movie": "Fliek",
+  "say.undo": "Ontdoen",
+  "say.close": "Maak toe"
+}

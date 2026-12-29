@@ -1,0 +1,188 @@
+{
+ "tmdb_id": "639",
+ "kind": "movie",
+ "name": "When Harry Met Sally...",
+ "year": 1989,
+ "overview": "A stand-in for what When Harry Met Sally... is about. Here it would mention new year's eve, new york city, friendship, diner. There is more to say on holidays, lighthearted, in love with best friend, reminiscent. Then come male female friendship, cliché, new year's eve, new york city. Here it would mention friendship, diner, holidays, lighthearted. There is more to say on in love with best friend, reminiscent, male female friendship, cliché. Then come new year's eve, new york city, friendship, diner.",
+ "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
+ "genres": [
+  "Comedy",
+  "Romance",
+  "Drama"
+ ],
+ "keywords": [
+  "new year's eve",
+  "new york city",
+  "friendship",
+  "diner",
+  "holidays",
+  "lighthearted",
+  "in love with best friend",
+  "reminiscent",
+  "male female friendship",
+  "cliché"
+ ],
+ "runtime_minutes": 96,
+ "status": "Released",
+ "score": 7.4,
+ "votes": 4915,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "15256",
+   "kind": "movie",
+   "name": "200 Cigarettes",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/ssbx2Mk5ZCJWpXALuP2AdG0GFIT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9mmTUthdFrFfVnE8D9YLY2tvceE.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "49022",
+   "kind": "movie",
+   "name": "Something Borrowed",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/66VZu75VeLGc6tcAypqyGzWcPeN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pKh2qMYoC5vXaRiU0qBK3IPXk76.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "284",
+   "kind": "movie",
+   "name": "The Apartment",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "200727",
+   "kind": "movie",
+   "name": "Love, Rosie",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/2HOd431LX9ggqSpBIJ7qyYhATyo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rpsHpJj7FgnNBXhaO2KFthPwqH6.jpg",
+   "genres": [
+    "Romance",
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "916053",
+   "kind": "movie",
+   "name": "Something from Tiffany's",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/hzQV66zQHqWKRjLVphISNOqadIp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wug15qrt09vllipUKXr6SNf74QT.jpg",
+   "genres": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "12572",
+   "kind": "movie",
+   "name": "New York, I Love You",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/85pnbEkyGi211Rq9DmnqbNX18aK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fK2vufQvIo8c7CxLnF67UKjawke.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "339397",
+   "kind": "movie",
+   "name": "Café Society",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/q9fohCRpQ7m8OTyi82fxa3B86te.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jnpcEllPWx4MUhbuikYcAwV2VLV.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "1272149",
+   "kind": "movie",
+   "name": "Bridget Jones: Mad About the Boy",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/e5VR3nhLYG60znxaqU84wv4VSCb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zwSDvbnN51JqU1ULzPnEc22DkqV.jpg",
+   "genres": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "9283",
+   "kind": "movie",
+   "name": "Beautiful Girls",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/sHcx1fBmrtZYvFmUywU0d5cvIFd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5VfgNZJvJ6FcwF3PPQbpUIzILkQ.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "1018754",
+   "kind": "movie",
+   "name": "Shortcomings",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/uld210snAVIWQh8VdyxGMiDE4A0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jXORVzqmZ0NiQwsfW8CP1mFSoU5.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "39414",
+   "kind": "movie",
+   "name": "Paper Man",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/wneK8G9E26FUqYo4KjPlsD0TIII.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oec9dd990pRQ8W3meakCuAQKX6o.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1321439",
+   "kind": "movie",
+   "name": "The Wrong Paris",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i8QHgJKnsd8csNBo8fH9wYW2Y9E.jpg",
+   "genres": [
+    "Romance",
+    "Comedy"
+   ]
+  }
+ ]
+}

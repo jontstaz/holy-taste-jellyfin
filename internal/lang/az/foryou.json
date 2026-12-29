@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Yeni tövsiyələr göstər",
+  "you.answered": "{name}, cavab verilib",
+  "you.done": "Hələlik bu qədər",
+  "you.done_rows": "Aşağıdakı sıralarda həmişə başqa seriallar da var.",
+  "you.done_rows.movie": "Aşağıdakı sıralarda həmişə başqa filmlər də var.",
+  "you.done_tomorrow": "Yeni tövsiyələr sabah gələcək.",
+  "you.building": "Bir an",
+  "you.empty": "Hələ tövsiyə yoxdur",
+  "you.empty_how": "Baxdığınız daha bir neçə seriala reytinq verin ki, əsaslanmağa bir şey olsun.",
+  "you.empty_how.movie": "Baxdığınız daha bir neçə filmə reytinq verin ki, əsaslanmağa bir şey olsun.",
+  "you.empty_away": "HolyArrs hazırda serial axtara bilmir. Bu mümkün olanda tövsiyələriniz gələcək.",
+  "you.empty_away.movie": "HolyArrs hazırda film axtara bilmir. Bu mümkün olanda tövsiyələriniz gələcək.",
+  "you.empty_go": "Seriallarım bölməsinə keç",
+  "you.empty_go.movie": "Filmlərim bölməsinə keç",
+  "you.list": "Siyahıdan seç"
+}

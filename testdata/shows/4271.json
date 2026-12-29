@@ -1,0 +1,148 @@
+{
+ "tmdb_id": "4271",
+ "kind": "show",
+ "name": "Farscape",
+ "year": 1999,
+ "overview": "A stand-in for what Farscape is about. Here it would mention spacecraft, wormhole, space travel, space. There is more to say on alien, farscape, alien race, distant  planet.",
+ "poster": "https://image.tmdb.org/t/p/w500/fCJx7cCXKOEkmCVIIyP8qk0Pb7Y.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/uo4wPlubpUwjlLm39PF8BxXCqLm.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Action & Adventure",
+  "Drama"
+ ],
+ "keywords": [
+  "spacecraft",
+  "wormhole",
+  "space travel",
+  "space",
+  "alien",
+  "farscape",
+  "alien race",
+  "distant  planet",
+  "distant galaxy"
+ ],
+ "votes": 658,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 105
+  },
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 22
+  },
+  {
+   "number": 4,
+   "episode_count": 22
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "580",
+   "kind": "show",
+   "name": "Star Trek: Deep Space Nine",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/vE6138ykaEXQkCSEHyuBIgfGlUZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cm3srKkyVn8zUK40ox8ZNjRJRdE.jpg"
+  },
+  {
+   "tmdb_id": "5148",
+   "kind": "show",
+   "name": "Stargate Universe",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/nq9ga7YkixdXx0QgDEJ0U19bSR8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tK8eRUWVY8AVdDUPUxSzrmlLb0R.jpg"
+  },
+  {
+   "tmdb_id": "1649",
+   "kind": "show",
+   "name": "Sliders",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/9cBXIPl83fE2yQusoEt6vMpSjIJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qgbJ0AySKABiTXHrxOyOhkXQImz.jpg"
+  },
+  {
+   "tmdb_id": "2985",
+   "kind": "show",
+   "name": "Andromeda",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/wJHCks9QrBOcxyYx1H8dvEjQE7E.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rY4HsR1MLlddyrotCDskeC4ROXb.jpg"
+  },
+  {
+   "tmdb_id": "103516",
+   "kind": "show",
+   "name": "Star Trek: Strange New Worlds",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fZJs6xgU9dqIg9phIXjZAZOInzy.jpg"
+  },
+  {
+   "tmdb_id": "106159",
+   "kind": "show",
+   "name": "Debris",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/cILrZGHgsIEpZ6VKEB3VwC2CadB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yQLk5oVP5usR6R1RBBExrcUYdr7.jpg"
+  },
+  {
+   "tmdb_id": "239770",
+   "kind": "show",
+   "name": "Doctor Who",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/2JP6NSmBwxg75uTcIHiv5R8PpPi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gDtZQmfzvErZpeXOVeCBQE9WkSF.jpg"
+  },
+  {
+   "tmdb_id": "1437",
+   "kind": "show",
+   "name": "Firefly",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/te4VJNMipsFQofCkiytuyswGDlV.jpg"
+  },
+  {
+   "tmdb_id": "114461",
+   "kind": "show",
+   "name": "Ahsoka",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg"
+  },
+  {
+   "tmdb_id": "83867",
+   "kind": "show",
+   "name": "Andor",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/khZqmwHQicTYoS7Flreb9EddFZC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg"
+  },
+  {
+   "tmdb_id": "10268",
+   "kind": "show",
+   "name": "Primeval",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/pjRhnncEnTT8T5YsLbTb0A4msuQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yRGZD3qdK49COaBFo0mxxJoLDzR.jpg"
+  },
+  {
+   "tmdb_id": "2255",
+   "kind": "show",
+   "name": "War of the Worlds",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/aooe8m3ZHey7WKNdmlllRYeinpa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5ZQNychvm4GKLQZPYoKwuu5aLNB.jpg"
+  }
+ ]
+}

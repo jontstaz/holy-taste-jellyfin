@@ -1,0 +1,239 @@
+{
+ "tmdb_id": "10528",
+ "kind": "movie",
+ "name": "Sherlock Holmes",
+ "year": 2009,
+ "overview": "A stand-in for what Sherlock Holmes is about. Here it would mention london, england, based on novel or book, detective, scotland yard. There is more to say on coffin, pentagram, black magic, arrest.",
+ "poster": "https://image.tmdb.org/t/p/w500/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/85g84VtSf9tu1A9JqqruXEHspb7.jpg",
+ "genres": [
+  "Action",
+  "Mystery",
+  "Crime"
+ ],
+ "keywords": [
+  "london, england",
+  "based on novel or book",
+  "detective",
+  "scotland yard",
+  "coffin",
+  "pentagram",
+  "black magic",
+  "arrest",
+  "partner",
+  "murder",
+  "serial killer",
+  "steampunk",
+  "whodunit",
+  "buddy",
+  "clue",
+  "observation",
+  "19th century",
+  "victorian era",
+  "mischievous",
+  "sherlock holmes",
+  "suspenseful",
+  "mystery",
+  "amused",
+  "whodunnit"
+ ],
+ "runtime_minutes": 129,
+ "status": "Released",
+ "score": 7.2,
+ "votes": 15373,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "102322",
+  "name": "Sherlock Holmes Collection",
+  "parts": [
+   {
+    "tmdb_id": "10528",
+    "kind": "movie",
+    "name": "Sherlock Holmes",
+    "year": 2009,
+    "poster": "https://image.tmdb.org/t/p/w342/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/85g84VtSf9tu1A9JqqruXEHspb7.jpg",
+    "genres": [
+     "Action",
+     "Mystery",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "58574",
+    "kind": "movie",
+    "name": "Sherlock Holmes: A Game of Shadows",
+    "year": 2011,
+    "poster": "https://image.tmdb.org/t/p/w342/y1MYZkwhZK6L0Jy4YMuPktzDOfn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lWNASscWXn32Asr9vkB1wq6cKvD.jpg",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Mystery"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "58574",
+   "kind": "movie",
+   "name": "Sherlock Holmes: A Game of Shadows",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/y1MYZkwhZK6L0Jy4YMuPktzDOfn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lWNASscWXn32Asr9vkB1wq6cKvD.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "766475",
+   "kind": "movie",
+   "name": "See How They Run",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/r3rpSAi2yukZwr9H2km0WKGODWo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cn9GQzCaeYylEV2hymVR8bskRMJ.jpg",
+   "genres": [
+    "Mystery",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "1202033",
+   "kind": "movie",
+   "name": "Enola Holmes 3",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
+   "genres": [
+    "Adventure",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "829280",
+   "kind": "movie",
+   "name": "Enola Holmes 2",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rjlG7C5GZfXutoVoE3BJaYGUhk4.jpg",
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "497582",
+   "kind": "movie",
+   "name": "Enola Holmes",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/riYInlsq2kf1AWoGm80JQW5dLKp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kMe4TKMDNXTKptQPAdOF0oZHq3V.jpg",
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "27118",
+   "kind": "movie",
+   "name": "The Hound of the Baskervilles",
+   "year": 1939,
+   "poster": "https://image.tmdb.org/t/p/w342/61XD1LxA3kXLRrBXat3jN84MtPR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rXILUagNP3zoLcY0iGcRk43dMBH.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Horror",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "379170",
+   "kind": "movie",
+   "name": "Sherlock: The Abominable Bride",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/hibE8cyZs2Bm0o4WaWd1pppvjO2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gGeoc8rFfPRIakXNttoFU85YVwv.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "33423",
+   "kind": "movie",
+   "name": "The Scarlet Claw",
+   "year": 1944,
+   "poster": "https://image.tmdb.org/t/p/w342/1laSfU5KqQjwgxRqyTUuSmTZIZe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hyZCJs9D97GnM7mCWF7CM1LH28T.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "6107",
+   "kind": "movie",
+   "name": "Murder in Three Acts",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/2qEaWC5N5q2VcAsphXkljZlfvFH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rMMcyGgq0qO7o7dzUFmlx5LxxnA.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "33419",
+   "kind": "movie",
+   "name": "The House of Fear",
+   "year": 1945,
+   "poster": "https://image.tmdb.org/t/p/w342/3tHTXEnBmnTX4tJUQ5JAIKosp3d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/s5MiaLHRcrz82MN8z45AmBFhYVE.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "744653",
+   "kind": "movie",
+   "name": "The Thursday Murder Club",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/jbnazCHr8S2l2glyvjPTpa4NbEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4KN06gns94rQFoYQWDGunK7Cob4.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "50553",
+   "kind": "movie",
+   "name": "Sherlock Holmes Faces Death",
+   "year": 1943,
+   "poster": "https://image.tmdb.org/t/p/w342/paDmNVK9C7SwAWrfiR32Nh3GvjM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kqWgweplPO9t0uNixBSHq63tJD1.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  }
+ ]
+}

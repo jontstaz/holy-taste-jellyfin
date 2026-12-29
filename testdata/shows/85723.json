@@ -1,0 +1,131 @@
+{
+ "tmdb_id": "85723",
+ "kind": "show",
+ "name": "Raised by Wolves",
+ "year": 2020,
+ "overview": "A stand-in for what Raised by Wolves is about. Here it would mention android, space colony, post-apocalyptic future, distant future. There is more to say on mysterious, android, space colony, post-apocalyptic future. Then come distant future, mysterious, android, space colony. Here it would mention post-apocalyptic future, distant future, mysterious, android.",
+ "poster": "https://image.tmdb.org/t/p/w500/mTvSVKMn2Npf6zvYNbGMJnYLtvp.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/na2xUduK8HviOFT97TiFG2MkJmY.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Drama"
+ ],
+ "keywords": [
+  "android",
+  "space colony",
+  "post-apocalyptic future",
+  "distant future",
+  "mysterious"
+ ],
+ "votes": 1908,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 8
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "62425",
+   "kind": "show",
+   "name": "Dark Matter",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/oWYOFBvIMkW64n51uD4mdje6k2u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4wwWDjLfJVMt2hh8DIa2rzEx5VS.jpg"
+  },
+  {
+   "tmdb_id": "127235",
+   "kind": "show",
+   "name": "Invasion",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/1PdNB3rYTcf8VXc8rcmZ0SeYxSq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i9IEOD1Li1y89xRHKH9kiE8dt9z.jpg"
+  },
+  {
+   "tmdb_id": "86374",
+   "kind": "show",
+   "name": "War of the Worlds",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/yThmbQkxSzW4HHdAaoj8RYHFH3i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kri75jPdoOdaiZJ5p7AU4qEHTuL.jpg"
+  },
+  {
+   "tmdb_id": "51704",
+   "kind": "show",
+   "name": "Defiance",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/4Xo2D2MX8v4FoHi70Y9jEghJGUI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fOycBFJr9nyBrnC5vk9cfGqg2e2.jpg"
+  },
+  {
+   "tmdb_id": "48866",
+   "kind": "show",
+   "name": "The 100",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/wHIMMLFsk32wIzDmawWkYVbxFCS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8ZerYKvIaNUJZvAHXYTQu4qTwFw.jpg"
+  },
+  {
+   "tmdb_id": "34438",
+   "kind": "show",
+   "name": "Outcasts",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/1QUfhOHzbLDhgOmedXH7gMC8ezK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5H7zm5hpI25oERf2E1sB4n8AqGm.jpg"
+  },
+  {
+   "tmdb_id": "67198",
+   "kind": "show",
+   "name": "Star Trek: Discovery",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/xwpOHgym48Ftz7fbJq5te5xoiwu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ePr0k72sypMpZYubz6w34dcW68Y.jpg"
+  },
+  {
+   "tmdb_id": "36626",
+   "kind": "show",
+   "name": "Logan's Run",
+   "year": 1977,
+   "poster": "https://image.tmdb.org/t/p/w342/1xbuI83lrCFlAYbbl5Dk3sA28K0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mN5oVoshctaNzhp8zIOyN6FkifS.jpg"
+  },
+  {
+   "tmdb_id": "52814",
+   "kind": "show",
+   "name": "Halo",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zW0v2YT74C6tRafzqqBkfSqLAN0.jpg"
+  },
+  {
+   "tmdb_id": "34967",
+   "kind": "show",
+   "name": "Falling Skies",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/uP6p0aWcIpYwA0HjY4bYR4naz5g.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lUincM93AWXWQbq0Y3PIKu10HEL.jpg"
+  },
+  {
+   "tmdb_id": "63639",
+   "kind": "show",
+   "name": "The Expanse",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8djpxDeWpINnGhjpFXQjnBe6zbx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7yKtaRij2giAj0s09F6gmB8XIje.jpg"
+  },
+  {
+   "tmdb_id": "157239",
+   "kind": "show",
+   "name": "Alien: Earth",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/yueXS3q8BtoWekcHOATFHicLl3e.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sVxit4vKQZnrHejeQupBYadP22g.jpg"
+  }
+ ]
+}

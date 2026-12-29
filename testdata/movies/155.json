@@ -1,0 +1,246 @@
+{
+ "tmdb_id": "155",
+ "kind": "movie",
+ "name": "The Dark Knight",
+ "year": 2008,
+ "overview": "A stand-in for what The Dark Knight is about. Here it would mention sadism, chaos, secret identity, crime fighter. There is more to say on superhero, anti hero, scarecrow, based on comic. Then come vigilante, organized crime, tragic hero, anti villain. Here it would mention criminal mastermind, district attorney, super power, super villain. There is more to say on neo-noir, bold, sadism, chaos.",
+ "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+ "genres": [
+  "Action",
+  "Thriller",
+  "Crime"
+ ],
+ "keywords": [
+  "sadism",
+  "chaos",
+  "secret identity",
+  "crime fighter",
+  "superhero",
+  "anti hero",
+  "scarecrow",
+  "based on comic",
+  "vigilante",
+  "organized crime",
+  "tragic hero",
+  "anti villain",
+  "criminal mastermind",
+  "district attorney",
+  "super power",
+  "super villain",
+  "neo-noir",
+  "bold"
+ ],
+ "runtime_minutes": 152,
+ "status": "Released",
+ "score": 8.5,
+ "votes": 37806,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "263",
+  "name": "The Dark Knight Collection",
+  "parts": [
+   {
+    "tmdb_id": "272",
+    "kind": "movie",
+    "name": "Batman Begins",
+    "year": 2005,
+    "poster": "https://image.tmdb.org/t/p/w342/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+    "genres": [
+     "Drama",
+     "Crime",
+     "Action"
+    ]
+   },
+   {
+    "tmdb_id": "155",
+    "kind": "movie",
+    "name": "The Dark Knight",
+    "year": 2008,
+    "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "49026",
+    "kind": "movie",
+    "name": "The Dark Knight Rises",
+    "year": 2012,
+    "poster": "https://image.tmdb.org/t/p/w342/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+    "genres": [
+     "Action",
+     "Crime",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "268",
+   "kind": "movie",
+   "name": "Batman",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rhc7OF7tC9HPu0X8DBKQJzaGRbu.jpg",
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "49026",
+   "kind": "movie",
+   "name": "The Dark Knight Rises",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "272",
+   "kind": "movie",
+   "name": "Batman Begins",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "414906",
+   "kind": "movie",
+   "name": "The Batman",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "232842",
+   "kind": "movie",
+   "name": "The Flash",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/yzIBlpyufPoL9ujOOizLktHRFev.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/urR4Qe66TojCNaRM2P2P6NLp7L3.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "408648",
+   "kind": "movie",
+   "name": "Batman and Harley Quinn",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/v3RP6pp6pfRdvch6QioeQvNdMJs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/twCXJuIQxTsor1fZm4QeAfVeiao.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "242643",
+   "kind": "movie",
+   "name": "Batman: Assault on Arkham",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/b9KxvIAZkl2f57kjObj8Z9z9LhL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9AciCs5rFHvFbCIqThfq281sUOw.jpg",
+   "genres": [
+    "Thriller",
+    "Animation",
+    "Action",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "854467",
+   "kind": "movie",
+   "name": "Indemnity",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4dNv1W1KMSLdYGz0tCEaynF0E4Q.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "46529",
+   "kind": "movie",
+   "name": "I Am Number Four",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/tPxc7Bb5ZTSFMlCjYxzVWOVy8gD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lR8eHumEoL8FkszpDvbEUZRXVt5.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "823625",
+   "kind": "movie",
+   "name": "Blacklight",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/bv9dy8mnwftdY2j6gG39gCfSFpV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/el7Bt94ctUYx4cZQ5sJ2HSLA1Jn.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "32080",
+   "kind": "movie",
+   "name": "The Seven-Ups",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/Am1TyZKV2ayIwGM76rB5CAw36Gj.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "5174",
+   "kind": "movie",
+   "name": "Rush Hour 3",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/mp9CzKxLa2i7yblMXUrzVfGqsCo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ozsLB1HRCN6ZAmJN89pWtoiAwnb.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  }
+ ]
+}

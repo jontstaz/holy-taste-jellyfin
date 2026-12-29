@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Posledné kliknutie sa možno neuložilo. Stlačte „Pokračovať“ a skontrolujte to.",
+  "line.search_away": "Vyhľadávanie neodpovedá. Skúste to o chvíľu znova.",
+  "line.search_off": "Seriály sú v HolyArrs vypnuté.",
+  "line.search_off.movie": "Filmy sú v HolyArrs vypnuté.",
+  "line.undo_late": "Odvtedy sa uložilo niečo iné, takže sa to tu už nedá vrátiť späť.",
+  "line.no_name": "Seriál {id} na TMDB",
+  "line.no_name.movie": "Film {id} na TMDB"
+}

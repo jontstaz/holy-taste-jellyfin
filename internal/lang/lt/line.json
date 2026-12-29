@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Paskutinis paspaudimas galėjo būti neišsaugotas. Spauskite „Tęsti“ ir patikrinkite.",
+  "line.search_away": "Paieška negavo atsakymo. Netrukus bandykite dar kartą.",
+  "line.search_off": "TV serialai programoje HolyArrs išjungti.",
+  "line.search_off.movie": "Filmai programoje HolyArrs išjungti.",
+  "line.undo_late": "Po to buvo išsaugota dar kai kas, todėl čia šio veiksmo anuliuoti nebegalima.",
+  "line.no_name": "Serialas {id} svetainėje TMDB",
+  "line.no_name.movie": "Filmas {id} svetainėje TMDB"
+}

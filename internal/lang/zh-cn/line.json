@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "你最后一次点击可能没有保存。请点“继续”看一看。",
+  "line.search_away": "搜索没有响应，请稍后再试。",
+  "line.search_off": "HolyArrs 中已关闭剧集功能。",
+  "line.search_off.movie": "HolyArrs 中已关闭电影功能。",
+  "line.undo_late": "之后又保存了别的内容，这一步在这里无法撤销了。",
+  "line.no_name": "TMDB 剧集 {id}",
+  "line.no_name.movie": "TMDB 电影 {id}"
+}

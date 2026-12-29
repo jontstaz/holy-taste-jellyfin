@@ -1,0 +1,20 @@
+{
+  "app.description": "Mempelajari apa yang kamu suka, lalu mencarikan lebih banyak yang seperti itu.",
+  "app.recovered": "Jawaban yang tersimpan rusak, jadi {app} kembali ke salinan sesaat sebelumnya. Jawaban terakhirmu mungkin hilang.",
+  "app.lost": "Jawaban yang tersimpan rusak dan tidak bisa diperbaiki, jadi {app} mulai dari awal. File yang rusak masih ada di folder datanya.",
+  "app.trouble": "Tidak berhasil. Coba lagi.",
+  "app.carry_on": "Lanjutkan",
+  "app.starting": "{app} sedang mencari serial yang mungkin bakal kamu suka.",
+  "app.starting.movie": "{app} sedang mencari film yang mungkin bakal kamu suka.",
+  "tab.you": "Untukmu",
+  "tab.want": "Mau nonton",
+  "tab.mine": "Serialku",
+  "tab.mine.movie": "Filmku",
+  "side.label": "Serial TV atau film",
+  "side.show": "Serial TV",
+  "side.movie": "Film",
+  "kind.show": "Serial",
+  "kind.movie": "Film",
+  "say.undo": "Urungkan",
+  "say.close": "Tutup"
+}

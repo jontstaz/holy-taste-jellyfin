@@ -1,0 +1,193 @@
+{
+ "tmdb_id": "5491",
+ "kind": "movie",
+ "name": "Battlefield Earth",
+ "year": 2000,
+ "overview": "A stand-in for what Battlefield Earth is about. Here it would mention based on novel or book, dystopia, post-apocalyptic future, mining. There is more to say on fighter jet, distant future, alien invasion, scientology. Then come cavemen, bureaucrat, so bad it’s good, distressing. Here it would mention inflammatory, matter of fact, based on novel or book, dystopia. There is more to say on post-apocalyptic future, mining, fighter jet, distant future.",
+ "poster": "https://image.tmdb.org/t/p/w500/wXCRuBHdJ5aTFQdsuGJFXNdo79T.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/sKTTPiNq6tgBpecmoHAvmqG4I4K.jpg",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "dystopia",
+  "post-apocalyptic future",
+  "mining",
+  "fighter jet",
+  "distant future",
+  "alien invasion",
+  "scientology",
+  "cavemen",
+  "bureaucrat",
+  "so bad it’s good",
+  "distressing",
+  "inflammatory",
+  "matter of fact"
+ ],
+ "runtime_minutes": 117,
+ "status": "Released",
+ "score": 3.3,
+ "votes": 1003,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "299687",
+   "kind": "movie",
+   "name": "The 5th Wave",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/4Dd79cz5qxKNoKWg1xsfrpOchEr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "412656",
+   "kind": "movie",
+   "name": "Chaos Walking",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/xAYGdGBGptNkisXRpmhZSry6SPF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qCPLtXrTB10UsgAFxsWOB44gDPu.jpg",
+   "genres": [
+    "Fantasy",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "2135",
+   "kind": "movie",
+   "name": "The Time Machine",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/iYayQahkghlbAsfOQX8b5eBzGVy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i0eOILDW8HipIkOUSKhB1dvZzNJ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "428078",
+   "kind": "movie",
+   "name": "Mortal Engines",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/gLhYg9NIvIPKVRTtvzCWnp1qJWG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rm2oMykm5nX6SzXFr7TGHkO6r8Z.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "339964",
+   "kind": "movie",
+   "name": "Valerian and the City of a Thousand Planets",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/vlc95gl3PtrjxSEuM8RhTtSm2xU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "75612",
+   "kind": "movie",
+   "name": "Oblivion",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "74",
+   "kind": "movie",
+   "name": "War of the Worlds",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/6Biy7R9LfumYshur3YKhpj56MpB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bInicBgSHfQiWLbnRT5jxw9Grvm.jpg",
+   "genres": [
+    "Adventure",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "262504",
+   "kind": "movie",
+   "name": "Allegiant",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/faq9JlF8znUGQ5p3En1W61Fi5p0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qSP072apfe2EEcd5Qg9vGYy2OLw.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "80274",
+   "kind": "movie",
+   "name": "Ender's Game",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "4965",
+   "kind": "movie",
+   "name": "Impostor",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/7Uy4JbalP0mEyKnFW2IorQDmbBa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dv4tLF2gISz3w1e9YK3rK1jxpLj.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "7453",
+   "kind": "movie",
+   "name": "The Hitchhiker's Guide to the Galaxy",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/4fOFbNMjq708CQ7ou71by6rI6wZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1xl1CkAdUdBF9ZjO4N3BZBxpI0h.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "8974",
+   "kind": "movie",
+   "name": "The War of the Worlds",
+   "year": 1953,
+   "poster": "https://image.tmdb.org/t/p/w342/gzc75Za4ArqfXIIr7STNnIE5rnA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/74Q8M90Tg2TsV3iKjoDpJ77WPMJ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action"
+   ]
+  }
+ ]
+}

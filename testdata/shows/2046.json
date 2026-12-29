@@ -1,0 +1,151 @@
+{
+ "tmdb_id": "2046",
+ "kind": "show",
+ "name": "Alias",
+ "year": 2001,
+ "overview": "A stand-in for what Alias is about. Here it would mention central intelligence agency (cia), martial arts, double agent, undercover agent. There is more to say on revenge, los angeles, california, female spy, government agent. Then come criminal organization, central intelligence agency (cia), martial arts, double agent.",
+ "poster": "https://image.tmdb.org/t/p/w500/Dl3KIxWlSEvnXogNHxdXA4pbAk.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/4eufRkflTkrmmONcswo02A4S6en.jpg",
+ "genres": [
+  "Action & Adventure",
+  "Drama"
+ ],
+ "keywords": [
+  "central intelligence agency (cia)",
+  "martial arts",
+  "double agent",
+  "undercover agent",
+  "revenge",
+  "los angeles, california",
+  "female spy",
+  "government agent",
+  "criminal organization"
+ ],
+ "votes": 747,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 2
+  },
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 22
+  },
+  {
+   "number": 4,
+   "episode_count": 22
+  },
+  {
+   "number": 5,
+   "episode_count": 17
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "18797",
+   "kind": "show",
+   "name": "Dark Blue",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/2mll0wd8d9oqOwZNwNBrL7stsBx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l72pu2f4Ox6Xjwd4KUBSK45Xylf.jpg"
+  },
+  {
+   "tmdb_id": "32868",
+   "kind": "show",
+   "name": "Nikita",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/762vNuJRCKv4Dw27cSza77YTvJz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v26LJqvONINHfmUVuIGZyllbCIO.jpg"
+  },
+  {
+   "tmdb_id": "1973",
+   "kind": "show",
+   "name": "24",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/iq6yrZ5LEDXf1ArCOYLq8PIUBpV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/be6mDIMv7cg8duWkcYVnTB8rphO.jpg"
+  },
+  {
+   "tmdb_id": "4297",
+   "kind": "show",
+   "name": "The Equalizer",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/7nrKPxGJWYe5cacNN9AV9bVplNZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iq7kBdJfpbyt9hMZUaF6B0osr3v.jpg"
+  },
+  {
+   "tmdb_id": "111800",
+   "kind": "show",
+   "name": "The Old Man",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/8Ec9zCZl2Go8WhDN1JWjjgQRlEi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x5VGLsI5Hgc1UgbQUCYIS6SIfYf.jpg"
+  },
+  {
+   "tmdb_id": "113962",
+   "kind": "show",
+   "name": "Lioness",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg"
+  },
+  {
+   "tmdb_id": "95205",
+   "kind": "show",
+   "name": "The Equalizer",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/oxJG9F16AUji71jpPxkEOBWanMP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z8CzVVAGHRRmgJQ6ZRjr8OuCmlj.jpg"
+  },
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  },
+  {
+   "tmdb_id": "71146",
+   "kind": "show",
+   "name": "Condor",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fc9ebsTmVCvv6jjD2qT7rWazaej.jpg"
+  },
+  {
+   "tmdb_id": "5606",
+   "kind": "show",
+   "name": "Stingray",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/cK1HKKqkE0RE31n7DuBmjfyljqa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/17XrIClbWjzHtUjjgJIGadWR0VW.jpg"
+  },
+  {
+   "tmdb_id": "210916",
+   "kind": "show",
+   "name": "The Recruit",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/mLbFg0u2DPYuB5CILzwWk3kdI8b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rey2eh6752C2UbGYRileKk1PVTo.jpg"
+  },
+  {
+   "tmdb_id": "167",
+   "kind": "show",
+   "name": "La Femme Nikita",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/pFao5i4giBsGl7QQBXi7oMUPzCn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8OapOjQUbA52qDdog8GGIIy8bdh.jpg"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "tmdb_id": "546554",
+ "kind": "movie",
+ "name": "Knives Out",
+ "year": 2019,
+ "overview": "A stand-in for what Knives Out is about. Here it would mention immigrant, detective, massachusetts, investigation. There is more to say on big family, mansion, whodunit, family home. Then come murder mystery, neo-noir, privilege, immigrant. Here it would mention detective, massachusetts, investigation, big family. There is more to say on mansion, whodunit, family home, murder mystery.",
+ "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+ "genres": [
+  "Comedy",
+  "Crime",
+  "Mystery"
+ ],
+ "keywords": [
+  "immigrant",
+  "detective",
+  "massachusetts",
+  "investigation",
+  "big family",
+  "mansion",
+  "whodunit",
+  "family home",
+  "murder mystery",
+  "neo-noir",
+  "privilege"
+ ],
+ "runtime_minutes": 131,
+ "status": "Released",
+ "score": 7.8,
+ "votes": 15051,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "722971",
+  "name": "Knives Out Collection",
+  "parts": [
+   {
+    "tmdb_id": "546554",
+    "kind": "movie",
+    "name": "Knives Out",
+    "year": 2019,
+    "poster": "https://image.tmdb.org/t/p/w342/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+    "genres": [
+     "Comedy",
+     "Crime",
+     "Mystery"
+    ]
+   },
+   {
+    "tmdb_id": "661374",
+    "kind": "movie",
+    "name": "Glass Onion: A Knives Out Mystery",
+    "year": 2022,
+    "poster": "https://image.tmdb.org/t/p/w342/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dKqa850uvbNSCaQCV4Im1XlzEtQ.jpg",
+    "genres": [
+     "Comedy",
+     "Crime",
+     "Mystery"
+    ]
+   },
+   {
+    "tmdb_id": "812583",
+    "kind": "movie",
+    "name": "Wake Up Dead Man: A Knives Out Mystery",
+    "year": 2025,
+    "poster": "https://image.tmdb.org/t/p/w342/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fiRDzpcJe7qz3yIR43hdXIE3NHv.jpg",
+    "genres": [
+     "Thriller",
+     "Mystery",
+     "Comedy"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "42228",
+   "kind": "movie",
+   "name": "The Late Show",
+   "year": 1977,
+   "poster": "https://image.tmdb.org/t/p/w342/qii8jbAjid9MzBx7tUJf7URf8LO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vpqh9HXaadKp7RBIxphzeaTbdfW.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "10440",
+   "kind": "movie",
+   "name": "Manhattan Murder Mystery",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/zrzBIlMyAP7Ac9W5qAy5ssAUdK4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/px0d4Kzn9683SHLMS9K3e5OHk2H.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "766475",
+   "kind": "movie",
+   "name": "See How They Run",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/r3rpSAi2yukZwr9H2km0WKGODWo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cn9GQzCaeYylEV2hymVR8bskRMJ.jpg",
+   "genres": [
+    "Mystery",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "744653",
+   "kind": "movie",
+   "name": "The Thursday Murder Club",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/jbnazCHr8S2l2glyvjPTpa4NbEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4KN06gns94rQFoYQWDGunK7Cob4.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "11718",
+   "kind": "movie",
+   "name": "Who's Harry Crumb?",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/6iUoyyaMklULVoGJDyHcN4nGgSX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pR2UeB0QXN1n8Rs68ryMHDgEibq.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "15659",
+   "kind": "movie",
+   "name": "Foul Play",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/mk3enoeLNRXRnYGxKcvPXYY1xci.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dvIvwj6tZ60do6pCMHQOL6onpqq.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "21594",
+   "kind": "movie",
+   "name": "The Blue Gardenia",
+   "year": 1953,
+   "poster": "https://image.tmdb.org/t/p/w342/1RwM1jUx5XV4Q9DxcOVubmk5laH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rsvJrcEn0DHKLLb37eKPVF0394Z.jpg",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "6081",
+   "kind": "movie",
+   "name": "Revenge of the Pink Panther",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/pvFiI8Kkq6JIf9uxDUU5FEvet7f.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qOxSzq4bAbsqCUjP9Na4PTCDAZe.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "6103",
+   "kind": "movie",
+   "name": "Thirteen at Dinner",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/id2wDf7mKgI5oHIRefIz31hhrXC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7OUMUPYW1EZ34WdY6mnCWpV0jZd.jpg",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "14590",
+   "kind": "movie",
+   "name": "Shadow of the Thin Man",
+   "year": 1941,
+   "poster": "https://image.tmdb.org/t/p/w342/sYiasULoMJj84A5zheNyChGuhHY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bVq7z035uryQm51JpbJr58okxig.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "42213",
+   "kind": "movie",
+   "name": "The Big Fix",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/maTu2lDmlrFwM1hS1tPYYXsHT6N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/f5QGIzd7A1yIEXTgQ3dkmvZZfwA.jpg",
+   "genres": [
+    "Comedy",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "661374",
+   "kind": "movie",
+   "name": "Glass Onion: A Knives Out Mystery",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dKqa850uvbNSCaQCV4Im1XlzEtQ.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "tmdb_id": "2118",
+ "kind": "movie",
+ "name": "L.A. Confidential",
+ "year": 1997,
+ "overview": "A stand-in for what L.A. Confidential is about. Here it would mention corruption, based on novel or book, call girl, shotgun. There is more to say on detective, femme fatale, domestic violence, whodunit.",
+ "poster": "https://image.tmdb.org/t/p/w500/7jqrauDn3HabyvKfeKTBjzKNeom.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/hUn13Hom8OWMYpR1ay0diwswwdP.jpg",
+ "genres": [
+  "Crime",
+  "Mystery",
+  "Thriller"
+ ],
+ "keywords": [
+  "corruption",
+  "based on novel or book",
+  "call girl",
+  "shotgun",
+  "detective",
+  "femme fatale",
+  "domestic violence",
+  "whodunit",
+  "corpse",
+  "district attorney",
+  "movie star",
+  "good cop bad cop",
+  "neo-noir",
+  "1950s",
+  "direct"
+ ],
+ "runtime_minutes": 138,
+ "status": "Released",
+ "score": 7.8,
+ "votes": 5995,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "31598",
+   "kind": "movie",
+   "name": "Q & A",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/q45dAIysDhTNiLrqAyhEhWwxxCj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qQWlRTI59a9wtj43pE9WToKdBoT.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "419835",
+   "kind": "movie",
+   "name": "Crooked House",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/AewyKG2cvgZQBG4XU6SVomfu1k5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4ETwtKZnMSWZJ3SFLfBLkpUXpOv.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "910",
+   "kind": "movie",
+   "name": "The Big Sleep",
+   "year": 1946,
+   "poster": "https://image.tmdb.org/t/p/w342/lraHo9D8c0YWfxsKqT5P5sVqMKN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yxMgxS0NlmkG5RhatQE8MUjxT2C.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "4771",
+   "kind": "movie",
+   "name": "Gone Baby Gone",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/w98tAPUjNPxGAMCipNDWDt8PJo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/r9qIuaPPJQuuNvGQGKHjmDxntsK.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "8512",
+   "kind": "movie",
+   "name": "Devil in a Blue Dress",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "169917",
+   "kind": "movie",
+   "name": "A Walk Among the Tombstones",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8MY12ad0UlY74Hj1OGmmhUsOA4w.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "13389",
+   "kind": "movie",
+   "name": "Righteous Kill",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/29zDvVtGcJSzGTocSHqHDSNCQMW.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "13252",
+   "kind": "movie",
+   "name": "Cleaner",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z6ueaizIb3vH3l1l4xSr2bET2Am.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "31701",
+   "kind": "movie",
+   "name": "Cop",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/gvk4Q4Txjegmup4A1QVyQm2Lb6d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nZEYRFne7BmmbyteqXJb8JT5lxR.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "36373",
+   "kind": "movie",
+   "name": "M",
+   "year": 1951,
+   "poster": "https://image.tmdb.org/t/p/w342/jJWNGF5FxbKyk8EyH4Ad8FA0WK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aFjR7ELSqn50QAqteNehpw5Z6jG.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "32669",
+   "kind": "movie",
+   "name": "The Two Jakes",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/49DSKcjPUdLjzyMpf8OIKep0cLN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kXGdcYuCpT5mep4tYk8XSbhShB1.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "5236",
+   "kind": "movie",
+   "name": "Kiss Kiss Bang Bang",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/aWfjIkpENFX6Uw82pET7EQ6jnrd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kKdBNPXfjENj3wG5qtiCrZ2wflp.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

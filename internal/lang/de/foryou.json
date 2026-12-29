@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Neue Vorschläge",
+  "you.answered": "{name}, beantwortet",
+  "you.done": "Das war’s fürs Erste",
+  "you.done_rows": "In den Reihen weiter unten findest du immer weitere Serien.",
+  "you.done_rows.movie": "In den Reihen weiter unten findest du immer weitere Filme.",
+  "you.done_tomorrow": "Morgen gibt es neue Vorschläge.",
+  "you.building": "Einen Moment",
+  "you.empty": "Noch keine Vorschläge",
+  "you.empty_how": "Bewerte noch ein paar Serien, die du gesehen hast, damit es einen Anhaltspunkt gibt.",
+  "you.empty_how.movie": "Bewerte noch ein paar Filme, die du gesehen hast, damit es einen Anhaltspunkt gibt.",
+  "you.empty_away": "HolyArrs kann gerade keine Serien nachschlagen. Deine Vorschläge kommen, sobald es wieder geht.",
+  "you.empty_away.movie": "HolyArrs kann gerade keine Filme nachschlagen. Deine Vorschläge kommen, sobald es wieder geht.",
+  "you.empty_go": "Zu „Meine Serien“",
+  "you.empty_go.movie": "Zu „Meine Filme“",
+  "you.list": "Aus einer Liste wählen"
+}

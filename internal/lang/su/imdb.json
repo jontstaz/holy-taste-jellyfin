@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} sora)",
+  "imdb.only.other": "IMDb {score}, kakara {n} sora",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, saeutik sora",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

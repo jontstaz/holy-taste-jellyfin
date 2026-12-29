@@ -1,0 +1,20 @@
+{
+  "app.description": "Aprende o que che encanta e búscache máis cousas así.",
+  "app.recovered": "As túas respostas gardadas estaban danadas, así que {app} recuperou a copia anterior. Pode que falte a última resposta.",
+  "app.lost": "As túas respostas gardadas estaban tan danadas que non se puideron recuperar, así que {app} comeza de cero. Os ficheiros danados seguen no seu cartafol de datos.",
+  "app.trouble": "Algo fallou. Téntao de novo.",
+  "app.carry_on": "Continuar",
+  "app.starting": "{app} está a buscar series que che poden encantar.",
+  "app.starting.movie": "{app} está a buscar películas que che poden encantar.",
+  "tab.you": "Para ti",
+  "tab.want": "Quero ver",
+  "tab.mine": "Miñas series",
+  "tab.mine.movie": "Miñas películas",
+  "side.label": "Series ou películas",
+  "side.show": "Series",
+  "side.movie": "Películas",
+  "kind.show": "Serie",
+  "kind.movie": "Película",
+  "say.undo": "Desfacer",
+  "say.close": "Pechar"
+}

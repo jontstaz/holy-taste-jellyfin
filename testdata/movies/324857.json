@@ -1,0 +1,259 @@
+{
+ "tmdb_id": "324857",
+ "kind": "movie",
+ "name": "Spider-Man: Into the Spider-Verse",
+ "year": 2018,
+ "overview": "A stand-in for what Spider-Man: Into the Spider-Verse is about. Here it would mention new york city, friendship, superhero, based on comic. There is more to say on family relationships, brooklyn, new york city, aftercreditsstinger, supervillain. Then come father son relationship, alternate universe, multiverse, hybrid animation. Here it would mention new york city, friendship, superhero, based on comic. There is more to say on family relationships, brooklyn, new york city, aftercreditsstinger, supervillain.",
+ "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+ "genres": [
+  "Animation",
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "new york city",
+  "friendship",
+  "superhero",
+  "based on comic",
+  "family relationships",
+  "brooklyn, new york city",
+  "aftercreditsstinger",
+  "supervillain",
+  "father son relationship",
+  "alternate universe",
+  "multiverse",
+  "hybrid animation"
+ ],
+ "runtime_minutes": 117,
+ "status": "Released",
+ "score": 8.4,
+ "votes": 18525,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "573436",
+  "name": "Spider-Man: Spider-Verse Collection",
+  "parts": [
+   {
+    "tmdb_id": "324857",
+    "kind": "movie",
+    "name": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "poster": "https://image.tmdb.org/t/p/w342/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "569094",
+    "kind": "movie",
+    "name": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "poster": "https://image.tmdb.org/t/p/w342/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "911916",
+    "kind": "movie",
+    "name": "Spider-Man: Beyond the Spider-Verse",
+    "year": 2027,
+    "poster": "https://image.tmdb.org/t/p/w342/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Science Fiction"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "569094",
+   "kind": "movie",
+   "name": "Spider-Man: Across the Spider-Verse",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "698687",
+   "kind": "movie",
+   "name": "Transformers One",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "81188",
+   "kind": "movie",
+   "name": "Rise of the Guardians",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/yfzmfWGjcmyugH6FZ13WcsUGiNj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/46IGtYNjpIvQYRIQlb2X493Wh8x.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "324849",
+   "kind": "movie",
+   "name": "The Lego Batman Movie",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/e1TliRWOdXQ73pRunbpFiGst6Kd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jqnbac3oind5VOcAN0mTXyapOGh.jpg",
+   "genres": [
+    "Animation",
+    "Action",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "581997",
+   "kind": "movie",
+   "name": "Batman vs Teenage Mutant Ninja Turtles",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/yP3h0Pu8htyb9450mWJ9Vu1rU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sA50fD5aLbYPRU0fMCHIZ88gc5g.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Crime",
+    "Comedy",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "614930",
+   "kind": "movie",
+   "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/gyh0eECE2IqrW8GWl3KoHBfc45j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2Cpg8hUn60PK9CW9d5SWf605Ah8.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "14613",
+   "kind": "movie",
+   "name": "Next Avengers: Heroes of Tomorrow",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/1y4J9HZJoTIMdt77wCq80uXaQJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iYY8wiLHASWDxhGWTXfqr4XOAGG.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "283995",
+   "kind": "movie",
+   "name": "Guardians of the Galaxy Vol. 2",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "539681",
+   "kind": "movie",
+   "name": "DC League of Super-Pets",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/qpPMewlugFaejXjz4YNDnpTniFX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xfNHRI2f5kHGvogxLd0C5sB90L7.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "251519",
+   "kind": "movie",
+   "name": "Son of Batman",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jYqOnJDPI7QD9cGbE6CwDTp1tID.jpg",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "228161",
+   "kind": "movie",
+   "name": "Home",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/usFenYnk6mr8C62dB1MoAfSWMGR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gnkBzJVH2zicIopP2fHf4kRElne.jpg",
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Animation",
+    "Science Fiction",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "1022787",
+   "kind": "movie",
+   "name": "Elio",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/7z8jDiTZZco9moIKpTUImFtTy7o.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Science Fiction",
+    "Family",
+    "Comedy"
+   ]
+  }
+ ]
+}

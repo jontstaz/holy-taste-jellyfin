@@ -1,0 +1,176 @@
+{
+ "tmdb_id": "1438",
+ "kind": "show",
+ "name": "The Wire",
+ "year": 2002,
+ "overview": "A stand-in for what The Wire is about. Here it would mention corruption, newspaper, drug trafficking, drug dealer. There is more to say on baltimore, usa, gangster, police, organized crime. Then come police detective, surveillance, power politics, urban decay. Here it would mention newspaper reporter, wiretapping, workers union, angry.",
+ "poster": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/aQTtua5pG490fMfeKgtYg5B853e.jpg",
+ "genres": [
+  "Crime",
+  "Drama"
+ ],
+ "keywords": [
+  "corruption",
+  "newspaper",
+  "drug trafficking",
+  "drug dealer",
+  "baltimore, usa",
+  "gangster",
+  "police",
+  "organized crime",
+  "police detective",
+  "surveillance",
+  "power politics",
+  "urban decay",
+  "newspaper reporter",
+  "wiretapping",
+  "workers union",
+  "angry",
+  "education system",
+  "docks",
+  "black project",
+  "clinical",
+  "mayoral election",
+  "violence",
+  "sinister",
+  "depressing",
+  "admiring",
+  "appreciative",
+  "awestruck",
+  "commanding",
+  "dignified",
+  "hopeful",
+  "horrified",
+  "informative",
+  "objective",
+  "ominous"
+ ],
+ "votes": 2977,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 7
+  },
+  {
+   "number": 1,
+   "episode_count": 13
+  },
+  {
+   "number": 2,
+   "episode_count": 12
+  },
+  {
+   "number": 3,
+   "episode_count": 12
+  },
+  {
+   "number": 4,
+   "episode_count": 13
+  },
+  {
+   "number": 5,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "125949",
+   "kind": "show",
+   "name": "We Own This City",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/qNOYmU6JYMeu2I0xOX9pgCBOBXi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/36sQKl71WMuuH0KF6SOOlSEIhZb.jpg"
+  },
+  {
+   "tmdb_id": "14531",
+   "kind": "show",
+   "name": "The Corner",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/mdZEDLbtbp9CUOFPTvrYh55G5V2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vwJ63ayvmWwaKjUzrkx2PCHjnLW.jpg"
+  },
+  {
+   "tmdb_id": "97890",
+   "kind": "show",
+   "name": "Power Book II: Ghost",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/8rbxvwGpPd9MWjdhAoSBj016cns.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wEWHx6ybjGihzx7e9pammt0BUXW.jpg"
+  },
+  {
+   "tmdb_id": "54650",
+   "kind": "show",
+   "name": "Power",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/ctftzvyj8b0odco7EoS9VfJhf7K.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dffs8IiPXyo8lcd1Y1ObqiJG35T.jpg"
+  },
+  {
+   "tmdb_id": "247718",
+   "kind": "show",
+   "name": "MobLand",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg"
+  },
+  {
+   "tmdb_id": "1409",
+   "kind": "show",
+   "name": "Sons of Anarchy",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/yPLkf4EiCkR0NOvMfmpHMA2zfN3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mcgZDwhMlrFsfpbvCeg5RY5mhiu.jpg"
+  },
+  {
+   "tmdb_id": "106158",
+   "kind": "show",
+   "name": "Law & Order: Organized Crime",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/4AvB6Dg8eAbfWv5WOqzCCv2zS90.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3mDSrhLUX2cAhaPqurNBslPh8rz.jpg"
+  },
+  {
+   "tmdb_id": "79618",
+   "kind": "show",
+   "name": "City on a Hill",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/rxa00ipClA8SUQxTdZQOyt2NlB8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yFa7wVytud4D7BDp5e5yk8mLwpK.jpg"
+  },
+  {
+   "tmdb_id": "125909",
+   "kind": "show",
+   "name": "Batman: Caped Crusader",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/zCHmmoqtLsIsou866osiWtIWmoA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vTqkpDUe1DUUPcHDpcf0RT0gIQ0.jpg"
+  },
+  {
+   "tmdb_id": "4040",
+   "kind": "show",
+   "name": "New York Undercover",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/14dtuuJXd3drJZISX4FGbcfOPOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pLC7Iv0YyEn6L1uwgNs4z4hIJyf.jpg"
+  },
+  {
+   "tmdb_id": "97951",
+   "kind": "show",
+   "name": "Mayor of Kingstown",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg"
+  },
+  {
+   "tmdb_id": "79086",
+   "kind": "show",
+   "name": "Godfather of Harlem",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/avhyzJycLNi3nXov2lREhDkP3ik.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tgH5BaWIrPGbDNnFyA4aHtamjWF.jpg"
+  }
+ ]
+}

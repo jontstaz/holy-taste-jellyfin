@@ -1,0 +1,9 @@
+{
+  "who.title": "Kinsa ka?",
+  "who.about": "Ang matag usa dinhi adunay kaugalingong pahina. Pislita ang imong ngalan aron maablihan ang imoha.",
+  "who.again": "Duha niini nga pahina ang dungan nga naablihan, mao nga dili sigurado ang {app} kon asa ang imoha. Pislita pag-usab ang imong ngalan.",
+  "who.not_you": "Dili ikaw ni?",
+  "who.missing": "Wala ka sa lista? Ablihi pag-usab kini nga pahina human sa usa ka minuto.",
+  "who.unknown": "Pangutan-a ang tag-iya niini nga server",
+  "who.no_names": "Wala ihatag sa HolyArrs ang mga ngalan sa mga tawo dinhi, mao nga dili mahibaloan sa {app} kon kinsa ka. Sulayi pag-usab human sa usa ka minuto. Kon dili gihapon, matan-aw kini sa tag-iya."
+}

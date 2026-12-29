@@ -1,0 +1,170 @@
+{
+ "tmdb_id": "46952",
+ "kind": "show",
+ "name": "The Blacklist",
+ "year": 2013,
+ "overview": "A stand-in for what The Blacklist is about. Here it would mention fbi, investigation, terrorism, criminal mastermind. There is more to say on crime lord, hidden identity, criminal consultant, fbi. Then come investigation, terrorism, criminal mastermind, crime lord. Here it would mention hidden identity, criminal consultant, fbi, investigation. There is more to say on terrorism, criminal mastermind, crime lord, hidden identity. Then come criminal consultant, fbi, investigation, terrorism. Here it would mention criminal mastermind, crime lord, hidden identity, criminal consultant.",
+ "poster": "https://image.tmdb.org/t/p/w500/4HTfd1PhgFUenJxVuBDNdLmdr0c.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
+ "genres": [
+  "Drama",
+  "Crime",
+  "Mystery"
+ ],
+ "keywords": [
+  "fbi",
+  "investigation",
+  "terrorism",
+  "criminal mastermind",
+  "crime lord",
+  "hidden identity",
+  "criminal consultant"
+ ],
+ "votes": 3831,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 11
+  },
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 23
+  },
+  {
+   "number": 4,
+   "episode_count": 22
+  },
+  {
+   "number": 5,
+   "episode_count": 22
+  },
+  {
+   "number": 6,
+   "episode_count": 22
+  },
+  {
+   "number": 7,
+   "episode_count": 19
+  },
+  {
+   "number": 8,
+   "episode_count": 22
+  },
+  {
+   "number": 9,
+   "episode_count": 22
+  },
+  {
+   "number": 10,
+   "episode_count": 22
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "4057",
+   "kind": "show",
+   "name": "Criminal Minds",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/gigxjNnACiXAfrwoMox5WJFgc0I.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg"
+  },
+  {
+   "tmdb_id": "2651",
+   "kind": "show",
+   "name": "Profiler",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/rZPFS2CRMZOy2LV4hE64KBxAbGg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/e014XdmeBhOsouYYRUzAY05dBKQ.jpg"
+  },
+  {
+   "tmdb_id": "72748",
+   "kind": "show",
+   "name": "Strike",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg"
+  },
+  {
+   "tmdb_id": "45094",
+   "kind": "show",
+   "name": "The Following",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/xkyQduQCbHFkXCThIQEnqsgl2CP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2HpYUipbaIgYhcO3PkllGF9xy5D.jpg"
+  },
+  {
+   "tmdb_id": "72755",
+   "kind": "show",
+   "name": "Absentia",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uXY6k8Gd45cTGzlz5s0A2ejDBXa.jpg"
+  },
+  {
+   "tmdb_id": "76796",
+   "kind": "show",
+   "name": "Collateral",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/3ekqFDb0IbY7pJbL772TEs2GifX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sUxYUt32gaizp9kCI5hzy3x1ehJ.jpg"
+  },
+  {
+   "tmdb_id": "4087",
+   "kind": "show",
+   "name": "The X-Files",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/rcBx0p8h51LHceyhquYMxbspJQu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w00lfexrsOeR25dO4hsWhbcUnmD.jpg"
+  },
+  {
+   "tmdb_id": "287238",
+   "kind": "show",
+   "name": "Furious",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/xnxxrEKtBaIcI1ewq50pLkOMU6u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iAOPgUlh7inOebFrUFHAjnFRCGS.jpg"
+  },
+  {
+   "tmdb_id": "4330",
+   "kind": "show",
+   "name": "Millennium",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/vGEPm7vDTGbYNkDodLnsJyl6QIc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7cmCid1B70AwhbdPpKvSVxAyqll.jpg"
+  },
+  {
+   "tmdb_id": "126",
+   "kind": "show",
+   "name": "Unsolved Mysteries",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/1bOXbWqNsRU2ykPiE586I18coLf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jCXk0VvqiyulPBzHf1hDN1PK0mW.jpg"
+  },
+  {
+   "tmdb_id": "1405",
+   "kind": "show",
+   "name": "Dexter",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg"
+  },
+  {
+   "tmdb_id": "120998",
+   "kind": "show",
+   "name": "Poker Face",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ccOzCmrglAjRGtqv5ClTaBEsWt8.jpg"
+  }
+ ]
+}

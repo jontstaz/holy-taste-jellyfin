@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "L'ultimo clic potrebbe non essere stato salvato. Premi «Continua» e controlla.",
+  "line.search_away": "La ricerca non ha risposto. Riprova tra un momento.",
+  "line.search_off": "Le serie sono disattivate in HolyArrs.",
+  "line.search_off.movie": "I film sono disattivati in HolyArrs.",
+  "line.undo_late": "Nel frattempo è stato salvato altro, quindi da qui non si può più annullare.",
+  "line.no_name": "Serie {id} su TMDB",
+  "line.no_name.movie": "Film {id} su TMDB"
+}

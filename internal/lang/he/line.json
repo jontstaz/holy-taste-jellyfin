@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "ייתכן שהלחיצה האחרונה שלך לא נשמרה. לחץ על \"המשך\" ובדוק.",
+  "line.search_away": "לא התקבלה תשובה לחיפוש. נסה שוב בעוד רגע.",
+  "line.search_off": "הסדרות כבויות ב־HolyArrs.",
+  "line.search_off.movie": "הסרטים כבויים ב־HolyArrs.",
+  "line.undo_late": "מאז נשמר משהו אחר, לכן כבר אי אפשר לבטל את זה כאן.",
+  "line.no_name": "סדרה {id} ב־TMDB",
+  "line.no_name.movie": "סרט {id} ב־TMDB"
+}

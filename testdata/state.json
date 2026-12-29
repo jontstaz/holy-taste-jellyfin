@@ -1,0 +1,1337 @@
+{
+ "today": "2026-12-27",
+ "building": false,
+ "notice": "",
+ "who": "owner",
+ "owner": true,
+ "side": "show",
+ "sides": [
+  "show",
+  "movie"
+ ],
+ "first": false,
+ "offer": false,
+ "day": {
+  "cards": [
+   {
+    "id": "32868",
+    "kind": "pick",
+    "why": "loved",
+    "because": [
+     "1404",
+     "72750"
+    ]
+   },
+   {
+    "id": "31631",
+    "kind": "pick",
+    "why": "loved",
+    "because": [
+     "1407"
+    ]
+   },
+   {
+    "id": "1668",
+    "kind": "what"
+   },
+   {
+    "id": "87917",
+    "kind": "pick",
+    "why": "loved",
+    "because": [
+     "1855",
+     "67198",
+     "82856"
+    ]
+   },
+   {
+    "id": "790",
+    "kind": "how"
+   },
+   {
+    "id": "76887",
+    "kind": "pick",
+    "why": "loved",
+    "because": [
+     "72750"
+    ]
+   },
+   {
+    "id": "4271",
+    "kind": "pick",
+    "why": "loved",
+    "because": [
+     "1855"
+    ]
+   },
+   {
+    "id": "63646",
+    "kind": "pick",
+    "why": "loved",
+    "because": [
+     "1404"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "key": "rows.theme.spy",
+    "items": [
+     {
+      "id": "2919",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "62816",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "4046",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "32868",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "31631",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "76887",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "63646",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1404"
+      ]
+     }
+    ]
+   },
+   {
+    "key": "rows.theme.space",
+    "items": [
+     {
+      "id": "3051",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1855"
+      ]
+     },
+     {
+      "id": "87917",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1855"
+      ]
+     },
+     {
+      "id": "4271",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1855"
+      ]
+     },
+     {
+      "id": "103516",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1855"
+      ]
+     },
+     {
+      "id": "326",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1855"
+      ]
+     },
+     {
+      "id": "62425",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1855"
+      ]
+     },
+     {
+      "id": "62413",
+      "kind": "pick",
+      "why": "loved",
+      "because": [
+       "1855"
+      ]
+     }
+    ]
+   },
+   {
+    "key": "rows.binge",
+    "items": [
+     {
+      "id": "44264",
+      "kind": "pick",
+      "why": "binged",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "107113",
+      "kind": "pick",
+      "why": "binged",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "61457",
+      "kind": "pick",
+      "why": "binged",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "39185",
+      "kind": "pick",
+      "why": "binged",
+      "because": [
+       "1404"
+      ]
+     },
+     {
+      "id": "1415",
+      "kind": "pick",
+      "why": "binged",
+      "because": [
+       "1404"
+      ]
+     }
+    ]
+   }
+  ],
+  "cur": 0,
+  "skipped": [],
+  "fresh": false,
+  "date": "2026-12-27"
+ },
+ "shows": {
+  "1404": {
+   "id": "1404",
+   "kind": "show",
+   "name": "Chuck",
+   "year": 2007,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Chuck is about. Here it would mention central intelligence agency (cia), super computer, secret organization, national security agency (nsa). There is more to say on secret agent, nerd, genius, unlikely lovers. Then come computer in brain, pretend relationship, central intelligence agency (cia), super computer.",
+   "poster": "https://image.tmdb.org/t/p/w500/vEZvGVVMjk1TRs59nfypTI5lAXj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zP5SftyPx2VCdly369kTVVNIcT3.jpg",
+   "library": true,
+   "seen": 8,
+   "total": 8,
+   "binged": true,
+   "imdb": 8.2,
+   "raters": 140000
+  },
+  "72750": {
+   "id": "72750",
+   "kind": "show",
+   "name": "Killing Eve",
+   "year": 2018,
+   "seasons": 4,
+   "minutes": 0,
+   "overview": "A stand-in for what Killing Eve is about. Here it would mention london, england, based on novel or book, obsession, psychopath. There is more to say on female protagonist, female assassin, lgbt, psycho killer.",
+   "poster": "https://image.tmdb.org/t/p/w500/4wKhTVw8aGq5AZMa0Q1spERdi7n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2eR0H27Us1tvbjd95oW7WhiKioC.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.1,
+   "raters": 210000
+  },
+  "1407": {
+   "id": "1407",
+   "kind": "show",
+   "name": "Homeland",
+   "year": 2011,
+   "seasons": 8,
+   "minutes": 0,
+   "overview": "A stand-in for what Homeland is about. Here it would mention central intelligence agency (cia), war on terror, espionage, conspiracy. There is more to say on marine, psychological thriller, terrorism, national security. Then come political thriller, political, psychological, conspiracy thriller.",
+   "poster": "https://image.tmdb.org/t/p/w500/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/391ixi0wVbFtFLQnOy8ZncWv2io.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.3,
+   "raters": 380000
+  },
+  "46533": {
+   "id": "46533",
+   "kind": "show",
+   "name": "The Americans",
+   "year": 2013,
+   "seasons": 6,
+   "minutes": 0,
+   "overview": "A stand-in for what The Americans is about. Here it would mention spy, washington dc, usa, undercover, fbi. There is more to say on cold war, kgb, period drama, family conflict. Then come russian spy, 1980s, dramatic, commanding. Here it would mention spy, washington dc, usa, undercover, fbi.",
+   "poster": "https://image.tmdb.org/t/p/w500/w1UBlxEXhbKe8sp0fxFZh7MqTce.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7RrcmIQ7e37M3vMkUNAKCEA6uEy.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.4,
+   "raters": 130000
+  },
+  "2046": {
+   "id": "2046",
+   "kind": "show",
+   "name": "Alias",
+   "year": 2001,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Alias is about. Here it would mention central intelligence agency (cia), martial arts, double agent, undercover agent. There is more to say on revenge, los angeles, california, female spy, government agent. Then come criminal organization, central intelligence agency (cia), martial arts, double agent.",
+   "poster": "https://image.tmdb.org/t/p/w500/Dl3KIxWlSEvnXogNHxdXA4pbAk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4eufRkflTkrmmONcswo02A4S6en.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.6,
+   "raters": 58000
+  },
+  "73375": {
+   "id": "73375",
+   "kind": "show",
+   "name": "Tom Clancy's Jack Ryan",
+   "year": 2018,
+   "seasons": 4,
+   "minutes": 0,
+   "overview": "A stand-in for what Tom Clancy's Jack Ryan is about. Here it would mention central intelligence agency (cia), based on novel or book, intelligence, espionage. There is more to say on jack ryan, national security, ex military, analyst. Then come counterterrorism, government agency, intelligence service, cia analyst. Here it would mention central intelligence agency (cia), based on novel or book, intelligence, espionage.",
+   "poster": "https://image.tmdb.org/t/p/w500/cO4py3L3q5GNPrA0qr1wVDrosK1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2y2TbzeKZHYqTN5gb4nBv9dKk1f.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.0,
+   "raters": 190000
+  },
+  "46952": {
+   "id": "46952",
+   "kind": "show",
+   "name": "The Blacklist",
+   "year": 2013,
+   "seasons": 10,
+   "minutes": 0,
+   "overview": "A stand-in for what The Blacklist is about. Here it would mention fbi, investigation, terrorism, criminal mastermind. There is more to say on crime lord, hidden identity, criminal consultant, fbi. Then come investigation, terrorism, criminal mastermind, crime lord. Here it would mention hidden identity, criminal consultant, fbi, investigation. There is more to say on terrorism, criminal mastermind, crime lord, hidden identity. Then come criminal consultant, fbi, investigation, terrorism. Here it would mention criminal mastermind, crime lord, hidden identity, criminal consultant.",
+   "poster": "https://image.tmdb.org/t/p/w500/4HTfd1PhgFUenJxVuBDNdLmdr0c.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.9,
+   "raters": 290000
+  },
+  "2919": {
+   "id": "2919",
+   "kind": "show",
+   "name": "Burn Notice",
+   "year": 2007,
+   "seasons": 7,
+   "minutes": 0,
+   "overview": "A stand-in for what Burn Notice is about. Here it would mention miami, florida, espionage, caper, private investigator.",
+   "poster": "https://image.tmdb.org/t/p/w500/o2fnD3SNiQjGVgA2C3ezaeh2HK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jwFJrUXj0SEAVpZsgvRUBi5trLL.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.0,
+   "raters": 96000
+  },
+  "62816": {
+   "id": "62816",
+   "kind": "show",
+   "name": "Quantico",
+   "year": 2015,
+   "seasons": 3,
+   "minutes": 0,
+   "overview": "A stand-in for what Quantico is about. Here it would mention fbi, recruit, attack, framed. There is more to say on quantico, fbi, recruit, attack. Then come framed, quantico, fbi, recruit. Here it would mention attack, framed, quantico, fbi. There is more to say on recruit, attack, framed, quantico.",
+   "poster": "https://image.tmdb.org/t/p/w500/3ofY2mALEiE0QDyRlVOV3sDNMYC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3rdQ4cbley3iOIkruTwMKDUzsLj.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 6.7,
+   "raters": 41000
+  },
+  "4046": {
+   "id": "4046",
+   "kind": "show",
+   "name": "Spooks",
+   "year": 2002,
+   "seasons": 10,
+   "minutes": 0,
+   "overview": "A stand-in for what Spooks is about. Here it would mention Drama, Action & Adventure, Crime, england. There is more to say on spy, mi5, people, places. Then come Drama, Action & Adventure, Crime, england. Here it would mention spy, mi5, people, places. There is more to say on Drama, Action & Adventure, Crime, england. Then come spy, mi5, people, places.",
+   "poster": "https://image.tmdb.org/t/p/w500/5kODxCYihuM49oQWke6GfHdsRT6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w0PRJ5uOsfSGVrwxUhPmc6qIO8t.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.2,
+   "raters": 17000
+  },
+  "32868": {
+   "id": "32868",
+   "kind": "show",
+   "name": "Nikita",
+   "year": 2010,
+   "seasons": 4,
+   "minutes": 0,
+   "overview": "A stand-in for what Nikita is about. Here it would mention spy, strong woman, secret government organization, female spy.",
+   "poster": "https://image.tmdb.org/t/p/w500/762vNuJRCKv4Dw27cSza77YTvJz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v26LJqvONINHfmUVuIGZyllbCIO.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.6,
+   "raters": 120000
+  },
+  "31631": {
+   "id": "31631",
+   "kind": "show",
+   "name": "Covert Affairs",
+   "year": 2010,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Covert Affairs is about. Here it would mention Action & Adventure, Drama, spy, central intelligence agency (cia). There is more to say on undercover agent, people, places, Action & Adventure. Then come Drama, spy, central intelligence agency (cia), undercover agent. Here it would mention people, places, Action & Adventure, Drama. There is more to say on spy, central intelligence agency (cia), undercover agent, people.",
+   "poster": "https://image.tmdb.org/t/p/w500/6Ah50e4b1OcAdEnt5nNlvBUO8my.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rOigzdLeQedRF4ebFQMHELjfINC.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 0,
+   "raters": 0
+  },
+  "76887": {
+   "id": "76887",
+   "kind": "show",
+   "name": "The Little Drummer Girl",
+   "year": 2018,
+   "seasons": 1,
+   "minutes": 0,
+   "overview": "A stand-in for what The Little Drummer Girl is about. Here it would mention spy, based on novel or book, mossad, suitcase. There is more to say on espionage, politics, remake, miniseries. Then come female spy, bombing, stage actress, spy.",
+   "poster": "https://image.tmdb.org/t/p/w500/8Y137iEKnlBtfBWHRi7aAODdD9Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/76g6z9OQpa6ULJexBxvbdlRfMc7.jpg",
+   "library": true,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.3,
+   "raters": 14000
+  },
+  "63646": {
+   "id": "63646",
+   "kind": "show",
+   "name": "Counterpart",
+   "year": 2017,
+   "seasons": 2,
+   "minutes": 0,
+   "overview": "A stand-in for what Counterpart is about. Here it would mention Sci-Fi & Fantasy, Drama, spy, united nations. There is more to say on parallel world, people, places, Sci-Fi & Fantasy. Then come Drama, spy, united nations, parallel world.",
+   "poster": "https://image.tmdb.org/t/p/w500/fVTpkoTkl7LJSoVCnuoHRPJvS4o.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z2Q4lX7E76BuZMOOZrq4trz91j8.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.1,
+   "raters": 49000
+  },
+  "1972": {
+   "id": "1972",
+   "kind": "show",
+   "name": "Battlestar Galactica",
+   "year": 2004,
+   "seasons": 4,
+   "minutes": 0,
+   "overview": "A stand-in for what Battlestar Galactica is about. Here it would mention artificial intelligence (a.i.), cyborg, spacecraft, space travel. There is more to say on invasion, space, alien planet, space opera. Then come reboot, cybernetic, battlestar galactica, inspirational.",
+   "poster": "https://image.tmdb.org/t/p/w500/99PJSbcO2LeM10uOGWeFihNp77j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sEjNaoENrqIZONKNn1iLFB0Us9k.jpg",
+   "library": true,
+   "seen": 2,
+   "total": 2,
+   "binged": false,
+   "imdb": 8.7,
+   "raters": 180000
+  },
+  "1855": {
+   "id": "1855",
+   "kind": "show",
+   "name": "Star Trek: Voyager",
+   "year": 1995,
+   "seasons": 7,
+   "minutes": 0,
+   "overview": "A stand-in for what Star Trek: Voyager is about. Here it would mention time warp, spacecraft, hologram, space travel. There is more to say on galaxy, space, alien, alien planet.",
+   "poster": "https://image.tmdb.org/t/p/w500/gNS5tRSG3UlXodCxznKKOKweqxh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7YFranrnnIcCrgsLYQsoq8aE3Ir.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.8,
+   "raters": 82000
+  },
+  "67198": {
+   "id": "67198",
+   "kind": "show",
+   "name": "Star Trek: Discovery",
+   "year": 2017,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Star Trek: Discovery is about. Here it would mention artificial intelligence (a.i.), space war, space travel, dystopia. There is more to say on exploration, prequel, space, alien. Then come phaser, adopted daughter, starfleet, prime directive.",
+   "poster": "https://image.tmdb.org/t/p/w500/xwpOHgym48Ftz7fbJq5te5xoiwu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ePr0k72sypMpZYubz6w34dcW68Y.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.0,
+   "raters": 130000
+  },
+  "82856": {
+   "id": "82856",
+   "kind": "show",
+   "name": "The Mandalorian",
+   "year": 2019,
+   "seasons": 3,
+   "minutes": 0,
+   "overview": "A stand-in for what The Mandalorian is about. Here it would mention bounty hunter, affectation, space western, space opera. There is more to say on space exploration, quest, bounty hunter, affectation.",
+   "poster": "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.6,
+   "raters": 650000
+  },
+  "3137": {
+   "id": "3137",
+   "kind": "show",
+   "name": "Babylon 5",
+   "year": 1994,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Babylon 5 is about. Here it would mention prophecy, space colony, transformation, time travel. There is more to say on space station, space opera, future war, alien civilization. Then come mental telepathy, dramatic, critical, advanced ancient civilization. Here it would mention prophecy, space colony, transformation, time travel. There is more to say on space station, space opera, future war, alien civilization. Then come mental telepathy, dramatic, critical, advanced ancient civilization. Here it would mention prophecy, space colony, transformation, time travel. There is more to say on space station, space opera, future war, alien civilization. Then come mental telepathy, dramatic, critical, advanced ancient civilization.",
+   "poster": "https://image.tmdb.org/t/p/w500/igMma1RWBO1dhCFFKqpKnvJGqMn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ymdCZck7hy7EDxUTR4Uq1MisfyX.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.4,
+   "raters": 58000
+  },
+  "3051": {
+   "id": "3051",
+   "kind": "show",
+   "name": "Lost in Space",
+   "year": 1965,
+   "seasons": 3,
+   "minutes": 0,
+   "overview": "A stand-in for what Lost in Space is about. Here it would mention spacecraft, future, space, alien planet. There is more to say on anxious, spacecraft, future, space. Then come alien planet, anxious, spacecraft, future. Here it would mention space, alien planet, anxious, spacecraft. There is more to say on future, space, alien planet, anxious.",
+   "poster": "https://image.tmdb.org/t/p/w500/f7xArCMZPBW7SoCsqsOXvc3X8Ry.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/upqfQF1LBPf7IRZao0sxt1BHZlx.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.2,
+   "raters": 9800
+  },
+  "87917": {
+   "id": "87917",
+   "kind": "show",
+   "name": "For All Mankind",
+   "year": 2019,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what For All Mankind is about. Here it would mention moon, planet mars, 1970s, nasa. There is more to say on cold war, space war, dystopia, politics. Then come moon landing, alternate history, astronaut, space race.",
+   "poster": "https://image.tmdb.org/t/p/w500/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9OQ5BIITkJwRJo9JA6AlCfJIGBQ.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.1,
+   "raters": 99000
+  },
+  "4271": {
+   "id": "4271",
+   "kind": "show",
+   "name": "Farscape",
+   "year": 1999,
+   "seasons": 4,
+   "minutes": 0,
+   "overview": "A stand-in for what Farscape is about. Here it would mention spacecraft, wormhole, space travel, space. There is more to say on alien, farscape, alien race, distant  planet.",
+   "poster": "https://image.tmdb.org/t/p/w500/fCJx7cCXKOEkmCVIIyP8qk0Pb7Y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uo4wPlubpUwjlLm39PF8BxXCqLm.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.5,
+   "raters": 90
+  },
+  "103516": {
+   "id": "103516",
+   "kind": "show",
+   "name": "Star Trek: Strange New Worlds",
+   "year": 2022,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Star Trek: Strange New Worlds is about. Here it would mention exploration, prequel, space, alien. There is more to say on cynical, space adventure, ship's crew, domineering.",
+   "poster": "https://image.tmdb.org/t/p/w500/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fZJs6xgU9dqIg9phIXjZAZOInzy.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.3,
+   "raters": 81000
+  },
+  "326": {
+   "id": "326",
+   "kind": "show",
+   "name": "Red Dwarf",
+   "year": 1988,
+   "seasons": 12,
+   "minutes": 0,
+   "overview": "A stand-in for what Red Dwarf is about. Here it would mention cat, spacecraft, hologram, space travel. There is more to say on alien, distant future, sitcom, alone in space.",
+   "poster": "https://image.tmdb.org/t/p/w500/cU9RFlyvJXbzyCzCGRqRmZrTDZU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gBeHadaylDePYy6Gy2xyDVeYLkP.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.3,
+   "raters": 41000
+  },
+  "62425": {
+   "id": "62425",
+   "kind": "show",
+   "name": "Dark Matter",
+   "year": 2015,
+   "seasons": 3,
+   "minutes": 0,
+   "overview": "A stand-in for what Dark Matter is about. Here it would mention android, space travel, based on comic, space. There is more to say on memory loss, space opera, android, space travel. Then come based on comic, space, memory loss, space opera. Here it would mention android, space travel, based on comic, space. There is more to say on memory loss, space opera, android, space travel. Then come based on comic, space, memory loss, space opera. Here it would mention android, space travel, based on comic, space.",
+   "poster": "https://image.tmdb.org/t/p/w500/oWYOFBvIMkW64n51uD4mdje6k2u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4wwWDjLfJVMt2hh8DIa2rzEx5VS.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.5,
+   "raters": 54000
+  },
+  "62413": {
+   "id": "62413",
+   "kind": "show",
+   "name": "Killjoys",
+   "year": 2015,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Killjoys is about. Here it would mention bounty hunter, space travel, family secrets, corporate greed. There is more to say on complicated, bounty hunter, space travel, family secrets. Then come corporate greed, complicated, bounty hunter, space travel.",
+   "poster": "https://image.tmdb.org/t/p/w500/xnQ7WVAxlk9UAVWDLDeYGTKRaOf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pHmnJvu2kdH6TYb7NImwAP5rQbf.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.2,
+   "raters": 31000
+  },
+  "85723": {
+   "id": "85723",
+   "kind": "show",
+   "name": "Raised by Wolves",
+   "year": 2020,
+   "seasons": 2,
+   "minutes": 0,
+   "overview": "A stand-in for what Raised by Wolves is about. Here it would mention android, space colony, post-apocalyptic future, distant future. There is more to say on mysterious, android, space colony, post-apocalyptic future. Then come distant future, mysterious, android, space colony. Here it would mention post-apocalyptic future, distant future, mysterious, android.",
+   "poster": "https://image.tmdb.org/t/p/w500/mTvSVKMn2Npf6zvYNbGMJnYLtvp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/na2xUduK8HviOFT97TiFG2MkJmY.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.4,
+   "raters": 51000
+  },
+  "85949": {
+   "id": "85949",
+   "kind": "show",
+   "name": "Star Trek: Picard",
+   "year": 2020,
+   "seasons": 3,
+   "minutes": 0,
+   "overview": "A stand-in for what Star Trek: Picard is about. Here it would mention uss enterprise-a, space war, dystopia, space. There is more to say on conspiracy, space adventure, evil ruler, spaceship.",
+   "poster": "https://image.tmdb.org/t/p/w500/nIlAKIrLKxOeoEnc0Urb65yNCp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lodNd9ITHf32q8ybHArHqoWOcXf.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.5,
+   "raters": 95000
+  },
+  "790": {
+   "id": "790",
+   "kind": "show",
+   "name": "Agatha Christie's Poirot",
+   "year": 1989,
+   "seasons": 13,
+   "minutes": 0,
+   "overview": "A stand-in for what Agatha Christie's Poirot is about. Here it would mention detective, based on novel or book, investigation, private investigator. There is more to say on period drama, private detective, united kingdom, belgian.",
+   "poster": "https://image.tmdb.org/t/p/w500/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg",
+   "library": true,
+   "seen": 15,
+   "total": 16,
+   "binged": false,
+   "imdb": 8.6,
+   "raters": 49000
+  },
+  "764": {
+   "id": "764",
+   "kind": "show",
+   "name": "Midsomer Murders",
+   "year": 1997,
+   "seasons": 26,
+   "minutes": 0,
+   "overview": "A stand-in for what Midsomer Murders is about. Here it would mention england, murder, police detective, murder investigation. There is more to say on police inspector, midsomer, amused, cosy crime. Then come england, murder, police detective, murder investigation.",
+   "poster": "https://image.tmdb.org/t/p/w500/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.8,
+   "raters": 31000
+  },
+  "6127": {
+   "id": "6127",
+   "kind": "show",
+   "name": "Agatha Christie's Marple",
+   "year": 2004,
+   "seasons": 6,
+   "minutes": 0,
+   "overview": "A stand-in for what Agatha Christie's Marple is about. Here it would mention Drama, Crime, Mystery, based on novel or book. There is more to say on murder mystery, people, places, Drama. Then come Crime, Mystery, based on novel or book, murder mystery. Here it would mention people, places, Drama, Crime. There is more to say on Mystery, based on novel or book, murder mystery, people. Then come places, Drama, Crime, Mystery.",
+   "poster": "https://image.tmdb.org/t/p/w500/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1lBEfsnzUkxtxzvFwimENpM6bEP.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.8,
+   "raters": 18000
+  },
+  "61511": {
+   "id": "61511",
+   "kind": "show",
+   "name": "Father Brown",
+   "year": 2013,
+   "seasons": 13,
+   "minutes": 0,
+   "overview": "A stand-in for what Father Brown is about. Here it would mention detective, based on novel or book, amateur detective, priest. There is more to say on costume drama, murder mystery, detective, based on novel or book.",
+   "poster": "https://image.tmdb.org/t/p/w500/u8LUC3O1hiEDKP2SFZK68iYqMzl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/96v57BttdxvquxnVozkQUsGvawQ.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.7,
+   "raters": 24000
+  },
+  "41956": {
+   "id": "41956",
+   "kind": "show",
+   "name": "Death in Paradise",
+   "year": 2011,
+   "seasons": 15,
+   "minutes": 0,
+   "overview": "A stand-in for what Death in Paradise is about. Here it would mention detective, island, investigation, police. There is more to say on murder, whodunit, investigator, police detective.",
+   "poster": "https://image.tmdb.org/t/p/w500/u7t6vCyqAdD5hE4eEfTrZmVljDi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.9,
+   "raters": 33000
+  },
+  "873": {
+   "id": "873",
+   "kind": "show",
+   "name": "Columbo",
+   "year": 1971,
+   "seasons": 10,
+   "minutes": 0,
+   "overview": "A stand-in for what Columbo is about. Here it would mention detective, affectation, murder, police detective. There is more to say on basset hound, raincoat, criminal investigation, murder investigation. Then come homicide detective, peugeot, homicide investigation, solved. Here it would mention admiring, just one more thing, cigar, peugeot 403. There is more to say on peugeot car, solve, detective, affectation.",
+   "poster": "https://image.tmdb.org/t/p/w500/2JCD8vab3fircOU8cM2HJCxfv4I.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/d7cH4zt3xoqRQnLqYXMPOrUz5k3.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.3,
+   "raters": 41000
+  },
+  "484": {
+   "id": "484",
+   "kind": "show",
+   "name": "Murder, She Wrote",
+   "year": 1984,
+   "seasons": 12,
+   "minutes": 0,
+   "overview": "A stand-in for what Murder, She Wrote is about. Here it would mention detective, maine, writer, investigator. There is more to say on elderly, mystery writer, mysterious, criminal consultant.",
+   "poster": "https://image.tmdb.org/t/p/w500/3UxBFG4fiuZ0P9n2sCrjXh64Avy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eciikZDLyEBQanGh3zpGNuYHtQ3.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.3,
+   "raters": 43000
+  },
+  "1695": {
+   "id": "1695",
+   "kind": "show",
+   "name": "Monk",
+   "year": 2002,
+   "seasons": 8,
+   "minutes": 0,
+   "overview": "A stand-in for what Monk is about. Here it would mention california, san francisco, california, obsessive compulsive disorder (ocd), private investigator. There is more to say on private detective, mental disorders, criminal consultant, police procedural. Then come understated, sympathetic, cosy crime, california. Here it would mention san francisco, california, obsessive compulsive disorder (ocd), private investigator, private detective.",
+   "poster": "https://image.tmdb.org/t/p/w500/3axGMbUecXXOPSeG47v2i9wK5y5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dMY7XUfEAK0Rl8hsgc8ufEOaiZ2.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.0,
+   "raters": 94000
+  },
+  "44264": {
+   "id": "44264",
+   "kind": "show",
+   "name": "Endeavour",
+   "year": 2013,
+   "seasons": 9,
+   "minutes": 0,
+   "overview": "A stand-in for what Endeavour is about. Here it would mention detective, melancholy, police, oxford. There is more to say on prequel, period drama, nostalgic, 1960s.",
+   "poster": "https://image.tmdb.org/t/p/w500/suX3F5e8XN9emrb52CQSwt2mRwx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2qhLtfvE4wlBxTVECT90xxYCX8d.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.6,
+   "raters": 33000
+  },
+  "107113": {
+   "id": "107113",
+   "kind": "show",
+   "name": "Only Murders in the Building",
+   "year": 2021,
+   "seasons": 6,
+   "minutes": 0,
+   "overview": "A stand-in for what Only Murders in the Building is about. Here it would mention deaf, friendship, female protagonist, murderer.",
+   "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.1,
+   "raters": 230000
+  },
+  "61457": {
+   "id": "61457",
+   "kind": "show",
+   "name": "Grantchester",
+   "year": 2014,
+   "seasons": 11,
+   "minutes": 0,
+   "overview": "A stand-in for what Grantchester is about. Here it would mention detective, detective inspector, village, investigation. There is more to say on priest, period drama, police detective, criminal investigation.",
+   "poster": "https://image.tmdb.org/t/p/w500/5Itrb1x7OiA5A0XUreRuevR1hA6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gBdiLRV3OZLfpsLHTsYKzPMFe5q.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.9,
+   "raters": 22000
+  },
+  "39185": {
+   "id": "39185",
+   "kind": "show",
+   "name": "Vera",
+   "year": 2011,
+   "seasons": 14,
+   "minutes": 0,
+   "overview": "A stand-in for what Vera is about. Here it would mention england, detective, kidnapping, northern england. There is more to say on police, murder, criminal, police detective. Then come criminal investigation, forensic science, female detective, crime investigation.",
+   "poster": "https://image.tmdb.org/t/p/w500/yeYImRVVEX6LM2151oEkmNUKLVR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wR5x19DbeD2FiwU2fbYvXVtx1we.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.2,
+   "raters": 18000
+  },
+  "1415": {
+   "id": "1415",
+   "kind": "show",
+   "name": "Elementary",
+   "year": 2012,
+   "seasons": 7,
+   "minutes": 0,
+   "overview": "A stand-in for what Elementary is about. Here it would mention new york city, detective, investigation, recovering addict. There is more to say on police investigation, new york city, detective, investigation. Then come recovering addict, police investigation, new york city, detective. Here it would mention investigation, recovering addict, police investigation, new york city.",
+   "poster": "https://image.tmdb.org/t/p/w500/q9dObe29W4bDpgzUfOOH3ZnzDbR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7sJrNKwzyJWnFPFpDL9wnZ859LZ.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.9,
+   "raters": 150000
+  },
+  "1419": {
+   "id": "1419",
+   "kind": "show",
+   "name": "Castle",
+   "year": 2009,
+   "seasons": 8,
+   "minutes": 0,
+   "overview": "A stand-in for what Castle is about. Here it would mention new york city, police, writer, novelist. There is more to say on criminal investigation, female detective, homicide detective, criminal consultant. Then come police procedural, amused, new york city, police.",
+   "poster": "https://image.tmdb.org/t/p/w500/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zOnLMRD3PIhwO5KZmWMVEnLokMo.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.1,
+   "raters": 190000
+  },
+  "1668": {
+   "id": "1668",
+   "kind": "show",
+   "name": "Friends",
+   "year": 1994,
+   "seasons": 10,
+   "minutes": 0,
+   "overview": "A stand-in for what Friends is about. Here it would mention new york city, roommates, friendship, cafe. There is more to say on apartment building, group of friends, manhattan, new york city, sitcom. Then come young adult, calm, searching for love, apartment.",
+   "poster": "https://image.tmdb.org/t/p/w500/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+   "library": true,
+   "seen": 5,
+   "total": 16,
+   "binged": false,
+   "imdb": 8.9,
+   "raters": 1100000
+  },
+  "1400": {
+   "id": "1400",
+   "kind": "show",
+   "name": "Seinfeld",
+   "year": 1989,
+   "seasons": 9,
+   "minutes": 0,
+   "overview": "A stand-in for what Seinfeld is about. Here it would mention new york city, observational comedy, manhattan, new york city, sitcom. There is more to say on domineering, stand-up comedian, irreverent, sharp.",
+   "poster": "https://image.tmdb.org/t/p/w500/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.9,
+   "raters": 370000
+  },
+  "3452": {
+   "id": "3452",
+   "kind": "show",
+   "name": "Frasier",
+   "year": 1993,
+   "seasons": 11,
+   "minutes": 0,
+   "overview": "A stand-in for what Frasier is about. Here it would mention sibling relationship, radio station, radio, seattle, washington. There is more to say on radio presenter, psychiatrist, dog, family.",
+   "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.3,
+   "raters": 110000
+  },
+  "1100": {
+   "id": "1100",
+   "kind": "show",
+   "name": "How I Met Your Mother",
+   "year": 2005,
+   "seasons": 9,
+   "minutes": 0,
+   "overview": "A stand-in for what How I Met Your Mother is about. Here it would mention roommates, self-discovery, group of friends, sitcom. There is more to say on searching for love, roommates, self-discovery, group of friends.",
+   "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.3,
+   "raters": 750000
+  },
+  "2316": {
+   "id": "2316",
+   "kind": "show",
+   "name": "The Office",
+   "year": 2005,
+   "seasons": 9,
+   "minutes": 0,
+   "overview": "A stand-in for what The Office is about. Here it would mention office, work, boss, friends. There is more to say on remake, salesman, mockumentary, family.",
+   "poster": "https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 9.0,
+   "raters": 780000
+  },
+  "1421": {
+   "id": "1421",
+   "kind": "show",
+   "name": "Modern Family",
+   "year": 2009,
+   "seasons": 11,
+   "minutes": 0,
+   "overview": "A stand-in for what Modern Family is about. Here it would mention family relationships, breaking the fourth wall, family, sitcom. There is more to say on blended family, family relationships, breaking the fourth wall, family.",
+   "poster": "https://image.tmdb.org/t/p/w500/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.5,
+   "raters": 520000
+  },
+  "1420": {
+   "id": "1420",
+   "kind": "show",
+   "name": "New Girl",
+   "year": 2011,
+   "seasons": 7,
+   "minutes": 0,
+   "overview": "A stand-in for what New Girl is about. Here it would mention roommates, friends, apartment building, group of friends. There is more to say on twenty something, sitcom, roommates, friends. Then come apartment building, group of friends, twenty something, sitcom. Here it would mention roommates, friends, apartment building, group of friends. There is more to say on twenty something, sitcom, roommates, friends.",
+   "poster": "https://image.tmdb.org/t/p/w500/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.8,
+   "raters": 250000
+  },
+  "4556": {
+   "id": "4556",
+   "kind": "show",
+   "name": "Scrubs",
+   "year": 2001,
+   "seasons": 9,
+   "minutes": 0,
+   "overview": "A stand-in for what Scrubs is about. Here it would mention friendship, hospital, doctor, medical student. There is more to say on mental hospital, sitcom, dramedy, medical drama.",
+   "poster": "https://image.tmdb.org/t/p/w500/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.4,
+   "raters": 290000
+  },
+  "18347": {
+   "id": "18347",
+   "kind": "show",
+   "name": "Community",
+   "year": 2009,
+   "seasons": 6,
+   "minutes": 0,
+   "overview": "A stand-in for what Community is about. Here it would mention colorado, parody, cynical, group of friends. There is more to say on community college, sitcom, shocking, adult in college.",
+   "poster": "https://image.tmdb.org/t/p/w500/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1xRfgONYmK3T6FSmbtcuo8eyxVt.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.5,
+   "raters": 320000
+  },
+  "4608": {
+   "id": "4608",
+   "kind": "show",
+   "name": "30 Rock",
+   "year": 2006,
+   "seasons": 7,
+   "minutes": 0,
+   "overview": "A stand-in for what 30 Rock is about. Here it would mention new york city, writing, parody, female protagonist. There is more to say on writer, sketch comedy, employer employee relationship, sitcom.",
+   "poster": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cK5AbLFBY2JDoqEdVXk0697e2SV.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.3,
+   "raters": 140000
+  },
+  "141": {
+   "id": "141",
+   "kind": "show",
+   "name": "Cheers",
+   "year": 1982,
+   "seasons": 11,
+   "minutes": 0,
+   "overview": "A stand-in for what Cheers is about. Here it would mention boston, massachusetts, bartender, postal worker, sitcom. There is more to say on workplace comedy, bar, celebratory, boston, massachusetts.",
+   "poster": "https://image.tmdb.org/t/p/w500/nD1ZQBKbgKSmKcrAkWTofohsScj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5U7NIuRK836GutAlo7TLPfmVtGW.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.0,
+   "raters": 58000
+  },
+  "4589": {
+   "id": "4589",
+   "kind": "show",
+   "name": "Arrested Development",
+   "year": 2003,
+   "seasons": 5,
+   "minutes": 0,
+   "overview": "A stand-in for what Arrested Development is about. Here it would mention prison, narration, dysfunctional family, dark comedy.",
+   "poster": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/q9yVRPakPnsIngnXwjW7F9GVcnD.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.7,
+   "raters": 340000
+  },
+  "2691": {
+   "id": "2691",
+   "kind": "show",
+   "name": "Two and a Half Men",
+   "year": 2003,
+   "seasons": 12,
+   "minutes": 0,
+   "overview": "A stand-in for what Two and a Half Men is about. Here it would mention sibling relationship, california, composer, roommates. There is more to say on evil mother, malibu, advertising, drinking.",
+   "poster": "https://image.tmdb.org/t/p/w500/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 7.1,
+   "raters": 280000
+  },
+  "52": {
+   "id": "52",
+   "kind": "show",
+   "name": "That '70s Show",
+   "year": 1998,
+   "seasons": 8,
+   "minutes": 0,
+   "overview": "A stand-in for what That '70s Show is about. Here it would mention 1970s, small town, self-discovery, friendship. There is more to say on family relationships, group of friends, teenage romance, sitcom. Then come period sitcom, 1970s, small town, self-discovery. Here it would mention friendship, family relationships, group of friends, teenage romance. There is more to say on sitcom, period sitcom, 1970s, small town. Then come self-discovery, friendship, family relationships, group of friends. Here it would mention teenage romance, sitcom, period sitcom, 1970s.",
+   "poster": "https://image.tmdb.org/t/p/w500/laEZvTqM80UaplUaDSCCbWhlyEV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rf2uHKzPniVL5LvSVxg5ACxv4cS.jpg",
+   "library": false,
+   "seen": 0,
+   "total": 0,
+   "binged": false,
+   "imdb": 8.1,
+   "raters": 190000
+  }
+ },
+ "answers": {
+  "1404": {
+   "answer": "loved",
+   "from": "page",
+   "note": "",
+   "understood": []
+  },
+  "72750": {
+   "answer": "loved",
+   "from": "page",
+   "note": "",
+   "understood": []
+  },
+  "1407": {
+   "answer": "loved",
+   "from": "page",
+   "note": "",
+   "understood": []
+  },
+  "46533": {
+   "answer": "loved",
+   "from": "page",
+   "note": "",
+   "understood": []
+  },
+  "1855": {
+   "answer": "loved",
+   "from": "page",
+   "note": "",
+   "understood": []
+  },
+  "67198": {
+   "answer": "loved",
+   "from": "page",
+   "note": "",
+   "understood": []
+  },
+  "82856": {
+   "answer": "loved",
+   "from": "page",
+   "note": "",
+   "understood": []
+  },
+  "764": {
+   "answer": "liked",
+   "from": "plex",
+   "note": "",
+   "understood": []
+  },
+  "6127": {
+   "answer": "liked",
+   "from": "plex",
+   "note": "",
+   "understood": []
+  },
+  "61511": {
+   "answer": "liked",
+   "from": "plex",
+   "note": "",
+   "understood": []
+  },
+  "1400": {
+   "answer": "disliked",
+   "from": "plex_episodes",
+   "note": "",
+   "understood": []
+  },
+  "3452": {
+   "answer": "disliked",
+   "from": "plex_episodes",
+   "note": "",
+   "understood": []
+  },
+  "1421": {
+   "answer": "not_for_me",
+   "from": "page",
+   "note": "",
+   "understood": []
+  }
+ },
+ "want": [],
+ "next": [],
+ "requested": {},
+ "mine": [
+  "790",
+  "1668",
+  "1972",
+  "1404",
+  "72750",
+  "1407",
+  "46533",
+  "1855",
+  "67198",
+  "82856",
+  "764",
+  "6127",
+  "61511",
+  "1400",
+  "3452",
+  "1421"
+ ],
+ "later": false,
+ "undo": false,
+ "place": {
+  "tab": "you",
+  "filter": "all",
+  "words": "",
+  "open": "",
+  "scroll": 0,
+  "rails": [],
+  "taps": [],
+  "focus": "",
+  "said": "",
+  "about": ""
+ },
+ "plex": {
+  "configured": true,
+  "connected": true,
+  "code": "",
+  "problem": "",
+  "unmatched": 0,
+  "checked": "2026-12-27T20:00:00Z",
+  "servers": [
+   {
+    "name": "plex:32400",
+    "allow": "plex:32400",
+    "problem": "",
+    "checked": "2026-12-27T20:00:00Z"
+   }
+  ]
+ },
+ "import": null,
+ "turn": 1766865600000000
+}

@@ -1,0 +1,186 @@
+{
+ "tmdb_id": "790",
+ "kind": "show",
+ "name": "Agatha Christie's Poirot",
+ "year": 1989,
+ "overview": "A stand-in for what Agatha Christie's Poirot is about. Here it would mention detective, based on novel or book, investigation, private investigator. There is more to say on period drama, private detective, united kingdom, belgian.",
+ "poster": "https://image.tmdb.org/t/p/w500/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Mystery"
+ ],
+ "keywords": [
+  "detective",
+  "based on novel or book",
+  "investigation",
+  "private investigator",
+  "period drama",
+  "private detective",
+  "united kingdom",
+  "belgian",
+  "murder mystery",
+  "1930s",
+  "suspenseful"
+ ],
+ "votes": 618,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 6
+  },
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 9
+  },
+  {
+   "number": 3,
+   "episode_count": 11
+  },
+  {
+   "number": 4,
+   "episode_count": 3
+  },
+  {
+   "number": 5,
+   "episode_count": 8
+  },
+  {
+   "number": 6,
+   "episode_count": 4
+  },
+  {
+   "number": 7,
+   "episode_count": 2
+  },
+  {
+   "number": 8,
+   "episode_count": 2
+  },
+  {
+   "number": 9,
+   "episode_count": 4
+  },
+  {
+   "number": 10,
+   "episode_count": 4
+  },
+  {
+   "number": 11,
+   "episode_count": 4
+  },
+  {
+   "number": 12,
+   "episode_count": 4
+  },
+  {
+   "number": 13,
+   "episode_count": 5
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "3216",
+   "kind": "show",
+   "name": "Baretta",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wixjwQv8aPfIwbc7euj0fPPsMjT.jpg"
+  },
+  {
+   "tmdb_id": "241549",
+   "kind": "show",
+   "name": "Murder in a Small Town",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5puZfo53LmwAkqOGObg59X3qmC7.jpg"
+  },
+  {
+   "tmdb_id": "34235",
+   "kind": "show",
+   "name": "Thorne",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/xMScM80AWrQHpl2nDiyHmXbKK5i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6kaYUMElGwmVQNH0atpPYQBwhuo.jpg"
+  },
+  {
+   "tmdb_id": "6127",
+   "kind": "show",
+   "name": "Agatha Christie's Marple",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1lBEfsnzUkxtxzvFwimENpM6bEP.jpg"
+  },
+  {
+   "tmdb_id": "81049",
+   "kind": "show",
+   "name": "The ABC Murders",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/bYfF6mK8DQIhi96kzOC9ULdDjTp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nkTuFSvNpOThKzKyWZJviYa6hs9.jpg"
+  },
+  {
+   "tmdb_id": "130273",
+   "kind": "show",
+   "name": "Annika",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8jRoGLyOnTMyLhWajG0ye6KKw0h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/quVbFfkM3vV6FrbS7INnqNL9hRy.jpg"
+  },
+  {
+   "tmdb_id": "59134",
+   "kind": "show",
+   "name": "The Doctor Blake Mysteries",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/nQ9uCfDu12jLxMU3ea618LMvMyX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xlK27IlLQ2K5InXSLkgl4mJUbCx.jpg"
+  },
+  {
+   "tmdb_id": "72736",
+   "kind": "show",
+   "name": "Frankie Drake Mysteries",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/saTRepmDwP3df0f0E8tJNX4BnrS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1qPnDOxWqDXKx3SeOvCuglosimJ.jpg"
+  },
+  {
+   "tmdb_id": "1167",
+   "kind": "show",
+   "name": "The Inspector Lynley Mysteries",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/d68bISjO6e6cOtgeygJO471FUIh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bWTk5MoSYmtr34EQWXsEAFBeNiS.jpg"
+  },
+  {
+   "tmdb_id": "156993",
+   "kind": "show",
+   "name": "Harry Wild",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/aLnxpbhwsJ3XCATDEfFaAmJV80d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qTtEGZdcShTjgj1wsLvJ0OGGh5e.jpg"
+  },
+  {
+   "tmdb_id": "13266",
+   "kind": "show",
+   "name": "Inspector George Gently",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/3xfuZKWVxNnXhL8C6wVSnfM9Uj9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1P6x7gNgnFvlZTcRIak0HQadZbx.jpg"
+  }
+ ]
+}

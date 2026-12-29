@@ -1,0 +1,19 @@
+{
+  "all": ["app.name", "plex.title", "show.same_name", "show.length", "show.length_hours", "show.length_minutes", "request.quality_4k", "imdb.score", "imdb.courtesy"],
+  "fr": ["request.quality_standard"],
+  "de": ["request.quality_standard"],
+  "it": ["request.quality_standard"],
+  "sv": ["request.quality_standard"],
+  "nb": ["request.quality_standard"],
+  "da": ["request.quality_standard"],
+  "ro": ["request.quality_standard"],
+  "lt": ["show.length", "show.length_hours", "show.length_minutes"],
+  "fil": ["kind.show", "show.seasons.one", "request.quality_standard", "request.season"],
+  "fr-ca": ["request.quality_standard"],
+  "lb": ["mine.all", "request.quality_standard"],
+  "mt": ["request.quality_standard"],
+  "nn": ["request.quality_standard"],
+  "ku": ["request.quality_standard"],
+  "ceb": ["kind.show", "request.quality_standard", "request.season"],
+  "yo": ["request.quality_standard"]
+}

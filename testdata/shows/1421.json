@@ -1,0 +1,170 @@
+{
+ "tmdb_id": "1421",
+ "kind": "show",
+ "name": "Modern Family",
+ "year": 2009,
+ "overview": "A stand-in for what Modern Family is about. Here it would mention family relationships, breaking the fourth wall, family, sitcom. There is more to say on blended family, family relationships, breaking the fourth wall, family.",
+ "poster": "https://image.tmdb.org/t/p/w500/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "family relationships",
+  "breaking the fourth wall",
+  "family",
+  "sitcom",
+  "blended family"
+ ],
+ "votes": 3707,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 32
+  },
+  {
+   "number": 1,
+   "episode_count": 24
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  },
+  {
+   "number": 4,
+   "episode_count": 24
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 24
+  },
+  {
+   "number": 7,
+   "episode_count": 22
+  },
+  {
+   "number": 8,
+   "episode_count": 22
+  },
+  {
+   "number": 9,
+   "episode_count": 22
+  },
+  {
+   "number": 10,
+   "episode_count": 22
+  },
+  {
+   "number": 11,
+   "episode_count": 18
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "6515",
+   "kind": "show",
+   "name": "Unhappily Ever After",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/b0UUpXSoSWwvkZKFWcDGLQ2xHM5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sdvAYIcQ4l3bDfIxkB19Dw4tizx.jpg"
+  },
+  {
+   "tmdb_id": "2617",
+   "kind": "show",
+   "name": "Step by Step",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/4XMxYOxNvxEkfxUKhs8AoGBQiVD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aUSTj1kif2dqt65POwHrcyjhXRg.jpg"
+  },
+  {
+   "tmdb_id": "2004",
+   "kind": "show",
+   "name": "Malcolm in the Middle",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/ckLLIsNy3Z0Go1PYHA2PHzVymUA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/si3OheCrSpEyK2JUtZOThsZPUR4.jpg"
+  },
+  {
+   "tmdb_id": "249",
+   "kind": "show",
+   "name": "Clarissa Explains It All",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/7cWvpbCMiYHLvn8ra5YooOAfigc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2gSnqOroF5mC9vxsGCdURiXcZa5.jpg"
+  },
+  {
+   "tmdb_id": "63398",
+   "kind": "show",
+   "name": "Life in Pieces",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/vac76nqALSJfy9AN0D9sSh1fQFE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bk8s15CzE4KWrL67n7Iljvza0ny.jpg"
+  },
+  {
+   "tmdb_id": "4635",
+   "kind": "show",
+   "name": "Life with Derek",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/q5sdeXAFPY06s4BxN32PKT6HIUp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sdYrEob2VXBY1pSm2Q9yGFcho0x.jpg"
+  },
+  {
+   "tmdb_id": "5133",
+   "kind": "show",
+   "name": "Leave It to Beaver",
+   "year": 1957,
+   "poster": "https://image.tmdb.org/t/p/w342/1Tl9FH0gFmaFDyW4J3eAowMwt8O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x8W6sQ89q6WlbkGQDLZjkso8AjR.jpg"
+  },
+  {
+   "tmdb_id": "80550",
+   "kind": "show",
+   "name": "The Conners",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xUXN3E67qVyTiftGptfhcmfDasW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nF3cVSsdejUKHjAmlR8bOa3n51i.jpg"
+  },
+  {
+   "tmdb_id": "36473",
+   "kind": "show",
+   "name": "Are We There Yet?",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/pDhGyrMlgrM5GKtPaJINP3Xg1kr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iCDs2rHzB68TmpHQ9Xk4uaNzP7f.jpg"
+  },
+  {
+   "tmdb_id": "65291",
+   "kind": "show",
+   "name": "Stuck in the Middle",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/phquU470KPL2XvWX0D6he5xwK3P.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4yFC6KpX7bq45qNulUgP57wWP3r.jpg"
+  },
+  {
+   "tmdb_id": "2038",
+   "kind": "show",
+   "name": "Drake & Josh",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/udCvGctktHvvf8w51XyTPfcmzDa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kxo1T84BTJESTtIw80N984EbmWu.jpg"
+  },
+  {
+   "tmdb_id": "1892",
+   "kind": "show",
+   "name": "The Fresh Prince of Bel-Air",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/fJXzwxCVr2TEkhhKRKcih9o5DYK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uyB27Tx3KtczuSo4tDfmiXhfuCp.jpg"
+  }
+ ]
+}

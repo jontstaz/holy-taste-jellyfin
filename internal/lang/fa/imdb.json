@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} رأی)",
+  "imdb.only.one": "IMDb {score}، تا حالا فقط {n} رأی",
+  "imdb.only.other": "IMDb {score}، تا حالا فقط {n} رأی",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}، رأی کم",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

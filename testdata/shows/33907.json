@@ -1,0 +1,153 @@
+{
+ "tmdb_id": "33907",
+ "kind": "show",
+ "name": "Downton Abbey",
+ "year": 2010,
+ "overview": "A stand-in for what Downton Abbey is about. Here it would mention england, servant, yorkshire, period drama. There is more to say on aristocrat, estate, costume drama, upstairs downstairs. Then come england, servant, yorkshire, period drama.",
+ "poster": "https://image.tmdb.org/t/p/w500/cf9vkwFmwvdzBlcpAYEVQfsKoTp.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/vXbSoGHWtzViIgHxcD3tqLTr0lc.jpg",
+ "genres": [
+  "Drama"
+ ],
+ "keywords": [
+  "england",
+  "servant",
+  "yorkshire",
+  "period drama",
+  "aristocrat",
+  "estate",
+  "costume drama",
+  "upstairs downstairs"
+ ],
+ "votes": 1325,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 12
+  },
+  {
+   "number": 1,
+   "episode_count": 7
+  },
+  {
+   "number": 2,
+   "episode_count": 8
+  },
+  {
+   "number": 3,
+   "episode_count": 8
+  },
+  {
+   "number": 4,
+   "episode_count": 8
+  },
+  {
+   "number": 5,
+   "episode_count": 8
+  },
+  {
+   "number": 6,
+   "episode_count": 8
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "492",
+   "kind": "show",
+   "name": "Upstairs, Downstairs",
+   "year": 1971,
+   "poster": "https://image.tmdb.org/t/p/w342/vptpN27HqU7kwIfPE1E07ffnK9n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1584atbgqF4bDJTB3Mmp3ys4Z0N.jpg"
+  },
+  {
+   "tmdb_id": "46609",
+   "kind": "show",
+   "name": "Upstairs Downstairs",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/hGh87w2j5huGJeV4VVtnPoR42FZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pwUsveFRhYg9XOYMzCCESz40j7X.jpg"
+  },
+  {
+   "tmdb_id": "231751",
+   "kind": "show",
+   "name": "The Hardacres",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/69hMBAPwX5GbAj29aefMyiUHNzL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pg9GKiaVtBUS7KjRwJWi57zBU5K.jpg"
+  },
+  {
+   "tmdb_id": "13561",
+   "kind": "show",
+   "name": "Little Dorrit",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/pox8YkiW2T3YHnBcH9UGqlvY5XV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/m45Nb3j5Ln2gckv43zaflggi1Ta.jpg"
+  },
+  {
+   "tmdb_id": "13643",
+   "kind": "show",
+   "name": "North & South",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/djdM8JblEUsJN23vXd869X7ACQE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aq5TZCcSnML58dEds2ksbCELrKN.jpg"
+  },
+  {
+   "tmdb_id": "63033",
+   "kind": "show",
+   "name": "Dickensian",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/zR4KnPuMAyyew16YdmwvXrLPUQd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aEYT2X7dPEAxs311wbNJCERwPtT.jpg"
+  },
+  {
+   "tmdb_id": "62084",
+   "kind": "show",
+   "name": "Poldark",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/fTJZHMzlIGSJVPSe7Xz4p5SRwYP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/p8A1HMw3f3djxMwQRccCuxdy754.jpg"
+  },
+  {
+   "tmdb_id": "33155",
+   "kind": "show",
+   "name": "Offspring",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7yEbqUxa0UcWCQ0LsIHLnPLO98C.jpg"
+  },
+  {
+   "tmdb_id": "21762",
+   "kind": "show",
+   "name": "Parenthood",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/72zLfNDaL8JpfLDwmQ2b8DPbeHc.jpg"
+  },
+  {
+   "tmdb_id": "92875",
+   "kind": "show",
+   "name": "Sanditon",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/iKMCbTAkEgvA97M8Isdqp4t12Cf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4gxTA1akaDjbOvPRXldemOmZGP8.jpg"
+  },
+  {
+   "tmdb_id": "65805",
+   "kind": "show",
+   "name": "Doctor Thorne",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/z9ni5ueY1tiKOBPOObH7KxyZKZL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4IwnILI6gMxtx8IDPrCu3w0J2DI.jpg"
+  },
+  {
+   "tmdb_id": "39366",
+   "kind": "show",
+   "name": "The Tenant of Wildfell Hall",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/5Y2rrJaxsX44JfNur8XsBIdgqm4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2QnQddCEzOptRDJ1wjpT23RnI39.jpg"
+  }
+ ]
+}

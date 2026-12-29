@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} (ìbò: {votes})",
+  "imdb.only.other": "IMDb {score}, ìbò {n} péré títí di báyìí",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ìbò díẹ̀",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

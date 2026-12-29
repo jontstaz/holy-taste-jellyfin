@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Rekomendasi anyar",
+  "you.answered": "{name}, wis diwangsuli",
+  "you.done": "Semené dhisik",
+  "you.done_rows": "Isih ana akèh sérial ing larik-larik ngisor.",
+  "you.done_rows.movie": "Isih ana akèh film ing larik-larik ngisor.",
+  "you.done_tomorrow": "Sésuk ana rekomendasi anyar.",
+  "you.building": "Sedhéla",
+  "you.empty": "Durung ana rekomendasi",
+  "you.empty_how": "Wènèhana rating sawetara sérial manèh sing wis sampéyan tonton, supaya ana dhasaré.",
+  "you.empty_how.movie": "Wènèhana rating sawetara film manèh sing wis sampéyan tonton, supaya ana dhasaré.",
+  "you.empty_away": "HolyArrs saiki ora bisa nggolèk sérial. Rekomendasi sampéyan bakal teka yèn wis bisa.",
+  "you.empty_away.movie": "HolyArrs saiki ora bisa nggolèk film. Rekomendasi sampéyan bakal teka yèn wis bisa.",
+  "you.empty_go": "Menyang Sérialku",
+  "you.empty_go.movie": "Menyang Filmku",
+  "you.list": "Pilih saka dhaptar"
+}

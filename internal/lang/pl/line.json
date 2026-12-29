@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Ostatnie kliknięcie mogło się nie zapisać. Kontynuuj i sprawdź.",
+  "line.search_away": "Wyszukiwarka nie odpowiada. Spróbuj ponownie za chwilę.",
+  "line.search_off": "Seriale są wyłączone w HolyArrs.",
+  "line.search_off.movie": "Filmy są wyłączone w HolyArrs.",
+  "line.undo_late": "W międzyczasie zapisało się coś innego, więc tutaj nie da się już tego cofnąć.",
+  "line.no_name": "Serial {id} w TMDB",
+  "line.no_name.movie": "Film {id} w TMDB"
+}

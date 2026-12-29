@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Oxirgi bosishingiz saqlanmagan boʻlishi mumkin. “Davom etish” tugmasini bosib, tekshirib koʻring.",
+  "line.search_away": "Qidiruvdan javob kelmadi. Birozdan soʻng qayta urinib koʻring.",
+  "line.search_off": "HolyArrsda seriallar oʻchirib qoʻyilgan.",
+  "line.search_off.movie": "HolyArrsda filmlar oʻchirib qoʻyilgan.",
+  "line.undo_late": "Shundan keyin boshqa narsa saqlangan, shuning uchun buni endi bu yerda qaytarib boʻlmaydi.",
+  "line.no_name": "TMDBdagi {id} raqamli serial",
+  "line.no_name.movie": "TMDBdagi {id} raqamli film"
+}

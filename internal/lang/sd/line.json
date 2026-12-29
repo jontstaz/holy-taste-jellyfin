@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "ٿي سگھي ٿو ته توهان جو آخري ڪلڪ محفوظ نه ٿيو هجي. “جاري رکو” دٻايو ۽ ڏسو.",
+  "line.search_away": "ڳولا جو ڪو جواب نه آيو. ٿوري دير ۾ ٻيهر ڪوشش ڪريو.",
+  "line.search_off": "HolyArrs ۾ ٽي وي شو بند ڪيل آهن.",
+  "line.search_off.movie": "HolyArrs ۾ فلمون بند ڪيل آهن.",
+  "line.undo_late": "ان کانپوءِ ٻيو ڪجھ محفوظ ٿي چڪو آهي، تنهنڪري هاڻي هتان اڻڪري نٿو سگھجي.",
+  "line.no_name": "TMDB تي شو {id}",
+  "line.no_name.movie": "TMDB تي فلم {id}"
+}

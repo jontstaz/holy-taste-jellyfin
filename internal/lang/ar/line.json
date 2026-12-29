@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "ربما لم تُحفظ آخر ضغطة. اضغط «متابعة» وتحقّق.",
+  "line.search_away": "لم يأتِ رد على البحث. حاول مرة أخرى بعد قليل.",
+  "line.search_off": "المسلسلات معطّلة في HolyArrs.",
+  "line.search_off.movie": "الأفلام معطّلة في HolyArrs.",
+  "line.undo_late": "حُفظ شيء آخر بعد ذلك، لذا لم يعد التراجع ممكنًا هنا.",
+  "line.no_name": "المسلسل رقم {id} على TMDB",
+  "line.no_name.movie": "الفيلم رقم {id} على TMDB"
+}

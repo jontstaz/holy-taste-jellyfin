@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Sinu viimane klõps ei pruukinud salvestuda. Vajuta „Jätka“ ja vaata üle.",
+  "line.search_away": "Otsing ei saanud vastust. Proovi hetke pärast uuesti.",
+  "line.search_off": "Telesarjad on HolyArrsis välja lülitatud.",
+  "line.search_off.movie": "Filmid on HolyArrsis välja lülitatud.",
+  "line.undo_late": "Vahepeal on salvestatud midagi muud, seega siin seda enam tagasi võtta ei saa.",
+  "line.no_name": "Sari {id} TMDB-s",
+  "line.no_name.movie": "Film {id} TMDB-s"
+}

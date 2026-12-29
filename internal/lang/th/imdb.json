@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} โหวต)",
+  "imdb.only.other": "IMDb {score} จากแค่ {n} โหวตในตอนนี้",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score} โหวตน้อย",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

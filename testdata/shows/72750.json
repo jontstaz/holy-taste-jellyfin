@@ -1,0 +1,150 @@
+{
+ "tmdb_id": "72750",
+ "kind": "show",
+ "name": "Killing Eve",
+ "year": 2018,
+ "overview": "A stand-in for what Killing Eve is about. Here it would mention london, england, based on novel or book, obsession, psychopath. There is more to say on female protagonist, female assassin, lgbt, psycho killer.",
+ "poster": "https://image.tmdb.org/t/p/w500/4wKhTVw8aGq5AZMa0Q1spERdi7n.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/2eR0H27Us1tvbjd95oW7WhiKioC.jpg",
+ "genres": [
+  "Crime",
+  "Drama"
+ ],
+ "keywords": [
+  "london, england",
+  "based on novel or book",
+  "obsession",
+  "psychopath",
+  "female protagonist",
+  "female assassin",
+  "lgbt",
+  "psycho killer",
+  "questioning",
+  "reflective",
+  "torture victim",
+  "spy story",
+  "psychological",
+  "sapphic",
+  "offbeat",
+  "thriller"
+ ],
+ "votes": 1630,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 8
+  },
+  {
+   "number": 2,
+   "episode_count": 8
+  },
+  {
+   "number": 3,
+   "episode_count": 8
+  },
+  {
+   "number": 4,
+   "episode_count": 8
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "72748",
+   "kind": "show",
+   "name": "Strike",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg"
+  },
+  {
+   "tmdb_id": "78191",
+   "kind": "show",
+   "name": "You",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/oANi0vEE92nuijiZQgPZ88FSxqQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wY1US9I51xxkwDJXQp6ktmhfh2Z.jpg"
+  },
+  {
+   "tmdb_id": "241372",
+   "kind": "show",
+   "name": "56 Days",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/sdJLbucggwGj8NdX0UN2zt1Vwmn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dnEljhBkw53ra7tEl2JNKGrI0wk.jpg"
+  },
+  {
+   "tmdb_id": "16343",
+   "kind": "show",
+   "name": "Above Suspicion",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/2ms6LrCx3RowpeGg2PWZq0XEY2Y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xdP6R4Lk1DGL099ieoAlwoc87Zm.jpg"
+  },
+  {
+   "tmdb_id": "1426",
+   "kind": "show",
+   "name": "Luther",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/hDxOMX8zzH1FiqKWVBzNaYGBkle.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A2qdFRq9oJDC5E7fbgSS4POUMDF.jpg"
+  },
+  {
+   "tmdb_id": "135868",
+   "kind": "show",
+   "name": "The Patient",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/fB1848j0pvNnYilXB0ho5OCfiIz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ioUbRvVdl8utMHEHknFhiJuqc1G.jpg"
+  },
+  {
+   "tmdb_id": "40008",
+   "kind": "show",
+   "name": "Hannibal",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mCwQJqyuCFlbFyJR5sWg3PqtHEN.jpg"
+  },
+  {
+   "tmdb_id": "213306",
+   "kind": "show",
+   "name": "Cross",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/6hhKdavCEZi8d584ZtIrQIrBvZI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg"
+  },
+  {
+   "tmdb_id": "81358",
+   "kind": "show",
+   "name": "Mr Inbetween",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2INMEKxee4z0mVYpHCS4AdPxgOb.jpg"
+  },
+  {
+   "tmdb_id": "225385",
+   "kind": "show",
+   "name": "Black Doves",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg"
+  },
+  {
+   "tmdb_id": "85385",
+   "kind": "show",
+   "name": "L.A.'s Finest",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/pecfFki7ADklKNuqMrcBD7U9lWc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ojSWom4hbO8RAhMem8jITICrKlD.jpg"
+  },
+  {
+   "tmdb_id": "66023",
+   "kind": "show",
+   "name": "Marcella",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/k0FUUaaHYEcNrcEnIbPcmO6LIIA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/n5ELbp4GXH4nnNkCvQTPH5fetUJ.jpg"
+  }
+ ]
+}

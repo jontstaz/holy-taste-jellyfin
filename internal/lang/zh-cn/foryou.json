@@ -1,0 +1,17 @@
+{
+  "you.fresh": "换一批推荐",
+  "you.answered": "{name}，已回答",
+  "you.done": "今天就这些了",
+  "you.done_rows": "下面几行还有更多剧集。",
+  "you.done_rows.movie": "下面几行还有更多电影。",
+  "you.done_tomorrow": "明天会有新的推荐。",
+  "you.building": "请稍等",
+  "you.empty": "还没有推荐",
+  "you.empty_how": "再给几部看过的剧集评分，推荐才有依据。",
+  "you.empty_how.movie": "再给几部看过的电影评分，推荐才有依据。",
+  "you.empty_away": "HolyArrs 目前无法查询剧集。等恢复后就会有推荐。",
+  "you.empty_away.movie": "HolyArrs 目前无法查询电影。等恢复后就会有推荐。",
+  "you.empty_go": "前往“我的剧集”",
+  "you.empty_go.movie": "前往“我的电影”",
+  "you.list": "从列表中挑选"
+}

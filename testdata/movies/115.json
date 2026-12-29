@@ -1,0 +1,194 @@
+{
+ "tmdb_id": "115",
+ "kind": "movie",
+ "name": "The Big Lebowski",
+ "year": 1998,
+ "overview": "A stand-in for what The Big Lebowski is about. Here it would mention vietnam veteran, white russian, bowling, carpet. There is more to say on nihilism, heart attack, kidnapping, lsd. Then come marijuana, los angeles, california, millionaire, cowboy. Here it would mention ashes, impregnation, bowling team, unemployed. There is more to say on bowling ball, neo-noir, weeds, psychedelic drug.",
+ "poster": "https://image.tmdb.org/t/p/w500/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg",
+ "genres": [
+  "Comedy",
+  "Crime"
+ ],
+ "keywords": [
+  "vietnam veteran",
+  "white russian",
+  "bowling",
+  "carpet",
+  "nihilism",
+  "heart attack",
+  "kidnapping",
+  "lsd",
+  "marijuana",
+  "los angeles, california",
+  "millionaire",
+  "cowboy",
+  "ashes",
+  "impregnation",
+  "bowling team",
+  "unemployed",
+  "bowling ball",
+  "neo-noir",
+  "weeds",
+  "psychedelic drug",
+  "absurd",
+  "amused",
+  "shaggy dog story"
+ ],
+ "runtime_minutes": 117,
+ "status": "Released",
+ "score": 7.9,
+ "votes": 13026,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "175291",
+   "kind": "movie",
+   "name": "Cheap Thrills",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/cnGzB8L2Y4oEyAZ4VvLxAwTRA3N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1jpP5hIgpEX1mZK4uGZEVkwscJo.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "13168",
+   "kind": "movie",
+   "name": "Smiley Face",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/wAhqAPZdBE4uGFpMBJRwY8RqthV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AoZkZ4sMAHH71jjAjI0v7edn3dg.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1226699",
+   "kind": "movie",
+   "name": "The Wrong Girls",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/iEJshwO6g4WKTP4HJgCHRTJMWEd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/opubkXrPWbXKXIv8hBsiamTmKoM.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "18785",
+   "kind": "movie",
+   "name": "The Hangover",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/A0uS9rHR56FeBtpjVki16M5xxSW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "10029",
+   "kind": "movie",
+   "name": "Very Bad Things",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/rYmyRxF5e9fBdgcQScKu0CUtMy5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6kRTT7tsgLU6mzd3KSAR4dKJa93.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "10189",
+   "kind": "movie",
+   "name": "Pineapple Express",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/6E50WjeOYjDZg9HXgPjYdGtY2jG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aO6Z7ErkEoahGFKYdEs4k4ilWFe.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "648579",
+   "kind": "movie",
+   "name": "The Unbearable Weight of Massive Talent",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/aqhLeieyTpTUKPOfZ3jzo2La0Mq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/m0YjB4VfghKey8Ppsmz8qCd0v1m.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "13612",
+   "kind": "movie",
+   "name": "Cheech & Chong's Next Movie",
+   "year": 1980,
+   "poster": "https://image.tmdb.org/t/p/w342/hetHB9L84jOLxajKZLKgaNBRDJ9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/77hMVxYiR5JTeMo0ppU6Kpfhuej.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "188161",
+   "kind": "movie",
+   "name": "A Million Ways to Die in the West",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/1fhAJzhzlaHYAPqiKZN5ap7d5PE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5ZDM988DfYLFPBqy4CNvQ9AXnp4.jpg",
+   "genres": [
+    "Comedy",
+    "Western"
+   ]
+  },
+  {
+   "tmdb_id": "86838",
+   "kind": "movie",
+   "name": "Seven Psychopaths",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/4ukEYAxlSivFcDG6vLxJB6PjTjg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6KrodMTWn9hNZBhrwOYd8snqtVp.jpg",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "138832",
+   "kind": "movie",
+   "name": "We're the Millers",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/qF2LJ0jwWrtXSuT4AFD5OS2IqaT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jxDo3i2f6Ab1XeTWjdNDkkZYEju.jpg",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "11455",
+   "kind": "movie",
+   "name": "Up in Smoke",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/iT3xkm4m3aZ6Tsh8dOF1eP8zt8f.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eEG0Wq8TFg11HFuaKnetw0dQNUy.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ]
+  }
+ ]
+}

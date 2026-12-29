@@ -1,0 +1,20 @@
+{
+  "app.description": "Upoznaje tvoj ukus i pronalazi ti još onoga što voliš.",
+  "app.recovered": "Tvoji sačuvani odgovori bili su oštećeni, pa {app} sada koristi kopiju sačuvanu neposredno prije toga. Posljednji odgovor možda nedostaje.",
+  "app.lost": "Tvoji sačuvani odgovori nepopravljivo su oštećeni, pa {app} kreće ispočetka. Oštećene datoteke su i dalje u folderu s podacima ovog dodatka.",
+  "app.trouble": "Nije uspjelo. Pokušaj ponovo.",
+  "app.carry_on": "Nastavi",
+  "app.starting": "{app} traži serije koje bi te mogle oduševiti.",
+  "app.starting.movie": "{app} traži filmove koji bi te mogli oduševiti.",
+  "tab.you": "Za tebe",
+  "tab.want": "Želim gledati",
+  "tab.mine": "Moje serije",
+  "tab.mine.movie": "Moji filmovi",
+  "side.label": "Serije ili filmovi",
+  "side.show": "Serije",
+  "side.movie": "Filmovi",
+  "kind.show": "Serija",
+  "kind.movie": "Film",
+  "say.undo": "Poništi",
+  "say.close": "Zatvori"
+}

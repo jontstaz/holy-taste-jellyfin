@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Montre lòt sijesyon",
+  "you.answered": "{name}, ou reponn deja",
+  "you.done": "Se tout pou kounye a",
+  "you.done_rows": "Gen toujou plis seri nan ranje anba yo.",
+  "you.done_rows.movie": "Gen toujou plis fim nan ranje anba yo.",
+  "you.done_tomorrow": "Nouvo sijesyon ap vini demen.",
+  "you.building": "Yon ti moman",
+  "you.empty": "Poko gen sijesyon",
+  "you.empty_how": "Evalye kèk lòt seri ou te gade, pou gen yon baz pou sijesyon yo.",
+  "you.empty_how.movie": "Evalye kèk lòt fim ou te gade, pou gen yon baz pou sijesyon yo.",
+  "you.empty_away": "HolyArrs pa ka chèche seri kounye a. Sijesyon ou yo ap vini lè li kapab.",
+  "you.empty_away.movie": "HolyArrs pa ka chèche fim kounye a. Sijesyon ou yo ap vini lè li kapab.",
+  "you.empty_go": "Ale nan Seri mwen yo",
+  "you.empty_go.movie": "Ale nan Fim mwen yo",
+  "you.list": "Chwazi nan yon lis"
+}

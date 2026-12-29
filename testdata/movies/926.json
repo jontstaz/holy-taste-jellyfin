@@ -1,0 +1,197 @@
+{
+ "tmdb_id": "926",
+ "kind": "movie",
+ "name": "Galaxy Quest",
+ "year": 1999,
+ "overview": "A stand-in for what Galaxy Quest is about. Here it would mention spacecraft, teleportation, space battle, time travel. There is more to say on parody, alien, spoof, fans. Then come fan convention, actor, tv show, humanoid alien. Here it would mention galaxy quest, suspenseful, cheerful, exhilarated. There is more to say on spacecraft, teleportation, space battle, time travel. Then come parody, alien, spoof, fans. Here it would mention fan convention, actor, tv show, humanoid alien. There is more to say on galaxy quest, suspenseful, cheerful, exhilarated.",
+ "poster": "https://image.tmdb.org/t/p/w500/fZXSwgZknp81vmciTb86rw0MejV.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/yzQ0mkz1OUJKtUK1NWp53jiGcaJ.jpg",
+ "genres": [
+  "Comedy",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "keywords": [
+  "spacecraft",
+  "teleportation",
+  "space battle",
+  "time travel",
+  "parody",
+  "alien",
+  "spoof",
+  "fans",
+  "fan convention",
+  "actor",
+  "tv show",
+  "humanoid alien",
+  "galaxy quest",
+  "suspenseful",
+  "cheerful",
+  "exhilarated"
+ ],
+ "runtime_minutes": 102,
+ "status": "Released",
+ "score": 7.1,
+ "votes": 2757,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "11379",
+   "kind": "movie",
+   "name": "The Adventures of Buckaroo Banzai Across the 8th Dimension",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/jWZh2ChereoxKgTl3AmSAKNpnmO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rYla2HuNYbuVU0ZhszkjtGDw3si.jpg",
+   "genres": [
+    "Science Fiction",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "13475",
+   "kind": "movie",
+   "name": "Star Trek",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/lV5OpzAss1z06YNagOVap1I35mH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1518204",
+   "kind": "movie",
+   "name": "Allen",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "3604",
+   "kind": "movie",
+   "name": "Flash Gordon",
+   "year": 1980,
+   "poster": "https://image.tmdb.org/t/p/w342/eTdEaRjtVnFbd5KVhxLRfbYW46e.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fU92iWyQbysjAQmkfkuFxNlWzz1.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "957",
+   "kind": "movie",
+   "name": "Spaceballs",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/kNbaxEsnCyWBTfANVPHayujBsxp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5j77rB8NRa7lXuu1Sgmm6wfgrzZ.jpg",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "152",
+   "kind": "movie",
+   "name": "Star Trek: The Motion Picture",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rPaOAtK6OpnHQ9r61WPM4WWNxaH.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "75612",
+   "kind": "movie",
+   "name": "Oblivion",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "602",
+   "kind": "movie",
+   "name": "Independence Day",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/p0BPQGSPoSa8Ml0DAf2mB2kCU0R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kFI1oF6KVnLEbUT7yLIbKXeyvu.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "44801",
+   "kind": "movie",
+   "name": "Real Men",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/48RNciPt5K9myWDPcfNhLWUYLgf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/57f96GAYR25Olk7EdV3cT7LHdsV.jpg",
+   "genres": [
+    "Comedy",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "10942",
+   "kind": "movie",
+   "name": "Babylon 5: The Gathering",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/1eRyJK9ImrmXqSkGXVO7OlDNrYq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ow1yVoMli073S1ALVinxrJkESa6.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "348350",
+   "kind": "movie",
+   "name": "Solo: A Star Wars Story",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7LZ0K4FsALrt7OeNIGOVLNuKQRU.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "9070",
+   "kind": "movie",
+   "name": "Mighty Morphin Power Rangers: The Movie",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/pcLbHqs80dchv0byHivhdwHKEup.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7n6RzJfPGnSGsHidO2gUWYgs1TT.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction",
+    "Fantasy"
+   ]
+  }
+ ]
+}

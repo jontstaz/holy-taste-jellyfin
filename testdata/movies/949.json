@@ -1,0 +1,237 @@
+{
+ "tmdb_id": "949",
+ "kind": "movie",
+ "name": "Heat",
+ "year": 1995,
+ "overview": "A stand-in for what Heat is about. Here it would mention robbery, chase, suicide attempt, gangster. There is more to say on obsession, detective, heist, remake. Then come thief, honor, murder, betrayal. Here it would mention gang, los angeles, california, cat and mouse, bank robbery. There is more to say on criminal mastermind, ex-con, one last job, loner.",
+ "poster": "https://image.tmdb.org/t/p/w500/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Action"
+ ],
+ "keywords": [
+  "robbery",
+  "chase",
+  "suicide attempt",
+  "gangster",
+  "obsession",
+  "detective",
+  "heist",
+  "remake",
+  "thief",
+  "honor",
+  "murder",
+  "betrayal",
+  "gang",
+  "los angeles, california",
+  "cat and mouse",
+  "bank robbery",
+  "criminal mastermind",
+  "ex-con",
+  "one last job",
+  "loner",
+  "bank job",
+  "aggressive",
+  "neo-noir",
+  "crime epic",
+  "absurd",
+  "antagonistic"
+ ],
+ "runtime_minutes": 170,
+ "status": "Released",
+ "score": 8,
+ "votes": 9084,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "1048282",
+  "name": "Heat Collection",
+  "parts": [
+   {
+    "tmdb_id": "949",
+    "kind": "movie",
+    "name": "Heat",
+    "year": 1995,
+    "poster": "https://image.tmdb.org/t/p/w342/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+    "genres": [
+     "Crime",
+     "Drama",
+     "Action"
+    ]
+   },
+   {
+    "tmdb_id": "1047807",
+    "kind": "movie",
+    "name": "Heat 2",
+    "poster": "https://image.tmdb.org/t/p/w342/dsxz7u689tdJy9IUbd3SVCEoziz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/c5nP3XidbWbmRsS2YFWZVaQzDic.jpg",
+    "genres": [
+     "Crime",
+     "Drama",
+     "Action"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "11826",
+   "kind": "movie",
+   "name": "Sexy Beast",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/xTfCZTzhgHNAR1pf5D49WH4buI5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yYUGy4MDM6jbJoamlfo3HT6Guhy.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1458215",
+   "kind": "movie",
+   "name": "The Gentleman Thief",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/oMutDMODnbCZf46w0dK4wncQmDB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "10623",
+   "kind": "movie",
+   "name": "Cradle 2 the Grave",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/8iXpVITXenqPG8gQ0lCFpUMtZIx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qG0sMpn3Rzx0d3LkFSPQdt9tXOb.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1146344",
+   "kind": "movie",
+   "name": "Misdirection",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pgVvGaqM77sQR90OeMMVNvQAxbg.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "5916",
+   "kind": "movie",
+   "name": "The Getaway",
+   "year": 1972,
+   "poster": "https://image.tmdb.org/t/p/w342/8SvnGUJsr16zUJ2CN7ONX1ZWtZ8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3zoxrDh1XDr83M1gfb2YII7iUui.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "26124",
+   "kind": "movie",
+   "name": "Face",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/egPYnvwTRTzoEAQ7zC6mRzOfFcW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qOe7JSx1ucYs1pRvddzDbsSc05g.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "17134",
+   "kind": "movie",
+   "name": "12 Rounds",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/7k7qhrO57sVoBLrNo5HYoTp24sT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c2EpOiIhpMtGCnG6HyHgbpyryPd.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "763285",
+   "kind": "movie",
+   "name": "Ambulance",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/hUbgg3mMSbY9PlpTxBo4IFUVSd6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/peJmavN1H3Js9SiqQbPNs8Hgwgr.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1170944",
+   "kind": "movie",
+   "name": "Heist 88",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/4ueFteb6V38fnSWTN4jIbLOlMlM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u6JGnIabQslWMzX03hb3weEbvx0.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "119283",
+   "kind": "movie",
+   "name": "Parker",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/ocTaizFzASVPClHsx6VRBi5yP9Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7ZUluM7tUW0nRD3WXkmAF5kDfB9.jpg",
+   "genres": [
+    "Action",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "604685",
+   "kind": "movie",
+   "name": "Den of Thieves 2: Pantera",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/rxcyxxarD17xMliStDEhM6y2AYQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1mCEzHxDcJdkM3Ye7CTeZ04HVBB.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "351901",
+   "kind": "movie",
+   "name": "12 Rounds 3: Lockdown",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/3wAIu7q72mINXVplVnU6pMbZmQQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nbmZsmhSpuz2hV3agE3y6MOxdZr.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  }
+ ]
+}

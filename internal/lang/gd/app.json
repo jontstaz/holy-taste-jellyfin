@@ -1,0 +1,20 @@
+{
+  "app.description": "Ionnsaichidh e na chòrdas glan riut, is lorgaidh e barrachd dheth dhut.",
+  "app.recovered": "Chaidh na freagairtean a shàbhail thu a mhilleadh, agus mar sin chaidh {app} air ais dhan leth-bhreac a bh’ ann dìreach roimhe. Dh’fhaodadh gu bheil an fhreagairt mu dheireadh a dhìth.",
+  "app.lost": "Chaidh na freagairtean a shàbhail thu a mhilleadh is cha ghabh an càradh, agus mar sin tòisichidh {app} às ùr. Tha na faidhlichean millte fhathast sa phasgan dàta aige.",
+  "app.trouble": "Cha do dh’obraich sin. Feuch ris a-rithist.",
+  "app.carry_on": "Lean air adhart",
+  "app.starting": "Tha {app} a’ lorg phrògraman a dh’fhaodadh còrdadh glan riut.",
+  "app.starting.movie": "Tha {app} a’ lorg fhilmichean a dh’fhaodadh còrdadh glan riut.",
+  "tab.you": "Dhutsa",
+  "tab.want": "Ri choimhead",
+  "tab.mine": "Mo phrògraman",
+  "tab.mine.movie": "M’ fhilmichean",
+  "side.label": "Prògraman no filmichean",
+  "side.show": "Prògraman TBh",
+  "side.movie": "Filmichean",
+  "kind.show": "Prògram",
+  "kind.movie": "Film",
+  "say.undo": "Neo-dhèan",
+  "say.close": "Dùin"
+}

@@ -1,0 +1,20 @@
+{
+  "app.description": "Uczy się, co uwielbiasz, i znajduje tego więcej.",
+  "app.recovered": "Zapisane odpowiedzi były uszkodzone, więc {app} wraca do kopii sprzed chwili. Może brakować ostatniej odpowiedzi.",
+  "app.lost": "Zapisanych odpowiedzi nie dało się uratować, więc {app} zaczyna od nowa. Uszkodzone pliki nadal są w folderze z danymi.",
+  "app.trouble": "Nie udało się. Spróbuj ponownie.",
+  "app.carry_on": "Kontynuuj",
+  "app.starting": "{app} szuka seriali, które możesz pokochać.",
+  "app.starting.movie": "{app} szuka filmów, które możesz pokochać.",
+  "tab.you": "Dla ciebie",
+  "tab.want": "Do obejrzenia",
+  "tab.mine": "Moje seriale",
+  "tab.mine.movie": "Moje filmy",
+  "side.label": "Seriale czy filmy",
+  "side.show": "Seriale",
+  "side.movie": "Filmy",
+  "kind.show": "Serial",
+  "kind.movie": "Film",
+  "say.undo": "Cofnij",
+  "say.close": "Zamknij"
+}

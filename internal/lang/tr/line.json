@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Son tıklaman kaydedilmemiş olabilir. “Devam et” düğmesine basıp bir bak.",
+  "line.search_away": "Aramadan yanıt gelmedi. Birazdan tekrar dene.",
+  "line.search_off": "HolyArrs'ta diziler kapalı.",
+  "line.search_off.movie": "HolyArrs'ta filmler kapalı.",
+  "line.undo_late": "O zamandan beri başka bir şey kaydedildi, bu yüzden bu artık burada geri alınamaz.",
+  "line.no_name": "TMDB'de {id} numaralı dizi",
+  "line.no_name.movie": "TMDB'de {id} numaralı film"
+}

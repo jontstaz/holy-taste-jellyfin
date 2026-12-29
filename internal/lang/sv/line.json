@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Ditt senaste klick kanske inte sparades. Tryck på ”Fortsätt” och kontrollera.",
+  "line.search_away": "Sökningen fick inget svar. Försök igen om en liten stund.",
+  "line.search_off": "TV-serier är avstängda i HolyArrs.",
+  "line.search_off.movie": "Filmer är avstängda i HolyArrs.",
+  "line.undo_late": "Något annat har sparats sedan dess, så det här går inte längre att ångra här.",
+  "line.no_name": "Serie {id} på TMDB",
+  "line.no_name.movie": "Film {id} på TMDB"
+}

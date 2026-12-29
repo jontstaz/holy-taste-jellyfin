@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} (ຄົນໂຫວດ: {votes})",
+  "imdb.only.other": "IMDb {score}, ຫາກໍມີ {n} ໂຫວດ",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ໂຫວດໜ້ອຍ",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

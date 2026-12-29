@@ -1,0 +1,246 @@
+{
+ "tmdb_id": "392044",
+ "kind": "movie",
+ "name": "Murder on the Orient Express",
+ "year": 2017,
+ "overview": "A stand-in for what Murder on the Orient Express is about. Here it would mention princess, based on novel or book, venice, italy, professor.",
+ "poster": "https://image.tmdb.org/t/p/w500/7GtdJU6iAg6fjQu3E3zta3bIAQh.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/IQyEvPTYvrzsa7qstRj6VLQupr.jpg",
+ "genres": [
+  "Mystery",
+  "Drama",
+  "Crime"
+ ],
+ "keywords": [
+  "princess",
+  "based on novel or book",
+  "venice, italy",
+  "professor",
+  "detective",
+  "investigation",
+  "orient express",
+  "knife",
+  "europe",
+  "remake",
+  "murder",
+  "snow",
+  "whodunit",
+  "train",
+  "stabbing",
+  "alps mountains",
+  "murder mystery",
+  "1930s",
+  "steam train",
+  "istanbul"
+ ],
+ "runtime_minutes": 114,
+ "status": "Released",
+ "score": 6.7,
+ "votes": 10960,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "735384",
+  "name": "Hercule Poirot (Kenneth Branagh) Collection",
+  "parts": [
+   {
+    "tmdb_id": "392044",
+    "kind": "movie",
+    "name": "Murder on the Orient Express",
+    "year": 2017,
+    "poster": "https://image.tmdb.org/t/p/w342/7GtdJU6iAg6fjQu3E3zta3bIAQh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/IQyEvPTYvrzsa7qstRj6VLQupr.jpg",
+    "genres": [
+     "Mystery",
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "505026",
+    "kind": "movie",
+    "name": "Death on the Nile",
+    "year": 2022,
+    "poster": "https://image.tmdb.org/t/p/w342/kVr5zIAFSPRQ57Y1zE7KzmhzdMQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lRbDyjI7HEaXxflFQbYpqHRGFBJ.jpg",
+    "genres": [
+     "Mystery",
+     "Crime",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "945729",
+    "kind": "movie",
+    "name": "A Haunting in Venice",
+    "year": 2023,
+    "poster": "https://image.tmdb.org/t/p/w342/l6iwxT0NbVw6QiF08YTIuTnXS82.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qB9wshRySHgN2MibLOlsW6YalqD.jpg",
+    "genres": [
+     "Mystery",
+     "Thriller",
+     "Crime"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "4176",
+   "kind": "movie",
+   "name": "Murder on the Orient Express",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/6tHXXo9kciCKGp3kF0ffY9mjuOA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tAXK5R0ytrN2l2qgGfyxums5J0w.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "6103",
+   "kind": "movie",
+   "name": "Thirteen at Dinner",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/id2wDf7mKgI5oHIRefIz31hhrXC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7OUMUPYW1EZ34WdY6mnCWpV0jZd.jpg",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "505026",
+   "kind": "movie",
+   "name": "Death on the Nile",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/kVr5zIAFSPRQ57Y1zE7KzmhzdMQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lRbDyjI7HEaXxflFQbYpqHRGFBJ.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "845",
+   "kind": "movie",
+   "name": "Strangers on a Train",
+   "year": 1951,
+   "poster": "https://image.tmdb.org/t/p/w342/ihC083U7ef56Ui4x0P0dobojrZ1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8Tnn2UOlecCKNLKG8ZK5Mu6bK94.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "480853",
+   "kind": "movie",
+   "name": "Nancy",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/7QVEeeI6LBgaCJEFPK2mFvb6uhI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/huj4JSR6tJMuZkS7uho3gMeVfQl.jpg",
+   "genres": [
+    "Mystery",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "35006",
+   "kind": "movie",
+   "name": "The Mask of Dimitrios",
+   "year": 1944,
+   "poster": "https://image.tmdb.org/t/p/w342/wsf399maXMnhOWfQSjOxErURxzN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tjfLCnhJOpEpgAu4Nf9iGLvtUfy.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "6028",
+   "kind": "movie",
+   "name": "The Mirror Crack'd",
+   "year": 1980,
+   "poster": "https://image.tmdb.org/t/p/w342/5rirt2BbnEDzgWfUzsAew0qHm1N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zAd78FMw4U9ltGD01AKs3qnLZXf.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "661329",
+   "kind": "movie",
+   "name": "Riddled with Deceit: A Martha's Vineyard Mystery",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bcJhfQanCg6eCZuF95Vu6foeJin.jpg",
+   "genres": [
+    "Mystery",
+    "Drama",
+    "Crime",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "494466",
+   "kind": "movie",
+   "name": "Last Scene Alive: An Aurora Teagarden Mystery",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/bkNm43jTxBuv46SKUOtIS5enFpA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zQBosNXsl8YG1IBnrdVHEHH4lsd.jpg",
+   "genres": [
+    "Mystery",
+    "TV Movie",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "793425",
+   "kind": "movie",
+   "name": "Aurora Teagarden Mysteries: How to Con A Con",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x6xW6NDzOr5M84vukaFY8GrpEw8.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "4780",
+   "kind": "movie",
+   "name": "Obsession",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/a0bOKTldOJVJivmPNGBHfMYJU9x.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kjIgQmRlgBI1u2YvjW7EcorzHbf.jpg",
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "20408",
+   "kind": "movie",
+   "name": "Terror by Night",
+   "year": 1946,
+   "poster": "https://image.tmdb.org/t/p/w342/cjGgLJ2GViKy0bla8OfaAhOBAJw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xMm9Bb8EqJuceDYkEWRjJlZElVI.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  }
+ ]
+}

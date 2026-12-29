@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} (မဲအရေအတွက် {votes})",
+  "imdb.only.other": "IMDb {score}၊ ယခုထိ မဲ {n} မဲသာ ရှိသေးသည်",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}၊ မဲနည်း",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

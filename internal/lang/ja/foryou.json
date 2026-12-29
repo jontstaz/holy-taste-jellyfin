@@ -1,0 +1,17 @@
+{
+  "you.fresh": "新しいおすすめを表示",
+  "you.answered": "{name}、回答済み",
+  "you.done": "今回はここまでです",
+  "you.done_rows": "下の列には、まだまだ番組があります。",
+  "you.done_rows.movie": "下の列には、まだまだ映画があります。",
+  "you.done_tomorrow": "新しいおすすめは明日届きます。",
+  "you.building": "少々お待ちください",
+  "you.empty": "おすすめはまだありません",
+  "you.empty_how": "おすすめの手がかりになるように、見た番組をもう少し評価してください。",
+  "you.empty_how.movie": "おすすめの手がかりになるように、見た映画をもう少し評価してください。",
+  "you.empty_away": "現在、HolyArrs で番組を検索できません。できるようになったら、おすすめが表示されます。",
+  "you.empty_away.movie": "現在、HolyArrs で映画を検索できません。できるようになったら、おすすめが表示されます。",
+  "you.empty_go": "マイ番組へ",
+  "you.empty_go.movie": "マイ映画へ",
+  "you.list": "リストから選ぶ"
+}

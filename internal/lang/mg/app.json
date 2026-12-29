@@ -1,0 +1,20 @@
+{
+  "app.description": "Mianatra izay tianao, ary mitady hafa mitovy aminy ho anao.",
+  "app.recovered": "Simba ny valinteny voatahirinao, ka niverina tamin'ny dika teo alohany ny {app}. Mety tsy ao ny valinteny farany.",
+  "app.lost": "Simba tsy azo amboarina intsony ny valinteny voatahirinao, ka manomboka indray ny {app}. Mbola ao amin'ny lahatahiry misy ny angonany ireo rakitra simba.",
+  "app.trouble": "Tsy nandeha izany. Andramo indray.",
+  "app.carry_on": "Tohizo",
+  "app.starting": "Mitady andian-tantara mety ho tianao ny {app}.",
+  "app.starting.movie": "Mitady sarimihetsika mety ho tianao ny {app}.",
+  "tab.you": "Ho anao",
+  "tab.want": "Te hijery",
+  "tab.mine": "Andian-tantarako",
+  "tab.mine.movie": "Sarimihetsiko",
+  "side.label": "Andian-tantara sa sarimihetsika",
+  "side.show": "Andian-tantara",
+  "side.movie": "Sarimihetsika",
+  "kind.show": "Andian-tantara",
+  "kind.movie": "Sarimihetsika",
+  "say.undo": "Foano",
+  "say.close": "Akatony"
+}

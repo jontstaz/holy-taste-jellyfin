@@ -1,0 +1,15 @@
+{"MediaContainer": {"size": 13, "totalSize": 13, "offset": 0, "viewGroup": "episode", "librarySectionID": 2, "Metadata": [
+ {"ratingKey": "1001", "grandparentRatingKey": "100", "parentRatingKey": "1000", "type": "episode", "title": "One", "index": 1, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764403200, "duration": 3540000, "Media": [{"id": 1, "duration": 3540000}]},
+ {"ratingKey": "1002", "grandparentRatingKey": "100", "type": "episode", "title": "Two", "index": 2, "parentIndex": 1, "viewCount": 2, "lastViewedAt": 1764489600, "duration": 3900000},
+ {"ratingKey": "1003", "grandparentRatingKey": "100", "type": "episode", "title": "Three", "index": 3, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764576000, "duration": 3720000},
+ {"ratingKey": "1101", "grandparentRatingKey": 110, "type": "episode", "title": "A", "index": "1", "parentIndex": "1", "viewCount": "1", "lastViewedAt": "1764576000", "duration": "2640000", "userRating": "9"},
+ {"ratingKey": "1102", "grandparentRatingKey": 110, "type": "episode", "title": "B", "index": 2, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764579600, "duration": 2640000, "userRating": 9.0},
+ {"ratingKey": "1103", "grandparentRatingKey": 110, "type": "episode", "title": "C", "index": 3, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764662400, "userRating": 10.0},
+ {"ratingKey": "1104", "grandparentRatingKey": 110, "type": "episode", "title": "A special", "index": 1, "parentIndex": 0, "viewCount": 1, "lastViewedAt": 1764666000, "duration": 5400000, "userRating": 2.0},
+ {"ratingKey": "1105", "grandparentRatingKey": 110, "type": "episode", "title": "Half seen", "index": 4, "parentIndex": 1, "viewOffset": 600000, "lastViewedAt": 1764669600, "duration": 2640000},
+ {"ratingKey": "1201", "grandparentRatingKey": "120", "type": "episode", "title": "Pilot", "index": 1, "parentIndex": 1, "viewCount": 1, "duration": 1380000},
+ {"ratingKey": "1301", "grandparentRatingKey": "130", "type": "episode", "title": "Downsize", "index": 1, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764576000, "duration": 1740000},
+ {"ratingKey": "1601", "grandparentRatingKey": "160", "type": "episode", "title": "The Target", "index": 1, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764576000, "duration": 3720000},
+ {"ratingKey": "1701", "grandparentRatingKey": "170", "type": "episode", "title": "Only a special", "index": 1, "parentIndex": 0, "viewCount": 1, "lastViewedAt": 1764576000, "duration": 1740000},
+ {"ratingKey": "9999", "grandparentRatingKey": "998", "type": "episode", "title": "Its show is gone", "index": 1, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764576000}
+]}}

@@ -1,0 +1,180 @@
+{
+ "tmdb_id": "484",
+ "kind": "show",
+ "name": "Murder, She Wrote",
+ "year": 1984,
+ "overview": "A stand-in for what Murder, She Wrote is about. Here it would mention detective, maine, writer, investigator. There is more to say on elderly, mystery writer, mysterious, criminal consultant.",
+ "poster": "https://image.tmdb.org/t/p/w500/3UxBFG4fiuZ0P9n2sCrjXh64Avy.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/eciikZDLyEBQanGh3zpGNuYHtQ3.jpg",
+ "genres": [
+  "Mystery",
+  "Crime",
+  "Drama"
+ ],
+ "keywords": [
+  "detective",
+  "maine",
+  "writer",
+  "investigator",
+  "elderly",
+  "mystery writer",
+  "mysterious",
+  "criminal consultant",
+  "amateur sleuth",
+  "comforting",
+  "solve",
+  "sleuth",
+  "cosy crime"
+ ],
+ "votes": 496,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 22
+  },
+  {
+   "number": 4,
+   "episode_count": 22
+  },
+  {
+   "number": 5,
+   "episode_count": 22
+  },
+  {
+   "number": 6,
+   "episode_count": 22
+  },
+  {
+   "number": 7,
+   "episode_count": 22
+  },
+  {
+   "number": 8,
+   "episode_count": 22
+  },
+  {
+   "number": 9,
+   "episode_count": 22
+  },
+  {
+   "number": 10,
+   "episode_count": 21
+  },
+  {
+   "number": 11,
+   "episode_count": 21
+  },
+  {
+   "number": 12,
+   "episode_count": 24
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "799",
+   "kind": "show",
+   "name": "Sherlock Holmes",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/mVmGmdfdWxVZ2vSbC8De0UG5QJW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/klhQxNtnmFg1sqD6N83gT52KX7f.jpg"
+  },
+  {
+   "tmdb_id": "2474",
+   "kind": "show",
+   "name": "A Touch of Frost",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/dgpUNSkIWdU1i9vjc7MQPfGBFLo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wPT3xuLb4OM5IKCAiHiMblxiqX.jpg"
+  },
+  {
+   "tmdb_id": "33001",
+   "kind": "show",
+   "name": "Haven",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/aceumwROgphFLSyOXFfijaoSZJE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jg3iq5KFCVrYHVZrPLqznKW2Fz0.jpg"
+  },
+  {
+   "tmdb_id": "925",
+   "kind": "show",
+   "name": "77 Sunset Strip",
+   "year": 1958,
+   "poster": "https://image.tmdb.org/t/p/w342/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5FrnNiMyQIKeSYRD4hR5b0uRaTF.jpg"
+  },
+  {
+   "tmdb_id": "4177",
+   "kind": "show",
+   "name": "Perry Mason",
+   "year": 1957,
+   "poster": "https://image.tmdb.org/t/p/w342/sK6JvgNFP1ClT4aF4nPAZiDpAdk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iq4BjyVsDxzg24XnjoGP0Xi2Tz5.jpg"
+  },
+  {
+   "tmdb_id": "13427",
+   "kind": "show",
+   "name": "Hetty Wainthropp Investigates",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/tsdtYwBORsbk37ne5AE34ipZYKG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c7PjcjhOZTdUGyFmeBcL1ZfAKL0.jpg"
+  },
+  {
+   "tmdb_id": "1340",
+   "kind": "show",
+   "name": "Banacek",
+   "year": 1972,
+   "poster": "https://image.tmdb.org/t/p/w342/6lJ7GqQ4ebGTjzkG25AZIkuS1BH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wtYUaMLKIr3eoR5UAbf3C1MiZF6.jpg"
+  },
+  {
+   "tmdb_id": "1419",
+   "kind": "show",
+   "name": "Castle",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zOnLMRD3PIhwO5KZmWMVEnLokMo.jpg"
+  },
+  {
+   "tmdb_id": "251597",
+   "kind": "show",
+   "name": "Bookish",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/9StiB7RgLunR7EcMM3i6C9yCUou.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9RsIDovYbf80cJUZwJ4H8ZQbKOc.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "156993",
+   "kind": "show",
+   "name": "Harry Wild",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/aLnxpbhwsJ3XCATDEfFaAmJV80d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qTtEGZdcShTjgj1wsLvJ0OGGh5e.jpg"
+  },
+  {
+   "tmdb_id": "39185",
+   "kind": "show",
+   "name": "Vera",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/yeYImRVVEX6LM2151oEkmNUKLVR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wR5x19DbeD2FiwU2fbYvXVtx1we.jpg"
+  }
+ ]
+}

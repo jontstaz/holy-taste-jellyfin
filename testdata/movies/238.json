@@ -1,0 +1,239 @@
+{
+ "tmdb_id": "238",
+ "kind": "movie",
+ "name": "The Godfather",
+ "year": 1972,
+ "overview": "A stand-in for what The Godfather is about. Here it would mention based on novel or book, loss of loved one, love at first sight, italy. There is more to say on gangster, symbolism, patriarch, europe. Then come organized crime, mafia, religion, revenge motive. Here it would mention crime family, sicilian mafia, religious hypocrisy, gun violence.",
+ "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+ "genres": [
+  "Drama",
+  "Crime"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "loss of loved one",
+  "love at first sight",
+  "italy",
+  "gangster",
+  "symbolism",
+  "patriarch",
+  "europe",
+  "organized crime",
+  "mafia",
+  "religion",
+  "revenge motive",
+  "crime family",
+  "sicilian mafia",
+  "religious hypocrisy",
+  "gun violence",
+  "rise to power",
+  "gang violence",
+  "1940s",
+  "1950s",
+  "mafia war"
+ ],
+ "runtime_minutes": 175,
+ "status": "Released",
+ "score": 8.7,
+ "votes": 24283,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "230",
+  "name": "The Godfather Collection",
+  "parts": [
+   {
+    "tmdb_id": "238",
+    "kind": "movie",
+    "name": "The Godfather",
+    "year": 1972,
+    "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "240",
+    "kind": "movie",
+    "name": "The Godfather Part II",
+    "year": 1974,
+    "poster": "https://image.tmdb.org/t/p/w342/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "242",
+    "kind": "movie",
+    "name": "The Godfather Part III",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w342/lm3pQ2QoQ16pextRsmnUbG2onES.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zNnjHLDtV8Ti3aworltaeaLMov4.jpg",
+    "genres": [
+     "Crime",
+     "Drama",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "240",
+   "kind": "movie",
+   "name": "The Godfather Part II",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "242",
+   "kind": "movie",
+   "name": "The Godfather Part III",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/lm3pQ2QoQ16pextRsmnUbG2onES.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zNnjHLDtV8Ti3aworltaeaLMov4.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1607",
+   "kind": "movie",
+   "name": "A Bronx Tale",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/7Obzc6svsHSR1za0LqzkpwFsEhw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ggzzn1Hf4zBz1VVywpQhGtDxKtA.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "524",
+   "kind": "movie",
+   "name": "Casino",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1013601",
+   "kind": "movie",
+   "name": "The Alto Knights",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/epGF8vv3caKLm6X8PKbD5xirFLa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iveeHEGtkq0dBJZtOcoK650sZ6x.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "398978",
+   "kind": "movie",
+   "name": "The Irishman",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "446791",
+   "kind": "movie",
+   "name": "All the Money in the World",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/q6nE9Hf0ezszjI4DbCxwzQ73MMy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wJLTRnFKAVDDD7ci2L1eVnNJ7aI.jpg",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "26762",
+   "kind": "movie",
+   "name": "The Outfit",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/qDcSuyvNeiDa9C1ghenDTGygsIK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yJKJnf2WMMOIm8EOqbXkqZBrHBY.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "259695",
+   "kind": "movie",
+   "name": "Live by Night",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/bkd46T4RplawnDjpHoI8mhzTLks.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8OCo2aJRWcdnzKkzqplP1V0sgYU.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "769",
+   "kind": "movie",
+   "name": "GoodFellas",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "479",
+   "kind": "movie",
+   "name": "Shaft",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/pn7AE658mAHDS5xOinIeIOF7zBE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sblTwYXpm6Nrl4qewg3526lBdlK.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "169917",
+   "kind": "movie",
+   "name": "A Walk Among the Tombstones",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/k23FPWl97XKpJ1oTaDyADzxWxs6.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

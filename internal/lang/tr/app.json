@@ -1,0 +1,20 @@
+{
+  "app.description": "Neye bayıldığını öğrenir, sana benzerlerini bulur.",
+  "app.recovered": "Kayıtlı yanıtların hasar görmüştü, bu yüzden {app} bir önceki kopyaya döndü. Son yanıtın eksik olabilir.",
+  "app.lost": "Kayıtlı yanıtların onarılamayacak kadar hasar görmüştü, bu yüzden {app} sıfırdan başlıyor. Hasarlı dosyalar hâlâ veri klasöründe duruyor.",
+  "app.trouble": "Olmadı. Tekrar dene.",
+  "app.carry_on": "Devam et",
+  "app.starting": "{app} bayılabileceğin dizileri arıyor.",
+  "app.starting.movie": "{app} bayılabileceğin filmleri arıyor.",
+  "tab.you": "Sana özel",
+  "tab.want": "İzlenecekler",
+  "tab.mine": "Dizilerim",
+  "tab.mine.movie": "Filmlerim",
+  "side.label": "Diziler veya filmler",
+  "side.show": "Diziler",
+  "side.movie": "Filmler",
+  "kind.show": "Dizi",
+  "kind.movie": "Film",
+  "say.undo": "Geri al",
+  "say.close": "Kapat"
+}

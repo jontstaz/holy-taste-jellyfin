@@ -1,0 +1,191 @@
+{
+ "tmdb_id": "788",
+ "kind": "movie",
+ "name": "Mrs. Doubtfire",
+ "year": 1993,
+ "overview": "A stand-in for what Mrs. Doubtfire is about. Here it would mention mask, parent child relationship, san francisco, california, social worker. There is more to say on transvestite, nanny, restaurant, fake identity. Then come custody battle, responsibility, voice acting, divorced couple. Here it would mention apologetic, enchant, frustrated, mask. There is more to say on parent child relationship, san francisco, california, social worker, transvestite.",
+ "poster": "https://image.tmdb.org/t/p/w500/ualFkVe5zYDphGuJv37byW2Suim.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/xAWx1UGc6LEMpao5FaNxgTNljay.jpg",
+ "genres": [
+  "Comedy",
+  "Drama",
+  "Family"
+ ],
+ "keywords": [
+  "mask",
+  "parent child relationship",
+  "san francisco, california",
+  "social worker",
+  "transvestite",
+  "nanny",
+  "restaurant",
+  "fake identity",
+  "custody battle",
+  "responsibility",
+  "voice acting",
+  "divorced couple",
+  "apologetic",
+  "enchant",
+  "frustrated"
+ ],
+ "runtime_minutes": 125,
+ "status": "Released",
+ "score": 7.2,
+ "votes": 6982,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "14926",
+   "kind": "movie",
+   "name": "Uptown Girls",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/r1zk8Dao6N1FDxax4QyC3O1IHpT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mS3RlvaPIOLftOZaW5Droa9L9Yz.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "491418",
+   "kind": "movie",
+   "name": "Instant Family",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xYV1mODz99w7AjKDSQ7h2mzZhVe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hgESQ2sK21j22Yode4w99jfwj44.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "400579",
+   "kind": "movie",
+   "name": "Tully",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/wDI4YXBXolMYi15Qx2kClvdSERM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/808PRFyIR04myiBwBuDlZ0DT2DS.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "35019",
+   "kind": "movie",
+   "name": "Nanny McPhee and the Big Bang",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/9cgHfgBXVZmVR63AhwJ82R1kAFS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cQW6UoDxwwfqIMTVfxdxHk4JLGP.jpg",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "28053",
+   "kind": "movie",
+   "name": "City Island",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/t7LJY2LCcGRLP9E4QbwBkLpZ2W7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vy0vzHqPF4PsEip4IF4zwhKNy4P.jpg",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "2616",
+   "kind": "movie",
+   "name": "Uncle Buck",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/euWPWqpujKQg2KnfBUVkBSZ6kf4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3CVxMRi6jHcLyyblrxn6y4sBubn.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "607259",
+   "kind": "movie",
+   "name": "Fatherhood",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/wvqO1gTAMZIFGi3Ioq1BN6KV95R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/miOnymJ0dN2psWBB8Vleo3fUyrc.jpg",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "93456",
+   "kind": "movie",
+   "name": "Despicable Me 2",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "196867",
+   "kind": "movie",
+   "name": "Annie",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/aKAM9V0izx4VhsdyAdBvAB26UCZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/j3snmrxqxT60FrH1Z8i54fGnHZJ.jpg",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "360606",
+   "kind": "movie",
+   "name": "Adventures in Babysitting",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/t12bYhmv7LIcHT4TGGpW6WaMV2W.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eWCeRLTavVwPt3uOGUF1ewzwH6e.jpg",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Adventure",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "53922",
+   "kind": "movie",
+   "name": "Carbon Copy",
+   "year": 1981,
+   "poster": "https://image.tmdb.org/t/p/w342/gFmDrQ3yHENKHhfk3LH1wClhN14.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xxG51xJVTSJhiBJBZJ7P1zelUt1.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "541305",
+   "kind": "movie",
+   "name": "Kajillionaire",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/fkqJJDb4u9rEyJu8Jm8H1P2mux4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/llMc0bO5G8jpkMqqcLNy7Y8LYBf.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Comedy"
+   ]
+  }
+ ]
+}

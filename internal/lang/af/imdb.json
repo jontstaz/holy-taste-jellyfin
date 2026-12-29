@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (stemme: {votes})",
+  "imdb.only.one": "IMDb {score}, tot dusver net {n} stem",
+  "imdb.only.other": "IMDb {score}, tot dusver net {n} stemme",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, min stemme",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

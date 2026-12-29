@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} សំឡេង)",
+  "imdb.only.other": "IMDb {score} ទើបមានតែ {n} សំឡេងប៉ុណ្ណោះ",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score} សំឡេងតិច",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

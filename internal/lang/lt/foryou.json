@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Nauji pasiūlymai",
+  "you.answered": "{name}, atsakyta",
+  "you.done": "Šiam kartui tiek",
+  "you.done_rows": "Žemiau esančiose eilutėse visada rasite daugiau serialų.",
+  "you.done_rows.movie": "Žemiau esančiose eilutėse visada rasite daugiau filmų.",
+  "you.done_tomorrow": "Rytoj bus naujų pasiūlymų.",
+  "you.building": "Akimirką",
+  "you.empty": "Pasiūlymų dar nėra",
+  "you.empty_how": "Įvertinkite dar kelis matytus serialus, kad būtų kuo remtis.",
+  "you.empty_how.movie": "Įvertinkite dar kelis matytus filmus, kad būtų kuo remtis.",
+  "you.empty_away": "HolyArrs šiuo metu negali ieškoti serialų. Pasiūlymai atsiras, kai paieška vėl veiks.",
+  "you.empty_away.movie": "HolyArrs šiuo metu negali ieškoti filmų. Pasiūlymai atsiras, kai paieška vėl veiks.",
+  "you.empty_go": "Eiti į „Mano serialai“",
+  "you.empty_go.movie": "Eiti į „Mano filmai“",
+  "you.list": "Rinktis iš sąrašo"
+}

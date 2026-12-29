@@ -1,0 +1,136 @@
+{
+ "tmdb_id": "62816",
+ "kind": "show",
+ "name": "Quantico",
+ "year": 2015,
+ "overview": "A stand-in for what Quantico is about. Here it would mention fbi, recruit, attack, framed. There is more to say on quantico, fbi, recruit, attack. Then come framed, quantico, fbi, recruit. Here it would mention attack, framed, quantico, fbi. There is more to say on recruit, attack, framed, quantico.",
+ "poster": "https://image.tmdb.org/t/p/w500/3ofY2mALEiE0QDyRlVOV3sDNMYC.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/3rdQ4cbley3iOIkruTwMKDUzsLj.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Mystery"
+ ],
+ "keywords": [
+  "fbi",
+  "recruit",
+  "attack",
+  "framed",
+  "quantico"
+ ],
+ "votes": 753,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 13
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "213306",
+   "kind": "show",
+   "name": "Cross",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/6hhKdavCEZi8d584ZtIrQIrBvZI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg"
+  },
+  {
+   "tmdb_id": "4057",
+   "kind": "show",
+   "name": "Criminal Minds",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/gigxjNnACiXAfrwoMox5WJFgc0I.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg"
+  },
+  {
+   "tmdb_id": "287238",
+   "kind": "show",
+   "name": "Furious",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/xnxxrEKtBaIcI1ewq50pLkOMU6u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iAOPgUlh7inOebFrUFHAjnFRCGS.jpg"
+  },
+  {
+   "tmdb_id": "45094",
+   "kind": "show",
+   "name": "The Following",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/xkyQduQCbHFkXCThIQEnqsgl2CP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2HpYUipbaIgYhcO3PkllGF9xy5D.jpg"
+  },
+  {
+   "tmdb_id": "2593",
+   "kind": "show",
+   "name": "Without a Trace",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/iNhE283iY7xtS8zCjhSxpTfOzn0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9PBVvl5o88WyKoynCYsws9jkGAl.jpg"
+  },
+  {
+   "tmdb_id": "67744",
+   "kind": "show",
+   "name": "MINDHUNTER",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/fbKE87mojpIETWepSbD5Qt741fp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lpDVJuIro21gtMj9iXMFKHuroZN.jpg"
+  },
+  {
+   "tmdb_id": "47600",
+   "kind": "show",
+   "name": "Rogue",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/fiGa4VkDw9lb2AqKUbZvNd4K1Jw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/d3yH8mpA18XWstykMriaGqRwXTH.jpg"
+  },
+  {
+   "tmdb_id": "46952",
+   "kind": "show",
+   "name": "The Blacklist",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/4HTfd1PhgFUenJxVuBDNdLmdr0c.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg"
+  },
+  {
+   "tmdb_id": "278624",
+   "kind": "show",
+   "name": "Lucky",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg"
+  },
+  {
+   "tmdb_id": "80748",
+   "kind": "show",
+   "name": "FBI",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg"
+  },
+  {
+   "tmdb_id": "228305",
+   "kind": "show",
+   "name": "Task",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/9JdL1aQdAQiyYYQ2xCqbHaEcZt8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hEE8TV5jLQZQnpPN4QmYZ1lCJNq.jpg"
+  },
+  {
+   "tmdb_id": "4040",
+   "kind": "show",
+   "name": "New York Undercover",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/14dtuuJXd3drJZISX4FGbcfOPOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pLC7Iv0YyEn6L1uwgNs4z4hIJyf.jpg"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "你剛才的操作可能沒有儲存。點「繼續」看看。",
+  "line.search_away": "搜尋沒有回應，請稍後再試。",
+  "line.search_off": "HolyArrs 已關閉影集功能。",
+  "line.search_off.movie": "HolyArrs 已關閉電影功能。",
+  "line.undo_late": "之後又儲存了其他變更，這裡已經無法復原這一步。",
+  "line.no_name": "TMDB 上編號 {id} 的影集",
+  "line.no_name.movie": "TMDB 上編號 {id} 的電影"
+}

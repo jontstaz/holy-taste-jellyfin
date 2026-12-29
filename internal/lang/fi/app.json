@@ -1,0 +1,20 @@
+{
+  "app.description": "Oppii, mitä rakastat, ja etsii sinulle lisää samanlaista.",
+  "app.recovered": "Tallennetut vastauksesi olivat vioittuneet, joten {app} palasi vauriota edeltävään kopioon. Viimeisin vastaus voi puuttua.",
+  "app.lost": "Tallennetut vastauksesi vioittuivat korjauskelvottomiksi, joten {app} aloittaa alusta. Vioittuneet tiedostot ovat yhä sen datakansiossa.",
+  "app.trouble": "Se ei onnistunut. Yritä uudelleen.",
+  "app.carry_on": "Jatka",
+  "app.starting": "{app} etsii sarjoja, joita voisit rakastaa.",
+  "app.starting.movie": "{app} etsii elokuvia, joita voisit rakastaa.",
+  "tab.you": "Sinulle",
+  "tab.want": "Haluan katsoa",
+  "tab.mine": "Omat sarjat",
+  "tab.mine.movie": "Omat elokuvat",
+  "side.label": "Sarjat vai elokuvat",
+  "side.show": "TV-sarjat",
+  "side.movie": "Elokuvat",
+  "kind.show": "Sarja",
+  "kind.movie": "Elokuva",
+  "say.undo": "Kumoa",
+  "say.close": "Sulje"
+}

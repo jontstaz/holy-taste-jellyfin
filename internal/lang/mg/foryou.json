@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Asehoy soso-kevitra hafa",
+  "you.answered": "{name}, efa voavaly",
+  "you.done": "Izay aloha izao",
+  "you.done_rows": "Mbola misy andian-tantara hafa foana ao amin'ireo laharana etsy ambany.",
+  "you.done_rows.movie": "Mbola misy sarimihetsika hafa foana ao amin'ireo laharana etsy ambany.",
+  "you.done_tomorrow": "Hisy soso-kevitra vaovao rahampitso.",
+  "you.building": "Andraso kely",
+  "you.empty": "Mbola tsy misy soso-kevitra",
+  "you.empty_how": "Omeo naoty ny andian-tantara vitsivitsy hafa efa nojerenao, mba hisy hiaingana.",
+  "you.empty_how.movie": "Omeo naoty ny sarimihetsika vitsivitsy hafa efa nojerenao, mba hisy hiaingana.",
+  "you.empty_away": "Tsy afaka mitady andian-tantara ny HolyArrs amin'izao. Ho tonga ny soso-kevitra ho anao rehefa afaka manao izany izy.",
+  "you.empty_away.movie": "Tsy afaka mitady sarimihetsika ny HolyArrs amin'izao. Ho tonga ny soso-kevitra ho anao rehefa afaka manao izany izy.",
+  "you.empty_go": "Sokafy ny Andian-tantarako",
+  "you.empty_go.movie": "Sokafy ny Sarimihetsiko",
+  "you.list": "Fidio ao anaty lisitra"
+}

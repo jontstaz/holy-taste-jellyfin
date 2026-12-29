@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} (votu {votes})",
+  "imdb.only.other": "IMDb {score}, naanị votu {n} ka e nwere ugbu a",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, votu nta",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

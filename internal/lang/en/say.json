@@ -1,0 +1,16 @@
+{
+  "say.retry": "Try again", "say.never": "Don't show it again", "say.see_list": "See list", "say.add_note": "Add a note",
+  "said.want": "{name} is on your list", "said.loved": "Saved: you loved {name}", "said.loved.movie": "Saved: you loved {name}", "said.liked": "Saved: you liked {name}", "said.liked.movie": "Saved: you liked {name}", "said.disliked": "Saved: you didn't like {name}", "said.disliked.movie": "Saved: you didn't like {name}",
+  "said.dropped": "Saved: you dropped {name}", "said.not_for_me": "{name} won't be suggested again", "said.not_for_me.movie": "{name} won't be suggested again", "said.still": "OK, enjoy {name}", "said.skip": "{name} may come back another day",
+  "said.off_list": "{name} is off your list", "said.cleared": "Cleared your answer for {name}",
+  "rate.loved": "Loved it", "rate.liked": "Liked", "rate.disliked": "Didn't like",
+  "act.want": "Want to watch", "act.seen": "Seen it", "act.not_for_me": "Not for me", "act.skip": "Not now", "act.back": "Back",
+  "act.dropped": "Dropped it", "act.elsewhere": "Saw it elsewhere", "act.still": "Still watching", "act.more": "Trailer and more in HolyArrs",
+  "ask.how": "How was it?", "ask.watched_one": "You watched it. How was it?", "ask.watched_one.movie": "You watched it. How was it?",
+  "ask.finished.one": "You watched {seen} of {n} episode. How was it?", "ask.finished.other": "You watched {seen} of {n} episodes. How was it?",
+  "ask.stopped.one": "You watched {seen} of {n} episode, then stopped. What happened?", "ask.stopped.other": "You watched {seen} of {n} episodes, then stopped. What happened?",
+  "because.loved": "Because you loved", "because.liked": "Because you liked", "because.binged": "Because you couldn't stop watching",
+  "show.same_name": "{name} ({year})", "show.seasons.one": "{n} season", "show.seasons.other": "{n} seasons", "show.length": "{h} h {m} min", "show.length_hours": "{h} h", "show.length_minutes": "{m} min", "show.library": "In your library", "show.library_short": "In library",
+  "state.want": "On your list", "state.loved": "You loved it", "state.liked": "You liked it", "state.disliked": "You didn't like it", "state.dropped": "You dropped it", "state.not_for_me": "Not for you", "state.still": "Watching", "note.why": "Why?",
+  "note.example": "Great characters, but too slow in the middle", "note.save": "Save", "note.saved": "Note saved", "note.understood": "Counts for your picks: {what}"
+}

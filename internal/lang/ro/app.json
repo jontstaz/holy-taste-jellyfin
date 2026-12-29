@@ -1,0 +1,20 @@
+{
+  "app.description": "Învață ce adori și îți găsește mai multe pe gustul tău.",
+  "app.recovered": "Răspunsurile salvate s-au stricat, așa că {app} a revenit la copia de dinainte. Ultimul răspuns poate lipsi.",
+  "app.lost": "Răspunsurile salvate s-au stricat și nu mai pot fi reparate, așa că {app} o ia de la zero. Fișierele stricate sunt încă în dosarul cu date al suplimentului.",
+  "app.trouble": "Nu a mers. Încearcă din nou.",
+  "app.carry_on": "Continuă",
+  "app.starting": "{app} caută seriale pe care să le adori.",
+  "app.starting.movie": "{app} caută filme pe care să le adori.",
+  "tab.you": "Pentru tine",
+  "tab.want": "Vreau să văd",
+  "tab.mine": "Serialele mele",
+  "tab.mine.movie": "Filmele mele",
+  "side.label": "Seriale sau filme",
+  "side.show": "Seriale TV",
+  "side.movie": "Filme",
+  "kind.show": "Serial",
+  "kind.movie": "Film",
+  "say.undo": "Anulează",
+  "say.close": "Închide"
+}

@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Bag-ong mga sugyot",
+  "you.answered": "{name}, natubag na",
+  "you.done": "Mao lang sa karon",
+  "you.done_rows": "Daghan pa kanunay ug show sa mga laray sa ubos.",
+  "you.done_rows.movie": "Daghan pa kanunay ug pelikula sa mga laray sa ubos.",
+  "you.done_tomorrow": "Ugma moabot ang bag-ong mga sugyot.",
+  "you.building": "Kadiyot lang",
+  "you.empty": "Wala pay mga sugyot",
+  "you.empty_how": "Hatagi ug rating ang pipila pa ka show nga imong natan-aw, aron naay mabasehan.",
+  "you.empty_how.movie": "Hatagi ug rating ang pipila pa ka pelikula nga imong natan-aw, aron naay mabasehan.",
+  "you.empty_away": "Dili makapangita ug show ang HolyArrs karon. Moabot ang imong mga sugyot kon makapangita na.",
+  "you.empty_away.movie": "Dili makapangita ug pelikula ang HolyArrs karon. Moabot ang imong mga sugyot kon makapangita na.",
+  "you.empty_go": "Adto sa Mga show ko",
+  "you.empty_go.movie": "Adto sa Mga pelikula ko",
+  "you.list": "Pili gikan sa lista"
+}

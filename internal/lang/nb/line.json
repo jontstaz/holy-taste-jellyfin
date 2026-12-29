@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Det er ikke sikkert det siste klikket ditt ble lagret. Trykk «Fortsett» og se etter.",
+  "line.search_away": "Søket fikk ikke noe svar. Prøv igjen om litt.",
+  "line.search_off": "TV-serier er slått av i HolyArrs.",
+  "line.search_off.movie": "Filmer er slått av i HolyArrs.",
+  "line.undo_late": "Noe annet er lagret siden da, så dette kan ikke lenger angres her.",
+  "line.no_name": "Serie {id} på TMDB",
+  "line.no_name.movie": "Film {id} på TMDB"
+}

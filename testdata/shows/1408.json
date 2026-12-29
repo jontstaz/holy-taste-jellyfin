@@ -1,0 +1,172 @@
+{
+ "tmdb_id": "1408",
+ "kind": "show",
+ "name": "House",
+ "year": 2004,
+ "overview": "A stand-in for what House is about. Here it would mention medicine, drug addiction, misanthrophy, hospital. There is more to say on doctor, disease, patient, illness. Then come diagnosis, medical drama, colleague, rare disease.",
+ "poster": "https://image.tmdb.org/t/p/w500/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
+ "genres": [
+  "Drama"
+ ],
+ "keywords": [
+  "medicine",
+  "drug addiction",
+  "misanthrophy",
+  "hospital",
+  "doctor",
+  "disease",
+  "patient",
+  "illness",
+  "diagnosis",
+  "medical drama",
+  "colleague",
+  "rare disease",
+  "thought provoking",
+  "medical",
+  "medical ethics",
+  "drug addict",
+  "symptom",
+  "excited",
+  "tortured genius"
+ ],
+ "votes": 8162,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 46
+  },
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  },
+  {
+   "number": 4,
+   "episode_count": 16
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 21
+  },
+  {
+   "number": 7,
+   "episode_count": 23
+  },
+  {
+   "number": 8,
+   "episode_count": 22
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "61014",
+   "kind": "show",
+   "name": "The Knick",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/oeEqDSIVOi6q0GcZj8L9Q6G7fGC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mw9EcIFuWUjkOTF60aYpbpM02Qu.jpg"
+  },
+  {
+   "tmdb_id": "80350",
+   "kind": "show",
+   "name": "New Amsterdam",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9hfA9zMsyckwZ8WLMVQYKG8YSwY.jpg"
+  },
+  {
+   "tmdb_id": "1396",
+   "kind": "show",
+   "name": "Breaking Bad",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg"
+  },
+  {
+   "tmdb_id": "93463",
+   "kind": "show",
+   "name": "Too Close",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/gjdsbafuXxfBdpIBpONqImtBLfu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pJ5KCEtuEQ1aq3v9lxtwt7lkySA.jpg"
+  },
+  {
+   "tmdb_id": "4588",
+   "kind": "show",
+   "name": "ER",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/fuS63AoFTkprf8PFeL1f8z68zJr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/en3zftWPQb5Ue6aA8W88RQbtqzd.jpg"
+  },
+  {
+   "tmdb_id": "66912",
+   "kind": "show",
+   "name": "Chance",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/OC3QtOSM8fURbkV6nJ8guOUFnu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i7YiC1kIioY9tN0PYVJttl6liMa.jpg"
+  },
+  {
+   "tmdb_id": "250307",
+   "kind": "show",
+   "name": "The Pitt",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg"
+  },
+  {
+   "tmdb_id": "3172",
+   "kind": "show",
+   "name": "Private Practice",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/pW20ANAGdrgreYJExduUVaWos6H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2iYitemZYaZUcmSo0l2p3WHvj5J.jpg"
+  },
+  {
+   "tmdb_id": "110695",
+   "kind": "show",
+   "name": "Dopesick",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uJxG5mIb6gUuFt9OGUUCVikserY.jpg"
+  },
+  {
+   "tmdb_id": "1416",
+   "kind": "show",
+   "name": "Grey's Anatomy",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg"
+  },
+  {
+   "tmdb_id": "93749",
+   "kind": "show",
+   "name": "Dr. Death",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/pNnmxTSc2ixac4xk8T80wchec0r.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y8DjXCsyKFL1Ff0zGtpKIQ2MtoL.jpg"
+  },
+  {
+   "tmdb_id": "240920",
+   "kind": "show",
+   "name": "Before",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/AeoPVoc7Ojq7zZ6bujJCZFeKhDM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kBxZDaZiybpk2g28kBFDCzi5oIx.jpg"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Viimeisin painalluksesi ei ehkä tallentunut. Paina ”Jatka” ja tarkista.",
+  "line.search_away": "Haku ei saanut vastausta. Yritä hetken päästä uudelleen.",
+  "line.search_off": "Sarjat on kytketty pois käytöstä HolyArrsissa.",
+  "line.search_off.movie": "Elokuvat on kytketty pois käytöstä HolyArrsissa.",
+  "line.undo_late": "Sen jälkeen on tallennettu jotain muuta, joten tätä ei voi enää kumota täällä.",
+  "line.no_name": "Sarja {id} TMDB:ssä",
+  "line.no_name.movie": "Elokuva {id} TMDB:ssä"
+}

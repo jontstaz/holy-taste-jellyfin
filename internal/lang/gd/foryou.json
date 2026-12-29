@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Seall molaidhean ùra",
+  "you.answered": "{name}, air a fhreagairt",
+  "you.done": "Sin agad e an-dràsta",
+  "you.done_rows": "Tha barrachd phrògraman an-còmhnaidh sna sreathan gu h-ìosal.",
+  "you.done_rows.movie": "Tha barrachd fhilmichean an-còmhnaidh sna sreathan gu h-ìosal.",
+  "you.done_tomorrow": "Thig molaidhean ùra a-màireach.",
+  "you.building": "Tiota beag",
+  "you.empty": "Chan eil molaidhean ann fhathast",
+  "you.empty_how": "Rangaich beagan a bharrachd phrògraman a chunnaic thu, gus am bi rudeigin ann airson a dhol air.",
+  "you.empty_how.movie": "Rangaich beagan a bharrachd fhilmichean a chunnaic thu, gus am bi rudeigin ann airson a dhol air.",
+  "you.empty_away": "Chan urrainn dha HolyArrs prògraman a lorg an-dràsta. Thig na molaidhean agad nuair as urrainn dha.",
+  "you.empty_away.movie": "Chan urrainn dha HolyArrs filmichean a lorg an-dràsta. Thig na molaidhean agad nuair as urrainn dha.",
+  "you.empty_go": "Rach gu “Mo phrògraman”",
+  "you.empty_go.movie": "Rach gu “M’ fhilmichean”",
+  "you.list": "Tagh o liosta"
+}

@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Pēdējais klikšķis, iespējams, netika saglabāts. Spied „Turpināt” un paskaties.",
+  "line.search_away": "Meklēšana neatbildēja. Pēc brīža mēģini vēlreiz.",
+  "line.search_off": "Seriāli HolyArrs ir izslēgti.",
+  "line.search_off.movie": "Filmas HolyArrs ir izslēgtas.",
+  "line.undo_late": "Pēc tam ir saglabāts vēl kaut kas, tāpēc šeit to vairs nevar atsaukt.",
+  "line.no_name": "TMDB seriāls {id}",
+  "line.no_name.movie": "TMDB filma {id}"
+}

@@ -1,0 +1,177 @@
+{
+ "tmdb_id": "1668",
+ "kind": "show",
+ "name": "Friends",
+ "year": 1994,
+ "overview": "A stand-in for what Friends is about. Here it would mention new york city, roommates, friendship, cafe. There is more to say on apartment building, group of friends, manhattan, new york city, sitcom. Then come young adult, calm, searching for love, apartment.",
+ "poster": "https://image.tmdb.org/t/p/w500/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "new york city",
+  "roommates",
+  "friendship",
+  "cafe",
+  "apartment building",
+  "group of friends",
+  "manhattan, new york city",
+  "sitcom",
+  "young adult",
+  "calm",
+  "searching for love",
+  "apartment",
+  "casual",
+  "best friends",
+  "joyful",
+  "sarcastic"
+ ],
+ "votes": 9740,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 39
+  },
+  {
+   "number": 1,
+   "episode_count": 24
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 25
+  },
+  {
+   "number": 4,
+   "episode_count": 23
+  },
+  {
+   "number": 5,
+   "episode_count": 23
+  },
+  {
+   "number": 6,
+   "episode_count": 23
+  },
+  {
+   "number": 7,
+   "episode_count": 23
+  },
+  {
+   "number": 8,
+   "episode_count": 23
+  },
+  {
+   "number": 9,
+   "episode_count": 23
+  },
+  {
+   "number": 10,
+   "episode_count": 17
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "4454",
+   "kind": "show",
+   "name": "Will & Grace",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/aEaYdyHcpHN3fIXHhXHtXOs8Rtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
+  },
+  {
+   "tmdb_id": "1100",
+   "kind": "show",
+   "name": "How I Met Your Mother",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg"
+  },
+  {
+   "tmdb_id": "33",
+   "kind": "show",
+   "name": "What I Like About You",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/zSBXCHUwMR3uCCeheTCeb6lzpEI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7Ls73KYosHXFYOmgUE6zSflRJpA.jpg"
+  },
+  {
+   "tmdb_id": "39331",
+   "kind": "show",
+   "name": "Don't Trust the B---- in Apartment 23",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/ice3QRGMPs7JpwV8Fb8BpfWtYxP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l3xAsPkZiIMeA9mGMFwMtUYaMbT.jpg"
+  },
+  {
+   "tmdb_id": "1400",
+   "kind": "show",
+   "name": "Seinfeld",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg"
+  },
+  {
+   "tmdb_id": "39340",
+   "kind": "show",
+   "name": "2 Broke Girls",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/wW1SDEoZ6pDfnSkVQuXwOo8ICep.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u04AvxFIDgL9JSd9xoVNK3BoBEd.jpg"
+  },
+  {
+   "tmdb_id": "1964",
+   "kind": "show",
+   "name": "The Jeffersons",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/iFjIaWr9qDKMLnnh8tHwO6Tzp6D.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/JdMKUtYVUKUqXaMh2ZzlxAphR8.jpg"
+  },
+  {
+   "tmdb_id": "40505",
+   "kind": "show",
+   "name": "The Exes",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/ngvNlJKZ0mb9Y9dym0tXxnfE3Hi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/b9jS70kNYCh4js0drvmmHWHLcIg.jpg"
+  },
+  {
+   "tmdb_id": "4238",
+   "kind": "show",
+   "name": "The King of Queens",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg"
+  },
+  {
+   "tmdb_id": "1938",
+   "kind": "show",
+   "name": "227",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/yoIFuErMvCb4ZTSnQ079cIcWYjf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rSp9xdhF8PiTUUU9xmhXEjxgHLc.jpg"
+  },
+  {
+   "tmdb_id": "1869",
+   "kind": "show",
+   "name": "What's Happening!!",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/oaDvj8di0QjPuxqnANxT9ybn0E1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/28uzlYzp6u63hFjfSGn8GKE1T5d.jpg"
+  },
+  {
+   "tmdb_id": "48891",
+   "kind": "show",
+   "name": "Brooklyn Nine-Nine",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9AeiA1XtP5sel2tAf9LaGeUjhDb.jpg"
+  }
+ ]
+}

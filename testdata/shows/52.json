@@ -1,0 +1,164 @@
+{
+ "tmdb_id": "52",
+ "kind": "show",
+ "name": "That '70s Show",
+ "year": 1998,
+ "overview": "A stand-in for what That '70s Show is about. Here it would mention 1970s, small town, self-discovery, friendship. There is more to say on family relationships, group of friends, teenage romance, sitcom. Then come period sitcom, 1970s, small town, self-discovery. Here it would mention friendship, family relationships, group of friends, teenage romance. There is more to say on sitcom, period sitcom, 1970s, small town. Then come self-discovery, friendship, family relationships, group of friends. Here it would mention teenage romance, sitcom, period sitcom, 1970s.",
+ "poster": "https://image.tmdb.org/t/p/w500/laEZvTqM80UaplUaDSCCbWhlyEV.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/rf2uHKzPniVL5LvSVxg5ACxv4cS.jpg",
+ "genres": [
+  "Comedy",
+  "Family",
+  "Drama"
+ ],
+ "keywords": [
+  "1970s",
+  "small town",
+  "self-discovery",
+  "friendship",
+  "family relationships",
+  "group of friends",
+  "teenage romance",
+  "sitcom",
+  "period sitcom"
+ ],
+ "votes": 1736,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 13
+  },
+  {
+   "number": 1,
+   "episode_count": 25
+  },
+  {
+   "number": 2,
+   "episode_count": 26
+  },
+  {
+   "number": 3,
+   "episode_count": 25
+  },
+  {
+   "number": 4,
+   "episode_count": 27
+  },
+  {
+   "number": 5,
+   "episode_count": 25
+  },
+  {
+   "number": 6,
+   "episode_count": 25
+  },
+  {
+   "number": 7,
+   "episode_count": 25
+  },
+  {
+   "number": 8,
+   "episode_count": 22
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "71728",
+   "kind": "show",
+   "name": "Young Sheldon",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/42dEkEZRVy1x36JH2LP12k6c9A.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nlDBlCtorM7nx130wYnfR5ZmyLX.jpg"
+  },
+  {
+   "tmdb_id": "4500",
+   "kind": "show",
+   "name": "The Wonder Years",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/tkaduqdhFrF1vp8L55OJfB5jw8Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/XuJi5lKkYLCFpJprfSUZveRof7.jpg"
+  },
+  {
+   "tmdb_id": "3033",
+   "kind": "show",
+   "name": "Laverne & Shirley",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/mUMK8AZ5uvJoTXqgGjYQNoIkf5N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6BlEWrhG1MVfsxo42Isrl9QJupQ.jpg"
+  },
+  {
+   "tmdb_id": "2398",
+   "kind": "show",
+   "name": "Girlfriends",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/buFnsyWEg4pPR7dco5Vbsm6HCIY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lJEItmoc7bdqvA0yS5quuBIwW0N.jpg"
+  },
+  {
+   "tmdb_id": "1530",
+   "kind": "show",
+   "name": "My Three Sons",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9Mk99zaaymurtHuYCW6r8SBVXW0.jpg"
+  },
+  {
+   "tmdb_id": "531",
+   "kind": "show",
+   "name": "Saved by the Bell: The New Class",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/swcPz0DvX09H3FEcNHhWhZp4fRN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zPos6SjnlahyTc4QquMCcKOlR8v.jpg"
+  },
+  {
+   "tmdb_id": "5133",
+   "kind": "show",
+   "name": "Leave It to Beaver",
+   "year": 1957,
+   "poster": "https://image.tmdb.org/t/p/w342/1Tl9FH0gFmaFDyW4J3eAowMwt8O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x8W6sQ89q6WlbkGQDLZjkso8AjR.jpg"
+  },
+  {
+   "tmdb_id": "115",
+   "kind": "show",
+   "name": "A Different World",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/v7fuifcJjcqQxAsOjPviupcmFIZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ebTL1Lyvr0LVBrMlhgQp6lqijC6.jpg"
+  },
+  {
+   "tmdb_id": "4345",
+   "kind": "show",
+   "name": "Saved by the Bell",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/9YC576fs6XQR2pfPDJn4kcmG8T5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/d0nAuGAH5EIQDLTs7dJcQOubpha.jpg"
+  },
+  {
+   "tmdb_id": "2692",
+   "kind": "show",
+   "name": "My Wife and Kids",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/eyQsN8bU27fdIs2D66gFmcIo0dM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v9CyGKG1P2McFMAnOG4X59b7CI7.jpg"
+  },
+  {
+   "tmdb_id": "21641",
+   "kind": "show",
+   "name": "Good Luck Charlie",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u1jUHmL3oKM48HVGmwrscdRK5hy.jpg"
+  },
+  {
+   "tmdb_id": "2685",
+   "kind": "show",
+   "name": "Family Matters",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/tT7C8BLZSNQJnjNCz9ZLohIHJAz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vIeMoVqSqhEr2AaG9feqKBjeb8z.jpg"
+  }
+ ]
+}

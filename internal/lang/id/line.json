@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Klik terakhirmu mungkin belum tersimpan. Tekan \"Lanjutkan\" lalu cek.",
+  "line.search_away": "Pencarian tidak mendapat jawaban. Coba lagi sebentar lagi.",
+  "line.search_off": "Fitur serial TV dimatikan di HolyArrs.",
+  "line.search_off.movie": "Fitur film dimatikan di HolyArrs.",
+  "line.undo_late": "Sudah ada hal lain yang disimpan setelahnya, jadi ini tidak bisa diurungkan lagi di sini.",
+  "line.no_name": "Serial {id} di TMDB",
+  "line.no_name.movie": "Film {id} di TMDB"
+}

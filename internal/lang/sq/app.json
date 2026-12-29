@@ -1,0 +1,20 @@
+{
+  "app.description": "Mëson çfarë adhuron dhe të gjen edhe më shumë si ato.",
+  "app.recovered": "Përgjigjet e tua të ruajtura ishin dëmtuar, ndaj {app} u kthye te kopja e fundit para dëmtimit. Përgjigjja e fundit mund të mungojë.",
+  "app.lost": "Përgjigjet e tua të ruajtura ishin dëmtuar pa mundësi riparimi, ndaj {app} po fillon nga e para. Skedarët e dëmtuar janë ende në dosjen e të dhënave.",
+  "app.trouble": "Nuk funksionoi. Provo sërish.",
+  "app.carry_on": "Vazhdo",
+  "app.starting": "{app} po kërkon seriale që mund t'i adhurosh.",
+  "app.starting.movie": "{app} po kërkon filma që mund t'i adhurosh.",
+  "tab.you": "Për ty",
+  "tab.want": "Dua ta shoh",
+  "tab.mine": "Serialet e mia",
+  "tab.mine.movie": "Filmat e mi",
+  "side.label": "Seriale ose filma",
+  "side.show": "Seriale TV",
+  "side.movie": "Filma",
+  "kind.show": "Serial",
+  "kind.movie": "Film",
+  "say.undo": "Zhbëj",
+  "say.close": "Mbyll"
+}

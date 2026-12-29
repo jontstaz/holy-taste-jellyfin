@@ -1,0 +1,212 @@
+{
+ "tmdb_id": "213",
+ "kind": "movie",
+ "name": "North by Northwest",
+ "year": 1959,
+ "overview": "A stand-in for what North by Northwest is about. Here it would mention new york city, assassination, undercover agent, espionage.",
+ "poster": "https://image.tmdb.org/t/p/w500/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
+ "genres": [
+  "Thriller",
+  "Adventure"
+ ],
+ "keywords": [
+  "new york city",
+  "assassination",
+  "undercover agent",
+  "espionage",
+  "spy",
+  "cold war",
+  "mistaken identity",
+  "deception",
+  "romance",
+  "fugitive",
+  "on the run",
+  "advertising",
+  "framed",
+  "on the road",
+  "government agent",
+  "road movie",
+  "framed for murder",
+  "trains",
+  "cold war era",
+  "mount rushmore",
+  "absurd",
+  "suspenseful",
+  "adventure",
+  "man on the run",
+  "couple on the run",
+  "moral relativism",
+  "excited",
+  "vistavision"
+ ],
+ "runtime_minutes": 137,
+ "status": "Released",
+ "score": 8,
+ "votes": 4815,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "203801",
+   "kind": "movie",
+   "name": "The Man from U.N.C.L.E.",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/y5yZaForGSJbPD66Cvq9AT5WMAD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lZ2MSmrhb3zanyvg0KTNNTzmK9B.jpg",
+   "genres": [
+    "Comedy",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "7451",
+   "kind": "movie",
+   "name": "xXx",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/xeEw3eLeSFmJgXZzmF2Efww0q3s.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qwK9soQmmJ7kRdjLZVXblw3g7AQ.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "522241",
+   "kind": "movie",
+   "name": "The Courier",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/zFIjKtZrzhmc7HecdFXXjsLR2Ig.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sFEDBymGs32vSZ5rkfGWYpQpaEf.jpg",
+   "genres": [
+    "Thriller",
+    "History",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "39514",
+   "kind": "movie",
+   "name": "RED",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/8eeK3OB5PeSRQD7BpZcGZKkehG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5tqBeCUaNHptScH3rBixjE5z2NV.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "296098",
+   "kind": "movie",
+   "name": "Bridge of Spies",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/fmOOjHAQzxr0c1sfcY4qkiSRBH6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/12M3SvYO4WMdlXCajWklz1zUAly.jpg",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "4706",
+   "kind": "movie",
+   "name": "The Lady Vanishes",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/xw0GhX9M3zjbFd7OeYdNHrmZSiH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bOKIpYOm5WSeMCI6nGHWbEavCER.jpg",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "2761",
+   "kind": "movie",
+   "name": "Secret Agent",
+   "year": 1936,
+   "poster": "https://image.tmdb.org/t/p/w342/vHfEuqttHs2fXLGgkSxC5nh7AHz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nfsTvfanGeIicFPKsYSAO7rpNqV.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2502",
+   "kind": "movie",
+   "name": "The Bourne Supremacy",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/jupG9sFT64YwM8PSkwkUD2wHcYD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xTl1KkHSnMIYnYMukoAQUOewcrY.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1087891",
+   "kind": "movie",
+   "name": "The Amateur",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/SNEoUInCa5fAgwuEBMIMBGvkkh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aD7FXrm2GErTmzrIFBntPyhAqS9.jpg",
+   "genres": [
+    "Thriller",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "961",
+   "kind": "movie",
+   "name": "The General",
+   "year": 1926,
+   "poster": "https://image.tmdb.org/t/p/w342/4NmV1Wei4LxT2lpjViCAScgCZLq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mzox4HbcV9W42MH2dB1QsdDVGo3.jpg",
+   "genres": [
+    "Comedy",
+    "War",
+    "Romance",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "11665",
+   "kind": "movie",
+   "name": "Get Smart",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/sZUjbtUS8qxXp4mj90evnqPJqX7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u0yaNgikY92zkI0t3fiEGZP3UWq.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9080",
+   "kind": "movie",
+   "name": "Spies Like Us",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/s0Sx8nd9Irq0aCPbsN78s0DYVlG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9RJGN6CaCFOzs9H1yie2aPxLUoX.jpg",
+   "genres": [
+    "Comedy",
+    "Adventure"
+   ]
+  }
+ ]
+}

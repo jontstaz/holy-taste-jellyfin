@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Arată recomandări noi",
+  "you.answered": "{name}, cu răspuns",
+  "you.done": "Atât deocamdată",
+  "you.done_rows": "În rândurile de mai jos găsești mereu alte seriale.",
+  "you.done_rows.movie": "În rândurile de mai jos găsești mereu alte filme.",
+  "you.done_tomorrow": "Mâine apar recomandări noi.",
+  "you.building": "O clipă",
+  "you.empty": "Încă nu sunt recomandări",
+  "you.empty_how": "Evaluează încă niște seriale pe care le-ai văzut, ca să existe de la ce porni.",
+  "you.empty_how.movie": "Evaluează încă niște filme pe care le-ai văzut, ca să existe de la ce porni.",
+  "you.empty_away": "HolyArrs nu poate căuta seriale acum. Recomandările apar când va putea.",
+  "you.empty_away.movie": "HolyArrs nu poate căuta filme acum. Recomandările apar când va putea.",
+  "you.empty_go": "Mergi la Serialele mele",
+  "you.empty_go.movie": "Mergi la Filmele mele",
+  "you.list": "Alege dintr-o listă"
+}

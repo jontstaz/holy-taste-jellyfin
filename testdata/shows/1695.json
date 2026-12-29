@@ -1,0 +1,167 @@
+{
+ "tmdb_id": "1695",
+ "kind": "show",
+ "name": "Monk",
+ "year": 2002,
+ "overview": "A stand-in for what Monk is about. Here it would mention california, san francisco, california, obsessive compulsive disorder (ocd), private investigator. There is more to say on private detective, mental disorders, criminal consultant, police procedural. Then come understated, sympathetic, cosy crime, california. Here it would mention san francisco, california, obsessive compulsive disorder (ocd), private investigator, private detective.",
+ "poster": "https://image.tmdb.org/t/p/w500/3axGMbUecXXOPSeG47v2i9wK5y5.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/dMY7XUfEAK0Rl8hsgc8ufEOaiZ2.jpg",
+ "genres": [
+  "Drama",
+  "Comedy",
+  "Crime",
+  "Mystery"
+ ],
+ "keywords": [
+  "california",
+  "san francisco, california",
+  "obsessive compulsive disorder (ocd)",
+  "private investigator",
+  "private detective",
+  "mental disorders",
+  "criminal consultant",
+  "police procedural",
+  "understated",
+  "sympathetic",
+  "cosy crime"
+ ],
+ "votes": 1377,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 30
+  },
+  {
+   "number": 1,
+   "episode_count": 12
+  },
+  {
+   "number": 2,
+   "episode_count": 16
+  },
+  {
+   "number": 3,
+   "episode_count": 16
+  },
+  {
+   "number": 4,
+   "episode_count": 16
+  },
+  {
+   "number": 5,
+   "episode_count": 16
+  },
+  {
+   "number": 6,
+   "episode_count": 16
+  },
+  {
+   "number": 7,
+   "episode_count": 16
+  },
+  {
+   "number": 8,
+   "episode_count": 16
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "5920",
+   "kind": "show",
+   "name": "The Mentalist",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg"
+  },
+  {
+   "tmdb_id": "4582",
+   "kind": "show",
+   "name": "Ironside",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/Fu9Sv0pQ0s89uWwwXcaG0kiNW7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7lYBvjfgrguOUgnS9NrpysHtaCq.jpg"
+  },
+  {
+   "tmdb_id": "954",
+   "kind": "show",
+   "name": "The Rockford Files",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/fniHEsTeqHMg41GlCYJxZVgtn7H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tUKU1WLqMtIZHUl8lP9bLAJx0nl.jpg"
+  },
+  {
+   "tmdb_id": "39957",
+   "kind": "show",
+   "name": "Perception",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/5L6MsJVdMDbdGZ4P1lGBunOp0VZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mEuysnOZceRFx1BbRcz4gsCkSzN.jpg"
+  },
+  {
+   "tmdb_id": "91267",
+   "kind": "show",
+   "name": "My Life Is Murder",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/qRdSW7Jg4e2RLABpliOKlu181.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1wRNBYHomZa4mjzBDu57Eh1vS31.jpg"
+  },
+  {
+   "tmdb_id": "1415",
+   "kind": "show",
+   "name": "Elementary",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/q9dObe29W4bDpgzUfOOH3ZnzDbR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7sJrNKwzyJWnFPFpDL9wnZ859LZ.jpg"
+  },
+  {
+   "tmdb_id": "45194",
+   "kind": "show",
+   "name": "Dragnet",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/tvozcbojiCAHIFar7kdaGfwSWew.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/k7w3VSy1F4pW5HeoZjk2wn73AXS.jpg"
+  },
+  {
+   "tmdb_id": "1205",
+   "kind": "show",
+   "name": "A Nero Wolfe Mystery",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/VT1DGePeuqweHp13Ce6b3PnTXr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/28eVv1l4Yn1C0SMRyvwAnLagQ1G.jpg"
+  },
+  {
+   "tmdb_id": "240932",
+   "kind": "show",
+   "name": "Wild Cards",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iKQm68NeKhrQMV7sbP2Ivmtm1Uk.jpg"
+  },
+  {
+   "tmdb_id": "245312",
+   "kind": "show",
+   "name": "A Man on the Inside",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/c09XdTLpLku2tqHt158NZBgC4hi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6EObfIe4akZGvCLXwXLJw3kPitQ.jpg"
+  },
+  {
+   "tmdb_id": "3216",
+   "kind": "show",
+   "name": "Baretta",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wixjwQv8aPfIwbc7euj0fPPsMjT.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  }
+ ]
+}

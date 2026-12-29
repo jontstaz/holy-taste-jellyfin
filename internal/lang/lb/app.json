@@ -1,0 +1,20 @@
+{
+  "app.description": "Léiert, wat s de gär kucks, a fënnt der méi dovun.",
+  "app.recovered": "Deng gespäichert Äntwerte ware beschiedegt, dofir huet {app} d'Kopie vu kuerz virdrun geholl. Déi lescht Äntwert feelt vläicht.",
+  "app.lost": "Deng gespäichert Äntwerte ware sou beschiedegt, datt se net méi ze rette waren, dofir fänkt {app} vu vir un. Déi beschiedegt Dateie sinn nach a sengem Datendossier.",
+  "app.trouble": "Dat huet net geklappt. Probéier nach eng Kéier.",
+  "app.carry_on": "Weidermaachen",
+  "app.starting": "{app} sicht Serien, déi dir gefale kéinten.",
+  "app.starting.movie": "{app} sicht Filmer, déi dir gefale kéinten.",
+  "tab.you": "Fir dech",
+  "tab.want": "Wëll ech kucken",
+  "tab.mine": "Meng Serien",
+  "tab.mine.movie": "Meng Filmer",
+  "side.label": "Serien oder Filmer",
+  "side.show": "Serien",
+  "side.movie": "Filmer",
+  "kind.show": "Serie",
+  "kind.movie": "Film",
+  "say.undo": "Réckgängeg",
+  "say.close": "Zoumaachen"
+}

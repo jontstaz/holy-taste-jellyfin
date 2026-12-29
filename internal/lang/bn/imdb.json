@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} ভোট)",
+  "imdb.only.one": "IMDb {score}, এখন পর্যন্ত মাত্র {n}টি ভোট",
+  "imdb.only.other": "IMDb {score}, এখন পর্যন্ত মাত্র {n}টি ভোট",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, অল্প ভোট",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

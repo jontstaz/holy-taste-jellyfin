@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (ხმები: {votes})",
+  "imdb.only.one": "IMDb {score}, ჯერ მხოლოდ {n} ხმა",
+  "imdb.only.other": "IMDb {score}, ჯერ მხოლოდ {n} ხმა",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ცოტა ხმა",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

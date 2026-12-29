@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} ({votes}명 참여)",
+  "imdb.only.other": "IMDb {score}, 아직 {n}명만 참여",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, 참여 적음",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

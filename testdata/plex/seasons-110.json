@@ -1,0 +1,7 @@
+{"MediaContainer": {"size": 5, "totalSize": 5, "parentTitle": "Battlestar Galactica", "Directory": [{"key": "/library/metadata/110/allLeaves", "title": "All episodes", "leafCount": 120, "viewedLeafCount": 4}], "Metadata": [
+ {"ratingKey": "1109", "parentRatingKey": "110", "type": "season", "title": "Specials", "index": 0, "leafCount": 47, "viewedLeafCount": 1},
+ {"ratingKey": "1110", "parentRatingKey": "110", "type": "season", "title": "Season 1", "index": 1, "leafCount": 13, "viewedLeafCount": 3},
+ {"ratingKey": "1120", "parentRatingKey": "110", "type": "season", "title": "Season 2", "index": 2, "leafCount": "20", "viewedLeafCount": 0},
+ {"ratingKey": "1130", "parentRatingKey": "110", "type": "season", "title": "Season 3", "index": 3, "leafCount": 20, "viewedLeafCount": 0},
+ {"ratingKey": "1140", "parentRatingKey": "110", "type": "season", "title": "Season 4", "index": 4, "leafCount": 20, "viewedLeafCount": 0}
+]}}

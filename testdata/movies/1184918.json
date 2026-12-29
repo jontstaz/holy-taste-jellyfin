@@ -1,0 +1,240 @@
+{
+ "tmdb_id": "1184918",
+ "kind": "movie",
+ "name": "The Wild Robot",
+ "year": 2024,
+ "overview": "A stand-in for what The Wild Robot is about. Here it would mention island, based on novel or book, parent child relationship, fox. There is more to say on robot, based on children's book, kindness, goose.",
+ "poster": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+ "genres": [
+  "Family",
+  "Animation",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "keywords": [
+  "island",
+  "based on novel or book",
+  "parent child relationship",
+  "fox",
+  "robot",
+  "based on children's book",
+  "kindness",
+  "goose",
+  "aftercreditsstinger",
+  "duringcreditsstinger",
+  "shipwrecked",
+  "kids",
+  "adopted son",
+  "3d animation",
+  "woodland animals"
+ ],
+ "runtime_minutes": 102,
+ "status": "Released",
+ "score": 8.3,
+ "votes": 7009,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "1370345",
+  "name": "The Wild Robot Collection",
+  "parts": [
+   {
+    "tmdb_id": "1184918",
+    "kind": "movie",
+    "name": "The Wild Robot",
+    "year": 2024,
+    "poster": "https://image.tmdb.org/t/p/w342/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+    "genres": [
+     "Family",
+     "Animation",
+     "Science Fiction",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "1370190",
+    "kind": "movie",
+    "name": "The Wild Robot Escapes",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Science Fiction",
+     "Family"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "170687",
+   "kind": "movie",
+   "name": "The Boxtrolls",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/npBf0yc5Gt7aAyyVOcYtFyT2IPa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dkBx0XNzsngDDqiWiPG08eMWBm7.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "381719",
+   "kind": "movie",
+   "name": "Peter Rabbit",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/lugOvdaNpbVGQK9TyMRDiUbLtY6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1wj8H9gdtkb98Tl3zu0hrHfW0qw.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "50321",
+   "kind": "movie",
+   "name": "Mars Needs Moms",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/yZBrpe4bxwDIDKBxPeJYrlyDK5R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sU9wVEAgWPXPULYQMctd0T5MCdI.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "927254",
+   "kind": "movie",
+   "name": "The Twits",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/zNP1nMRFqa9qAkpCkLeHa1V7kDR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i4o2aPGlnsxfPmDPF5lmlgjScyv.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "698687",
+   "kind": "movie",
+   "name": "Transformers One",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "1267",
+   "kind": "movie",
+   "name": "Meet the Robinsons",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/naya0zF4kT401Sx15AtwB9vpcJr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AsWuvFnzgmG6kZMIpJO7HZpvYRB.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "15512",
+   "kind": "movie",
+   "name": "Monsters vs Aliens",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/hpHarddVj34j53T7NsoUGdKj4mP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fbxZeJEcyf76oEQIGmotlclwmiH.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "14836",
+   "kind": "movie",
+   "name": "Coraline",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/4jeFXQYytChdZYE9JYO7Un87IlW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8GHxjXlI5rqyTBuVNekGTPjG5T6.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "25475",
+   "kind": "movie",
+   "name": "Tinker Bell and the Lost Treasure",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/hg1959yuBkHb4BKbIvETQSfxGCT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/76BYV87P0RsgMGCd9DwqcYqyXVS.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "309809",
+   "kind": "movie",
+   "name": "The Little Prince",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/je5Z7gbFTzrs3FPHINo9yGiHoVo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ackk6QMSECnqWC2H73lKXs8J5iY.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "16866",
+   "kind": "movie",
+   "name": "Planet 51",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/x7Itcg3ZdExKwdKguy73WPEqosW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wk7R89u4l3AC3PRg7Abac2IJ5Ky.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "420814",
+   "kind": "movie",
+   "name": "Christopher Robin",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/i6Ytex4d3CdfIKJFxB5v5vh24vb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hnh4oqnGPlVFEMUuw41nYxKRYf0.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  }
+ ]
+}

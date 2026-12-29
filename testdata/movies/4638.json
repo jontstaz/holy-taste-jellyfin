@@ -1,0 +1,197 @@
+{
+ "tmdb_id": "4638",
+ "kind": "movie",
+ "name": "Hot Fuzz",
+ "year": 2007,
+ "overview": "A stand-in for what Hot Fuzz is about. Here it would mention countryside, police, village, arrest. There is more to say on parody, partner, murder, rural area. Then come conspiracy, serial killer, gunfight, police force. Here it would mention buddy cop, buddy comedy, accident, cornetto trilogy. There is more to say on countryside, police, village, arrest.",
+ "poster": "https://image.tmdb.org/t/p/w500/zPib4ukTSdXvHP9pxGkFCe34f3y.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/9rMSCFH9zhv1vILpEZQlUJs9iUm.jpg",
+ "genres": [
+  "Crime",
+  "Action",
+  "Comedy"
+ ],
+ "keywords": [
+  "countryside",
+  "police",
+  "village",
+  "arrest",
+  "parody",
+  "partner",
+  "murder",
+  "rural area",
+  "conspiracy",
+  "serial killer",
+  "gunfight",
+  "police force",
+  "buddy cop",
+  "buddy comedy",
+  "accident",
+  "cornetto trilogy"
+ ],
+ "runtime_minutes": 121,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 8919,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1242332",
+   "kind": "movie",
+   "name": "Normal",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "941",
+   "kind": "movie",
+   "name": "Lethal Weapon",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/6gt44oqb4nE8vflPElffeGwsHVl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xinJKZQiqkdJhoYc2SXuEnhehXz.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "9282",
+   "kind": "movie",
+   "name": "11:14",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/pR2hj9MvnLeax2efwrEvRkHadgp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/72jbXJIXiGdLzrqfbKynVhtnl5b.jpg",
+   "genres": [
+    "Thriller",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "1181540",
+   "kind": "movie",
+   "name": "Guns Up",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/3RokBWEkQqJRZEVP3DPwGm5MYh6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/p5b5Y5l7qJyqzGqk1OhQ2qPX328.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "90",
+   "kind": "movie",
+   "name": "Beverly Hills Cop",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/eBJEvKkhQ0tUt1dBAcTEYW6kCle.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/p256RduW9wMC3uhGJTerywmGiiX.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "943",
+   "kind": "movie",
+   "name": "Lethal Weapon 3",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/8FnOudDHPOY7MFJnvQMR1qpuyek.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kmt9XmhmX36sJduuDVFlTgEWh9U.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "944",
+   "kind": "movie",
+   "name": "Lethal Weapon 4",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/pTLliHRoG0Qwp6qycmrMB4bD3mr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u4d4vymNPo1UuJ6ihtyy9OQgco2.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1106289",
+   "kind": "movie",
+   "name": "The Pickup",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/vFWvWhfAvij8UIngg2Vf6JV95Cr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y7tjLYcq2ZGy2DNG0ODhGX9Tm60.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "573435",
+   "kind": "movie",
+   "name": "Bad Boys: Ride or Die",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/oGythE98MYleE6mZlGs5oBGkux1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3q01ACG0MWm0DekhvkPFCXyPZSu.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "7516",
+   "kind": "movie",
+   "name": "Smokin' Aces",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/nrdnN8WqvyOt8Bnl3hgWcZD6ZyM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/swLWMlUCAIoof8m05E8y7MwYPqt.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "417644",
+   "kind": "movie",
+   "name": "CHiPs",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/mIHA8Xf6WmxbS83ia4vQ5ojvxV8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nz88EJ2iL1h6K9mpji9RlhYnlWc.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "150",
+   "kind": "movie",
+   "name": "48 Hrs.",
+   "year": 1982,
+   "poster": "https://image.tmdb.org/t/p/w342/rvvjXHzEDBIvIVDBHNOwHS7hVPu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xQTSGz5dvIAYFssPWhD160AcR7Z.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Comedy"
+   ]
+  }
+ ]
+}

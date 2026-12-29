@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} ድምፅ)",
+  "imdb.only.one": "IMDb {score}፣ እስካሁን {n} ድምፅ ብቻ",
+  "imdb.only.other": "IMDb {score}፣ እስካሁን {n} ድምፆች ብቻ",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}፣ ጥቂት ድምፅ",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

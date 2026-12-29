@@ -1,0 +1,20 @@
+{
+  "app.description": "Yana koyon abin da ke burge ku, ya nemo muku ƙari irinsa.",
+  "app.recovered": "Amsoshinku da aka ajiye sun lalace, don haka {app} ya koma ga kwafin da aka yi kafin nan. Wataƙila amsa ta ƙarshe ba ta ciki.",
+  "app.lost": "Amsoshinku da aka ajiye sun lalace ta yadda ba za a iya gyarawa ba, don haka {app} zai fara daga sabo. Fayilolin da suka lalace suna nan a babban fayil ɗin bayanansa.",
+  "app.trouble": "Hakan bai yiwu ba. Ku sake gwadawa.",
+  "app.carry_on": "Ci gaba",
+  "app.starting": "{app} yana nemo shirye-shiryen da za su iya burge ku.",
+  "app.starting.movie": "{app} yana nemo fina-finan da za su iya burge ku.",
+  "tab.you": "Domin ku",
+  "tab.want": "Ina son kallo",
+  "tab.mine": "Shirye-shiryena",
+  "tab.mine.movie": "Fina-finaina",
+  "side.label": "Shirye-shiryen TV ko fina-finai",
+  "side.show": "Shirye-shirye",
+  "side.movie": "Fina-finai",
+  "kind.show": "Shiri",
+  "kind.movie": "Fim",
+  "say.undo": "Warware",
+  "say.close": "Rufe"
+}

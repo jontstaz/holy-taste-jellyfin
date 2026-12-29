@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Lihat cadangan baharu",
+  "you.answered": "{name}, sudah dijawab",
+  "you.done": "Itu sahaja buat masa ini",
+  "you.done_rows": "Sentiasa ada lagi siri dalam barisan di bawah.",
+  "you.done_rows.movie": "Sentiasa ada lagi filem dalam barisan di bawah.",
+  "you.done_tomorrow": "Cadangan baharu tiba esok.",
+  "you.building": "Sekejap ya",
+  "you.empty": "Belum ada cadangan",
+  "you.empty_how": "Nilai beberapa lagi siri yang pernah anda tonton, supaya ada asas untuk cadangan.",
+  "you.empty_how.movie": "Nilai beberapa lagi filem yang pernah anda tonton, supaya ada asas untuk cadangan.",
+  "you.empty_away": "HolyArrs tidak dapat mencari siri sekarang. Cadangan anda akan tiba apabila carian berfungsi semula.",
+  "you.empty_away.movie": "HolyArrs tidak dapat mencari filem sekarang. Cadangan anda akan tiba apabila carian berfungsi semula.",
+  "you.empty_go": "Pergi ke Siri saya",
+  "you.empty_go.movie": "Pergi ke Filem saya",
+  "you.list": "Pilih daripada senarai"
+}

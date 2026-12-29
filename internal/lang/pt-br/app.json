@@ -1,0 +1,20 @@
+{
+  "app.description": "Aprende o que você ama e encontra mais títulos assim para você.",
+  "app.recovered": "Suas respostas salvas estavam danificadas, então o {app} voltou para a cópia de pouco antes. A última resposta pode estar faltando.",
+  "app.lost": "Suas respostas salvas foram danificadas e não têm conserto, então o {app} vai começar do zero. Os arquivos danificados continuam na pasta de dados dele.",
+  "app.trouble": "Não deu certo. Tente de novo.",
+  "app.carry_on": "Continuar",
+  "app.starting": "O {app} está buscando séries que você pode amar.",
+  "app.starting.movie": "O {app} está buscando filmes que você pode amar.",
+  "tab.you": "Para você",
+  "tab.want": "Quero assistir",
+  "tab.mine": "Minhas séries",
+  "tab.mine.movie": "Meus filmes",
+  "side.label": "Séries ou filmes",
+  "side.show": "Séries",
+  "side.movie": "Filmes",
+  "kind.show": "Série",
+  "kind.movie": "Filme",
+  "say.undo": "Desfazer",
+  "say.close": "Fechar"
+}

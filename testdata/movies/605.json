@@ -1,0 +1,279 @@
+{
+ "tmdb_id": "605",
+ "kind": "movie",
+ "name": "The Matrix Revolutions",
+ "year": 2003,
+ "overview": "A stand-in for what The Matrix Revolutions is about. Here it would mention dying and death, rescue, future, mission. There is more to say on man vs machine, underground world, machine town, martial arts.",
+ "poster": "https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+ "genres": [
+  "Action",
+  "Thriller",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "dying and death",
+  "rescue",
+  "future",
+  "mission",
+  "man vs machine",
+  "underground world",
+  "machine town",
+  "martial arts",
+  "kung fu",
+  "hero",
+  "dreams",
+  "fortune teller",
+  "artificial intelligence (a.i.)",
+  "computer",
+  "saving the world",
+  "flying",
+  "temple",
+  "computer virus",
+  "virtual reality",
+  "fight",
+  "faith",
+  "truth",
+  "christianity",
+  "philosophy",
+  "key",
+  "killer robot",
+  "subway",
+  "dystopia",
+  "allegory",
+  "sun",
+  "sunlight",
+  "precognition",
+  "super computer",
+  "ying yang",
+  "sequel",
+  "cyberpunk",
+  "christ allegory",
+  "woman director",
+  "philosophical",
+  "action hero",
+  "gnosticism",
+  "christ figure",
+  "christian allegory",
+  "excited"
+ ],
+ "runtime_minutes": 129,
+ "status": "Released",
+ "score": 6.8,
+ "votes": 11494,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "2344",
+  "name": "The Matrix Collection",
+  "parts": [
+   {
+    "tmdb_id": "603",
+    "kind": "movie",
+    "name": "The Matrix",
+    "year": 1999,
+    "poster": "https://image.tmdb.org/t/p/w342/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "604",
+    "kind": "movie",
+    "name": "The Matrix Reloaded",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "605",
+    "kind": "movie",
+    "name": "The Matrix Revolutions",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "624860",
+    "kind": "movie",
+    "name": "The Matrix Resurrections",
+    "year": 2021,
+    "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Adventure"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "603",
+   "kind": "movie",
+   "name": "The Matrix",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "218",
+   "kind": "movie",
+   "name": "The Terminator",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "534",
+   "kind": "movie",
+   "name": "Terminator Salvation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "296",
+   "kind": "movie",
+   "name": "Terminator 3: Rise of the Machines",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/voVkSwgFYv9GOpRNfUAwj6qYRTL.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "624860",
+   "kind": "movie",
+   "name": "The Matrix Resurrections",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "20504",
+   "kind": "movie",
+   "name": "The Book of Eli",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/1H1y9ZiqNFaLgQiRDDZLA55PviW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aPrrrGtSjXbw8XnpzsVJgF0ioq3.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "198184",
+   "kind": "movie",
+   "name": "Chappie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "280",
+   "kind": "movie",
+   "name": "Terminator 2: Judgment Day",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "10366",
+   "kind": "movie",
+   "name": "Universal Soldier: The Return",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/qlcPJK0Me8aUtDPwk3TqN2RdKH4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7mTsm6R2LAOxOsQ1BooJ27WwzAl.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "5548",
+   "kind": "movie",
+   "name": "RoboCop",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xcaX6BZ1JUPSVMH2gBkWIckLLaA.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "507244",
+   "kind": "movie",
+   "name": "Afterburn",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/fSXZFZVfJmC2v0TkW711QD5o76N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kHOfxq7cMTXyLbj0UmdoGhT540O.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "733317",
+   "kind": "movie",
+   "name": "Monsters of Man",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/sENLgxCVtZqCMQIeuLep8FmdInr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cxwImFWajltfkBhsTEy8ZXiQ9NP.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "TV Movie"
+   ]
+  }
+ ]
+}

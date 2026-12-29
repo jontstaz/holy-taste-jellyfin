@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Iziphakamiso ezintsha",
+  "you.answered": "{name}, kuphenduliwe",
+  "you.done": "Yilokho kuphela okwamanje",
+  "you.done_rows": "Zihlale zikhona ezinye izinhlelo emigqeni engezansi.",
+  "you.done_rows.movie": "Ahlale ekhona amanye amafilimu emigqeni engezansi.",
+  "you.done_tomorrow": "Iziphakamiso ezintsha zifika kusasa.",
+  "you.building": "Umzuzwana nje",
+  "you.empty": "Azikabikho iziphakamiso",
+  "you.empty_how": "Linganisa ezinye izinhlelo ozibonile, ukuze kube nokuthile okungaqalwa kukho.",
+  "you.empty_how.movie": "Linganisa amanye amafilimu owabonile, ukuze kube nokuthile okungaqalwa kukho.",
+  "you.empty_away": "I-HolyArrs ayikwazi ukubheka izinhlelo okwamanje. Iziphakamiso zakho zizofika uma isikwazi.",
+  "you.empty_away.movie": "I-HolyArrs ayikwazi ukubheka amafilimu okwamanje. Iziphakamiso zakho zizofika uma isikwazi.",
+  "you.empty_go": "Vula “Izinhlelo zami”",
+  "you.empty_go.movie": "Vula “Amafilimu ami”",
+  "you.list": "Khetha ohlwini"
+}

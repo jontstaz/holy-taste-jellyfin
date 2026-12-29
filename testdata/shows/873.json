@@ -1,0 +1,181 @@
+{
+ "tmdb_id": "873",
+ "kind": "show",
+ "name": "Columbo",
+ "year": 1971,
+ "overview": "A stand-in for what Columbo is about. Here it would mention detective, affectation, murder, police detective. There is more to say on basset hound, raincoat, criminal investigation, murder investigation. Then come homicide detective, peugeot, homicide investigation, solved. Here it would mention admiring, just one more thing, cigar, peugeot 403. There is more to say on peugeot car, solve, detective, affectation.",
+ "poster": "https://image.tmdb.org/t/p/w500/2JCD8vab3fircOU8cM2HJCxfv4I.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/d7cH4zt3xoqRQnLqYXMPOrUz5k3.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Mystery"
+ ],
+ "keywords": [
+  "detective",
+  "affectation",
+  "murder",
+  "police detective",
+  "basset hound",
+  "raincoat",
+  "criminal investigation",
+  "murder investigation",
+  "homicide detective",
+  "peugeot",
+  "homicide investigation",
+  "solved",
+  "admiring",
+  "just one more thing",
+  "cigar",
+  "peugeot 403",
+  "peugeot car",
+  "solve"
+ ],
+ "votes": 909,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 2
+  },
+  {
+   "number": 1,
+   "episode_count": 7
+  },
+  {
+   "number": 2,
+   "episode_count": 8
+  },
+  {
+   "number": 3,
+   "episode_count": 8
+  },
+  {
+   "number": 4,
+   "episode_count": 6
+  },
+  {
+   "number": 5,
+   "episode_count": 6
+  },
+  {
+   "number": 6,
+   "episode_count": 3
+  },
+  {
+   "number": 7,
+   "episode_count": 5
+  },
+  {
+   "number": 8,
+   "episode_count": 4
+  },
+  {
+   "number": 9,
+   "episode_count": 6
+  },
+  {
+   "number": 10,
+   "episode_count": 14
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "3216",
+   "kind": "show",
+   "name": "Baretta",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wixjwQv8aPfIwbc7euj0fPPsMjT.jpg"
+  },
+  {
+   "tmdb_id": "45194",
+   "kind": "show",
+   "name": "Dragnet",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/tvozcbojiCAHIFar7kdaGfwSWew.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/k7w3VSy1F4pW5HeoZjk2wn73AXS.jpg"
+  },
+  {
+   "tmdb_id": "39185",
+   "kind": "show",
+   "name": "Vera",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/yeYImRVVEX6LM2151oEkmNUKLVR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wR5x19DbeD2FiwU2fbYvXVtx1we.jpg"
+  },
+  {
+   "tmdb_id": "925",
+   "kind": "show",
+   "name": "77 Sunset Strip",
+   "year": 1958,
+   "poster": "https://image.tmdb.org/t/p/w342/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5FrnNiMyQIKeSYRD4hR5b0uRaTF.jpg"
+  },
+  {
+   "tmdb_id": "5920",
+   "kind": "show",
+   "name": "The Mentalist",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "3572",
+   "kind": "show",
+   "name": "Kojak",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/7F1eH97Bpi8zQbc172drbJCsOsG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lt6sueOPDt721p9nqtpXKa3VZGu.jpg"
+  },
+  {
+   "tmdb_id": "484",
+   "kind": "show",
+   "name": "Murder, She Wrote",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/3UxBFG4fiuZ0P9n2sCrjXh64Avy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eciikZDLyEBQanGh3zpGNuYHtQ3.jpg"
+  },
+  {
+   "tmdb_id": "60726",
+   "kind": "show",
+   "name": "Forever",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/4OnnU4j2tQEOnsPnRZswW91v9vr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5ziXtCZye3NowgFJCBrK3kTd7vn.jpg"
+  },
+  {
+   "tmdb_id": "3716",
+   "kind": "show",
+   "name": "Dragnet",
+   "year": 1951,
+   "poster": "https://image.tmdb.org/t/p/w342/oxoWxE4Rh5qJny5H32EJN4ZblyC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rUFm6z6YIJShFg4d23PPh6D2mut.jpg"
+  },
+  {
+   "tmdb_id": "2625",
+   "kind": "show",
+   "name": "Diagnosis: Murder",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/5yhozeY2KgYXQQE9kfbiIyypYiI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gVAwcl83Ys1dtcFCiLuCLAx6xge.jpg"
+  },
+  {
+   "tmdb_id": "790",
+   "kind": "show",
+   "name": "Agatha Christie's Poirot",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "ښايي ستاسو وروستی کلیک نه وي خوندي شوی. «دوام ورکړئ» کېکاږئ او وګورئ.",
+  "line.search_away": "لټون ځواب ورنه کړ. یوه شېبه وروسته بیا هڅه وکړئ.",
+  "line.search_off": "په HolyArrs کې سریالونه بند دي.",
+  "line.search_off.movie": "په HolyArrs کې فلمونه بند دي.",
+  "line.undo_late": "له هغه وخته بل څه خوندي شوي، نو دا نور دلته بېرته نه شي کېدای.",
+  "line.no_name": "په TMDB کې سریال {id}",
+  "line.no_name.movie": "په TMDB کې فلم {id}"
+}

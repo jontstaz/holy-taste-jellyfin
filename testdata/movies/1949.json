@@ -1,0 +1,212 @@
+{
+ "tmdb_id": "1949",
+ "kind": "movie",
+ "name": "Zodiac",
+ "year": 2007,
+ "overview": "A stand-in for what Zodiac is about. Here it would mention newspaper, journalist, california, based on novel or book. There is more to say on police, san francisco, california, killing, detective. Then come 1970s, investigation, victim, code.",
+ "poster": "https://image.tmdb.org/t/p/w500/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/3zCPI4JFc54xvLaJ71oI2KoP3az.jpg",
+ "genres": [
+  "Crime",
+  "Mystery",
+  "Thriller"
+ ],
+ "keywords": [
+  "newspaper",
+  "journalist",
+  "california",
+  "based on novel or book",
+  "police",
+  "san francisco, california",
+  "killing",
+  "detective",
+  "1970s",
+  "investigation",
+  "victim",
+  "code",
+  "murder",
+  "serial killer",
+  "crime scene",
+  "reporter",
+  "whodunit",
+  "alcoholic",
+  "true crime",
+  "young man",
+  "fourth of july",
+  "newspaper article",
+  "cartoonist",
+  "1960s",
+  "zodiac killer",
+  "malicious",
+  "clinical",
+  "bar",
+  "ambiguous",
+  "awestruck",
+  "foreboding",
+  "frightened"
+ ],
+ "runtime_minutes": 157,
+ "status": "Released",
+ "score": 7.5,
+ "votes": 12318,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1290879",
+   "kind": "movie",
+   "name": "The Woman in Cabin 10",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/4kpdyePOlcELQQJcxXPF5GB1Adw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9IHZeCusOd7RUaQpUrQJlKqjsUZ.jpg",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "984",
+   "kind": "movie",
+   "name": "Dirty Harry",
+   "year": 1971,
+   "poster": "https://image.tmdb.org/t/p/w342/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "242582",
+   "kind": "movie",
+   "name": "Nightcrawler",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "881164",
+   "kind": "movie",
+   "name": "Boston Strangler",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/oZJfw78ZyPmgNJ0YJ8070nKEF4Y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/254iY5CzFzjnjkP0lUkLpOLvXar.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "402",
+   "kind": "movie",
+   "name": "Basic Instinct",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7FRraud59N3s10bbf9bfYjvwx3v.jpg",
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "10909",
+   "kind": "movie",
+   "name": "Kalifornia",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/aXyA3UvVaXBoX2zq9zH7NcK5rKT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mSYuqQE8MXwzz3CqtuEIR2cyUfm.jpg",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "9481",
+   "kind": "movie",
+   "name": "The Bone Collector",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/7atMCqRaDpAOnGsteTRm17zmvN3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hMclNPye6G3ouN5QdusrlTK0SaE.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "602269",
+   "kind": "movie",
+   "name": "The Little Things",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/tLO1aD1ghdtVMT32z2sRmzgYKYd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9TW4zKd2FFZgqR8k5vf4oZofPMR.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9437",
+   "kind": "movie",
+   "name": "Kiss the Girls",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/a4P8PD9kvN0IZnDzsyurVs2WaJX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y319VH0gIFie6KEO5L4nHhxxQUw.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "916",
+   "kind": "movie",
+   "name": "Bullitt",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/2ffzF1WmeXtH420fSUoCrecFvDA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/glvwKs7zwGh6G3hoCYJexwEfPfT.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "8512",
+   "kind": "movie",
+   "name": "Devil in a Blue Dress",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "829",
+   "kind": "movie",
+   "name": "Chinatown",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

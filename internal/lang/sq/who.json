@@ -1,0 +1,9 @@
+{
+  "who.title": "Kush je ti?",
+  "who.about": "Secili këtu ka faqen e vet. Prek emrin tënd për të hapur tënden.",
+  "who.again": "Dy faqe të tilla u hapën në të njëjtin çast, ndaj {app} nuk e di me siguri cila është jotja. Prek edhe një herë emrin tënd.",
+  "who.not_you": "Nuk je ti?",
+  "who.missing": "Nuk je në listë? Hape sërish këtë faqe pas një minute.",
+  "who.unknown": "Pyet pronarin e këtij serveri",
+  "who.no_names": "HolyArrs nuk i dha emrat e njerëzve këtu, ndaj {app} nuk e merr dot vesh kush je. Provo sërish pas një minute. Nëse nuk ndihmon, pronari mund ta shohë çështjen."
+}

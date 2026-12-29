@@ -1,0 +1,311 @@
+{
+ "tmdb_id": "954",
+ "kind": "movie",
+ "name": "Mission: Impossible",
+ "year": 1996,
+ "overview": "A stand-in for what Mission: Impossible is about. Here it would mention mask, mission, london, england, central intelligence agency (cia). There is more to say on computer, paris, france, undercover, espionage. Then come secret mission, arms deal, spy, secret identity. Here it would mention headquarter, embassy, secret base, fake identity.",
+ "poster": "https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/sra8XnL96OyLHENcglmZJg6HA8z.jpg",
+ "genres": [
+  "Adventure",
+  "Action",
+  "Thriller"
+ ],
+ "keywords": [
+  "mask",
+  "mission",
+  "london, england",
+  "central intelligence agency (cia)",
+  "computer",
+  "paris, france",
+  "undercover",
+  "espionage",
+  "secret mission",
+  "arms deal",
+  "spy",
+  "secret identity",
+  "headquarter",
+  "embassy",
+  "secret base",
+  "fake identity",
+  "prague, czech republic",
+  "secret agent",
+  "secret government organization",
+  "infiltration",
+  "terrorism",
+  "agent",
+  "fictional government agency",
+  "government agency",
+  "based on tv series"
+ ],
+ "runtime_minutes": 111,
+ "status": "Released",
+ "score": 7,
+ "votes": 10612,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "87359",
+  "name": "Mission: Impossible Collection",
+  "parts": [
+   {
+    "tmdb_id": "954",
+    "kind": "movie",
+    "name": "Mission: Impossible",
+    "year": 1996,
+    "poster": "https://image.tmdb.org/t/p/w342/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/sra8XnL96OyLHENcglmZJg6HA8z.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "955",
+    "kind": "movie",
+    "name": "Mission: Impossible II",
+    "year": 2000,
+    "poster": "https://image.tmdb.org/t/p/w342/hfnrual76gPeNFduhD4xzHWpfTw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/24DZfupDlhXeTchmcOkoGRhP5Vg.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "956",
+    "kind": "movie",
+    "name": "Mission: Impossible III",
+    "year": 2006,
+    "poster": "https://image.tmdb.org/t/p/w342/vKGYCpmQyV9uHybWDzXuII8Los5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bYKeB9uUcPmvikjouEEQ86uvPw9.jpg",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "56292",
+    "kind": "movie",
+    "name": "Mission: Impossible - Ghost Protocol",
+    "year": 2011,
+    "poster": "https://image.tmdb.org/t/p/w342/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hqyjzDRCs1N5gEsh2gklzPdsEFD.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "177677",
+    "kind": "movie",
+    "name": "Mission: Impossible - Rogue Nation",
+    "year": 2015,
+    "poster": "https://image.tmdb.org/t/p/w342/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vYIUN5rrCncHFY8WvcuXQlM4hk5.jpg",
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "353081",
+    "kind": "movie",
+    "name": "Mission: Impossible - Fallout",
+    "year": 2018,
+    "poster": "https://image.tmdb.org/t/p/w342/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "575264",
+    "kind": "movie",
+    "name": "Mission: Impossible - Dead Reckoning Part One",
+    "year": 2023,
+    "poster": "https://image.tmdb.org/t/p/w342/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/628Dep6AxEtDxjZoGP78TsOxYbK.jpg",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "575265",
+    "kind": "movie",
+    "name": "Mission: Impossible - The Final Reckoning",
+    "year": 2025,
+    "poster": "https://image.tmdb.org/t/p/w342/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Adventure"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "177677",
+   "kind": "movie",
+   "name": "Mission: Impossible - Rogue Nation",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vYIUN5rrCncHFY8WvcuXQlM4hk5.jpg",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "353081",
+   "kind": "movie",
+   "name": "Mission: Impossible - Fallout",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
+   "genres": [
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "575264",
+   "kind": "movie",
+   "name": "Mission: Impossible - Dead Reckoning Part One",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/628Dep6AxEtDxjZoGP78TsOxYbK.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "206647",
+   "kind": "movie",
+   "name": "Spectre",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aP6Hzwi2hqPGvX9sF4GliCy55yA.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "956",
+   "kind": "movie",
+   "name": "Mission: Impossible III",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/vKGYCpmQyV9uHybWDzXuII8Los5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bYKeB9uUcPmvikjouEEQ86uvPw9.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1087891",
+   "kind": "movie",
+   "name": "The Amateur",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/SNEoUInCa5fAgwuEBMIMBGvkkh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aD7FXrm2GErTmzrIFBntPyhAqS9.jpg",
+   "genres": [
+    "Thriller",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "203801",
+   "kind": "movie",
+   "name": "The Man from U.N.C.L.E.",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/y5yZaForGSJbPD66Cvq9AT5WMAD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lZ2MSmrhb3zanyvg0KTNNTzmK9B.jpg",
+   "genres": [
+    "Comedy",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "575265",
+   "kind": "movie",
+   "name": "Mission: Impossible - The Final Reckoning",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "848538",
+   "kind": "movie",
+   "name": "Argylle",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/siduVKgOnABO4WH4lOwPQwaGwJp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mY3CRicUMaX3Btxv8yspud75UJu.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "56292",
+   "kind": "movie",
+   "name": "Mission: Impossible - Ghost Protocol",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hqyjzDRCs1N5gEsh2gklzPdsEFD.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "658",
+   "kind": "movie",
+   "name": "Goldfinger",
+   "year": 1964,
+   "poster": "https://image.tmdb.org/t/p/w342/hsHVGBINg9bactVjE91wFBgd51J.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mM4WeXqJd2tu1gCF5GYyAZf2Npl.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2503",
+   "kind": "movie",
+   "name": "The Bourne Ultimatum",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eeg7RNruMF3oeVMjBNNs6Det0ck.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

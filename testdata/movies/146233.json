@@ -1,0 +1,201 @@
+{
+ "tmdb_id": "146233",
+ "kind": "movie",
+ "name": "Prisoners",
+ "year": 2013,
+ "overview": "A stand-in for what Prisoners is about. Here it would mention pennsylvania, usa, kidnapping, detective, symbolism. There is more to say on investigation, father, vigilante, psychological thriller. Then come brutality, neo-noir, search for child, child abduction.",
+ "poster": "https://image.tmdb.org/t/p/w500/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+ "genres": [
+  "Drama",
+  "Thriller",
+  "Crime"
+ ],
+ "keywords": [
+  "pennsylvania, usa",
+  "kidnapping",
+  "detective",
+  "symbolism",
+  "investigation",
+  "father",
+  "vigilante",
+  "psychological thriller",
+  "brutality",
+  "neo-noir",
+  "search for child",
+  "child abduction",
+  "relaxed",
+  "rural town",
+  "suspense mystery"
+ ],
+ "runtime_minutes": 153,
+ "status": "Released",
+ "score": 8.1,
+ "votes": 13982,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1128546",
+   "kind": "movie",
+   "name": "Barron's Cove",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i91YI9y3GS68rLNy6eKrH2NEzln.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "3580",
+   "kind": "movie",
+   "name": "Changeling",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/y9Qi39dL3PceGCH8afyC7QrhbhI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yWs9QUP2kamsnfdV4cloxLM5RUw.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "9281",
+   "kind": "movie",
+   "name": "Witness",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/kOymD1rChAMykmDVEzJpIh4OYS7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aDn3wL0ObbA5TCn5ZLri9xI2kUZ.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1075519",
+   "kind": "movie",
+   "name": "The Locksmith",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/kNQ9Z3TQ5vU5fvwuHqZvLooFcCI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/PFJ2wNS3m5A85CFNPszc3bbDsc.jpg",
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "9437",
+   "kind": "movie",
+   "name": "Kiss the Girls",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/a4P8PD9kvN0IZnDzsyurVs2WaJX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y319VH0gIFie6KEO5L4nHhxxQUw.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "4771",
+   "kind": "movie",
+   "name": "Gone Baby Gone",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/w98tAPUjNPxGAMCipNDWDt8PJo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/r9qIuaPPJQuuNvGQGKHjmDxntsK.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "11074",
+   "kind": "movie",
+   "name": "Striking Distance",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A1OL7rbcgFs5NbK4GeuEGGRqD9r.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2043",
+   "kind": "movie",
+   "name": "Along Came a Spider",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/1YtsND7vSNymylnOSzgg3DdVFMB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5C6njaciKvyZlKWUrQX7mjdl4D1.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "471507",
+   "kind": "movie",
+   "name": "Destroyer",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/sHw9gTdo43nJL82py0oaROkXXNr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/o2dRMwUUUg601AaFiPXBNwurAhM.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "860508",
+   "kind": "movie",
+   "name": "The Whisper Man",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "38850",
+   "kind": "movie",
+   "name": "Stolen",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/8DjMTNlipJjOVYewxKcWKvphp2i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l7MH1RtEiKeM3p7vL1HsZnkYYNE.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "36373",
+   "kind": "movie",
+   "name": "M",
+   "year": 1951,
+   "poster": "https://image.tmdb.org/t/p/w342/jJWNGF5FxbKyk8EyH4Ad8FA0WK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aFjR7ELSqn50QAqteNehpw5Z6jG.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Uri suġġerimenti ġodda",
+  "you.answered": "{name}: diġà weġibt",
+  "you.done": "Dak kollox għalissa",
+  "you.done_rows": "Dejjem hemm aktar sensiliet fir-ringieli t'isfel.",
+  "you.done_rows.movie": "Dejjem hemm aktar films fir-ringieli t'isfel.",
+  "you.done_tomorrow": "Għada jaslu suġġerimenti ġodda.",
+  "you.building": "Mument",
+  "you.empty": "Għad m'hemmx suġġerimenti",
+  "you.empty_how": "Ikklassifika ftit sensiliet oħra li rajt, biex ikun hemm fuqiex timxi.",
+  "you.empty_how.movie": "Ikklassifika ftit films oħra li rajt, biex ikun hemm fuqiex timxi.",
+  "you.empty_away": "Bħalissa HolyArrs ma jistax ifittex sensiliet. Is-suġġerimenti jaslu meta jkun jista'.",
+  "you.empty_away.movie": "Bħalissa HolyArrs ma jistax ifittex films. Is-suġġerimenti jaslu meta jkun jista'.",
+  "you.empty_go": "Mur f'“Sensiliet tiegħi”",
+  "you.empty_go.movie": "Mur f'“Films tiegħi”",
+  "you.list": "Agħżel minn lista"
+}

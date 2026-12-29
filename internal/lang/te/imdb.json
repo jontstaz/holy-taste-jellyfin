@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} ఓట్లు)",
+  "imdb.only.one": "IMDb {score}, ఇప్పటివరకు ఒక్క ఓటు మాత్రమే",
+  "imdb.only.other": "IMDb {score}, ఇప్పటివరకు {n} ఓట్లు మాత్రమే",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, తక్కువ ఓట్లు",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

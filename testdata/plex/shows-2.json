@@ -1,0 +1,10 @@
+{"MediaContainer": {"size": 8, "totalSize": 8, "offset": 0, "viewGroup": "show", "librarySectionID": 2, "Metadata": [
+ {"ratingKey": "100", "key": "/library/metadata/100/children", "guid": "plex://show/example100", "type": "show", "title": "Chernobyl", "year": 2019, "index": 1, "rating": 9.6, "audienceRating": 9.3, "userRating": 9.0, "lastRatedAt": 1764579600, "viewCount": 3, "lastViewedAt": 1764576000, "leafCount": 5, "viewedLeafCount": 3, "childCount": 1, "Genre": [{"tag": "Drama"}], "Guid": [{"id": "imdb://tt7366338"}, {"id": "tmdb://87108"}, {"id": "tvdb://360893"}]},
+ {"ratingKey": 110, "guid": "plex://show/example110", "type": "show", "title": "Battlestar Galactica", "year": 2004, "viewCount": "4", "lastViewedAt": "1764662400", "leafCount": "120", "viewedLeafCount": "4", "childCount": 5, "Guid": [{"id": "tmdb://1972"}]},
+ {"ratingKey": "120", "guid": "plex://show/example120", "type": "show", "title": "The Office", "year": 2005, "viewCount": 1, "leafCount": 307, "viewedLeafCount": 1, "Guid": [{"id": "tmdb://2316"}, {"id": "tvdb://73244"}]},
+ {"ratingKey": "130", "guid": "local://130", "type": "show", "title": "The Office", "year": 2001, "viewCount": 1, "leafCount": 14, "viewedLeafCount": 1, "Guid": [{"id": "tvdb://78107"}]},
+ {"ratingKey": "140", "guid": "plex://show/example140", "type": "show", "title": "Vera", "year": 2011, "leafCount": 54, "viewedLeafCount": 0, "Guid": [{"id": "tmdb://39185"}]},
+ {"ratingKey": "150", "guid": "plex://show/example150", "type": "show", "title": "The Crown", "year": 2016, "userRating": "4", "leafCount": 60, "viewedLeafCount": 0, "Guid": [{"id": "tmdb://65494"}]},
+ {"ratingKey": "160", "guid": "com.plexapp.agents.themoviedb://1438?lang=en", "type": "show", "title": "The Wire", "year": 2002, "userRating": 0, "viewCount": 1, "leafCount": 60, "viewedLeafCount": 1},
+ {"ratingKey": "170", "guid": "plex://show/example170", "type": "show", "title": "Red Dwarf", "year": 1988, "viewCount": 1, "leafCount": 128, "viewedLeafCount": 1, "Guid": [{"id": "tmdb://326"}]}
+]}}

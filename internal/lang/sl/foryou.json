@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Pokaži nove predloge",
+  "you.answered": "{name}, odgovorjeno",
+  "you.done": "Za zdaj je to vse",
+  "you.done_rows": "V vrsticah spodaj je vedno še več serij.",
+  "you.done_rows.movie": "V vrsticah spodaj je vedno še več filmov.",
+  "you.done_tomorrow": "Novi predlogi pridejo jutri.",
+  "you.building": "Samo trenutek",
+  "you.empty": "Predlogov še ni",
+  "you.empty_how": "Oceni še nekaj serij, ki si jih gledal, da bo na čem graditi.",
+  "you.empty_how.movie": "Oceni še nekaj filmov, ki si jih gledal, da bo na čem graditi.",
+  "you.empty_away": "HolyArrs trenutno ne more iskati serij. Predlogi pridejo, ko bo to spet mogoče.",
+  "you.empty_away.movie": "HolyArrs trenutno ne more iskati filmov. Predlogi pridejo, ko bo to spet mogoče.",
+  "you.empty_go": "Odpri »Moje serije«",
+  "you.empty_go.movie": "Odpri »Moji filmi«",
+  "you.list": "Izberi s seznama"
+}

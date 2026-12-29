@@ -1,0 +1,154 @@
+{
+ "tmdb_id": "46533",
+ "kind": "show",
+ "name": "The Americans",
+ "year": 2013,
+ "overview": "A stand-in for what The Americans is about. Here it would mention spy, washington dc, usa, undercover, fbi. There is more to say on cold war, kgb, period drama, family conflict. Then come russian spy, 1980s, dramatic, commanding. Here it would mention spy, washington dc, usa, undercover, fbi.",
+ "poster": "https://image.tmdb.org/t/p/w500/w1UBlxEXhbKe8sp0fxFZh7MqTce.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/7RrcmIQ7e37M3vMkUNAKCEA6uEy.jpg",
+ "genres": [
+  "Crime",
+  "Drama"
+ ],
+ "keywords": [
+  "spy",
+  "washington dc, usa",
+  "undercover",
+  "fbi",
+  "cold war",
+  "kgb",
+  "period drama",
+  "family conflict",
+  "russian spy",
+  "1980s",
+  "dramatic",
+  "commanding"
+ ],
+ "votes": 1175,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 13
+  },
+  {
+   "number": 2,
+   "episode_count": 13
+  },
+  {
+   "number": 3,
+   "episode_count": 13
+  },
+  {
+   "number": 4,
+   "episode_count": 13
+  },
+  {
+   "number": 5,
+   "episode_count": 13
+  },
+  {
+   "number": 6,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "262793",
+   "kind": "show",
+   "name": "PONIES",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/5SFjDV42IMWpZDAcu3fT9LUpFHY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/Ak7AdQpvmZpSe9WYBd5KrgjSsSX.jpg"
+  },
+  {
+   "tmdb_id": "61859",
+   "kind": "show",
+   "name": "The Night Manager",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg"
+  },
+  {
+   "tmdb_id": "61933",
+   "kind": "show",
+   "name": "X Company",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/1O3REMtCAdrSaPrDxPM3W2fNcEJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vpmVZO2Jte4mM6ZKRpuj4QTHjy.jpg"
+  },
+  {
+   "tmdb_id": "4040",
+   "kind": "show",
+   "name": "New York Undercover",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/14dtuuJXd3drJZISX4FGbcfOPOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pLC7Iv0YyEn6L1uwgNs4z4hIJyf.jpg"
+  },
+  {
+   "tmdb_id": "129552",
+   "kind": "show",
+   "name": "The Night Agent",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gklrevVndG98GHGDwfm8y8kxESo.jpg"
+  },
+  {
+   "tmdb_id": "1486",
+   "kind": "show",
+   "name": "21 Jump Street",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/9w2y0146P5EjLw63FHGWRRpqQ6v.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gTN0SAdXsDUE6SFFRo8QsJgXDIg.jpg"
+  },
+  {
+   "tmdb_id": "71146",
+   "kind": "show",
+   "name": "Condor",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fc9ebsTmVCvv6jjD2qT7rWazaej.jpg"
+  },
+  {
+   "tmdb_id": "60066",
+   "kind": "show",
+   "name": "The Assets",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/pvyuIr5m3TLfVpi0HnLFyYm2mYr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8a8tZpGLlc6jqYyImG1VzFmXlAr.jpg"
+  },
+  {
+   "tmdb_id": "47600",
+   "kind": "show",
+   "name": "Rogue",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/fiGa4VkDw9lb2AqKUbZvNd4K1Jw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/d3yH8mpA18XWstykMriaGqRwXTH.jpg"
+  },
+  {
+   "tmdb_id": "156819",
+   "kind": "show",
+   "name": "Rabbit Hole",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lbltsq8oLaDWNcZ8d2yItnXaKEd.jpg"
+  },
+  {
+   "tmdb_id": "61703",
+   "kind": "show",
+   "name": "Allegiance",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/a3JebriAnBipohn5qtWuezuA0D6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rgZlOP9IF7GAC7rsLpM6BUpKK23.jpg"
+  },
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  }
+ ]
+}

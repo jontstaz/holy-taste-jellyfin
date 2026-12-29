@@ -1,0 +1,20 @@
+{
+  "app.description": "Masayran niini kung unsay imong ganahan kaayo, ug pangitaan ka pa ug susama.",
+  "app.recovered": "Nadaot ang imong na-save nga mga tubag, mao nga mibalik ang {app} sa kopya sa wala pa kini madaot. Basin wala ang kataposang tubag.",
+  "app.lost": "Nadaot ang imong na-save nga mga tubag ug dili na maayo, mao nga magsugod pag-usab ang {app}. Naa pa sa data folder niini ang mga nadaot nga file.",
+  "app.trouble": "Wala kana mogana. Sulayi pag-usab.",
+  "app.carry_on": "Padayon",
+  "app.starting": "Nangita ang {app} ug mga show nga basin ganahan kaayo ka.",
+  "app.starting.movie": "Nangita ang {app} ug mga pelikula nga basin ganahan kaayo ka.",
+  "tab.you": "Para nimo",
+  "tab.want": "Gustong tan-awon",
+  "tab.mine": "Mga show ko",
+  "tab.mine.movie": "Mga pelikula ko",
+  "side.label": "Mga show o mga pelikula",
+  "side.show": "Mga TV show",
+  "side.movie": "Mga pelikula",
+  "kind.show": "Show",
+  "kind.movie": "Pelikula",
+  "say.undo": "I-undo",
+  "say.close": "Isira"
+}

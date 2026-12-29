@@ -1,0 +1,172 @@
+{
+ "tmdb_id": "9428",
+ "kind": "movie",
+ "name": "The Royal Tenenbaums",
+ "year": 2001,
+ "overview": "A stand-in for what The Royal Tenenbaums is about. Here it would mention forgiveness, cigarette, melancholy, child prodigy. There is more to say on terminal illness, dysfunctional family, family conflict, hopeful. Then come new york, forgiveness, cigarette, melancholy. Here it would mention child prodigy, terminal illness, dysfunctional family, family conflict. There is more to say on hopeful, new york, forgiveness, cigarette. Then come melancholy, child prodigy, terminal illness, dysfunctional family.",
+ "poster": "https://image.tmdb.org/t/p/w500/nG7hZJn7wQTSDCQT39Gy3s3tbrp.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/cbuX448RKetr5Y5cZkmJEfu3xji.jpg",
+ "genres": [
+  "Comedy",
+  "Drama"
+ ],
+ "keywords": [
+  "forgiveness",
+  "cigarette",
+  "melancholy",
+  "child prodigy",
+  "terminal illness",
+  "dysfunctional family",
+  "family conflict",
+  "hopeful",
+  "new york"
+ ],
+ "runtime_minutes": 110,
+ "status": "Released",
+ "score": 7.4,
+ "votes": 5377,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "334",
+   "kind": "movie",
+   "name": "Magnolia",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/tpfC325Jk6S38VTe5dDWjWtoyxr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mFfyE5DPFDqoes4HIcElHc2a15y.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "9583",
+   "kind": "movie",
+   "name": "Divine Secrets of the Ya-Ya Sisterhood",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/hI05FJ8wgPROHQgLtfJ4ZuH3l4b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mv05SArWPISvYe2YPb72PaDVsmS.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "396398",
+   "kind": "movie",
+   "name": "The Meyerowitz Stories (New and Selected)",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/c9teDTgwxgnb7wnZjZo4oNcF80R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hwBqtQy8uuQ3g9gzuFoBgn0xHk4.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "9685",
+   "kind": "movie",
+   "name": "Igby Goes Down",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/f53JBgzYESamcYT3LkUeeoSXPgi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/szK2fXjZ88sM0aHFQ9JziyWIJ64.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1214469",
+   "kind": "movie",
+   "name": "Ghostlight",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/aqSuuJdNYmx1Gsd0J8lqfzMADfE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/b4WIBVLsVWYP74zOxVUVN3xEErz.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "157851",
+   "kind": "movie",
+   "name": "Maps to the Stars",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/aoMNfiaMmT7o7wY8oXWCLErZtah.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ytwTVas9vms9dh510TX5i25gV7e.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "228108",
+   "kind": "movie",
+   "name": "The Road Within",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/1lkp87orcl6IjrdJJTJPnY2gEoc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3qjYgi0CjhXSrt1Sv1VFk26y5Yo.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "244536",
+   "kind": "movie",
+   "name": "Hellion",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/7jfSzQumy9o28Scbfs3ENf32NRt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vBD85WZa6CtqVjSFYlsvwn5ZKIm.jpg",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "19583",
+   "kind": "movie",
+   "name": "Fierce People",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/mv4WXcAudHDCxm8xFvVDvqAl36f.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wmIr8XOFH3zoUyNBzIyS9siyjFi.jpg",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1435092",
+   "kind": "movie",
+   "name": "Goodbye June",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/ygsMOnttVCekvJZgvmnvaemxPHA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9MJifKtwH3hSDPSqguyvFfgdmtA.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "261768",
+   "kind": "movie",
+   "name": "Lullaby",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/ghKDvp24lXKo6b1TtILweFKy6yV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1xFjrbb12NoGvXkdNt6KTiePpXX.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "303991",
+   "kind": "movie",
+   "name": "Demolition",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/4t56LZ1KbOOxgKfqMKN6truBDVc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dapUorbOMzlaB12dACCtaiuaTQz.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  }
+ ]
+}

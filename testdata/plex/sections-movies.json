@@ -1,0 +1,5 @@
+{"MediaContainer": {"size": 3, "allowSync": false, "title1": "Plex Library", "Directory": [
+ {"key": "3", "type": "movie", "title": "Movies", "agent": "tv.plex.agents.movie", "scanner": "Plex Movie", "Location": [{"id": 3, "path": "/movies"}]},
+ {"key": 4, "type": "movie", "title": "Movies in 4K", "agent": "com.plexapp.agents.themoviedb", "scanner": "Plex Movie Scanner", "Location": [{"id": 4, "path": "/movies4k"}]},
+ {"key": "6", "type": "artist", "title": "Music", "agent": "tv.plex.agents.music", "Location": [{"id": 6, "path": "/music"}]}
+]}}

@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Nuna sababbin shawarwari",
+  "you.answered": "{name}, an amsa",
+  "you.done": "Shi ke nan a yanzu",
+  "you.done_rows": "Akwai ƙarin shirye-shirye a layukan da ke ƙasa.",
+  "you.done_rows.movie": "Akwai ƙarin fina-finai a layukan da ke ƙasa.",
+  "you.done_tomorrow": "Gobe sababbin shawarwari za su zo.",
+  "you.building": "Ɗan jira kaɗan",
+  "you.empty": "Babu shawara tukuna",
+  "you.empty_how": "Ku ƙimanta ƙarin wasu shirye-shiryen da kuka kalla, don a sami abin dogaro.",
+  "you.empty_how.movie": "Ku ƙimanta ƙarin wasu fina-finan da kuka kalla, don a sami abin dogaro.",
+  "you.empty_away": "HolyArrs ba zai iya nemo shirye-shirye yanzu ba. Shawarwarinku za su zo idan ya samu dama.",
+  "you.empty_away.movie": "HolyArrs ba zai iya nemo fina-finai yanzu ba. Shawarwarinku za su zo idan ya samu dama.",
+  "you.empty_go": "Je zuwa Shirye-shiryena",
+  "you.empty_go.movie": "Je zuwa Fina-finaina",
+  "you.list": "Zaɓa daga jeri"
+}

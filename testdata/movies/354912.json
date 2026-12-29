@@ -1,0 +1,245 @@
+{
+ "tmdb_id": "354912",
+ "kind": "movie",
+ "name": "Coco",
+ "year": 2017,
+ "overview": "A stand-in for what Coco is about. Here it would mention skeleton, mexico, guitar, afterlife. There is more to say on musician, holiday, villain, singer. Then come murderer, life after death, kids, day of the dead. Here it would mention 3d animation, music, boy, hilarious. There is more to say on modest, pixar, skeleton, mexico. Then come guitar, afterlife, musician, holiday. Here it would mention villain, singer, murderer, life after death. There is more to say on kids, day of the dead, 3d animation, music.",
+ "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+ "genres": [
+  "Family",
+  "Animation",
+  "Music",
+  "Adventure"
+ ],
+ "keywords": [
+  "skeleton",
+  "mexico",
+  "guitar",
+  "afterlife",
+  "musician",
+  "holiday",
+  "villain",
+  "singer",
+  "murderer",
+  "life after death",
+  "kids",
+  "day of the dead",
+  "3d animation",
+  "music",
+  "boy",
+  "hilarious",
+  "modest",
+  "pixar"
+ ],
+ "runtime_minutes": 105,
+ "status": "Released",
+ "score": 8.2,
+ "votes": 22095,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "1451578",
+  "name": "Coco Collection",
+  "parts": [
+   {
+    "tmdb_id": "354912",
+    "kind": "movie",
+    "name": "Coco",
+    "year": 2017,
+    "poster": "https://image.tmdb.org/t/p/w342/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+    "genres": [
+     "Family",
+     "Animation",
+     "Music",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "1451567",
+    "kind": "movie",
+    "name": "Coco 2",
+    "year": 2029,
+    "poster": "https://image.tmdb.org/t/p/w342/7YiB8tOQcY8ApdKkCnjQL5jGkIP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/itSaAIiEUt7PsGHVJe3zQX2AgVW.jpg",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Music",
+     "Fantasy",
+     "Family"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "228326",
+   "kind": "movie",
+   "name": "The Book of Life",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/aotTZos5KswgCryEzx2rlOjFsm1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/b0XkgWgCBurkCZdNXp7kEZdgxEi.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "901362",
+   "kind": "movie",
+   "name": "Trolls Band Together",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/bkpPTZUdq31UGDovmszsg2CchiI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mDW6z7I6de6JbUgPOkAEZwKbg7G.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Music",
+    "Fantasy",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "77174",
+   "kind": "movie",
+   "name": "ParaNorman",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/9DZPtuYTKYxt6vzHvZ5FLThG4fl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fRhpdmaA1wTAboeiKW2ZHvDezIm.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "438695",
+   "kind": "movie",
+   "name": "Sing 2",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/aWeKITRFbbwY8txG5uCj4rMCfSP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Music"
+   ]
+  },
+  {
+   "tmdb_id": "454458",
+   "kind": "movie",
+   "name": "UglyDolls",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/p97LQ1TL95mptVL2AS8Rz1cJCQg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/93gOZuHazBWulk7b47MCXWVTiqh.jpg",
+   "genres": [
+    "Animation",
+    "Music",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1216512",
+   "kind": "movie",
+   "name": "The Casagrandes Movie",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/1ZHetsKD44xB63ZjTjqryC0CtoL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9L6qUlNYbL6XgYTXPKOlMtphzSu.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "333667",
+   "kind": "movie",
+   "name": "Rock Dog",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/7RXi2afiNJGU8EB79SD8HYoSz4O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vHiTIgoIoF1rjnjeC4n3qYaZ7Ua.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Music"
+   ]
+  },
+  {
+   "tmdb_id": "812204",
+   "kind": "movie",
+   "name": "Rock Dog 2: Rock Around the Park",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/kETYRGA15L0wkVPugSl8lKmSgFn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uMPJwWDojedB36iowSl3HTLmTjW.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Music",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "449406",
+   "kind": "movie",
+   "name": "Vivo",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eRLlrhbdYE7XN6VtcZKy6o2BsOw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/n6VIVhInF8OvEwxW38ko8P7zcRV.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "tmdb_id": "73723",
+   "kind": "movie",
+   "name": "The Lorax",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/tePFnZFw5JvjwjQjaKkqDPNMLPU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/71FjlP0qZPc1iymcHf8u5vXfH50.jpg",
+   "genres": [
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "21356",
+   "kind": "movie",
+   "name": "Rock & Rule",
+   "year": 1983,
+   "poster": "https://image.tmdb.org/t/p/w342/jsJz0phBvIVCYA9GIYLHIRM1tED.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zTn9XwSSJkQFrwEQedT1DYkxTjM.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "939210",
+   "kind": "movie",
+   "name": "Blue's Big City Adventure",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/sAYBC3WhhiX25629HLpCvkpGk9q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/17sIiv4LGapYnyvdpKxA1vozBqY.jpg",
+   "genres": [
+    "Family",
+    "Music",
+    "Comedy",
+    "Adventure",
+    "Animation"
+   ]
+  }
+ ]
+}

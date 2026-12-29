@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Wys nuwe voorstelle",
+  "you.answered": "{name}, beantwoord",
+  "you.done": "Dis al vir eers",
+  "you.done_rows": "In die rye hieronder is daar altyd nog reekse.",
+  "you.done_rows.movie": "In die rye hieronder is daar altyd nog flieks.",
+  "you.done_tomorrow": "Môre kom daar nuwe voorstelle.",
+  "you.building": "Net ’n oomblik",
+  "you.empty": "Nog geen voorstelle nie",
+  "you.empty_how": "Gradeer nog ’n paar reekse wat jy gesien het, sodat daar iets is om op te bou.",
+  "you.empty_how.movie": "Gradeer nog ’n paar flieks wat jy gesien het, sodat daar iets is om op te bou.",
+  "you.empty_away": "HolyArrs kan nie nou reekse opsoek nie. Jou voorstelle kom sodra dit weer kan.",
+  "you.empty_away.movie": "HolyArrs kan nie nou flieks opsoek nie. Jou voorstelle kom sodra dit weer kan.",
+  "you.empty_go": "Gaan na My reekse",
+  "you.empty_go.movie": "Gaan na My flieks",
+  "you.list": "Kies uit ’n lys"
+}

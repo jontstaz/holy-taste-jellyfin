@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Tvoj zadnji klik morda ni bil shranjen. Pritisni »Nadaljuj« in preveri.",
+  "line.search_away": "Iskanje ni dobilo odgovora. Poskusi znova čez trenutek.",
+  "line.search_off": "Serije so v HolyArrs izklopljene.",
+  "line.search_off.movie": "Filmi so v HolyArrs izklopljeni.",
+  "line.undo_late": "Medtem je bilo shranjeno še nekaj drugega, zato tega tukaj ni več mogoče razveljaviti.",
+  "line.no_name": "Serija {id} na TMDB",
+  "line.no_name.movie": "Film {id} na TMDB"
+}

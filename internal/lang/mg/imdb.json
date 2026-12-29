@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (vato {votes})",
+  "imdb.only.one": "IMDb {score}, vato {n} ihany aloha",
+  "imdb.only.other": "IMDb {score}, vato {n} ihany aloha",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, vato vitsy",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

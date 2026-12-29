@@ -1,0 +1,9 @@
+{
+  "who.title": "Sampéyan sapa?",
+  "who.about": "Saben wong ing kéné duwé kaca dhéwé. Pencèt jeneng sampéyan kanggo mbukak kaca sampéyan.",
+  "who.again": "Ana loro kaca iki sing dibukak bebarengan, dadi {app} ora yakin endi sing duwèké sampéyan. Pencèt jeneng sampéyan sepisan manèh.",
+  "who.not_you": "Dudu sampéyan?",
+  "who.missing": "Ora ana ing dhaptar? Bukak manèh kaca iki semenit engkas.",
+  "who.unknown": "Takon marang pamilik server iki",
+  "who.no_names": "HolyArrs ora mènèhi jeneng wong-wong ing kéné, dadi {app} ora ngerti sampéyan sapa. Coba manèh semenit engkas. Yèn tetep ora bisa, pamiliké bisa mriksa."
+}

@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} (jumlah suara: {votes})",
+  "imdb.only.other": "IMDb {score}, baru {n} suara",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, sedikit suara",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} דירוגים)",
+  "imdb.only.one": "IMDb {score}, רק דירוג אחד בינתיים",
+  "imdb.only.two": "IMDb {score}, רק שני דירוגים בינתיים",
+  "imdb.only.other": "IMDb {score}, רק {n} דירוגים בינתיים",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, מעט דירוגים",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

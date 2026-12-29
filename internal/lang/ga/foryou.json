@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Taispeáin moltaí nua",
+  "you.answered": "{name}, freagartha",
+  "you.done": "Sin a bhfuil don uair seo",
+  "you.done_rows": "Tá tuilleadh clár sna sraitheanna thíos i gcónaí.",
+  "you.done_rows.movie": "Tá tuilleadh scannán sna sraitheanna thíos i gcónaí.",
+  "you.done_tomorrow": "Tiocfaidh moltaí nua amárach.",
+  "you.building": "Fan nóiméad",
+  "you.empty": "Níl aon mholtaí fós",
+  "you.empty_how": "Tabhair rátáil do chúpla clár eile a chonaic tú, le go mbeidh rud éigin le dul air.",
+  "you.empty_how.movie": "Tabhair rátáil do chúpla scannán eile a chonaic tú, le go mbeidh rud éigin le dul air.",
+  "you.empty_away": "Ní féidir le HolyArrs cláir a chuardach faoi láthair. Tiocfaidh do mholtaí nuair a bheidh sé in ann.",
+  "you.empty_away.movie": "Ní féidir le HolyArrs scannáin a chuardach faoi láthair. Tiocfaidh do mholtaí nuair a bheidh sé in ann.",
+  "you.empty_go": "Téigh go “Mo chláir”",
+  "you.empty_go.movie": "Téigh go “Mo scannáin”",
+  "you.list": "Roghnaigh ó liosta"
+}

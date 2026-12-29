@@ -1,0 +1,158 @@
+{
+ "tmdb_id": "18347",
+ "kind": "show",
+ "name": "Community",
+ "year": 2009,
+ "overview": "A stand-in for what Community is about. Here it would mention colorado, parody, cynical, group of friends. There is more to say on community college, sitcom, shocking, adult in college.",
+ "poster": "https://image.tmdb.org/t/p/w500/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/1xRfgONYmK3T6FSmbtcuo8eyxVt.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "colorado",
+  "parody",
+  "cynical",
+  "group of friends",
+  "community college",
+  "sitcom",
+  "shocking",
+  "adult in college",
+  "wonder",
+  "absurd",
+  "sentimental",
+  "hilarious",
+  "wry"
+ ],
+ "votes": 2305,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 45
+  },
+  {
+   "number": 1,
+   "episode_count": 25
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 22
+  },
+  {
+   "number": 4,
+   "episode_count": 13
+  },
+  {
+   "number": 5,
+   "episode_count": 13
+  },
+  {
+   "number": 6,
+   "episode_count": 13
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "115",
+   "kind": "show",
+   "name": "A Different World",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/v7fuifcJjcqQxAsOjPviupcmFIZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ebTL1Lyvr0LVBrMlhgQp6lqijC6.jpg"
+  },
+  {
+   "tmdb_id": "3497",
+   "kind": "show",
+   "name": "Moesha",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/4VkrnPGgbYP2XbkUGZDC58qOt0j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/afT1fQWow6QSVXxrFfEoTM0tJsx.jpg"
+  },
+  {
+   "tmdb_id": "2719",
+   "kind": "show",
+   "name": "Coupling",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/cfHQwmPUrCbm6XAPnuuBAVZpC94.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uYwXRytQ99XQKq31JFGqrnlIyhh.jpg"
+  },
+  {
+   "tmdb_id": "417",
+   "kind": "show",
+   "name": "The Class",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/9OkGxfZ5H20rO6ph1kW2kxt59BD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/scGf0TgtgMn2SEjy7TJoYXcd0q9.jpg"
+  },
+  {
+   "tmdb_id": "2299",
+   "kind": "show",
+   "name": "Nick Cannon Presents: Wild 'N Out",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/desDFpjZHiBc4ENHIPs3NLWctWS.jpg"
+  },
+  {
+   "tmdb_id": "1100",
+   "kind": "show",
+   "name": "How I Met Your Mother",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg"
+  },
+  {
+   "tmdb_id": "4556",
+   "kind": "show",
+   "name": "Scrubs",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
+  },
+  {
+   "tmdb_id": "3690",
+   "kind": "show",
+   "name": "Tyler Perry's House of Payne",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/2NdUdJnZnwI6skvm6OXWrK2D42U.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4bzSEBjVb3QwPaJ39Rp2gmH9Bug.jpg"
+  },
+  {
+   "tmdb_id": "2400",
+   "kind": "show",
+   "name": "The Red Green Show",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/rrDCC0WbGgSDB5pPU1HvllrygNh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zrsYUICkFAVniygH49XCLf6QqFb.jpg"
+  },
+  {
+   "tmdb_id": "1400",
+   "kind": "show",
+   "name": "Seinfeld",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg"
+  },
+  {
+   "tmdb_id": "1964",
+   "kind": "show",
+   "name": "The Jeffersons",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/iFjIaWr9qDKMLnnh8tHwO6Tzp6D.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/JdMKUtYVUKUqXaMh2ZzlxAphR8.jpg"
+  },
+  {
+   "tmdb_id": "1849",
+   "kind": "show",
+   "name": "Benson",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/pXQIwDfMMDF6GVJdgLm68Exm5wo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hs0q37NVgFkN8AMtXhKbtw3w4gR.jpg"
+  }
+ ]
+}

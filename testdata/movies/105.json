@@ -1,0 +1,258 @@
+{
+ "tmdb_id": "105",
+ "kind": "movie",
+ "name": "Back to the Future",
+ "year": 1985,
+ "overview": "A stand-in for what Back to the Future is about. Here it would mention flying car, race against time, clock tower, car race. There is more to say on lightning, guitar, inventor, journey in the past. Then come invention, time travel, bullying, time machine. Here it would mention mad scientist, love, fish out of water, terrorism.",
+ "poster": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+ "genres": [
+  "Adventure",
+  "Comedy",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "flying car",
+  "race against time",
+  "clock tower",
+  "car race",
+  "lightning",
+  "guitar",
+  "inventor",
+  "journey in the past",
+  "invention",
+  "time travel",
+  "bullying",
+  "time machine",
+  "mad scientist",
+  "love",
+  "fish out of water",
+  "terrorism",
+  "teenage love",
+  "destiny",
+  "burlesque",
+  "hidden identity",
+  "teenage life",
+  "changing the past or future",
+  "kids",
+  "1950s",
+  "lighthearted",
+  "excited",
+  "optimistic"
+ ],
+ "runtime_minutes": 116,
+ "status": "Released",
+ "score": 8.3,
+ "votes": 23063,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "264",
+  "name": "Back to the Future Collection",
+  "parts": [
+   {
+    "tmdb_id": "105",
+    "kind": "movie",
+    "name": "Back to the Future",
+    "year": 1985,
+    "poster": "https://image.tmdb.org/t/p/w342/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "165",
+    "kind": "movie",
+    "name": "Back to the Future Part II",
+    "year": 1989,
+    "poster": "https://image.tmdb.org/t/p/w342/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/w6tPctxWAsHoQXeKxxNOT6lYKpx.jpg",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "196",
+    "kind": "movie",
+    "name": "Back to the Future Part III",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w342/crzoVQnMzIrRfHtQw0tLBirNfVg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/AtF7TESJEMmImBRUj9Z7HmW2ZH0.jpg",
+    "genres": [
+     "Comedy",
+     "Science Fiction",
+     "Western"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "165",
+   "kind": "movie",
+   "name": "Back to the Future Part II",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w6tPctxWAsHoQXeKxxNOT6lYKpx.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "696806",
+   "kind": "movie",
+   "name": "The Adam Project",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ewUqXnwiRLhgmGhuksOdLgh49Ch.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "158852",
+   "kind": "movie",
+   "name": "Tomorrowland",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/kziYpr5Nfw60P0My8aj1sgCEqed.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/udYOmbW1JEZjVd726PWHlmptxPi.jpg",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Mystery",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "22371",
+   "kind": "movie",
+   "name": "Minutemen",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/2y00QZiT3XUGwIxQxY5WLvvd1Y6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/avZiwvh0XEsA3poI49UPrcT4Qix.jpg",
+   "genres": [
+    "Family",
+    "TV Movie",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1648",
+   "kind": "movie",
+   "name": "Bill & Ted's Excellent Adventure",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/tV25lGWGWGEqUe3U0xjQTBgilSx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aMASmAmkn7NT0nEq8PBZEgwBfGN.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "354857",
+   "kind": "movie",
+   "name": "Regular Show: The Movie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/p44RoW4naoE1nlSGOqqT0J2pc09.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/An1FS6Baec7uogTcQyEYqruYAtM.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "11379",
+   "kind": "movie",
+   "name": "The Adventures of Buckaroo Banzai Across the 8th Dimension",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/jWZh2ChereoxKgTl3AmSAKNpnmO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rYla2HuNYbuVU0ZhszkjtGDw3si.jpg",
+   "genres": [
+    "Science Fiction",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "14831",
+   "kind": "movie",
+   "name": "Help!",
+   "year": 1965,
+   "poster": "https://image.tmdb.org/t/p/w342/nLvgIB3bVb8jyhls5W6B74Xt4Ei.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qhpib62efVnZon7yiYaV1hEb2kF.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "tmdb_id": "664236",
+   "kind": "movie",
+   "name": "Extinct",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/9cnHvJPXNNxhnxHdDWHIEmxoilF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yd2xws5wVT2Ss6f0Q0oTkdYtiQE.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "41154",
+   "kind": "movie",
+   "name": "Men in Black 3",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/90DdoEStzeObs96fsYf4GG544iN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5AhpUb8CAP0jZ4Wrn7AsRUYjZxB.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "136793",
+   "kind": "movie",
+   "name": "Dino Time",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/pzOkddFfLexWtTozMMvPDUNe0AK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pjvnL6gwb1m6noRIipRDjrgn4gC.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "11708",
+   "kind": "movie",
+   "name": "Chitty Chitty Bang Bang",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/wJ62FzGeCAs6PjCIK1as6xzdIY5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vOl8p3u3MKjACtpTn6CV3BB7HY.jpg",
+   "genres": [
+    "Family",
+    "Adventure",
+    "Fantasy",
+    "Comedy"
+   ]
+  }
+ ]
+}

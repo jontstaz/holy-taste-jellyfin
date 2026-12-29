@@ -1,0 +1,140 @@
+{
+ "tmdb_id": "62425",
+ "kind": "show",
+ "name": "Dark Matter",
+ "year": 2015,
+ "overview": "A stand-in for what Dark Matter is about. Here it would mention android, space travel, based on comic, space. There is more to say on memory loss, space opera, android, space travel. Then come based on comic, space, memory loss, space opera. Here it would mention android, space travel, based on comic, space. There is more to say on memory loss, space opera, android, space travel. Then come based on comic, space, memory loss, space opera. Here it would mention android, space travel, based on comic, space.",
+ "poster": "https://image.tmdb.org/t/p/w500/oWYOFBvIMkW64n51uD4mdje6k2u.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/4wwWDjLfJVMt2hh8DIa2rzEx5VS.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Drama"
+ ],
+ "keywords": [
+  "android",
+  "space travel",
+  "based on comic",
+  "space",
+  "memory loss",
+  "space opera"
+ ],
+ "votes": 917,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 26
+  },
+  {
+   "number": 1,
+   "episode_count": 13
+  },
+  {
+   "number": 2,
+   "episode_count": 13
+  },
+  {
+   "number": 3,
+   "episode_count": 13
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "85723",
+   "kind": "show",
+   "name": "Raised by Wolves",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/mTvSVKMn2Npf6zvYNbGMJnYLtvp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/na2xUduK8HviOFT97TiFG2MkJmY.jpg"
+  },
+  {
+   "tmdb_id": "71340",
+   "kind": "show",
+   "name": "Krypton",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/kMMWb4zIZKBnO3lOpVBXCL1BeNI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yNSctb6v56i89nhkr8GR25yb0xW.jpg"
+  },
+  {
+   "tmdb_id": "67198",
+   "kind": "show",
+   "name": "Star Trek: Discovery",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/xwpOHgym48Ftz7fbJq5te5xoiwu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ePr0k72sypMpZYubz6w34dcW68Y.jpg"
+  },
+  {
+   "tmdb_id": "52814",
+   "kind": "show",
+   "name": "Halo",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zW0v2YT74C6tRafzqqBkfSqLAN0.jpg"
+  },
+  {
+   "tmdb_id": "82875",
+   "kind": "show",
+   "name": "Origin",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/h01iyro5u51wr2e6bXadHjmQ5Dd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xqCLkmCACn4Gwo5tGUM1REpHzVa.jpg"
+  },
+  {
+   "tmdb_id": "127235",
+   "kind": "show",
+   "name": "Invasion",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/1PdNB3rYTcf8VXc8rcmZ0SeYxSq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i9IEOD1Li1y89xRHKH9kiE8dt9z.jpg"
+  },
+  {
+   "tmdb_id": "85949",
+   "kind": "show",
+   "name": "Star Trek: Picard",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/nIlAKIrLKxOeoEnc0Urb65yNCp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lodNd9ITHf32q8ybHArHqoWOcXf.jpg"
+  },
+  {
+   "tmdb_id": "1972",
+   "kind": "show",
+   "name": "Battlestar Galactica",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/99PJSbcO2LeM10uOGWeFihNp77j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sEjNaoENrqIZONKNn1iLFB0Us9k.jpg"
+  },
+  {
+   "tmdb_id": "63639",
+   "kind": "show",
+   "name": "The Expanse",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8djpxDeWpINnGhjpFXQjnBe6zbx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7yKtaRij2giAj0s09F6gmB8XIje.jpg"
+  },
+  {
+   "tmdb_id": "48866",
+   "kind": "show",
+   "name": "The 100",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/wHIMMLFsk32wIzDmawWkYVbxFCS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8ZerYKvIaNUJZvAHXYTQu4qTwFw.jpg"
+  },
+  {
+   "tmdb_id": "157239",
+   "kind": "show",
+   "name": "Alien: Earth",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/yueXS3q8BtoWekcHOATFHicLl3e.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sVxit4vKQZnrHejeQupBYadP22g.jpg"
+  },
+  {
+   "tmdb_id": "79130",
+   "kind": "show",
+   "name": "Another Life",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/htazQ0cPoloL5SJ2bqOCKh9UTcc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6ygiUWflbmz5p2LFc3COVHriQzK.jpg"
+  }
+ ]
+}

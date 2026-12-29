@@ -1,0 +1,20 @@
+{
+  "app.description": "Aprèn què t'encanta i te'n troba més.",
+  "app.recovered": "Les teves respostes desades s'havien malmès, així que {app} ha recuperat la còpia anterior. Potser hi falta l'última resposta.",
+  "app.lost": "Les teves respostes desades estan tan malmeses que no es poden reparar, així que {app} comença de zero. Els fitxers malmesos encara són a la seva carpeta de dades.",
+  "app.trouble": "No ha funcionat. Torna-ho a provar.",
+  "app.carry_on": "Continua",
+  "app.starting": "{app} està cercant sèries que et poden encantar.",
+  "app.starting.movie": "{app} està cercant pel·lícules que et poden encantar.",
+  "tab.you": "Per a tu",
+  "tab.want": "Vull veure",
+  "tab.mine": "Les meves sèries",
+  "tab.mine.movie": "Pel·lis meves",
+  "side.label": "Sèries o pel·lícules",
+  "side.show": "Sèries de TV",
+  "side.movie": "Pel·lícules",
+  "kind.show": "Sèrie",
+  "kind.movie": "Pel·lícula",
+  "say.undo": "Desfés",
+  "say.close": "Tanca"
+}

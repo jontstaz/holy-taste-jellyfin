@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Je laatste klik is misschien niet opgeslagen. Klik op Doorgaan en kijk even.",
+  "line.search_away": "De zoekopdracht kreeg geen antwoord. Probeer het zo nog eens.",
+  "line.search_off": "Series staan uit in HolyArrs.",
+  "line.search_off.movie": "Films staan uit in HolyArrs.",
+  "line.undo_late": "Er is daarna iets anders opgeslagen, dus dit kun je hier niet meer terugdraaien.",
+  "line.no_name": "Serie {id} op TMDB",
+  "line.no_name.movie": "Film {id} op TMDB"
+}

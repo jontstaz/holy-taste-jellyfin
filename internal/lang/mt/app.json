@@ -1,0 +1,20 @@
+{
+  "app.description": "Jitgħallem x'tħobb, u jsiblek aktar minnu.",
+  "app.recovered": "It-tweġibiet issejvjati tiegħek ġarrbu ħsara, għalhekk {app} reġa' lura għall-kopja ta' eżatt qabel. L-aħħar tweġiba tista' tkun nieqsa.",
+  "app.lost": "It-tweġibiet issejvjati tiegħek ġarrbu ħsara li ma tistax tissewwa, għalhekk {app} jibda mill-ġdid. Il-fajls bil-ħsara għadhom fil-folder tad-data tiegħu.",
+  "app.trouble": "Dak ma ħadimx. Erġa' pprova.",
+  "app.carry_on": "Kompli",
+  "app.starting": "{app} qed ifittex sensiliet li jistgħu jogħġbuk ħafna.",
+  "app.starting.movie": "{app} qed ifittex films li jistgħu jogħġbuk ħafna.",
+  "tab.you": "Għalik",
+  "tab.want": "Irrid narah",
+  "tab.mine": "Sensiliet tiegħi",
+  "tab.mine.movie": "Films tiegħi",
+  "side.label": "Sensiliet jew films",
+  "side.show": "Sensiliet",
+  "side.movie": "Films",
+  "kind.show": "Sensiela",
+  "kind.movie": "Film",
+  "say.undo": "Reġġa' lura",
+  "say.close": "Agħlaq"
+}

@@ -1,0 +1,9 @@
+{
+  "who.title": "Kto pozerá?",
+  "who.about": "Každý tu má vlastnú stránku. Ťuknite na svoje meno a otvorte si tú svoju.",
+  "who.again": "Naraz sa otvorili dve takéto stránky, takže {app} nevie, ktorá je vaša. Ťuknite ešte raz na svoje meno.",
+  "who.not_you": "Nie ste to vy?",
+  "who.missing": "Nie ste v zozname? O minútu otvorte túto stránku znova.",
+  "who.unknown": "Opýtajte sa vlastníka servera",
+  "who.no_names": "HolyArrs neposkytol mená ľudí, ktorí tu sú, takže {app} nevie, kto ste. Skúste to o minútu znova. Ak to nepomôže, môže sa na to pozrieť vlastník."
+}

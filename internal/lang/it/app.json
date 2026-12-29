@@ -1,0 +1,20 @@
+{
+  "app.description": "Impara cosa adori e ti trova altro di simile.",
+  "app.recovered": "Le tue risposte salvate erano danneggiate, quindi {app} ha ripristinato la copia precedente. L'ultima risposta potrebbe mancare.",
+  "app.lost": "Le tue risposte salvate erano danneggiate in modo irreparabile, quindi {app} riparte da zero. I file danneggiati sono ancora nella sua cartella dei dati.",
+  "app.trouble": "Non ha funzionato. Riprova.",
+  "app.carry_on": "Continua",
+  "app.starting": "{app} sta cercando serie che potresti adorare.",
+  "app.starting.movie": "{app} sta cercando film che potresti adorare.",
+  "tab.you": "Per te",
+  "tab.want": "Da vedere",
+  "tab.mine": "Le mie serie",
+  "tab.mine.movie": "I miei film",
+  "side.label": "Serie o film",
+  "side.show": "Serie",
+  "side.movie": "Film",
+  "kind.show": "Serie",
+  "kind.movie": "Film",
+  "say.undo": "Annulla",
+  "say.close": "Chiudi"
+}

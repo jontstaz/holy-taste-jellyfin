@@ -1,0 +1,5 @@
+{"MediaContainer": {"size": 3, "allowSync": false, "title1": "Plex Library", "Directory": [
+ {"key": "1", "type": "movie", "title": "Home Videos", "agent": "tv.plex.agents.none", "scanner": "Plex Video Files", "Location": [{"id": 1, "path": "/videos"}]},
+ {"key": "2", "type": "show", "title": "TV Shows", "agent": "tv.plex.agents.series", "Location": [{"id": 2, "path": "/shows"}]},
+ {"key": 5, "type": "show", "title": "TV in 4K", "agent": "tv.plex.agents.series", "Location": [{"id": 5, "path": "/shows4k"}]}
+]}}

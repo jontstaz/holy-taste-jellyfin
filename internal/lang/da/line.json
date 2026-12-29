@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Dit seneste klik er måske ikke blevet gemt. Tryk på ”Fortsæt”, og se efter.",
+  "line.search_away": "Søgningen fik intet svar. Prøv igen om lidt.",
+  "line.search_off": "Serier er slået fra i HolyArrs.",
+  "line.search_off.movie": "Film er slået fra i HolyArrs.",
+  "line.undo_late": "Noget andet er blevet gemt siden, så det kan ikke længere fortrydes her.",
+  "line.no_name": "Serie {id} på TMDB",
+  "line.no_name.movie": "Film {id} på TMDB"
+}

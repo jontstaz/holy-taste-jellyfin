@@ -1,0 +1,20 @@
+{
+  "app.description": "Fêr dibe ka tu ji çi hez dikî û hê bêtir tiştên wisa ji te re dibîne.",
+  "app.recovered": "Bersivên te yên tomarkirî xera bûbûn, loma {app} vegeriya ser kopiya berî wê. Dibe ku bersiva dawî kêm be.",
+  "app.lost": "Bersivên te yên tomarkirî wisa xera bûne ku nayên sererastkirin, loma {app} ji nû ve dest pê dike. Pelên xerabûyî hê di peldanka daneyên wê de ne.",
+  "app.trouble": "Nebû. Dîsa biceribîne.",
+  "app.carry_on": "Bidomîne",
+  "app.starting": "{app} li rêzefîlmên ku dibe tu jê hez bikî digere.",
+  "app.starting.movie": "{app} li fîlmên ku dibe tu jê hez bikî digere.",
+  "tab.you": "Ji bo te",
+  "tab.want": "Paşê temaşe bike",
+  "tab.mine": "Rêzefîlmên min",
+  "tab.mine.movie": "Fîlmên min",
+  "side.label": "Rêzefîlm an fîlm",
+  "side.show": "Rêzefîlm",
+  "side.movie": "Fîlm",
+  "kind.show": "Rêzefîlm",
+  "kind.movie": "Fîlm",
+  "say.undo": "Vegerîne",
+  "say.close": "Bigire"
+}

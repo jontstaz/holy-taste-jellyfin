@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Näita uusi soovitusi",
+  "you.answered": "{name}, vastatud",
+  "you.done": "Selleks korraks kõik",
+  "you.done_rows": "Allpool ridades on alati veel sarju.",
+  "you.done_rows.movie": "Allpool ridades on alati veel filme.",
+  "you.done_tomorrow": "Uued soovitused tulevad homme.",
+  "you.building": "Üks hetk",
+  "you.empty": "Soovitusi veel pole",
+  "you.empty_how": "Hinda veel mõnda nähtud sarja, et oleks, millest lähtuda.",
+  "you.empty_how.movie": "Hinda veel mõnda nähtud filmi, et oleks, millest lähtuda.",
+  "you.empty_away": "HolyArrs ei saa praegu sarju otsida. Soovitused tulevad siis, kui see jälle õnnestub.",
+  "you.empty_away.movie": "HolyArrs ei saa praegu filme otsida. Soovitused tulevad siis, kui see jälle õnnestub.",
+  "you.empty_go": "Ava „Minu sarjad“",
+  "you.empty_go.movie": "Ava „Minu filmid“",
+  "you.list": "Vali nimekirjast"
+}

@@ -1,0 +1,234 @@
+{
+ "tmdb_id": "118340",
+ "kind": "movie",
+ "name": "Guardians of the Galaxy",
+ "year": 2014,
+ "overview": "A stand-in for what Guardians of the Galaxy is about. Here it would mention spacecraft, based on comic, space, orphan. There is more to say on adventurer, aftercreditsstinger, duringcreditsstinger, marvel cinematic universe (mcu).",
+ "poster": "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+ "genres": [
+  "Action",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "keywords": [
+  "spacecraft",
+  "based on comic",
+  "space",
+  "orphan",
+  "adventurer",
+  "aftercreditsstinger",
+  "duringcreditsstinger",
+  "marvel cinematic universe (mcu)"
+ ],
+ "runtime_minutes": 121,
+ "status": "Released",
+ "score": 7.9,
+ "votes": 30935,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "284433",
+  "name": "Guardians of the Galaxy Collection",
+  "parts": [
+   {
+    "tmdb_id": "118340",
+    "kind": "movie",
+    "name": "Guardians of the Galaxy",
+    "year": 2014,
+    "poster": "https://image.tmdb.org/t/p/w342/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "283995",
+    "kind": "movie",
+    "name": "Guardians of the Galaxy Vol. 2",
+    "year": 2017,
+    "poster": "https://image.tmdb.org/t/p/w342/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
+    "genres": [
+     "Science Fiction",
+     "Adventure",
+     "Action"
+    ]
+   },
+   {
+    "tmdb_id": "447365",
+    "kind": "movie",
+    "name": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "poster": "https://image.tmdb.org/t/p/w342/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+    "genres": [
+     "Science Fiction",
+     "Adventure",
+     "Action"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "609681",
+   "kind": "movie",
+   "name": "The Marvels",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "283995",
+   "kind": "movie",
+   "name": "Guardians of the Galaxy Vol. 2",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "447365",
+   "kind": "movie",
+   "name": "Guardians of the Galaxy Vol. 3",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "284054",
+   "kind": "movie",
+   "name": "Black Panther",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "75612",
+   "kind": "movie",
+   "name": "Oblivion",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "24428",
+   "kind": "movie",
+   "name": "The Avengers",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "453395",
+   "kind": "movie",
+   "name": "Doctor Strange in the Multiverse of Madness",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "348350",
+   "kind": "movie",
+   "name": "Solo: A Star Wars Story",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7LZ0K4FsALrt7OeNIGOVLNuKQRU.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "188927",
+   "kind": "movie",
+   "name": "Star Trek Beyond",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/wI5VghYNYLktDRPUa5rrVcVA1h7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nkr43pY7ZzUt9b0kDFwJLVuDP8G.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "10138",
+   "kind": "movie",
+   "name": "Iron Man 2",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "299536",
+   "kind": "movie",
+   "name": "Avengers: Infinity War",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "127585",
+   "kind": "movie",
+   "name": "X-Men: Days of Future Past",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3czpqXzFy5UcNuD1AubecRLWkwD.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  }
+ ]
+}

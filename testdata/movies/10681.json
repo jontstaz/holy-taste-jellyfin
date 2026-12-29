@@ -1,0 +1,224 @@
+{
+ "tmdb_id": "10681",
+ "kind": "movie",
+ "name": "WALL·E",
+ "year": 2008,
+ "overview": "A stand-in for what WALL·E is about. Here it would mention garbage, artificial intelligence (a.i.), dystopia, space travel. There is more to say on romance, space, distant future, loneliness.",
+ "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+ "genres": [
+  "Animation",
+  "Family",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "garbage",
+  "artificial intelligence (a.i.)",
+  "dystopia",
+  "space travel",
+  "romance",
+  "space",
+  "distant future",
+  "loneliness",
+  "robot",
+  "reflective",
+  "inspirational",
+  "psychological drama",
+  "understated",
+  "suspenseful",
+  "sentimental",
+  "hilarious",
+  "adventure",
+  "cheerful",
+  "compassionate",
+  "hopeful",
+  "joyful",
+  "sincere",
+  "epic adventure",
+  "epic",
+  "dystopian science-fiction",
+  "space sci-fi",
+  "pixar"
+ ],
+ "runtime_minutes": 98,
+ "status": "Released",
+ "score": 8.1,
+ "votes": 21450,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1022787",
+   "kind": "movie",
+   "name": "Elio",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/7z8jDiTZZco9moIKpTUImFtTy7o.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Science Fiction",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "594328",
+   "kind": "movie",
+   "name": "Phineas and Ferb the Movie: Candace Against the Universe",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/m5ZGqyTN8BMRO3OApuSWHBfyySg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hXz0u1wEYU7LogAPspwd1o4xBfj.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "7450",
+   "kind": "movie",
+   "name": "Titan A.E.",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/el2iHk3LTJWfEnwrvcRkvWY501G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t0VWB5Kc5o38w5YYgzReArrGiZ8.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Family",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "877269",
+   "kind": "movie",
+   "name": "Strange World",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/a9x70QUXs6uEwtin1SGNKoFXoia.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5wDBVictj4wUYZ31gR5WzCM9dLD.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "10122",
+   "kind": "movie",
+   "name": "Flight of the Navigator",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/tdRgQWMximj0tL6OWu9kRTtePmI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i4f3rnvwY70SMsajTt3LIlmYdBf.jpg",
+   "genres": [
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "16866",
+   "kind": "movie",
+   "name": "Planet 51",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/x7Itcg3ZdExKwdKguy73WPEqosW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wk7R89u4l3AC3PRg7Abac2IJ5Ky.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1104845",
+   "kind": "movie",
+   "name": "Plankton: The Movie",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/8wjbrYbkT09m2MCJnCpe5w3zvTF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lsgT602GYV8ts97sKH1gWFtQs1k.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "150540",
+   "kind": "movie",
+   "name": "Inside Out",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "354857",
+   "kind": "movie",
+   "name": "Regular Show: The Movie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/p44RoW4naoE1nlSGOqqT0J2pc09.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/An1FS6Baec7uogTcQyEYqruYAtM.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1022789",
+   "kind": "movie",
+   "name": "Inside Out 2",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "16248",
+   "kind": "movie",
+   "name": "D.A.R.Y.L.",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/87huhTOQijJy0pLhusZfest1MoZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6Ld4ivkOa2tmvP2F0Fo4eRiuMkz.jpg",
+   "genres": [
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1857",
+   "kind": "movie",
+   "name": "The Transformers: The Movie",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/xJ5W0mOAWCVaXmU0pBZh4NjSRv2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/e0djmN1YD6NcbLX6T0nSNKIvrrT.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  }
+ ]
+}

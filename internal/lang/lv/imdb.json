@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} (balsis: {votes})",
+  "imdb.only.zero": "IMDb {score}, pagaidām tikai {n} balsu",
+  "imdb.only.one": "IMDb {score}, pagaidām tikai {n} balss",
+  "imdb.only.other": "IMDb {score}, pagaidām tikai {n} balsis",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, maz balsu",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

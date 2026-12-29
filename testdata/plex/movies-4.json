@@ -1,0 +1,4 @@
+{"MediaContainer": {"size": 2, "totalSize": 2, "offset": 0, "viewGroup": "movie", "librarySectionID": 4, "Metadata": [
+ {"ratingKey": "401", "guid": "com.plexapp.agents.themoviedb://603?lang=en", "type": "movie", "title": "The Matrix", "year": 1999, "userRating": 10.0, "lastRatedAt": 1764666000, "viewCount": 1, "lastViewedAt": 1764489600, "duration": 8160000},
+ {"ratingKey": "402", "guid": "com.plexapp.agents.themoviedb://157336?lang=en", "type": "movie", "title": "Interstellar", "year": 2014, "viewCount": 1, "lastViewedAt": 1764576000, "duration": 10140000}
+]}}

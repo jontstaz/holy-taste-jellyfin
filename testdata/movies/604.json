@@ -1,0 +1,277 @@
+{
+ "tmdb_id": "604",
+ "kind": "movie",
+ "name": "The Matrix Reloaded",
+ "year": 2003,
+ "overview": "A stand-in for what The Matrix Reloaded is about. Here it would mention dying and death, future, mission, man vs machine. There is more to say on underground world, martial arts, kung fu, hero. Then come dreams, fortune teller, artificial intelligence (a.i.), computer. Here it would mention saving the world, computer virus, virtual reality, fight.",
+ "poster": "https://image.tmdb.org/t/p/w500/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+ "genres": [
+  "Action",
+  "Thriller",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "dying and death",
+  "future",
+  "mission",
+  "man vs machine",
+  "underground world",
+  "martial arts",
+  "kung fu",
+  "hero",
+  "dreams",
+  "fortune teller",
+  "artificial intelligence (a.i.)",
+  "computer",
+  "saving the world",
+  "computer virus",
+  "virtual reality",
+  "fight",
+  "prophecy",
+  "faith",
+  "truth",
+  "christianity",
+  "key",
+  "dystopia",
+  "allegory",
+  "simulation",
+  "plato",
+  "precognition",
+  "rave",
+  "car crash",
+  "sequel",
+  "cyberpunk",
+  "christ allegory",
+  "aftercreditsstinger",
+  "woman director",
+  "action hero",
+  "gnosticism",
+  "oracle",
+  "christ figure",
+  "christian allegory",
+  "grand",
+  "defiant",
+  "sardonic"
+ ],
+ "runtime_minutes": 138,
+ "status": "Released",
+ "score": 7.1,
+ "votes": 12729,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "2344",
+  "name": "The Matrix Collection",
+  "parts": [
+   {
+    "tmdb_id": "603",
+    "kind": "movie",
+    "name": "The Matrix",
+    "year": 1999,
+    "poster": "https://image.tmdb.org/t/p/w342/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "604",
+    "kind": "movie",
+    "name": "The Matrix Reloaded",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "605",
+    "kind": "movie",
+    "name": "The Matrix Revolutions",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "624860",
+    "kind": "movie",
+    "name": "The Matrix Resurrections",
+    "year": 2021,
+    "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Adventure"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "87101",
+   "kind": "movie",
+   "name": "Terminator Genisys",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "99861",
+   "kind": "movie",
+   "name": "Avengers: Age of Ultron",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "524434",
+   "kind": "movie",
+   "name": "Eternals",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "9620",
+   "kind": "movie",
+   "name": "Paycheck",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/h0BWaPnWYXwbCXF69DxS0YWcVy2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rdlXnumaarKFHQ4rB8YBWINEeuE.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "670292",
+   "kind": "movie",
+   "name": "The Creator",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kjQBrc00fB2RjHZB3PGR4w9ibpz.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "860",
+   "kind": "movie",
+   "name": "WarGames",
+   "year": 1983,
+   "poster": "https://image.tmdb.org/t/p/w342/zZ1rN4LoPxKNfAp67Xl300WxVeD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qtamfYGFfDLfGRcucx1zNwohRts.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "777443",
+   "kind": "movie",
+   "name": "The Electric State",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/tn6gDIrQMwHSivF01igLfbggmYD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2n7lYEeIbucsEQCswRcVB6ZYmMP.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "274855",
+   "kind": "movie",
+   "name": "Geostorm",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/nrsx0jEaBgXq4PWo7SooSnYJTv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u6QKT8EqpPHoPUng7aE90mWXigX.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9341",
+   "kind": "movie",
+   "name": "The Core",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/iMPR3OFhKNVvJw4eZoRhf9RzfHJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xvWba8xKqTWn0Z1i17pObQMYmE7.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "262543",
+   "kind": "movie",
+   "name": "Automata",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/h7SEtIWOfLsuCWhQgflev7ppRPq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kVChi7qHX9UMcpAh7J6fGBCCH2c.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "14161",
+   "kind": "movie",
+   "name": "2012",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/c2PkTPT5D9zB8SIm5wNlDAANEqM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4P71rDf6roxVskbvdcbNayVMpXd.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1452",
+   "kind": "movie",
+   "name": "Superman Returns",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/385XwTQZDpRX2d3kxtnpiLrjBXw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8eRscFbRYl681zDfkjv1jjW1KAA.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  }
+ ]
+}

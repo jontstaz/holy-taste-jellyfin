@@ -1,0 +1,180 @@
+{
+ "tmdb_id": "61457",
+ "kind": "show",
+ "name": "Grantchester",
+ "year": 2014,
+ "overview": "A stand-in for what Grantchester is about. Here it would mention detective, detective inspector, village, investigation. There is more to say on priest, period drama, police detective, criminal investigation.",
+ "poster": "https://image.tmdb.org/t/p/w500/5Itrb1x7OiA5A0XUreRuevR1hA6.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/gBdiLRV3OZLfpsLHTsYKzPMFe5q.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Mystery"
+ ],
+ "keywords": [
+  "detective",
+  "detective inspector",
+  "village",
+  "investigation",
+  "priest",
+  "period drama",
+  "police detective",
+  "criminal investigation",
+  "united kingdom",
+  "vicar",
+  "murder investigation",
+  "1950s",
+  "cambridgeshire"
+ ],
+ "votes": 156,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 2
+  },
+  {
+   "number": 1,
+   "episode_count": 6
+  },
+  {
+   "number": 2,
+   "episode_count": 6
+  },
+  {
+   "number": 3,
+   "episode_count": 6
+  },
+  {
+   "number": 4,
+   "episode_count": 6
+  },
+  {
+   "number": 5,
+   "episode_count": 6
+  },
+  {
+   "number": 6,
+   "episode_count": 8
+  },
+  {
+   "number": 7,
+   "episode_count": 6
+  },
+  {
+   "number": 8,
+   "episode_count": 6
+  },
+  {
+   "number": 9,
+   "episode_count": 8
+  },
+  {
+   "number": 10,
+   "episode_count": 8
+  },
+  {
+   "number": 11,
+   "episode_count": 8
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "3476",
+   "kind": "show",
+   "name": "Inspector Morse",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/cvGqqBcCwahSQgLsCLdUKZG1Skq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xcvzQvQv6wsMPRyctek4jhDS8Yi.jpg"
+  },
+  {
+   "tmdb_id": "137127",
+   "kind": "show",
+   "name": "Dalgliesh",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8pqCanIwJFehhZdP00gXE0qc9xc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/n7peMGJTGdchAZoQsYCyzMsxe5k.jpg"
+  },
+  {
+   "tmdb_id": "72748",
+   "kind": "show",
+   "name": "Strike",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg"
+  },
+  {
+   "tmdb_id": "85853",
+   "kind": "show",
+   "name": "Perry Mason",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/5QcaEyfSbJEmiaxf7ch8nBl0GO4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2KzRW0vaaO91zTeWuCHPMaJjesu.jpg"
+  },
+  {
+   "tmdb_id": "1405",
+   "kind": "show",
+   "name": "Dexter",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg"
+  },
+  {
+   "tmdb_id": "40675",
+   "kind": "show",
+   "name": "DCI Banks",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/5TKwpU4Q04dyZwg5jN80zOrzGgP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tdhRbNchHe6xbGQOaJbZ6wopu52.jpg"
+  },
+  {
+   "tmdb_id": "247518",
+   "kind": "show",
+   "name": "Grotesquerie",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tUdqnpN03fQFWAe5O7d61O2lNkr.jpg"
+  },
+  {
+   "tmdb_id": "96450",
+   "kind": "show",
+   "name": "Miss Scarlet",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/9pbxTckwvaTXMABenkcmO1VhQi8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fRkL08tLtjMKaiDjkdniAS2MXw6.jpg"
+  },
+  {
+   "tmdb_id": "213306",
+   "kind": "show",
+   "name": "Cross",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/6hhKdavCEZi8d584ZtIrQIrBvZI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg"
+  },
+  {
+   "tmdb_id": "29574",
+   "kind": "show",
+   "name": "Mike Hammer",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/3nL44E17fDlqurE8LTjCjd7dkaY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/o9orbqMK19LlQLHt3XVtnf3RR2H.jpg"
+  },
+  {
+   "tmdb_id": "19885",
+   "kind": "show",
+   "name": "Sherlock",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg"
+  },
+  {
+   "tmdb_id": "252000",
+   "kind": "show",
+   "name": "Down Cemetery Road",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/pjmQbrJ3FesJobbqCnUwBCtfcvH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6ZrfmfAtOy19UzXorO0t7RdRSJw.jpg"
+  }
+ ]
+}

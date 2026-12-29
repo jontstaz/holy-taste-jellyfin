@@ -1,0 +1,10 @@
+{"MediaContainer": {"size": 8, "totalSize": 8, "offset": 0, "viewGroup": "movie", "librarySectionID": 3, "Metadata": [
+ {"ratingKey": "301", "key": "/library/metadata/301", "guid": "plex://movie/example301", "type": "movie", "title": "The Matrix", "year": 1999, "rating": 8.3, "audienceRating": 8.5, "userRating": 9.0, "lastRatedAt": 1764579600, "viewCount": 2, "lastViewedAt": 1764576000, "duration": 8160000, "Media": [{"id": 1, "duration": 8160000, "videoResolution": "1080"}], "Genre": [{"tag": "Action"}], "Guid": [{"id": "imdb://tt0133093"}, {"id": "tmdb://603"}, {"id": "tvdb://169"}]},
+ {"ratingKey": 302, "guid": "plex://movie/example302", "type": "movie", "title": "Arrival", "year": 2016, "viewOffset": 3480000, "lastViewedAt": 1764662400, "duration": 6960000, "Guid": [{"id": "tmdb://329865"}]},
+ {"ratingKey": "303", "guid": "plex://movie/example303", "type": "movie", "title": "Back to the Future", "year": 1985, "viewCount": "1", "duration": 6960000, "Guid": [{"id": "tmdb://105"}]},
+ {"ratingKey": "304", "guid": "plex://movie/example304", "type": "movie", "title": "Alien", "year": 1979, "userRating": "4", "duration": 7020000, "Guid": [{"id": "tmdb://348"}]},
+ {"ratingKey": "305", "guid": "plex://movie/example305", "type": "movie", "title": "The Godfather", "year": 1972, "duration": 10500000, "Guid": [{"id": "tmdb://238"}]},
+ {"ratingKey": "306", "guid": "com.plexapp.agents.themoviedb://78?lang=en", "type": "movie", "title": "Blade Runner", "year": 1982, "userRating": 0, "viewCount": 1, "viewOffset": 600000, "lastViewedAt": 1764576000, "duration": 7020000},
+ {"ratingKey": "307", "guid": "com.plexapp.agents.imdb://tt0062622?lang=en", "type": "movie", "title": "2001: A Space Odyssey", "year": 1968, "viewCount": 1, "lastViewedAt": 1764576000, "duration": 8940000},
+ {"ratingKey": "308", "guid": "local://308", "type": "movie", "title": "Lost Reel", "year": 2020, "duration": 5700000}
+]}}

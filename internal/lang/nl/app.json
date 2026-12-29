@@ -1,0 +1,20 @@
+{
+  "app.description": "Leert wat je geweldig vindt en zoekt daar meer van voor je.",
+  "app.recovered": "Je opgeslagen antwoorden waren beschadigd, dus {app} is teruggegaan naar de kopie van vlak daarvoor. Je laatste antwoord ontbreekt misschien.",
+  "app.lost": "Je opgeslagen antwoorden waren niet meer te herstellen, dus {app} begint opnieuw. De beschadigde bestanden staan nog in de gegevensmap.",
+  "app.trouble": "Dat is niet gelukt. Probeer het opnieuw.",
+  "app.carry_on": "Doorgaan",
+  "app.starting": "{app} zoekt series die je misschien geweldig vindt.",
+  "app.starting.movie": "{app} zoekt films die je misschien geweldig vindt.",
+  "tab.you": "Voor jou",
+  "tab.want": "Wil ik kijken",
+  "tab.mine": "Mijn series",
+  "tab.mine.movie": "Mijn films",
+  "side.label": "Series of films",
+  "side.show": "Series",
+  "side.movie": "Films",
+  "kind.show": "Serie",
+  "kind.movie": "Film",
+  "say.undo": "Terugdraaien",
+  "say.close": "Sluiten"
+}

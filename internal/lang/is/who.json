@@ -1,0 +1,9 @@
+{
+  "who.title": "Hver ert þú?",
+  "who.about": "Allir hér hafa sína eigin síðu. Ýttu á nafnið þitt til að opna þína.",
+  "who.again": "Tvær svona síður opnuðust á sama augnabliki, svo {app} veit ekki fyrir víst hver þeirra er þín. Ýttu aftur á nafnið þitt.",
+  "who.not_you": "Ekki þú?",
+  "who.missing": "Ertu ekki á listanum? Opnaðu þessa síðu aftur eftir mínútu.",
+  "who.unknown": "Spurðu eiganda þessa þjóns",
+  "who.no_names": "HolyArrs gaf ekki upp nöfn fólksins hér, svo {app} getur ekki vitað hver þú ert. Reyndu aftur eftir mínútu. Ef það dugar ekki getur eigandinn kannað málið."
+}

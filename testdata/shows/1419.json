@@ -1,0 +1,160 @@
+{
+ "tmdb_id": "1419",
+ "kind": "show",
+ "name": "Castle",
+ "year": 2009,
+ "overview": "A stand-in for what Castle is about. Here it would mention new york city, police, writer, novelist. There is more to say on criminal investigation, female detective, homicide detective, criminal consultant. Then come police procedural, amused, new york city, police.",
+ "poster": "https://image.tmdb.org/t/p/w500/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/zOnLMRD3PIhwO5KZmWMVEnLokMo.jpg",
+ "genres": [
+  "Drama",
+  "Crime"
+ ],
+ "keywords": [
+  "new york city",
+  "police",
+  "writer",
+  "novelist",
+  "criminal investigation",
+  "female detective",
+  "homicide detective",
+  "criminal consultant",
+  "police procedural",
+  "amused"
+ ],
+ "votes": 2210,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  },
+  {
+   "number": 4,
+   "episode_count": 23
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 23
+  },
+  {
+   "number": 7,
+   "episode_count": 23
+  },
+  {
+   "number": 8,
+   "episode_count": 22
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "1167",
+   "kind": "show",
+   "name": "The Inspector Lynley Mysteries",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/d68bISjO6e6cOtgeygJO471FUIh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bWTk5MoSYmtr34EQWXsEAFBeNiS.jpg"
+  },
+  {
+   "tmdb_id": "39276",
+   "kind": "show",
+   "name": "Unforgettable",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/AvbMRqe3wSe4DBzIYl56CBlcalw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xadC4VMl6UPRdBINAUgTBmYL7BF.jpg"
+  },
+  {
+   "tmdb_id": "4464",
+   "kind": "show",
+   "name": "Homicide: Life on the Street",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sEkUddzvrgRd70o28aRiZdwdq2p.jpg"
+  },
+  {
+   "tmdb_id": "34235",
+   "kind": "show",
+   "name": "Thorne",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/xMScM80AWrQHpl2nDiyHmXbKK5i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6kaYUMElGwmVQNH0atpPYQBwhuo.jpg"
+  },
+  {
+   "tmdb_id": "61367",
+   "kind": "show",
+   "name": "The Mysteries of Laura",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/AdJJMOA2I6Yw6NTPsEWS5jPxy0L.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vZg0FLPeSh2DzbkoCJYIh4uKETH.jpg"
+  },
+  {
+   "tmdb_id": "1415",
+   "kind": "show",
+   "name": "Elementary",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/q9dObe29W4bDpgzUfOOH3ZnzDbR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7sJrNKwzyJWnFPFpDL9wnZ859LZ.jpg"
+  },
+  {
+   "tmdb_id": "241549",
+   "kind": "show",
+   "name": "Murder in a Small Town",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5puZfo53LmwAkqOGObg59X3qmC7.jpg"
+  },
+  {
+   "tmdb_id": "4601",
+   "kind": "show",
+   "name": "Law & Order: Criminal Intent",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/zwqeNcgITL8ixEVVhe1dCnMQksq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qLYumObEHeRHFMC6N3SfCrnBFjp.jpg"
+  },
+  {
+   "tmdb_id": "4177",
+   "kind": "show",
+   "name": "Perry Mason",
+   "year": 1957,
+   "poster": "https://image.tmdb.org/t/p/w342/sK6JvgNFP1ClT4aF4nPAZiDpAdk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iq4BjyVsDxzg24XnjoGP0Xi2Tz5.jpg"
+  },
+  {
+   "tmdb_id": "1059",
+   "kind": "show",
+   "name": "T. J. Hooker",
+   "year": 1982,
+   "poster": "https://image.tmdb.org/t/p/w342/zcHUwD20mqMD4g8LKdpKD12QRhE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4pNHwINB5yGbVoZk5Ck0iPApctZ.jpg"
+  },
+  {
+   "tmdb_id": "85586",
+   "kind": "show",
+   "name": "Coroner",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/7zEVxcNEDxVtRf29zvjjy6cazm4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i46T9MnizqIYuRHINZfr8enXsot.jpg"
+  },
+  {
+   "tmdb_id": "156993",
+   "kind": "show",
+   "name": "Harry Wild",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/aLnxpbhwsJ3XCATDEfFaAmJV80d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qTtEGZdcShTjgj1wsLvJ0OGGh5e.jpg"
+  }
+ ]
+}

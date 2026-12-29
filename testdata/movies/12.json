@@ -1,0 +1,244 @@
+{
+ "tmdb_id": "12",
+ "kind": "movie",
+ "name": "Finding Nemo",
+ "year": 2003,
+ "overview": "A stand-in for what Finding Nemo is about. Here it would mention fish, sydney, australia, parent child relationship, anthropomorphism. There is more to say on harbor, underwater, shark, pelican. Then come fish tank, great barrier reef, sea turtle, missing child. Here it would mention aftercreditsstinger, duringcreditsstinger, short-term memory loss, clownfish.",
+ "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+ "genres": [
+  "Animation",
+  "Family",
+  "Adventure"
+ ],
+ "keywords": [
+  "fish",
+  "sydney, australia",
+  "parent child relationship",
+  "anthropomorphism",
+  "harbor",
+  "underwater",
+  "shark",
+  "pelican",
+  "fish tank",
+  "great barrier reef",
+  "sea turtle",
+  "missing child",
+  "aftercreditsstinger",
+  "duringcreditsstinger",
+  "short-term memory loss",
+  "clownfish",
+  "father son reunion",
+  "protective father",
+  "3d animation",
+  "enthusiastic",
+  "hopeful",
+  "sympathetic",
+  "pixar"
+ ],
+ "runtime_minutes": 100,
+ "status": "Released",
+ "score": 7.8,
+ "votes": 21433,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "137697",
+  "name": "Finding Nemo Collection",
+  "parts": [
+   {
+    "tmdb_id": "12",
+    "kind": "movie",
+    "name": "Finding Nemo",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+    "genres": [
+     "Animation",
+     "Family",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "127380",
+    "kind": "movie",
+    "name": "Finding Dory",
+    "year": 2016,
+    "poster": "https://image.tmdb.org/t/p/w342/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wijltj1toRcicHlCn8Cpsp4yPXe.jpg",
+    "genres": [
+     "Adventure",
+     "Animation",
+     "Family",
+     "Comedy"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "127380",
+   "kind": "movie",
+   "name": "Finding Dory",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wijltj1toRcicHlCn8Cpsp4yPXe.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "49519",
+   "kind": "movie",
+   "name": "The Croods",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/27zvjVOtOi5ped1HSlJKNsKXkFH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wFN8llYh215M8i2fqWAcPV8CSyL.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "83965",
+   "kind": "movie",
+   "name": "The Thirteenth Year",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/fABYANPrfqti24Kb2vz5B2Vklml.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tzijMBkZtUX5ubkgbcTC7WITE7i.jpg",
+   "genres": [
+    "TV Movie",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "24554",
+   "kind": "movie",
+   "name": "The Land Before Time X: The Great Longneck Migration",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/lSwUyNrm4KaFwrM5ilY2ZWY5bEL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rhA5xJ2zunWTUbWTJoxnthhp2IZ.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "1184918",
+   "kind": "movie",
+   "name": "The Wild Robot",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "9982",
+   "kind": "movie",
+   "name": "Chicken Little",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/87FpA4b90eTaw3U6zmCNikoPLir.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h5Bwxe6dTVFtAFkybkd1EAB4yUW.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1146058",
+   "kind": "movie",
+   "name": "The Pout-Pout Fish",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/fcDXgGL14qL46It1XOozEjX5Jws.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "82703",
+   "kind": "movie",
+   "name": "Mr. Peabody & Sherman",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/hPcImYndWESKHzT2GHVCDsUxzYg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bJKoNFCLC0C3viZtsvP4lSDDXNO.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Comedy",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "10144",
+   "kind": "movie",
+   "name": "The Little Mermaid",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/plcZXvI310FkbwIptvd6rqk63LP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qGZXYHvWR1TYOU9raCaEABrj9m7.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "1634",
+   "kind": "movie",
+   "name": "Free Willy",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/9iBgd9gi9ztWiVcYSG6zl8wDFBN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mXkUfzJfdWx9y4Zlm7wsvQ0uvYo.jpg",
+   "genres": [
+    "Family",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "13205",
+   "kind": "movie",
+   "name": "Bambi II",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/wIVLCnwYynKIiAheJoEQtC8gTjq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tyKOUk8qVvwCtfMD2eKRNiiEhcM.jpg",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "170687",
+   "kind": "movie",
+   "name": "The Boxtrolls",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/npBf0yc5Gt7aAyyVOcYtFyT2IPa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dkBx0XNzsngDDqiWiPG08eMWBm7.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  }
+ ]
+}

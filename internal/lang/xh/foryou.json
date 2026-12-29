@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Izindululo ezitsha",
+  "you.answered": "{name}, iphendulwe",
+  "you.done": "Zizo ezo okwangoku",
+  "you.done_rows": "Zisekho ezinye iinkqubo kwimiqolo engezantsi.",
+  "you.done_rows.movie": "Zisekho ezinye iimuvi kwimiqolo engezantsi.",
+  "you.done_tomorrow": "Izindululo ezitsha ziza ngomso.",
+  "you.building": "Umzuzwana nje",
+  "you.empty": "Akukabikho zindululo",
+  "you.empty_how": "Linganisela ezinye iinkqubo ezimbalwa ozibonileyo, ukuze kubekho into ekusekelwa kuyo.",
+  "you.empty_how.movie": "Linganisela ezinye iimuvi ezimbalwa ozibonileyo, ukuze kubekho into ekusekelwa kuyo.",
+  "you.empty_away": "I-HolyArrs ayikwazi ukukhangela iinkqubo okwangoku. Izindululo zakho ziza kufika xa ikwazi.",
+  "you.empty_away.movie": "I-HolyArrs ayikwazi ukukhangela iimuvi okwangoku. Izindululo zakho ziza kufika xa ikwazi.",
+  "you.empty_go": "Yiya ku-“Iinkqubo zam”",
+  "you.empty_go.movie": "Yiya ku-“Iimuvi zam”",
+  "you.list": "Khetha kuluhlu"
+}

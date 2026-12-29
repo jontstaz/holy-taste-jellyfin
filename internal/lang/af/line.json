@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Jou laaste klik is dalk nie gestoor nie. Kies “Gaan voort” en kyk gerus.",
+  "line.search_away": "Die soektog het geen antwoord gekry nie. Probeer oor ’n oomblik weer.",
+  "line.search_off": "TV-reekse is in HolyArrs afgeskakel.",
+  "line.search_off.movie": "Flieks is in HolyArrs afgeskakel.",
+  "line.undo_late": "Iets anders is intussen gestoor, so dit kan nie meer hier ontdoen word nie.",
+  "line.no_name": "Reeks {id} op TMDB",
+  "line.no_name.movie": "Fliek {id} op TMDB"
+}

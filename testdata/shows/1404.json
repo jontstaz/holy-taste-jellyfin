@@ -1,0 +1,153 @@
+{
+ "tmdb_id": "1404",
+ "kind": "show",
+ "name": "Chuck",
+ "year": 2007,
+ "overview": "A stand-in for what Chuck is about. Here it would mention central intelligence agency (cia), super computer, secret organization, national security agency (nsa). There is more to say on secret agent, nerd, genius, unlikely lovers. Then come computer in brain, pretend relationship, central intelligence agency (cia), super computer.",
+ "poster": "https://image.tmdb.org/t/p/w500/vEZvGVVMjk1TRs59nfypTI5lAXj.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/zP5SftyPx2VCdly369kTVVNIcT3.jpg",
+ "genres": [
+  "Action & Adventure",
+  "Comedy",
+  "Drama"
+ ],
+ "keywords": [
+  "central intelligence agency (cia)",
+  "super computer",
+  "secret organization",
+  "national security agency (nsa)",
+  "secret agent",
+  "nerd",
+  "genius",
+  "unlikely lovers",
+  "computer in brain",
+  "pretend relationship"
+ ],
+ "votes": 1298,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 19
+  },
+  {
+   "number": 1,
+   "episode_count": 13
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 19
+  },
+  {
+   "number": 4,
+   "episode_count": 24
+  },
+  {
+   "number": 5,
+   "episode_count": 13
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "68006",
+   "kind": "show",
+   "name": "Taken",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/5TgdridU2w1pVsbQB2pt1xvazBX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/f3kPFcnHNFFIb0fVZpbiJHX5GYb.jpg"
+  },
+  {
+   "tmdb_id": "221300",
+   "kind": "show",
+   "name": "FUBAR",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/6fM34tcGFp3A0csyxJJomknZB4b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cgA0ffyHviUaRw0Fj9OgRv2xzUj.jpg"
+  },
+  {
+   "tmdb_id": "10283",
+   "kind": "show",
+   "name": "Archer",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/vhnrkTGYPqcB63ALcSJm0WoaKHT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c4dymvMQT45P1j9RnscRyeyyqSg.jpg"
+  },
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  },
+  {
+   "tmdb_id": "167",
+   "kind": "show",
+   "name": "La Femme Nikita",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/pFao5i4giBsGl7QQBXi7oMUPzCn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8OapOjQUbA52qDdog8GGIIy8bdh.jpg"
+  },
+  {
+   "tmdb_id": "50628",
+   "kind": "show",
+   "name": "Intelligence",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/yWO3w2isgxBarZEH4vE4qbrpqTd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qQ7ew78lLGCq1T3LAwoYBG0GZsJ.jpg"
+  },
+  {
+   "tmdb_id": "210916",
+   "kind": "show",
+   "name": "The Recruit",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/mLbFg0u2DPYuB5CILzwWk3kdI8b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rey2eh6752C2UbGYRileKk1PVTo.jpg"
+  },
+  {
+   "tmdb_id": "118642",
+   "kind": "show",
+   "name": "Mr. & Mrs. Smith",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/kvJvGxsDLi3MmHzc9nregyJtOWY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5mC90b2FrJMe3Xr26cL0HeWcrvG.jpg"
+  },
+  {
+   "tmdb_id": "1411",
+   "kind": "show",
+   "name": "Person of Interest",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/f8aIvYk5h7Z8EP3dinCmVgQFYow.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/efeMgQn6iRALsOqDa2cqlf6Pw5O.jpg"
+  },
+  {
+   "tmdb_id": "111800",
+   "kind": "show",
+   "name": "The Old Man",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/8Ec9zCZl2Go8WhDN1JWjjgQRlEi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x5VGLsI5Hgc1UgbQUCYIS6SIfYf.jpg"
+  },
+  {
+   "tmdb_id": "1973",
+   "kind": "show",
+   "name": "24",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/iq6yrZ5LEDXf1ArCOYLq8PIUBpV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/be6mDIMv7cg8duWkcYVnTB8rphO.jpg"
+  },
+  {
+   "tmdb_id": "73375",
+   "kind": "show",
+   "name": "Tom Clancy's Jack Ryan",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/cO4py3L3q5GNPrA0qr1wVDrosK1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2y2TbzeKZHYqTN5gb4nBv9dKk1f.jpg"
+  }
+ ]
+}

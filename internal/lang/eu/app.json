@@ -1,0 +1,20 @@
+{
+  "app.description": "Zer duzun gogoko ikasten du, eta antzeko gehiago aurkitzen dizu.",
+  "app.recovered": "Gordetako erantzunak hondatuta zeuden, eta {app} justu aurreko kopiara itzuli da. Baliteke azken erantzuna falta izatea.",
+  "app.lost": "Gordetako erantzunak konpondu ezin diren moduan hondatu dira, eta {app} hutsetik hasiko da. Hondatutako fitxategiak bere datuen karpetan daude oraindik.",
+  "app.trouble": "Ez du funtzionatu. Saiatu berriro.",
+  "app.carry_on": "Jarraitu",
+  "app.starting": "{app} izugarri gustatuko zaizkizun telesailen bila ari da.",
+  "app.starting.movie": "{app} izugarri gustatuko zaizkizun filmen bila ari da.",
+  "tab.you": "Zuretzat",
+  "tab.want": "Ikusi nahi",
+  "tab.mine": "Nire telesailak",
+  "tab.mine.movie": "Nire filmak",
+  "side.label": "Telesailak edo filmak",
+  "side.show": "Telesailak",
+  "side.movie": "Filmak",
+  "kind.show": "Telesaila",
+  "kind.movie": "Filma",
+  "say.undo": "Desegin",
+  "say.close": "Itxi"
+}

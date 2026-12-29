@@ -1,0 +1,140 @@
+{
+ "tmdb_id": "82856",
+ "kind": "show",
+ "name": "The Mandalorian",
+ "year": 2019,
+ "overview": "A stand-in for what The Mandalorian is about. Here it would mention bounty hunter, affectation, space western, space opera. There is more to say on space exploration, quest, bounty hunter, affectation.",
+ "poster": "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Action & Adventure"
+ ],
+ "keywords": [
+  "bounty hunter",
+  "affectation",
+  "space western",
+  "space opera",
+  "space exploration",
+  "quest"
+ ],
+ "votes": 11495,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 7
+  },
+  {
+   "number": 1,
+   "episode_count": 8
+  },
+  {
+   "number": 2,
+   "episode_count": 8
+  },
+  {
+   "number": 3,
+   "episode_count": 8
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "115036",
+   "kind": "show",
+   "name": "The Book of Boba Fett",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/gNbdjDi1HamTCrfvM9JeA94bNi2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sjx6zjQI2dLGtEL0HGWsnq6UyLU.jpg"
+  },
+  {
+   "tmdb_id": "1437",
+   "kind": "show",
+   "name": "Firefly",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/te4VJNMipsFQofCkiytuyswGDlV.jpg"
+  },
+  {
+   "tmdb_id": "5031",
+   "kind": "show",
+   "name": "The Fall Guy",
+   "year": 1981,
+   "poster": "https://image.tmdb.org/t/p/w342/q8IS76HrmnjwGAvMwcanxohNja4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hP0mAcRrxXBX5FEPEdbUvvF48Lu.jpg"
+  },
+  {
+   "tmdb_id": "114461",
+   "kind": "show",
+   "name": "Ahsoka",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg"
+  },
+  {
+   "tmdb_id": "114478",
+   "kind": "show",
+   "name": "Star Wars: Visions",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/lG9ltUP4FwvsQBcwOJYceDbP48E.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/m2QTmJhe36uKrkQjC1MsNV7Dcqp.jpg"
+  },
+  {
+   "tmdb_id": "13837",
+   "kind": "show",
+   "name": "Wanted: Dead or Alive",
+   "year": 1958,
+   "poster": "https://image.tmdb.org/t/p/w342/mYgwFT8JXW6J5YTs8DuzDDOKXlS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9xyvcN6sA4XvZswc0droVTKSGay.jpg"
+  },
+  {
+   "tmdb_id": "83867",
+   "kind": "show",
+   "name": "Andor",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/khZqmwHQicTYoS7Flreb9EddFZC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg"
+  },
+  {
+   "tmdb_id": "106159",
+   "kind": "show",
+   "name": "Debris",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/cILrZGHgsIEpZ6VKEB3VwC2CadB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yQLk5oVP5usR6R1RBBExrcUYdr7.jpg"
+  },
+  {
+   "tmdb_id": "2723",
+   "kind": "show",
+   "name": "Samurai Jack",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/CrVAqxtdmvelqVcj8pVeQg7wNV.jpg"
+  },
+  {
+   "tmdb_id": "2255",
+   "kind": "show",
+   "name": "War of the Worlds",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/aooe8m3ZHey7WKNdmlllRYeinpa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5ZQNychvm4GKLQZPYoKwuu5aLNB.jpg"
+  },
+  {
+   "tmdb_id": "1449",
+   "kind": "show",
+   "name": "Mutant X",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/yiKg027jdpkSsguVBI9WqliNWez.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A2BqbbSs9E4emekdxdvWzLK6lpx.jpg"
+  },
+  {
+   "tmdb_id": "71365",
+   "kind": "show",
+   "name": "Battlestar Galactica",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/imTQ4nBdA68TVpLaWhhQJnb7NQh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y6EakvqM6pdBX900TzQPkn4v5yF.jpg"
+  }
+ ]
+}

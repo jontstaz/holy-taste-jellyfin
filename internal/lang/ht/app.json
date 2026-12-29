@@ -1,0 +1,20 @@
+{
+  "app.description": "Li aprann sa ou adore, epi li jwenn plis bagay konsa pou ou.",
+  "app.recovered": "Repons ou te anrejistre yo te domaje, kidonk {app} retounen sou kopi ki te fèt jis anvan an. Dènye repons lan ka manke.",
+  "app.lost": "Repons ou te anrejistre yo domaje nèt, yo pa ka repare, kidonk {app} rekòmanse a zewo. Fichye domaje yo toujou nan dosye done li.",
+  "app.trouble": "Sa pa mache. Eseye ankò.",
+  "app.carry_on": "Kontinye",
+  "app.starting": "{app} ap chèche seri ou ta ka adore.",
+  "app.starting.movie": "{app} ap chèche fim ou ta ka adore.",
+  "tab.you": "Pou ou",
+  "tab.want": "Vle gade",
+  "tab.mine": "Seri mwen yo",
+  "tab.mine.movie": "Fim mwen yo",
+  "side.label": "Seri oswa fim",
+  "side.show": "Seri",
+  "side.movie": "Fim",
+  "kind.show": "Seri",
+  "kind.movie": "Fim",
+  "say.undo": "Defè",
+  "say.close": "Fèmen"
+}

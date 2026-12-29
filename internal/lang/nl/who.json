@@ -1,0 +1,9 @@
+{
+  "who.title": "Wie ben je?",
+  "who.about": "Iedereen hier heeft een eigen pagina. Tik op je naam om die van jou te openen.",
+  "who.again": "Deze pagina is twee keer op hetzelfde moment geopend, dus {app} weet niet zeker welke van jou is. Tik nog een keer op je naam.",
+  "who.not_you": "Ben jij dit niet?",
+  "who.missing": "Sta je niet in de lijst? Open deze pagina over een minuutje opnieuw.",
+  "who.unknown": "Vraag het de eigenaar van deze server",
+  "who.no_names": "HolyArrs gaf de namen van de mensen hier niet door, dus {app} weet niet wie je bent. Probeer het over een minuutje opnieuw. Helpt dat niet, dan kan de eigenaar ernaar kijken."
+}

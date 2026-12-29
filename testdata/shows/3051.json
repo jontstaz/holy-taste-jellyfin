@@ -1,0 +1,139 @@
+{
+ "tmdb_id": "3051",
+ "kind": "show",
+ "name": "Lost in Space",
+ "year": 1965,
+ "overview": "A stand-in for what Lost in Space is about. Here it would mention spacecraft, future, space, alien planet. There is more to say on anxious, spacecraft, future, space. Then come alien planet, anxious, spacecraft, future. Here it would mention space, alien planet, anxious, spacecraft. There is more to say on future, space, alien planet, anxious.",
+ "poster": "https://image.tmdb.org/t/p/w500/f7xArCMZPBW7SoCsqsOXvc3X8Ry.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/upqfQF1LBPf7IRZao0sxt1BHZlx.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Comedy"
+ ],
+ "keywords": [
+  "spacecraft",
+  "future",
+  "space",
+  "alien planet",
+  "anxious"
+ ],
+ "votes": 147,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 57
+  },
+  {
+   "number": 1,
+   "episode_count": 29
+  },
+  {
+   "number": 2,
+   "episode_count": 30
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "615",
+   "kind": "show",
+   "name": "Futurama",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg"
+  },
+  {
+   "tmdb_id": "45013",
+   "kind": "show",
+   "name": "Wander Over Yonder",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/ow88KmFUXMb6S4EKOWyTBy8ta7O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1Be0q7wRrSADtXTQueGWOggxpEm.jpg"
+  },
+  {
+   "tmdb_id": "2552",
+   "kind": "show",
+   "name": "Mork & Mindy",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/6qZsNHd5Kafc9AMQyKR5W6RRqIf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7w4OCRKq00tMAJlwVwW8vyFSodx.jpg"
+  },
+  {
+   "tmdb_id": "106393",
+   "kind": "show",
+   "name": "Star Trek: Prodigy",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/Aqub3PSzLm2F398vitkbkxjopjO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9WXRqIyNIV1J272dC3RdlT5aAOb.jpg"
+  },
+  {
+   "tmdb_id": "4658",
+   "kind": "show",
+   "name": "ALF",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/shRed7ZrCRjdIMEYNx2YBVFkkNu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rn7TTwCnoGA34vEhZGa2VdplLw4.jpg"
+  },
+  {
+   "tmdb_id": "326",
+   "kind": "show",
+   "name": "Red Dwarf",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/cU9RFlyvJXbzyCzCGRqRmZrTDZU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gBeHadaylDePYy6Gy2xyDVeYLkP.jpg"
+  },
+  {
+   "tmdb_id": "74387",
+   "kind": "show",
+   "name": "Final Space",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/cf4chvwB40cEpsagSrRaEIqBFoG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vEMl9RED1HelffdKWxToa3fmyo2.jpg"
+  },
+  {
+   "tmdb_id": "1952",
+   "kind": "show",
+   "name": "Mystery Science Theater 3000",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/nNeb35RFoeLwxu0CFzZ9NAI5UTA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c8GxenZYOzXpUNacOxQP3JS9vn8.jpg"
+  },
+  {
+   "tmdb_id": "4629",
+   "kind": "show",
+   "name": "Stargate SG-1",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yOyzlRw54oYaGvhUBdPr7TFwtrX.jpg"
+  },
+  {
+   "tmdb_id": "2538",
+   "kind": "show",
+   "name": "Hyperdrive",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/sVDuj9tIwGCftnDYtEmtpGmVLIz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/30gi7gmcG8lUKHbUnl7tuxFogWV.jpg"
+  },
+  {
+   "tmdb_id": "1660",
+   "kind": "show",
+   "name": "I Dream of Jeannie",
+   "year": 1965,
+   "poster": "https://image.tmdb.org/t/p/w342/ljlyB3C3uU8Hd1krfEsYn2BVyaj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aD7CkQcOoxQYrF4NKwA094pSCrp.jpg"
+  },
+  {
+   "tmdb_id": "47663",
+   "kind": "show",
+   "name": "The Ark",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/6pGiYwbSAscG6YyNzxTR6FNtLnO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nUEcobWsTpvOh23US0MRZXIU8jt.jpg"
+  }
+ ]
+}

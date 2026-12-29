@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Poate că ultimul tău clic nu s-a salvat. Apasă „Continuă” și verifică.",
+  "line.search_away": "Căutarea nu a primit răspuns. Încearcă din nou peste câteva clipe.",
+  "line.search_off": "Serialele sunt dezactivate în HolyArrs.",
+  "line.search_off.movie": "Filmele sunt dezactivate în HolyArrs.",
+  "line.undo_late": "Între timp s-a salvat altceva, așa că asta nu mai poate fi anulat de aici.",
+  "line.no_name": "Serialul {id} de pe TMDB",
+  "line.no_name.movie": "Filmul {id} de pe TMDB"
+}

@@ -1,0 +1,20 @@
+{
+  "app.description": "あなたの好みを覚えて、気に入りそうな作品をもっと見つけます。",
+  "app.recovered": "保存した回答が壊れていたため、{app} は直前のコピーに戻しました。最後の回答は失われているかもしれません。",
+  "app.lost": "保存した回答が壊れて修復できないため、{app} は最初からやり直します。壊れたファイルはデータフォルダに残っています。",
+  "app.trouble": "うまくいきませんでした。もう一度お試しください。",
+  "app.carry_on": "続ける",
+  "app.starting": "{app} が、気に入りそうな番組を探しています。",
+  "app.starting.movie": "{app} が、気に入りそうな映画を探しています。",
+  "tab.you": "おすすめ",
+  "tab.want": "見たい",
+  "tab.mine": "マイ番組",
+  "tab.mine.movie": "マイ映画",
+  "side.label": "TV 番組と映画の切り替え",
+  "side.show": "TV 番組",
+  "side.movie": "映画",
+  "kind.show": "番組",
+  "kind.movie": "映画",
+  "say.undo": "元に戻す",
+  "say.close": "閉じる"
+}

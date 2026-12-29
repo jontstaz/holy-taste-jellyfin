@@ -1,0 +1,20 @@
+{
+  "app.description": "Wuxuu bartaa waxaad jeceshahay, wuxuuna kuu helaa kuwo kale oo la mid ah.",
+  "app.recovered": "Jawaabihii aad kaydisay way kharribmeen, markaa {app} wuxuu ku noqday nuqulkii ka horreeyay. Jawaabtii ugu dambaysay waa laga yaabaa inay maqan tahay.",
+  "app.lost": "Jawaabihii aad kaydisay si aan la hagaajin karin ayay u kharribmeen, markaa {app} mar cusub ayuu bilaabayaa. Faylashii kharribmay weli waxay ku jiraan galka xogtiisa.",
+  "app.trouble": "Taasi ma shaqayn. Isku day mar kale.",
+  "app.carry_on": "Halkii ka sii wad",
+  "app.starting": "{app} wuxuu raadinayaa taxanayaal laga yaabo inaad aad u jeclaato.",
+  "app.starting.movie": "{app} wuxuu raadinayaa filimaan laga yaabo inaad aad u jeclaato.",
+  "tab.you": "Adiga kuu ah",
+  "tab.want": "Daawan rabaa",
+  "tab.mine": "Taxanayaashayda",
+  "tab.mine.movie": "Filimaantayda",
+  "side.label": "Taxanayaal ama filimaan",
+  "side.show": "Taxanayaal",
+  "side.movie": "Filimaan",
+  "kind.show": "Taxane",
+  "kind.movie": "Filim",
+  "say.undo": "Ka noqo",
+  "say.close": "Xir"
+}

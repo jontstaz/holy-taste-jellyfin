@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Ver novas sugestões",
+  "you.answered": "{name}, já tem resposta",
+  "you.done": "Por enquanto é só",
+  "you.done_rows": "Sempre há mais séries nas fileiras abaixo.",
+  "you.done_rows.movie": "Sempre há mais filmes nas fileiras abaixo.",
+  "you.done_tomorrow": "Novas sugestões chegam amanhã.",
+  "you.building": "Só um instante",
+  "you.empty": "Nenhuma sugestão ainda",
+  "you.empty_how": "Dê nota a mais algumas séries que você já assistiu, para as sugestões terem em que se basear.",
+  "you.empty_how.movie": "Dê nota a mais alguns filmes que você já assistiu, para as sugestões terem em que se basear.",
+  "you.empty_away": "O HolyArrs não consegue buscar séries agora. Suas sugestões chegam quando ele conseguir.",
+  "you.empty_away.movie": "O HolyArrs não consegue buscar filmes agora. Suas sugestões chegam quando ele conseguir.",
+  "you.empty_go": "Ir para Minhas séries",
+  "you.empty_go.movie": "Ir para Meus filmes",
+  "you.list": "Escolher em uma lista"
+}

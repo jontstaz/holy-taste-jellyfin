@@ -1,0 +1,9 @@
+{
+  "who.title": "Kdo si?",
+  "who.about": "Vsak tukaj ima svojo stran. Pritisni svoje ime in odpri svojo.",
+  "who.again": "Dve taki strani sta se odprli hkrati, zato {app} ne ve zagotovo, katera je tvoja. Še enkrat pritisni svoje ime.",
+  "who.not_you": "To nisi ti?",
+  "who.missing": "Te ni na seznamu? Čez minuto znova odpri to stran.",
+  "who.unknown": "Vprašaj lastnika tega strežnika",
+  "who.no_names": "HolyArrs ni posredoval imen ljudi tukaj, zato {app} ne more vedeti, kdo si. Poskusi znova čez minuto. Če to ne pomaga, lahko zadevo preveri lastnik."
+}

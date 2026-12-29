@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (овозҳо: {votes})",
+  "imdb.only.one": "IMDb {score}, ҳоло ҳамагӣ {n} овоз",
+  "imdb.only.other": "IMDb {score}, ҳоло ҳамагӣ {n} овоз",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, овоз кам",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

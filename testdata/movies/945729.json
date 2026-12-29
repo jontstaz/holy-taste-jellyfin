@@ -1,0 +1,251 @@
+{
+ "tmdb_id": "945729",
+ "kind": "movie",
+ "name": "A Haunting in Venice",
+ "year": 2023,
+ "overview": "A stand-in for what A Haunting in Venice is about. Here it would mention based on novel or book, venice, italy, loss of loved one, detective. There is more to say on medium, sequel, grief, whodunit. Then come investigator, guilt, novelist, post world war ii. Here it would mention murder investigation, ghost, séance, mysterious.",
+ "poster": "https://image.tmdb.org/t/p/w500/l6iwxT0NbVw6QiF08YTIuTnXS82.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/qB9wshRySHgN2MibLOlsW6YalqD.jpg",
+ "genres": [
+  "Mystery",
+  "Thriller",
+  "Crime"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "venice, italy",
+  "loss of loved one",
+  "detective",
+  "medium",
+  "sequel",
+  "grief",
+  "whodunit",
+  "investigator",
+  "guilt",
+  "novelist",
+  "post world war ii",
+  "murder investigation",
+  "ghost",
+  "séance",
+  "mysterious",
+  "murder mystery",
+  "spiritism",
+  "halloween night",
+  "palazzo",
+  "retired detective"
+ ],
+ "runtime_minutes": 104,
+ "status": "Released",
+ "score": 6.6,
+ "votes": 3093,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "735384",
+  "name": "Hercule Poirot (Kenneth Branagh) Collection",
+  "parts": [
+   {
+    "tmdb_id": "392044",
+    "kind": "movie",
+    "name": "Murder on the Orient Express",
+    "year": 2017,
+    "poster": "https://image.tmdb.org/t/p/w342/7GtdJU6iAg6fjQu3E3zta3bIAQh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/IQyEvPTYvrzsa7qstRj6VLQupr.jpg",
+    "genres": [
+     "Mystery",
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "505026",
+    "kind": "movie",
+    "name": "Death on the Nile",
+    "year": 2022,
+    "poster": "https://image.tmdb.org/t/p/w342/kVr5zIAFSPRQ57Y1zE7KzmhzdMQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lRbDyjI7HEaXxflFQbYpqHRGFBJ.jpg",
+    "genres": [
+     "Mystery",
+     "Crime",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "945729",
+    "kind": "movie",
+    "name": "A Haunting in Venice",
+    "year": 2023,
+    "poster": "https://image.tmdb.org/t/p/w342/l6iwxT0NbVw6QiF08YTIuTnXS82.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qB9wshRySHgN2MibLOlsW6YalqD.jpg",
+    "genres": [
+     "Mystery",
+     "Thriller",
+     "Crime"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "9740",
+   "kind": "movie",
+   "name": "Hannibal",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/v5wAZwRqpGWmyAaaJ8BBHYuNXnj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fM736e6Za4tofRqPFguhdE3MjpO.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1213",
+   "kind": "movie",
+   "name": "The Talented Mr. Ripley",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/6ojHgqtIR41O2qLKa7LFUVj0cZa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/51UDa3IuGyiKGe2MgMcLGvJE2Fm.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "419835",
+   "kind": "movie",
+   "name": "Crooked House",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/AewyKG2cvgZQBG4XU6SVomfu1k5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4ETwtKZnMSWZJ3SFLfBLkpUXpOv.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "13389",
+   "kind": "movie",
+   "name": "Righteous Kill",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/29zDvVtGcJSzGTocSHqHDSNCQMW.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "27579",
+   "kind": "movie",
+   "name": "The American",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/5OEOsRaBsSxD0qBtAhus0iKDzr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tjdjDn10yDK5R7b6HdwtTASqwmE.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "446791",
+   "kind": "movie",
+   "name": "All the Money in the World",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/q6nE9Hf0ezszjI4DbCxwzQ73MMy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wJLTRnFKAVDDD7ci2L1eVnNJ7aI.jpg",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "31930",
+   "kind": "movie",
+   "name": "Murder!",
+   "year": 1930,
+   "poster": "https://image.tmdb.org/t/p/w342/iu8mee9GciHFgfqG5ifdDOTLw4F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/PYhykxjFQU3TnlvqoqMrsLTJ8U.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "8512",
+   "kind": "movie",
+   "name": "Devil in a Blue Dress",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "38850",
+   "kind": "movie",
+   "name": "Stolen",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/8DjMTNlipJjOVYewxKcWKvphp2i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l7MH1RtEiKeM3p7vL1HsZnkYYNE.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1043565",
+   "kind": "movie",
+   "name": "Mindcage",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/fUi9vNYQaB8QtrbEyS9J6vbKJJt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ekZUWo5XtSrfe10RKWrL0YKkq9b.jpg",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "862552",
+   "kind": "movie",
+   "name": "The Ritual Killer",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/int6tqvL97k6S9JCSPAVnwebg0F.jpg",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Action",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "169917",
+   "kind": "movie",
+   "name": "A Walk Among the Tombstones",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8MY12ad0UlY74Hj1OGmmhUsOA4w.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

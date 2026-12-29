@@ -1,0 +1,221 @@
+{
+ "tmdb_id": "17431",
+ "kind": "movie",
+ "name": "Moon",
+ "year": 2009,
+ "overview": "A stand-in for what Moon is about. Here it would mention future, moon, artificial intelligence (a.i.), isolation. There is more to say on dystopia, melancholy, space, moon base. Then come psychological thriller, thoughtful, human clone, lunar mission. Here it would mention corporate conspiracy, existential crisis, intense, future.",
+ "poster": "https://image.tmdb.org/t/p/w500/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg",
+ "genres": [
+  "Science Fiction",
+  "Drama"
+ ],
+ "keywords": [
+  "future",
+  "moon",
+  "artificial intelligence (a.i.)",
+  "isolation",
+  "dystopia",
+  "melancholy",
+  "space",
+  "moon base",
+  "psychological thriller",
+  "thoughtful",
+  "human clone",
+  "lunar mission",
+  "corporate conspiracy",
+  "existential crisis",
+  "intense"
+ ],
+ "runtime_minutes": 97,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 6757,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "995464",
+  "name": "Moon Collection",
+  "parts": [
+   {
+    "tmdb_id": "17431",
+    "kind": "movie",
+    "name": "Moon",
+    "year": 2009,
+    "poster": "https://image.tmdb.org/t/p/w342/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg",
+    "genres": [
+     "Science Fiction",
+     "Drama"
+    ]
+   },
+   {
+    "tmdb_id": "401371",
+    "kind": "movie",
+    "name": "Mute",
+    "year": 2018,
+    "poster": "https://image.tmdb.org/t/p/w342/ihGg1xndLl3MW34Km332pNkyLH7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tHTmBF6nhRYmfBR3yRrmrCLy3Oi.jpg",
+    "genres": [
+     "Science Fiction",
+     "Mystery",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "2103",
+   "kind": "movie",
+   "name": "Solaris",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/drdrB1hEZmzFlK1xtW5HMxK3LUJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/avjG5EPgWXyLvsUId6hEn0iqT4A.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "4965",
+   "kind": "movie",
+   "name": "Impostor",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/7Uy4JbalP0mEyKnFW2IorQDmbBa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dv4tLF2gISz3w1e9YK3rK1jxpLj.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "406759",
+   "kind": "movie",
+   "name": "Moonfall",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/odVv1sqVs0KxBXiA8bhIBlPgalx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8QpzqK3nPGxpqpKqhe6QasTGBWQ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "1083884",
+   "kind": "movie",
+   "name": "Signal One",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/bi7Aeaozl51cd5K6vAn8tI1lOW0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3gN540zmAiJW1v6mFoNiciamxc2.jpg",
+   "genres": [
+    "Science Fiction",
+    "TV Movie",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "329865",
+   "kind": "movie",
+   "name": "Arrival",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "419704",
+   "kind": "movie",
+   "name": "Ad Astra",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/duengnNbJdTdjR329SmAAJO4stC.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "858035",
+   "kind": "movie",
+   "name": "Klara and the Sun",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "505948",
+   "kind": "movie",
+   "name": "I Am Mother",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/ayPSqlpYIbeq1RiDekx6W9WUqrL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xHL8KdLavIQ3kNrOk9S1av4Qxh.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "559581",
+   "kind": "movie",
+   "name": "Stowaway",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cBGQMVohebbWfmEGdezjyOdW7MO.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "38356",
+   "kind": "movie",
+   "name": "Transformers: Dark of the Moon",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/28YlCLrFhONteYSs9hKjD1Km0Cj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h3js4rulxzKMOokM2oO5Kr0mBZU.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "274855",
+   "kind": "movie",
+   "name": "Geostorm",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/nrsx0jEaBgXq4PWo7SooSnYJTv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u6QKT8EqpPHoPUng7aE90mWXigX.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "522402",
+   "kind": "movie",
+   "name": "Finch",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uoc358GH6Yl7TufbUKHkETPu64B.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Adventure"
+   ]
+  }
+ ]
+}

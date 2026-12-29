@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score}（投票数 {votes}）",
+  "imdb.only.other": "IMDb {score}、投票はまだ {n} 件のみ",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}（票数少なめ）",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

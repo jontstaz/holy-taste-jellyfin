@@ -1,0 +1,11 @@
+{
+  "imdb.votes": "IMDb {score} (vótaí: {votes})",
+  "imdb.only.one": "IMDb {score}, níl ach {n} vóta fós",
+  "imdb.only.two": "IMDb {score}, níl ach {n} bhóta fós",
+  "imdb.only.few": "IMDb {score}, níl ach {n} bhóta fós",
+  "imdb.only.many": "IMDb {score}, níl ach {n} vóta fós",
+  "imdb.only.other": "IMDb {score}, níl ach {n} vóta fós",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, beagán vótaí",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

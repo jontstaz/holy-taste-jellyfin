@@ -1,0 +1,162 @@
+{
+ "tmdb_id": "1100",
+ "kind": "show",
+ "name": "How I Met Your Mother",
+ "year": 2005,
+ "overview": "A stand-in for what How I Met Your Mother is about. Here it would mention roommates, self-discovery, group of friends, sitcom. There is more to say on searching for love, roommates, self-discovery, group of friends.",
+ "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "roommates",
+  "self-discovery",
+  "group of friends",
+  "sitcom",
+  "searching for love"
+ ],
+ "votes": 6196,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 10
+  },
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 20
+  },
+  {
+   "number": 4,
+   "episode_count": 24
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 24
+  },
+  {
+   "number": 7,
+   "episode_count": 24
+  },
+  {
+   "number": 8,
+   "episode_count": 24
+  },
+  {
+   "number": 9,
+   "episode_count": 24
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "1668",
+   "kind": "show",
+   "name": "Friends",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg"
+  },
+  {
+   "tmdb_id": "2719",
+   "kind": "show",
+   "name": "Coupling",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/cfHQwmPUrCbm6XAPnuuBAVZpC94.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uYwXRytQ99XQKq31JFGqrnlIyhh.jpg"
+  },
+  {
+   "tmdb_id": "4454",
+   "kind": "show",
+   "name": "Will & Grace",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/aEaYdyHcpHN3fIXHhXHtXOs8Rtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
+  },
+  {
+   "tmdb_id": "1849",
+   "kind": "show",
+   "name": "Benson",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/pXQIwDfMMDF6GVJdgLm68Exm5wo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hs0q37NVgFkN8AMtXhKbtw3w4gR.jpg"
+  },
+  {
+   "tmdb_id": "417",
+   "kind": "show",
+   "name": "The Class",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/9OkGxfZ5H20rO6ph1kW2kxt59BD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/scGf0TgtgMn2SEjy7TJoYXcd0q9.jpg"
+  },
+  {
+   "tmdb_id": "2191",
+   "kind": "show",
+   "name": "One Day at a Time",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/zheJWmmDRUYuApz83ZVrrPUjL2F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kqIj29llhYSUu4xtJcJ1RAhUqDd.jpg"
+  },
+  {
+   "tmdb_id": "115",
+   "kind": "show",
+   "name": "A Different World",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/v7fuifcJjcqQxAsOjPviupcmFIZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ebTL1Lyvr0LVBrMlhgQp6lqijC6.jpg"
+  },
+  {
+   "tmdb_id": "58823",
+   "kind": "show",
+   "name": "Friends with Better Lives",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/amSUQrW7siuXgjINMajG3klqV1h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8B9rrj0wKXfZoBpHNP5wppCOmyJ.jpg"
+  },
+  {
+   "tmdb_id": "1530",
+   "kind": "show",
+   "name": "My Three Sons",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9Mk99zaaymurtHuYCW6r8SBVXW0.jpg"
+  },
+  {
+   "tmdb_id": "89611",
+   "kind": "show",
+   "name": "The Unicorn",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/464MyJvlG2Po8J1ObAwRljf2Exf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t7WhyXQF1FSvTCXHAVr75isgywy.jpg"
+  },
+  {
+   "tmdb_id": "4556",
+   "kind": "show",
+   "name": "Scrubs",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
+  },
+  {
+   "tmdb_id": "1869",
+   "kind": "show",
+   "name": "What's Happening!!",
+   "year": 1976,
+   "poster": "https://image.tmdb.org/t/p/w342/oaDvj8di0QjPuxqnANxT9ybn0E1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/28uzlYzp6u63hFjfSGn8GKE1T5d.jpg"
+  }
+ ]
+}

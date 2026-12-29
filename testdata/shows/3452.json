@@ -1,0 +1,186 @@
+{
+ "tmdb_id": "3452",
+ "kind": "show",
+ "name": "Frasier",
+ "year": 1993,
+ "overview": "A stand-in for what Frasier is about. Here it would mention sibling relationship, radio station, radio, seattle, washington. There is more to say on radio presenter, psychiatrist, dog, family.",
+ "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
+ "genres": [
+  "Comedy",
+  "Family"
+ ],
+ "keywords": [
+  "sibling relationship",
+  "radio station",
+  "radio",
+  "seattle, washington",
+  "radio presenter",
+  "psychiatrist",
+  "dog",
+  "family",
+  "widower",
+  "family conflict",
+  "hometown",
+  "psychiatry",
+  "radio host",
+  "sitcom",
+  "father son relationship",
+  "brother brother relationship",
+  "hilarious",
+  "audacious",
+  "comforting",
+  "dignified"
+ ],
+ "votes": 989,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 23
+  },
+  {
+   "number": 1,
+   "episode_count": 24
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  },
+  {
+   "number": 4,
+   "episode_count": 24
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 24
+  },
+  {
+   "number": 7,
+   "episode_count": 24
+  },
+  {
+   "number": 8,
+   "episode_count": 24
+  },
+  {
+   "number": 9,
+   "episode_count": 24
+  },
+  {
+   "number": 10,
+   "episode_count": 24
+  },
+  {
+   "number": 11,
+   "episode_count": 24
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "2297",
+   "kind": "show",
+   "name": "The Wayans Bros.",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/xmbV7HcX9hXvxSvd6WJDBg6GHtr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bvvkaMU3gYixjxicSHoy8V5Fmqd.jpg"
+  },
+  {
+   "tmdb_id": "1736",
+   "kind": "show",
+   "name": "Complete Savages",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/xFaNmMuGowqKJxJFhco6qRH9TnG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pkwewoFeFB7lWOkGKptGodscs1j.jpg"
+  },
+  {
+   "tmdb_id": "1566",
+   "kind": "show",
+   "name": "All of Us",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/5ydBzxhOhJKI8sGtYKuMP7wEele.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/l6RgKNzSlGQmCNDDqshk5qszQlA.jpg"
+  },
+  {
+   "tmdb_id": "4313",
+   "kind": "show",
+   "name": "Full House",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/7g0EyKsIaYjYw3gCIBKMHHE0Kcu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/btUwsz9ttVBVyqtEyZvFBQFyJgv.jpg"
+  },
+  {
+   "tmdb_id": "63623",
+   "kind": "show",
+   "name": "Fuller House",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/n4ZZB471d2UueUFEaOWnKetCxnY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aiXDRO3jglLdpkBjTJTJ1o8yQbL.jpg"
+  },
+  {
+   "tmdb_id": "32829",
+   "kind": "show",
+   "name": "Happy Endings",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/lY44BjOnwCqtUO4VoKOz7IcG9RC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vXO3m7GNvUhXQwNmqRD8aOGLifh.jpg"
+  },
+  {
+   "tmdb_id": "5371",
+   "kind": "show",
+   "name": "iCarly",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/zswxst53aM8g2LysdVbtQNJAiKM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u3rph1KVUOKbOtrPIgCb27H08Fy.jpg"
+  },
+  {
+   "tmdb_id": "1759",
+   "kind": "show",
+   "name": "The Cosby Show",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/dc6sR5FWN4uX8fZENq2UTsrSg3x.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xHAF5Yi3nRWIGAJYVzYhiNSmxsp.jpg"
+  },
+  {
+   "tmdb_id": "5133",
+   "kind": "show",
+   "name": "Leave It to Beaver",
+   "year": 1957,
+   "poster": "https://image.tmdb.org/t/p/w342/1Tl9FH0gFmaFDyW4J3eAowMwt8O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x8W6sQ89q6WlbkGQDLZjkso8AjR.jpg"
+  },
+  {
+   "tmdb_id": "1530",
+   "kind": "show",
+   "name": "My Three Sons",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9Mk99zaaymurtHuYCW6r8SBVXW0.jpg"
+  },
+  {
+   "tmdb_id": "1964",
+   "kind": "show",
+   "name": "The Jeffersons",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/iFjIaWr9qDKMLnnh8tHwO6Tzp6D.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/JdMKUtYVUKUqXaMh2ZzlxAphR8.jpg"
+  },
+  {
+   "tmdb_id": "2823",
+   "kind": "show",
+   "name": "Empty Nest",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/99I4RHS7Vh9dPrYhKyYp2i1lOcn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cL8CITUZ4PuRxkP7ZoSE0mtTqOA.jpg"
+  }
+ ]
+}

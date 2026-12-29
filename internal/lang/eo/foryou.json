@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Montri novajn proponojn",
+  "you.answered": "{name}, respondita",
+  "you.done": "Tio estas ĉio por nun",
+  "you.done_rows": "En la vicoj sube ĉiam estas pliaj serioj.",
+  "you.done_rows.movie": "En la vicoj sube ĉiam estas pliaj filmoj.",
+  "you.done_tomorrow": "Morgaŭ venos novaj proponoj.",
+  "you.building": "Unu momenton",
+  "you.empty": "Ankoraŭ neniuj proponoj",
+  "you.empty_how": "Taksu ankoraŭ kelkajn seriojn, kiujn vi spektis, por ke estu sur kio bazi proponojn.",
+  "you.empty_how.movie": "Taksu ankoraŭ kelkajn filmojn, kiujn vi spektis, por ke estu sur kio bazi proponojn.",
+  "you.empty_away": "HolyArrs nun ne povas serĉi seriojn. Viaj proponoj venos, kiam tio eblos.",
+  "you.empty_away.movie": "HolyArrs nun ne povas serĉi filmojn. Viaj proponoj venos, kiam tio eblos.",
+  "you.empty_go": "Al Miaj serioj",
+  "you.empty_go.movie": "Al Miaj filmoj",
+  "you.list": "Elekti el listo"
+}

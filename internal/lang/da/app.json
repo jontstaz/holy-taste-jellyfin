@@ -1,0 +1,20 @@
+{
+  "app.description": "Lærer, hvad du elsker, og finder mere af det til dig.",
+  "app.recovered": "Dine gemte svar var beskadigede, så {app} gik tilbage til kopien fra lige før. Det seneste svar mangler måske.",
+  "app.lost": "Dine gemte svar var så beskadigede, at de ikke kunne reddes, så {app} starter forfra. De beskadigede filer ligger stadig i datamappen.",
+  "app.trouble": "Det virkede ikke. Prøv igen.",
+  "app.carry_on": "Fortsæt",
+  "app.starting": "{app} leder efter serier, du måske vil elske.",
+  "app.starting.movie": "{app} leder efter film, du måske vil elske.",
+  "tab.you": "Til dig",
+  "tab.want": "Vil gerne se",
+  "tab.mine": "Mine serier",
+  "tab.mine.movie": "Mine film",
+  "side.label": "Serier eller film",
+  "side.show": "Tv-serier",
+  "side.movie": "Film",
+  "kind.show": "Serie",
+  "kind.movie": "Film",
+  "say.undo": "Fortryd",
+  "say.close": "Luk"
+}

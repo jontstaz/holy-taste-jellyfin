@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Via lasta premo eble ne konserviĝis. Premu “Daŭrigi” kaj kontrolu.",
+  "line.search_away": "La serĉo ne ricevis respondon. Reprovu post momento.",
+  "line.search_off": "Serioj estas malŝaltitaj en HolyArrs.",
+  "line.search_off.movie": "Filmoj estas malŝaltitaj en HolyArrs.",
+  "line.undo_late": "Intertempe konserviĝis io alia, do ĉi tio ne plu malfareblas ĉi tie.",
+  "line.no_name": "Serio {id} ĉe TMDB",
+  "line.no_name.movie": "Filmo {id} ĉe TMDB"
+}

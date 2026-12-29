@@ -1,0 +1,217 @@
+{
+ "tmdb_id": "1396",
+ "kind": "movie",
+ "name": "Mirror",
+ "year": 1975,
+ "overview": "A stand-in for what Mirror is about. Here it would mention dreams, wind, poetry, world war ii. There is more to say on cigarette, field, spanish civil war (1936-39), nostalgia.",
+ "poster": "https://image.tmdb.org/t/p/w500/AttDP5OEsMxtHPPN7Z92p2Ntnmd.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg",
+ "genres": [
+  "Drama",
+  "History"
+ ],
+ "keywords": [
+  "dreams",
+  "wind",
+  "poetry",
+  "world war ii",
+  "cigarette",
+  "field",
+  "spanish civil war (1936-39)",
+  "nostalgia",
+  "forest",
+  "terminal illness",
+  "flashback",
+  "dying man",
+  "avant-garde",
+  "illness",
+  "childhood",
+  "post world war ii",
+  "dream sequence",
+  "newsreel footage",
+  "reflection",
+  "poetry recitation",
+  "russian history",
+  "historical drama",
+  "memoirs",
+  "1940s",
+  "1960s",
+  "non-narrative",
+  "somber",
+  "self reflection",
+  "1930s",
+  "portrait of an artist",
+  "dreamlike",
+  "russia",
+  "soviet union history",
+  "memories",
+  "stream of consciousness",
+  "existentialist",
+  "20th century",
+  "experimental film",
+  "pre war soviet union",
+  "russian poetry",
+  "non-linear narrative",
+  "voice-over",
+  "nostalgic memory",
+  "biographical drama",
+  "the great patriotic war",
+  "dying poet"
+ ],
+ "runtime_minutes": 107,
+ "status": "Released",
+ "score": 7.9,
+ "votes": 1180,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "493655",
+   "kind": "movie",
+   "name": "Dovlatov",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/gYLev9O4YoK5vwByYcWwAdG15Xa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vCIcsaXTo2JFVC4Qevo3GeZOW5A.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "2604",
+   "kind": "movie",
+   "name": "Born on the Fourth of July",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/c5gSie6ZA90iBs62yNM5MV4y9R7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y9QjSsIH4vBIIqGmAFT1zJzsqPh.jpg",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "408539",
+   "kind": "movie",
+   "name": "Paradise",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/kI3BSS2pzKimLa8uHk6ap8Ole3o.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/btTpt2VAdDyKHdgvrRZeLUdv2HU.jpg",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "127560",
+   "kind": "movie",
+   "name": "The Railway Man",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/yuADLCxGCA5rFWk2QDXvX5plBrD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qJNA7GOqwJj0pGeuHSWiMDdq3S9.jpg",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "41545",
+   "kind": "movie",
+   "name": "Tsar",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/fV9iAomcH9J8nuo2kjSVzo3SF8U.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pjLOR8a3iluOZjiMS6twuUSotEQ.jpg",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "34869",
+   "kind": "movie",
+   "name": "Cargo 200",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/8F0vN9BNabjIO6edSlFe3RB7dCy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/voFSgcUx1yl72WmulYh3JnnCSMr.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "94794",
+   "kind": "movie",
+   "name": "Blue",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/wQffxzw30Ng8kZ0wJVTPUYRHqrm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zgLttzbyB1siyoFJ0TrtohjU539.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "284689",
+   "kind": "movie",
+   "name": "Testament of Youth",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/a6kFsaDCulCLfYHmKLDKTYaddM4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jD0mmfqPRpvJUaPdpLl1vMj38CA.jpg",
+   "genres": [
+    "History",
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "592279",
+   "kind": "movie",
+   "name": "Kalashnikov AK-47",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/wck8uKybfkHttcjoNlKoC0f7oBw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dUasP5TGFk1dhTgtNhk5uLRPRx6.jpg",
+   "genres": [
+    "War",
+    "History",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "25318",
+   "kind": "movie",
+   "name": "Escape from Sobibor",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/sAeljrIHTtKgJ2BaVoa9oCTmD4u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sOhrxGvSJOaAJdBXHu1vQImfGuj.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "517148",
+   "kind": "movie",
+   "name": "Beanpole",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/nKVrJm1dOwALdr2KHxNFhkbTSZc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t3BM7zeE7T0i12ZTA0PFDc92rGz.jpg",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "26652",
+   "kind": "movie",
+   "name": "Play Dirty",
+   "year": 1969,
+   "poster": "https://image.tmdb.org/t/p/w342/8BkQ3aRlYQMqCLO943c0u1njscG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bh5nH5yCbnX81fwIfhvxRoPWcDb.jpg",
+   "genres": [
+    "War",
+    "Adventure",
+    "Drama"
+   ]
+  }
+ ]
+}

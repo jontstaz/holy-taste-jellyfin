@@ -1,0 +1,161 @@
+{
+ "tmdb_id": "56570",
+ "kind": "show",
+ "name": "Outlander",
+ "year": 2014,
+ "overview": "A stand-in for what Outlander is about. Here it would mention scotland, based on novel or book, magic, time travel. There is more to say on romance, 18th century, love story, scotland. Then come based on novel or book, magic, time travel, romance. Here it would mention 18th century, love story, scotland, based on novel or book. There is more to say on magic, time travel, romance, 18th century. Then come love story, scotland, based on novel or book, magic.",
+ "poster": "https://image.tmdb.org/t/p/w500/oftZNfyTVNU7IfOqoGLoT8MGvNs.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/nf3Vlxm3C9U1aKUUQHmKFZmxPSc.jpg",
+ "genres": [
+  "Drama",
+  "Sci-Fi & Fantasy"
+ ],
+ "keywords": [
+  "scotland",
+  "based on novel or book",
+  "magic",
+  "time travel",
+  "romance",
+  "18th century",
+  "love story"
+ ],
+ "votes": 3049,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 86
+  },
+  {
+   "number": 1,
+   "episode_count": 16
+  },
+  {
+   "number": 2,
+   "episode_count": 13
+  },
+  {
+   "number": 3,
+   "episode_count": 13
+  },
+  {
+   "number": 4,
+   "episode_count": 13
+  },
+  {
+   "number": 5,
+   "episode_count": 12
+  },
+  {
+   "number": 6,
+   "episode_count": 8
+  },
+  {
+   "number": 7,
+   "episode_count": 16
+  },
+  {
+   "number": 8,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "207484",
+   "kind": "show",
+   "name": "Outlander: Blood of My Blood",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/1pGBdq4ssO2p5H2WFMlADH6pwZ6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg"
+  },
+  {
+   "tmdb_id": "81322",
+   "kind": "show",
+   "name": "The Time Traveler's Wife",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/rwPIGO0tCcCZKWHwTOHOu5FGj0k.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3MFzsf900Drv8Jv6klv7Qm59YnA.jpg"
+  },
+  {
+   "tmdb_id": "138561",
+   "kind": "show",
+   "name": "Kindred",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/iSrPT4PQmrVDGdp55cCShrpBMlj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nCy0y2zbHt8y7Behadt9SaYfE0Q.jpg"
+  },
+  {
+   "tmdb_id": "207863",
+   "kind": "show",
+   "name": "Mayfair Witches",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/izvjj53bs0XpMxHNuh80hE31AxA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9DHo5qXkG0titQmr2PF92N3aYYk.jpg"
+  },
+  {
+   "tmdb_id": "85273",
+   "kind": "show",
+   "name": "NOS4A2",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/gnosVTTRTCqooJuipwU6C0bgOGf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/enRS7bE43q7VmurYqlyroOeZLGa.jpg"
+  },
+  {
+   "tmdb_id": "85720",
+   "kind": "show",
+   "name": "Shadow and Bone",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/mS9O9mjPlwpLTne4JgQlDkgREWA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qzSjrYSZAWrjhg6Yf3hCcfJE4o0.jpg"
+  },
+  {
+   "tmdb_id": "67683",
+   "kind": "show",
+   "name": "Travelers",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/fRfPSv5xGZmnKGnzQfJ70SKCrUU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yUDJ1r0UQdhb904povev5apjTVh.jpg"
+  },
+  {
+   "tmdb_id": "63333",
+   "kind": "show",
+   "name": "The Last Kingdom",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg"
+  },
+  {
+   "tmdb_id": "91977",
+   "kind": "show",
+   "name": "Motherland: Fort Salem",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/s2dBDw3ns9rss51ikDtcINehMQM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jJUSFRv8horOPkVkK0r1o0OwuW9.jpg"
+  },
+  {
+   "tmdb_id": "33958",
+   "kind": "show",
+   "name": "Camelot",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/kT4yBlYjB0Cm6Qp9bwkjXrFPU1v.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iIsRu2x3gTLoH26DGs9gpvrvqPg.jpg"
+  },
+  {
+   "tmdb_id": "71914",
+   "kind": "show",
+   "name": "The Wheel of Time",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/ihBi24EIr5kwAeY2PqmsgAcCj4n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1P3QtW1IkivqDrKbbwuR0zCYIf8.jpg"
+  },
+  {
+   "tmdb_id": "224372",
+   "kind": "show",
+   "name": "A Knight of the Seven Kingdoms",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg"
+  }
+ ]
+}

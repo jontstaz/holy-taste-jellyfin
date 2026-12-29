@@ -1,0 +1,224 @@
+{
+ "tmdb_id": "813",
+ "kind": "movie",
+ "name": "Airplane!",
+ "year": 1980,
+ "overview": "A stand-in for what Airplane! is about. Here it would mention chicago, illinois, post-traumatic stress disorder (ptsd), airplane, cataclysm.",
+ "poster": "https://image.tmdb.org/t/p/w500/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "chicago, illinois",
+  "post-traumatic stress disorder (ptsd)",
+  "airplane",
+  "cataclysm",
+  "nun",
+  "guitar",
+  "alcohol",
+  "stewardess",
+  "taxi driver",
+  "passenger",
+  "fear of flying",
+  "pilot",
+  "medicine",
+  "air controller",
+  "landing",
+  "saxophone",
+  "autopilot",
+  "parody",
+  "spoof",
+  "food poisoning",
+  "los angeles, california",
+  "alcohol abuse",
+  "aftercreditsstinger",
+  "disaster movie",
+  "inflatable life raft",
+  "anarchic comedy",
+  "anxious",
+  "farce",
+  "dignified"
+ ],
+ "runtime_minutes": 88,
+ "status": "Released",
+ "score": 7.3,
+ "votes": 5472,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "91663",
+  "name": "Airplane Collection",
+  "parts": [
+   {
+    "tmdb_id": "813",
+    "kind": "movie",
+    "name": "Airplane!",
+    "year": 1980,
+    "poster": "https://image.tmdb.org/t/p/w342/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
+    "tmdb_id": "2665",
+    "kind": "movie",
+    "name": "Airplane II: The Sequel",
+    "year": 1982,
+    "poster": "https://image.tmdb.org/t/p/w342/zs7Pjyabt0fwe2XqIx0gnF9Q4np.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mtRGjKv3ky39BGXfwJDwoKumVIT.jpg",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "9595",
+   "kind": "movie",
+   "name": "Hot Shots!",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/koLIB5263emHxewmwgBBK26vjeS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4RriqSJFCQkYpRhxFnQGh3sxZYY.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "11814",
+   "kind": "movie",
+   "name": "Weird Science",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/jaEauZd2joSAKn42D83gm3S0y3F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2oaTLhpbnX8kfrlJTostT27uL5j.jpg",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "8764",
+   "kind": "movie",
+   "name": "Top Secret!",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/hRTbfR27xghnVMs3ZJ3EhK3zzud.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ljY0REcQp0HyEjlfkYP4kopKsIR.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "2185",
+   "kind": "movie",
+   "name": "Big Trouble",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/h844gBztdYMLrroUen6qbsomrGx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jY6EdpztuCUPwWzlVHC2BW4K50r.jpg",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "5516",
+   "kind": "movie",
+   "name": "The Ladykillers",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/l4g9R39NCp6VaYFrw6q8JwKNW9x.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mdaBC7yEcorGC4uI9U5CEyfWsvK.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "11199",
+   "kind": "movie",
+   "name": "Wild Hogs",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/qYyPCZcpNGZwbyBo1gwdCiW5hHC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/es74vwJqbT6cwMdJmTeSIcjJjoo.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "76489",
+   "kind": "movie",
+   "name": "The Three Stooges",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/b0nNQCL90RGTwjxLEFsFFLQZKNe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pCPXnddyDtsHAZVzVumuRpDN1vO.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1137844",
+   "kind": "movie",
+   "name": "Mayday",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/hVXjX1jLZ1ljFSNGXpjJfbTUOa7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+   "genres": [
+    "Action",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "2609",
+   "kind": "movie",
+   "name": "Planes, Trains and Automobiles",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/fwi2cET87xArJCb8MdbWq2BZO3n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4f8JBqvWyPObKTrjvJnp9BeOUyY.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1035259",
+   "kind": "movie",
+   "name": "The Naked Gun",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1wi1hcbl6KYqARjdQ4qrBWZdiau.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "37136",
+   "kind": "movie",
+   "name": "The Naked Gun: From the Files of Police Squad!",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/zT0mhZqZQJE1gSY5Eg9qcGP4NYo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7i3EPQ6ug0ip9OPqQXHEzaEs4An.jpg",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "1410",
+   "kind": "movie",
+   "name": "Dark Star",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/aiqLBiH0IWrog2Q78dZTT8Ad9Sp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5I6yjyIKzAeQd5C1ynJnfWCK22u.jpg",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ]
+  }
+ ]
+}

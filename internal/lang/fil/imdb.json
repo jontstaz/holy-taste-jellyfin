@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} boto)",
+  "imdb.only.one": "IMDb {score}, {n} boto pa lang",
+  "imdb.only.other": "IMDb {score}, {n} na boto pa lang",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, iilang boto",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

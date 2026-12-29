@@ -1,0 +1,7 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} undian)",
+  "imdb.only.other": "IMDb {score}, baru {n} undian",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, sikit undian",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

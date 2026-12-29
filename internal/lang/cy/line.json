@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Efallai nad yw eich clic olaf wedi'i gadw. Pwyswch ‘Parhau’ a chael golwg.",
+  "line.search_away": "Chafwyd dim ateb i'r chwiliad. Rhowch gynnig arall arni mewn eiliad.",
+  "line.search_off": "Mae sioeau teledu wedi'u diffodd yn HolyArrs.",
+  "line.search_off.movie": "Mae ffilmiau wedi'u diffodd yn HolyArrs.",
+  "line.undo_late": "Mae rhywbeth arall wedi'i gadw ers hynny, felly does dim modd dadwneud hyn yma bellach.",
+  "line.no_name": "Cyfres {id} ar TMDB",
+  "line.no_name.movie": "Ffilm {id} ar TMDB"
+}

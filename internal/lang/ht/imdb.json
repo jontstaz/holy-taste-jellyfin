@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} vòt)",
+  "imdb.only.one": "IMDb {score}, sèlman {n} vòt pou kounye a",
+  "imdb.only.other": "IMDb {score}, sèlman {n} vòt pou kounye a",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ti kras vòt",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

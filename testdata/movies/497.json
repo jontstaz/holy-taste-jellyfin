@@ -1,0 +1,194 @@
+{
+ "tmdb_id": "497",
+ "kind": "movie",
+ "name": "The Green Mile",
+ "year": 1999,
+ "overview": "A stand-in for what The Green Mile is about. Here it would mention mentally disabled, death penalty, based on novel or book, southern usa. There is more to say on psychopath, death row, jail guard, supernatural. Then come great depression, prison guard, jail, electric chair. Here it would mention capital punishment, torture, magic realism, healing.",
+ "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+ "genres": [
+  "Fantasy",
+  "Drama",
+  "Crime"
+ ],
+ "keywords": [
+  "mentally disabled",
+  "death penalty",
+  "based on novel or book",
+  "southern usa",
+  "psychopath",
+  "death row",
+  "jail guard",
+  "supernatural",
+  "great depression",
+  "prison guard",
+  "jail",
+  "electric chair",
+  "capital punishment",
+  "torture",
+  "magic realism",
+  "healing",
+  "1930s",
+  "abuse of power",
+  "compassionate",
+  "prison drama"
+ ],
+ "runtime_minutes": 189,
+ "status": "Released",
+ "score": 8.5,
+ "votes": 20387,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "278",
+   "kind": "movie",
+   "name": "The Shawshank Redemption",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "274",
+   "kind": "movie",
+   "name": "The Silence of the Lambs",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "433498",
+   "kind": "movie",
+   "name": "Papillon",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/ahF5c6vyP8HWMqIwlhecbRALkjq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lfMtVr5hkFeGy4dMaEf3XUQr76d.jpg",
+   "genres": [
+    "Adventure",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "903",
+   "kind": "movie",
+   "name": "Cool Hand Luke",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/gIq2YkiqkdlW4Rn913DPaEhqlAl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9TDi0FPOSAePfVLZXAUgFZhiMLf.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "18533",
+   "kind": "movie",
+   "name": "Bronson",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/6diyyGIbBNiANsdIaCGtyv4IofR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uc8FwdCQi3eD7JIbyiZuzo5n6Jv.jpg",
+   "genres": [
+    "Drama",
+    "Action",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "5924",
+   "kind": "movie",
+   "name": "Papillon",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/356oqQpug682OERsWV0bGZ0YxwQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fmd17jnQxHanXC6wqqXRLocm60O.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "38539",
+   "kind": "movie",
+   "name": "McVicar",
+   "year": 1980,
+   "poster": "https://image.tmdb.org/t/p/w342/oA2yUKbEKRMEtinpMtcRQsm0nt3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wjwdZinFCWNJDafi4jDc45FxTtc.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "457799",
+   "kind": "movie",
+   "name": "Extremely Wicked, Shockingly Evil and Vile",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/a7dVwEBU3vupg3hZQMeyL6ksz0F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uRoA67sM5vvCI4cplxhl67BTPly.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "1592",
+   "kind": "movie",
+   "name": "Primal Fear",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/qJf2TzE8nRTFbFMPJNW6c8mI0KU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dZM71rHXh3Oo3WZlw8YpMMsoVB5.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "819",
+   "kind": "movie",
+   "name": "Sleepers",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/yUpiEk2EojS9ZEXb3nIQonQCYYF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sDhABATFQX8nfTHShTfH8HeqKY1.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "245527",
+   "kind": "movie",
+   "name": "Convict",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/mnvkok7eVau9Fg8BMDuwmk8JCZw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/OEIcLCcHAdIXq8jWOBUNd6nkXg.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "2742",
+   "kind": "movie",
+   "name": "Naked Lunch",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/u01kh5jKUWjhom76mguRqUgdvja.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "tmdb_id": "61511",
+ "kind": "show",
+ "name": "Father Brown",
+ "year": 2013,
+ "overview": "A stand-in for what Father Brown is about. Here it would mention detective, based on novel or book, amateur detective, priest. There is more to say on costume drama, murder mystery, detective, based on novel or book.",
+ "poster": "https://image.tmdb.org/t/p/w500/u8LUC3O1hiEDKP2SFZK68iYqMzl.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/96v57BttdxvquxnVozkQUsGvawQ.jpg",
+ "genres": [
+  "Drama",
+  "Crime",
+  "Mystery"
+ ],
+ "keywords": [
+  "detective",
+  "based on novel or book",
+  "amateur detective",
+  "priest",
+  "costume drama",
+  "murder mystery"
+ ],
+ "votes": 150,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 15
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 15
+  },
+  {
+   "number": 6,
+   "episode_count": 10
+  },
+  {
+   "number": 7,
+   "episode_count": 10
+  },
+  {
+   "number": 8,
+   "episode_count": 10
+  },
+  {
+   "number": 9,
+   "episode_count": 10
+  },
+  {
+   "number": 10,
+   "episode_count": 10
+  },
+  {
+   "number": 11,
+   "episode_count": 10
+  },
+  {
+   "number": 12,
+   "episode_count": 10
+  },
+  {
+   "number": 13,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "6127",
+   "kind": "show",
+   "name": "Agatha Christie's Marple",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1lBEfsnzUkxtxzvFwimENpM6bEP.jpg"
+  },
+  {
+   "tmdb_id": "157282",
+   "kind": "show",
+   "name": "Sister Boniface Mysteries",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/kSIPIFoIUCUOMwoAs9kiuwCz1Ju.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gjhDILpTQHkm3KaT93WoUtXFyYR.jpg"
+  },
+  {
+   "tmdb_id": "799",
+   "kind": "show",
+   "name": "Sherlock Holmes",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/mVmGmdfdWxVZ2vSbC8De0UG5QJW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/klhQxNtnmFg1sqD6N83gT52KX7f.jpg"
+  },
+  {
+   "tmdb_id": "2474",
+   "kind": "show",
+   "name": "A Touch of Frost",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/dgpUNSkIWdU1i9vjc7MQPfGBFLo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wPT3xuLb4OM5IKCAiHiMblxiqX.jpg"
+  },
+  {
+   "tmdb_id": "241549",
+   "kind": "show",
+   "name": "Murder in a Small Town",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5puZfo53LmwAkqOGObg59X3qmC7.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "4177",
+   "kind": "show",
+   "name": "Perry Mason",
+   "year": 1957,
+   "poster": "https://image.tmdb.org/t/p/w342/sK6JvgNFP1ClT4aF4nPAZiDpAdk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iq4BjyVsDxzg24XnjoGP0Xi2Tz5.jpg"
+  },
+  {
+   "tmdb_id": "790",
+   "kind": "show",
+   "name": "Agatha Christie's Poirot",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg"
+  },
+  {
+   "tmdb_id": "130273",
+   "kind": "show",
+   "name": "Annika",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8jRoGLyOnTMyLhWajG0ye6KKw0h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/quVbFfkM3vV6FrbS7INnqNL9hRy.jpg"
+  },
+  {
+   "tmdb_id": "34235",
+   "kind": "show",
+   "name": "Thorne",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/xMScM80AWrQHpl2nDiyHmXbKK5i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6kaYUMElGwmVQNH0atpPYQBwhuo.jpg"
+  },
+  {
+   "tmdb_id": "274479",
+   "kind": "show",
+   "name": "Lynley",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/nBwCKjg3CNonSWMmE7VghNc4qBm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bolAZI95VNE12KH3zAUwMv2o6CD.jpg"
+  },
+  {
+   "tmdb_id": "61457",
+   "kind": "show",
+   "name": "Grantchester",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/5Itrb1x7OiA5A0XUreRuevR1hA6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gBdiLRV3OZLfpsLHTsYKzPMFe5q.jpg"
+  }
+ ]
+}

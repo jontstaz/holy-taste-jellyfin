@@ -1,0 +1,204 @@
+{
+ "tmdb_id": "275",
+ "kind": "movie",
+ "name": "Fargo",
+ "year": 1996,
+ "overview": "A stand-in for what Fargo is about. Here it would mention salesclerk, unsociability, police, cheating. There is more to say on ransom, winter, kidnapping, minnesota. Then come dark comedy, north dakota, money, murder. Here it would mention police officer, car dealership, woodchipper, macabre.",
+ "poster": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Thriller"
+ ],
+ "keywords": [
+  "salesclerk",
+  "unsociability",
+  "police",
+  "cheating",
+  "ransom",
+  "winter",
+  "kidnapping",
+  "minnesota",
+  "dark comedy",
+  "north dakota",
+  "money",
+  "murder",
+  "police officer",
+  "car dealership",
+  "woodchipper",
+  "macabre",
+  "false history",
+  "neo-noir",
+  "complex",
+  "minneapolis, minnesota",
+  "absurd",
+  "hilarious",
+  "straightforward"
+ ],
+ "runtime_minutes": 98,
+ "status": "Released",
+ "score": 7.8,
+ "votes": 9763,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1242332",
+   "kind": "movie",
+   "name": "Normal",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "10223",
+   "kind": "movie",
+   "name": "A Simple Plan",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/wO2gH7DMqpMeHlj5QmDhW4IkgAr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gtdCmYpubVkkvTQ8rdR9tkixDSj.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1047020",
+   "kind": "movie",
+   "name": "The Last Stop in Yuma County",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/u6ae2MMh8PpSamO3cIttLM5B18v.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wy92wLmcjfEy6Gp3v0Q30gxNWrS.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "10155",
+   "kind": "movie",
+   "name": "U Turn",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/nBPTj1ApIDWo04M14rXFwLPdtr2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rq6duKhgffOtMs9LqgyhrJ9Y8EX.jpg",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "73567",
+   "kind": "movie",
+   "name": "Killer Joe",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/vr470u3L5govXLpoqtUe8S9GyxE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mpiwGcxp30sHxTOJ1jw3Dd1QgPZ.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "20055",
+   "kind": "movie",
+   "name": "The Betrayed",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/ypozb9oWIDZZIwDQZo0s7JgMa6K.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3YUDie8xndNcH7n19wdpGV6MLIp.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9573",
+   "kind": "movie",
+   "name": "Blood Work",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/7sB2SNK0IWC0pdwrc3xZNPh2bi4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/s3LQXfTxRMvWN7pgVKZahw3fz8k.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Action",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "7972",
+   "kind": "movie",
+   "name": "Before the Devil Knows You're Dead",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/h4QXi4Ysuc3zICiK9jHxjCAK9Oh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gpRI6UjNMVd63QzGIERYuqFtMLC.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "7501",
+   "kind": "movie",
+   "name": "Knockaround Guys",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/oYqsIxxIfJMRHiNEMLzgG81brkY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eZTEtIU8AORfmVa7YcRBlAfbgA1.jpg",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "629",
+   "kind": "movie",
+   "name": "The Usual Suspects",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1263012",
+   "kind": "movie",
+   "name": "Dead Man's Wire",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ulw8SrKbDeDrsSVNKPb5211AseI.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "97614",
+   "kind": "movie",
+   "name": "Deadfall",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/5ZM6uKhuEzWZD3xklmqKPuvq1Nj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/icOfuWhz8NqseumwbSjyIHXj7D.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ ]
+}

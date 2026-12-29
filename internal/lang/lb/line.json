@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Däi leschte Klick ass vläicht net gespäichert ginn. Dréck op „Weidermaachen“ a kuck no.",
+  "line.search_away": "D'Sich huet keng Äntwert kritt. Probéier et an engem Moment nach eng Kéier.",
+  "line.search_off": "Serie sinn an HolyArrs ausgeschalt.",
+  "line.search_off.movie": "Filmer sinn an HolyArrs ausgeschalt.",
+  "line.undo_late": "Zanterhier gouf eppes anescht gespäichert, dofir kann dat hei net méi réckgängeg gemaach ginn.",
+  "line.no_name": "Serie {id} op TMDB",
+  "line.no_name.movie": "Film {id} op TMDB"
+}

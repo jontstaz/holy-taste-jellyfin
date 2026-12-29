@@ -1,0 +1,20 @@
+{
+  "app.description": "Nyinaoni senengané sampéyan, lan nggolèkaké liyané sing kaya ngono.",
+  "app.recovered": "Wangsulan sampéyan sing kasimpen rusak, mula {app} mbalik nganggo salinan sadurungé. Wangsulan sing pungkasan mbokmenawa ilang.",
+  "app.lost": "Wangsulan sampéyan sing kasimpen rusak lan ora bisa didandani, mula {app} miwiti saka awal. Berkas sing rusak isih ana ing folder datané.",
+  "app.trouble": "Ora kasil. Coba manèh.",
+  "app.carry_on": "Terusaké",
+  "app.starting": "{app} lagi nggolèk sérial sing mungkin sampéyan senengi.",
+  "app.starting.movie": "{app} lagi nggolèk film sing mungkin sampéyan senengi.",
+  "tab.you": "Kanggo sampéyan",
+  "tab.want": "Arep nonton",
+  "tab.mine": "Sérialku",
+  "tab.mine.movie": "Filmku",
+  "side.label": "Sérial utawa film",
+  "side.show": "Sérial TV",
+  "side.movie": "Film",
+  "kind.show": "Sérial",
+  "kind.movie": "Film",
+  "say.undo": "Wurungna",
+  "say.close": "Tutup"
+}

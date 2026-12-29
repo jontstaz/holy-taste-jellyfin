@@ -1,0 +1,192 @@
+{
+ "tmdb_id": "55721",
+ "kind": "movie",
+ "name": "Bridesmaids",
+ "year": 2011,
+ "overview": "A stand-in for what Bridesmaids is about. Here it would mention jealousy, parent child relationship, fight, competition. There is more to say on materialism, bridesmaid, female friendship, sexual humor. Then come wealth, fear of commitment, wedding party, best friend. Here it would mention maid of honor, drunk, wedding dress, group of friends.",
+ "poster": "https://image.tmdb.org/t/p/w500/gJtA7hYsBMQ7EM3sPBMUdBfU7a0.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/1pkpV7a02phSfAPeGVmpHaQd99J.jpg",
+ "genres": [
+  "Comedy",
+  "Romance"
+ ],
+ "keywords": [
+  "jealousy",
+  "parent child relationship",
+  "fight",
+  "competition",
+  "materialism",
+  "bridesmaid",
+  "female friendship",
+  "sexual humor",
+  "wealth",
+  "fear of commitment",
+  "wedding party",
+  "best friend",
+  "maid of honor",
+  "drunk",
+  "wedding dress",
+  "group of friends",
+  "missing person",
+  "casual sex",
+  "vanity",
+  "duringcreditsstinger",
+  "out of control",
+  "intimate",
+  "amused",
+  "awestruck"
+ ],
+ "runtime_minutes": 125,
+ "status": "Released",
+ "score": 6.5,
+ "votes": 4889,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "8273",
+   "kind": "movie",
+   "name": "American Wedding",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/pCO3lJv2PzPkJty29APxCVSjyoE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qW703anWHFXulRTKWOckAg9i70K.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "521844",
+   "kind": "movie",
+   "name": "The Wedding Year",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6lT0EzrrXCHKksl8vBzhWw6bjcC.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "225565",
+   "kind": "movie",
+   "name": "That Awkward Moment",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/tjDAdesZNYFyRNnZvLT0osc7S2t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2FfNbWD2ss7BrI1jYVbkWT3CunU.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "10358",
+   "kind": "movie",
+   "name": "Zack and Miri Make a Porno",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/ipePhKf87FixwfAVJ8MMWK53caI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5kPMUjtfDemu8MvKoa37cYoo5iJ.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "508101",
+   "kind": "movie",
+   "name": "Plus One",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/4w3bCp5UkLeemdq8MBNlyA3Zl2J.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sjLo8RbshOyglJK2NLGqIfdzPCp.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "252838",
+   "kind": "movie",
+   "name": "The Wedding Ringer",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/ciR2suRkfJen9lQvfz22lgCj7g7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aan0KdhVgJfAwUJ3n2HDFOWcxZ2.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "949838",
+   "kind": "movie",
+   "name": "72 HOURS",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "884605",
+   "kind": "movie",
+   "name": "No Hard Feelings",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/gD72DhJ7NbfxvtxGiAzLaa0xaoj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rRcNmiH55Tz0ugUsDUGmj8Bsa4V.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "803104",
+   "kind": "movie",
+   "name": "Sex Appeal",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/mpwXOeSSQdBjUpyQqf6YHYbSTFO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sqLNgWTMBhLBRY26SwwfWcSI5qq.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "1181678",
+   "kind": "movie",
+   "name": "¿Quieres ser mi hijo?",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/6PQJsmuvSMZQMmlJfTpjIkrizUh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xyWKrni8WrYzqn7ztvI5nIY0h62.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "673319",
+   "kind": "movie",
+   "name": "Happily",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/uCV98jOIxwd0SMICfHFNcuo5CHS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kA0gFQDo4vFrg2ZEsPWVv9J0Xng.jpg",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "417870",
+   "kind": "movie",
+   "name": "Girls Trip",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/fM1h8CwtdileV3zlemXx7UWJjOP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nWKOp57cAzdgGXZ2BN5AElVfujN.jpg",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Adventure"
+   ]
+  }
+ ]
+}

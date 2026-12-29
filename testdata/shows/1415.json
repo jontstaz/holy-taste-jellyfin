@@ -1,0 +1,152 @@
+{
+ "tmdb_id": "1415",
+ "kind": "show",
+ "name": "Elementary",
+ "year": 2012,
+ "overview": "A stand-in for what Elementary is about. Here it would mention new york city, detective, investigation, recovering addict. There is more to say on police investigation, new york city, detective, investigation. Then come recovering addict, police investigation, new york city, detective. Here it would mention investigation, recovering addict, police investigation, new york city.",
+ "poster": "https://image.tmdb.org/t/p/w500/q9dObe29W4bDpgzUfOOH3ZnzDbR.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/7sJrNKwzyJWnFPFpDL9wnZ859LZ.jpg",
+ "genres": [
+  "Drama",
+  "Mystery",
+  "Crime"
+ ],
+ "keywords": [
+  "new york city",
+  "detective",
+  "investigation",
+  "recovering addict",
+  "police investigation"
+ ],
+ "votes": 1960,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 24
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  },
+  {
+   "number": 4,
+   "episode_count": 24
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 21
+  },
+  {
+   "number": 7,
+   "episode_count": 13
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "3216",
+   "kind": "show",
+   "name": "Baretta",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wixjwQv8aPfIwbc7euj0fPPsMjT.jpg"
+  },
+  {
+   "tmdb_id": "1419",
+   "kind": "show",
+   "name": "Castle",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zOnLMRD3PIhwO5KZmWMVEnLokMo.jpg"
+  },
+  {
+   "tmdb_id": "4464",
+   "kind": "show",
+   "name": "Homicide: Life on the Street",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sEkUddzvrgRd70o28aRiZdwdq2p.jpg"
+  },
+  {
+   "tmdb_id": "39276",
+   "kind": "show",
+   "name": "Unforgettable",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/AvbMRqe3wSe4DBzIYl56CBlcalw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xadC4VMl6UPRdBINAUgTBmYL7BF.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "130273",
+   "kind": "show",
+   "name": "Annika",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8jRoGLyOnTMyLhWajG0ye6KKw0h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/quVbFfkM3vV6FrbS7INnqNL9hRy.jpg"
+  },
+  {
+   "tmdb_id": "6127",
+   "kind": "show",
+   "name": "Agatha Christie's Marple",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1lBEfsnzUkxtxzvFwimENpM6bEP.jpg"
+  },
+  {
+   "tmdb_id": "241549",
+   "kind": "show",
+   "name": "Murder in a Small Town",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5puZfo53LmwAkqOGObg59X3qmC7.jpg"
+  },
+  {
+   "tmdb_id": "4582",
+   "kind": "show",
+   "name": "Ironside",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/Fu9Sv0pQ0s89uWwwXcaG0kiNW7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7lYBvjfgrguOUgnS9NrpysHtaCq.jpg"
+  },
+  {
+   "tmdb_id": "156993",
+   "kind": "show",
+   "name": "Harry Wild",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/aLnxpbhwsJ3XCATDEfFaAmJV80d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qTtEGZdcShTjgj1wsLvJ0OGGh5e.jpg"
+  },
+  {
+   "tmdb_id": "954",
+   "kind": "show",
+   "name": "The Rockford Files",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/fniHEsTeqHMg41GlCYJxZVgtn7H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tUKU1WLqMtIZHUl8lP9bLAJx0nl.jpg"
+  },
+  {
+   "tmdb_id": "1620",
+   "kind": "show",
+   "name": "CSI: Miami",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/pNW64pjaHvf6purNaFhq4SHYRfl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bhG1XJ1fubbZkLnoBAxNrzzGXOg.jpg"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Xem gợi ý mới",
+  "you.answered": "{name}, đã trả lời",
+  "you.done": "Tạm thời hết rồi",
+  "you.done_rows": "Các hàng bên dưới lúc nào cũng có thêm phim bộ.",
+  "you.done_rows.movie": "Các hàng bên dưới lúc nào cũng có thêm phim.",
+  "you.done_tomorrow": "Ngày mai sẽ có gợi ý mới.",
+  "you.building": "Chờ một chút",
+  "you.empty": "Chưa có gợi ý",
+  "you.empty_how": "Hãy xếp hạng thêm vài phim bộ bạn đã xem để có cơ sở gợi ý.",
+  "you.empty_how.movie": "Hãy xếp hạng thêm vài phim bạn đã xem để có cơ sở gợi ý.",
+  "you.empty_away": "Hiện HolyArrs không tra cứu được phim bộ. Khi tra được, gợi ý sẽ xuất hiện.",
+  "you.empty_away.movie": "Hiện HolyArrs không tra cứu được phim. Khi tra được, gợi ý sẽ xuất hiện.",
+  "you.empty_go": "Đến Phim bộ của tôi",
+  "you.empty_go.movie": "Đến Phim của tôi",
+  "you.list": "Chọn từ danh sách"
+}

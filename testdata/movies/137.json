@@ -1,0 +1,198 @@
+{
+ "tmdb_id": "137",
+ "kind": "movie",
+ "name": "Groundhog Day",
+ "year": 1993,
+ "overview": "A stand-in for what Groundhog Day is about. Here it would mention deja vu, groundhog, weather forecast, telecaster. There is more to say on pennsylvania, usa, alarm clock, winter, time warp. Then come holiday, time loop, magic realism, existentialism.",
+ "poster": "https://image.tmdb.org/t/p/w500/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+ "genres": [
+  "Romance",
+  "Fantasy",
+  "Comedy"
+ ],
+ "keywords": [
+  "deja vu",
+  "groundhog",
+  "weather forecast",
+  "telecaster",
+  "pennsylvania, usa",
+  "alarm clock",
+  "winter",
+  "time warp",
+  "holiday",
+  "time loop",
+  "magic realism",
+  "existentialism",
+  "groundhog day",
+  "february"
+ ],
+ "runtime_minutes": 101,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 9514,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1034168",
+   "kind": "movie",
+   "name": "The 12 Days of Christmas Eve",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/ozGEBpK6BtLoQhEM4WkGnqBmT0W.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vQrFlOLzuD0MeXiDfwsdO9GYhBl.jpg",
+   "genres": [
+    "TV Movie",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "10210",
+   "kind": "movie",
+   "name": "A Midsummer Night's Dream",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/5KTYh2gXmsHUzsRsrstBGy0QfXf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/y8F8UE7U0rELJKmWzeucpevxVBN.jpg",
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "3589",
+   "kind": "movie",
+   "name": "It Happened Tomorrow",
+   "year": 1944,
+   "poster": "https://image.tmdb.org/t/p/w342/byWjI8SYnATh0OdnaCCKhO9nY0R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lQZBj79QytDUuJKKyrlwItQEDpC.jpg",
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "570186",
+   "kind": "movie",
+   "name": "Winter Castle",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/2th61cu88aJld83u1dEiuSW1107.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qkhDU02pjig9FUzEyf9uliRq6xd.jpg",
+   "genres": [
+    "TV Movie",
+    "Romance",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1588626",
+   "kind": "movie",
+   "name": "In a Holidaze",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+   "genres": [
+    "Romance",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "81393",
+   "kind": "movie",
+   "name": "12 Dates of Christmas",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/26X4Lldt6bwLnrX6kkLfUZTLojw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/icVmv9dIXTtsfFAquDkydaGAjXf.jpg",
+   "genres": [
+    "Romance",
+    "Comedy",
+    "Fantasy",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "433310",
+   "kind": "movie",
+   "name": "When We First Met",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/pscQKoikkSJxAu8O5LKtjgGJEt1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kZwpxqIXPqNfRigrqF5rN8L54a.jpg",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "62838",
+   "kind": "movie",
+   "name": "New Year's Eve",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/TroWD1BdcLEL7Ycqv4kkCRw7KJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ryci9wQygdRfeElrSEbYxkHHget.jpg",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "10192",
+   "kind": "movie",
+   "name": "Shrek Forever After",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
+   "genres": [
+    "Comedy",
+    "Adventure",
+    "Fantasy",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "2687",
+   "kind": "movie",
+   "name": "Memoirs of an Invisible Man",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/xaWEFy06BpceS8zH6e4nmawkRpp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eVzJW6RplVDLMfcmeQ5Yjan0hRb.jpg",
+   "genres": [
+    "Science Fiction",
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "2134",
+   "kind": "movie",
+   "name": "The Time Machine",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/sotBnRlFJ67cPisjAUXzbPxi9kC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oYPYDBPlvvc2ABkf9f4jCCPAswj.jpg",
+   "genres": [
+    "Thriller",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "276908",
+   "kind": "movie",
+   "name": "Comet",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/4zOOSa5zyJDvqDDKFwUQVMK6eDe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/znDbUAz0uPgc329iHBiobnnYA2P.jpg",
+   "genres": [
+    "Science Fiction",
+    "Comedy",
+    "Romance"
+   ]
+  }
+ ]
+}

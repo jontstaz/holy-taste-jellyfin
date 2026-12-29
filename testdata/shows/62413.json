@@ -1,0 +1,143 @@
+{
+ "tmdb_id": "62413",
+ "kind": "show",
+ "name": "Killjoys",
+ "year": 2015,
+ "overview": "A stand-in for what Killjoys is about. Here it would mention bounty hunter, space travel, family secrets, corporate greed. There is more to say on complicated, bounty hunter, space travel, family secrets. Then come corporate greed, complicated, bounty hunter, space travel.",
+ "poster": "https://image.tmdb.org/t/p/w500/xnQ7WVAxlk9UAVWDLDeYGTKRaOf.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/pHmnJvu2kdH6TYb7NImwAP5rQbf.jpg",
+ "genres": [
+  "Action & Adventure",
+  "Sci-Fi & Fantasy"
+ ],
+ "keywords": [
+  "bounty hunter",
+  "space travel",
+  "family secrets",
+  "corporate greed",
+  "complicated"
+ ],
+ "votes": 554,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "84469",
+   "kind": "show",
+   "name": "Cowboy Bebop",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/lSsCxZ1dnjcB4cmXSgMJt5qunOu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fqKoCBkllbGeXF5jKmERtAy5eMP.jpg"
+  },
+  {
+   "tmdb_id": "76479",
+   "kind": "show",
+   "name": "The Boys",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg"
+  },
+  {
+   "tmdb_id": "424",
+   "kind": "show",
+   "name": "Torchwood",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/bv7C5r7QyXGsaMxvU40FVY7SvrD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uecq8SMvFsfchO9m23ANs8XFUix.jpg"
+  },
+  {
+   "tmdb_id": "71340",
+   "kind": "show",
+   "name": "Krypton",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/kMMWb4zIZKBnO3lOpVBXCL1BeNI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yNSctb6v56i89nhkr8GR25yb0xW.jpg"
+  },
+  {
+   "tmdb_id": "85949",
+   "kind": "show",
+   "name": "Star Trek: Picard",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/nIlAKIrLKxOeoEnc0Urb65yNCp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lodNd9ITHf32q8ybHArHqoWOcXf.jpg"
+  },
+  {
+   "tmdb_id": "229711",
+   "kind": "show",
+   "name": "The Bondsman",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/gwd2HpY2ymvmASUP3zMYF59IIr7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vfEtEzBIn0wwWM7ppzJCGEZUSu2.jpg"
+  },
+  {
+   "tmdb_id": "52814",
+   "kind": "show",
+   "name": "Halo",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zW0v2YT74C6tRafzqqBkfSqLAN0.jpg"
+  },
+  {
+   "tmdb_id": "1909",
+   "kind": "show",
+   "name": "The Greatest American Hero",
+   "year": 1981,
+   "poster": "https://image.tmdb.org/t/p/w342/sViWrklUxxYw4ZYuGsrthnS63X2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5ASuXTfd6zfLmyYdIf7R4uk4h5d.jpg"
+  },
+  {
+   "tmdb_id": "75006",
+   "kind": "show",
+   "name": "The Umbrella Academy",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/qhcwrnnCnN8NE1N6XXKHFmveJR9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gHJhN9AJV4PmJ7YpLFa9ldDWuG8.jpg"
+  },
+  {
+   "tmdb_id": "90766",
+   "kind": "show",
+   "name": "Teenage Bounty Hunters",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/gFtJaWcLAJJsSzfuWcLSeAS8aVl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/63LRRGIWQxvJiW4G1fRyS70ZE6Y.jpg"
+  },
+  {
+   "tmdb_id": "231003",
+   "kind": "show",
+   "name": "Lazarus",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/8ViqUWPWh6aPZGQA57FMRVmaXZ1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fgcSUbheJ2nml1g7y5QNvR4s16d.jpg"
+  },
+  {
+   "tmdb_id": "73157",
+   "kind": "show",
+   "name": "Future Man",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/49mOgAEa4eKpPsoBH8UvvXwEMDT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/migX5UM28N9QmV5n9Rk3wWiApiP.jpg"
+  }
+ ]
+}

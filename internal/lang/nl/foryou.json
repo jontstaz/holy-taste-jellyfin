@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Toon nieuwe tips",
+  "you.answered": "{name}, beantwoord",
+  "you.done": "Dat was het voor nu",
+  "you.done_rows": "In de rijen hieronder staan altijd meer series.",
+  "you.done_rows.movie": "In de rijen hieronder staan altijd meer films.",
+  "you.done_tomorrow": "Morgen zijn er nieuwe tips.",
+  "you.building": "Een ogenblik",
+  "you.empty": "Nog geen tips",
+  "you.empty_how": "Beoordeel nog een paar series die je hebt gezien, dan is er iets om op af te gaan.",
+  "you.empty_how.movie": "Beoordeel nog een paar films die je hebt gezien, dan is er iets om op af te gaan.",
+  "you.empty_away": "HolyArrs kan nu geen series opzoeken. Je tips komen zodra dat weer lukt.",
+  "you.empty_away.movie": "HolyArrs kan nu geen films opzoeken. Je tips komen zodra dat weer lukt.",
+  "you.empty_go": "Naar Mijn series",
+  "you.empty_go.movie": "Naar Mijn films",
+  "you.list": "Kies uit een lijst"
+}

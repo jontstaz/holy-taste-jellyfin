@@ -1,0 +1,193 @@
+{
+ "tmdb_id": "314",
+ "kind": "movie",
+ "name": "Catwoman",
+ "year": 2004,
+ "overview": "A stand-in for what Catwoman is about. Here it would mention superhero, based on comic, vigilante, evil corporation. There is more to say on female protagonist, urban setting, masked vigilante, super villain. Then come masked superhero, superhero, based on comic, vigilante. Here it would mention evil corporation, female protagonist, urban setting, masked vigilante.",
+ "poster": "https://image.tmdb.org/t/p/w500/pvnPgukFyEKgCzyOxyLiwyZ8T1C.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/cxAr9Su5gYfx16vxtS2Zi6qc5DZ.jpg",
+ "genres": [
+  "Action",
+  "Fantasy",
+  "Crime"
+ ],
+ "keywords": [
+  "superhero",
+  "based on comic",
+  "vigilante",
+  "evil corporation",
+  "female protagonist",
+  "urban setting",
+  "masked vigilante",
+  "super villain",
+  "masked superhero"
+ ],
+ "runtime_minutes": 104,
+ "status": "Released",
+ "score": 4.6,
+ "votes": 3794,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "209112",
+   "kind": "movie",
+   "name": "Batman v Superman: Dawn of Justice",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5fX1oSGuYdKgwWmUTAN5MNSQGzr.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "268",
+   "kind": "movie",
+   "name": "Batman",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rhc7OF7tC9HPu0X8DBKQJzaGRbu.jpg",
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "464052",
+   "kind": "movie",
+   "name": "Wonder Woman 1984",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/egg7KFi18TSQc1s24RMmR9i2zO6.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "364",
+   "kind": "movie",
+   "name": "Batman Returns",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9vYIWoJ3EoD8UoCiZOCTszrkRVZ.jpg",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "297761",
+   "kind": "movie",
+   "name": "Suicide Squad",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wAk0yKrhAmvsoMvlKs4QImhvK5X.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "76589",
+   "kind": "movie",
+   "name": "Justice League: Doom",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/jmEAGjDAIZdQQNASygPsATBgKBC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8EKxPfuEMg1qP0E1r1ZAk56J7MP.jpg",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "1003579",
+   "kind": "movie",
+   "name": "Batman: The Doom That Came to Gotham",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/sKWN5ZzDxnfVixUavs09HfBCCA3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7eccX0xay9pDj6ZQvU4cu3whw18.jpg",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Action",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "232842",
+   "kind": "movie",
+   "name": "The Flash",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/yzIBlpyufPoL9ujOOizLktHRFev.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/urR4Qe66TojCNaRM2P2P6NLp7L3.jpg",
+   "genres": [
+    "Action",
+    "Crime",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "155",
+   "kind": "movie",
+   "name": "The Dark Knight",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "455476",
+   "kind": "movie",
+   "name": "Knights of the Zodiac",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/qW4crfED8mpNDadSmMdi7ZDzhXF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fLEsa5SKTFgrdUGMHbsWomniak6.jpg",
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "21683",
+   "kind": "movie",
+   "name": "Batman: Mystery of the Batwoman",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/mlmhpUArJdpRPO211v3lETe3uzg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kaYyrF2iPVtGN3f4eKI0AqHtVNc.jpg",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Adventure",
+    "Crime",
+    "Action",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "297762",
+   "kind": "movie",
+   "name": "Wonder Woman",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/lTAmu88GzRysbbA85ib2KB1jLGg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AaABt75ZzfMGrscUR2seabz4PEX.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  }
+ ]
+}

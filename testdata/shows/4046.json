@@ -1,0 +1,162 @@
+{
+ "tmdb_id": "4046",
+ "kind": "show",
+ "name": "Spooks",
+ "year": 2002,
+ "overview": "A stand-in for what Spooks is about. Here it would mention Drama, Action & Adventure, Crime, england. There is more to say on spy, mi5, people, places. Then come Drama, Action & Adventure, Crime, england. Here it would mention spy, mi5, people, places. There is more to say on Drama, Action & Adventure, Crime, england. Then come spy, mi5, people, places.",
+ "poster": "https://image.tmdb.org/t/p/w500/5kODxCYihuM49oQWke6GfHdsRT6.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/w0PRJ5uOsfSGVrwxUhPmc6qIO8t.jpg",
+ "genres": [
+  "Drama",
+  "Action & Adventure",
+  "Crime"
+ ],
+ "keywords": [
+  "england",
+  "spy",
+  "mi5"
+ ],
+ "votes": 159,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 6
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 10
+  },
+  {
+   "number": 6,
+   "episode_count": 10
+  },
+  {
+   "number": 7,
+   "episode_count": 8
+  },
+  {
+   "number": 8,
+   "episode_count": 8
+  },
+  {
+   "number": 9,
+   "episode_count": 8
+  },
+  {
+   "number": 10,
+   "episode_count": 6
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "95480",
+   "kind": "show",
+   "name": "Slow Horses",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg"
+  },
+  {
+   "tmdb_id": "61859",
+   "kind": "show",
+   "name": "The Night Manager",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg"
+  },
+  {
+   "tmdb_id": "225385",
+   "kind": "show",
+   "name": "Black Doves",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg"
+  },
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  },
+  {
+   "tmdb_id": "2389",
+   "kind": "show",
+   "name": "Las Vegas",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/AknZ6uDYvswlIrUKDm2Nte32xge.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mlEkLMkyL9ldRz4fnLANV4XsHsl.jpg"
+  },
+  {
+   "tmdb_id": "157080",
+   "kind": "show",
+   "name": "Treason",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/qOitarv5B5ydsScN3dkJPipYPg3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/q1eR1O88BEKLOFZfpMCnibT9aWs.jpg"
+  },
+  {
+   "tmdb_id": "99799",
+   "kind": "show",
+   "name": "Alex Rider",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qAaOTF6zEujZDY5Qn7671Wjtnk4.jpg"
+  },
+  {
+   "tmdb_id": "1412",
+   "kind": "show",
+   "name": "Arrow",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/u8ZHFj1jC384JEkTt3vNg1DfWEb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wAFuDJfZJrnh6a1wf1Vt7PqYBvR.jpg"
+  },
+  {
+   "tmdb_id": "4170",
+   "kind": "show",
+   "name": "Five Days",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/mnRh1Jcn6KAhgVyfVPDLJwgaOSu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/d3anTCH5bU5rddJfK0S1GpxTDff.jpg"
+  },
+  {
+   "tmdb_id": "60855",
+   "kind": "show",
+   "name": "Legends",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/gXZbSYN3i2DjHKJORZiBf8P9LDF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/23mYTCbd8mQ48YBEy5pIQG3BehI.jpg"
+  },
+  {
+   "tmdb_id": "74712",
+   "kind": "show",
+   "name": "Deep State",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/mJgUIqASiJg5nTp8SsKcqTzBpqk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cP6PLGFBvm6gHuRfmbCWnBVc8x6.jpg"
+  },
+  {
+   "tmdb_id": "93166",
+   "kind": "show",
+   "name": "The Capture",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/6keUrgntgKt299a39UJCDYldb8b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5bQ4eGwQy0jTeMzk7XE1ES0xSb6.jpg"
+  }
+ ]
+}

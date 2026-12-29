@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Lihat rekomendasi baru",
+  "you.answered": "{name}, sudah dijawab",
+  "you.done": "Sudah semua untuk saat ini",
+  "you.done_rows": "Di bawah masih ada banyak serial lainnya.",
+  "you.done_rows.movie": "Di bawah masih ada banyak film lainnya.",
+  "you.done_tomorrow": "Rekomendasi baru datang besok.",
+  "you.building": "Tunggu sebentar",
+  "you.empty": "Belum ada rekomendasi",
+  "you.empty_how": "Beri rating untuk beberapa serial lagi yang sudah kamu tonton, supaya ada bahan pertimbangan.",
+  "you.empty_how.movie": "Beri rating untuk beberapa film lagi yang sudah kamu tonton, supaya ada bahan pertimbangan.",
+  "you.empty_away": "HolyArrs sedang tidak bisa mencari serial. Rekomendasimu muncul begitu sudah bisa.",
+  "you.empty_away.movie": "HolyArrs sedang tidak bisa mencari film. Rekomendasimu muncul begitu sudah bisa.",
+  "you.empty_go": "Buka Serialku",
+  "you.empty_go.movie": "Buka Filmku",
+  "you.list": "Pilih dari daftar"
+}

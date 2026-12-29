@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Muuji soo jeedimo cusub",
+  "you.answered": "{name}, waa laga jawaabay",
+  "you.done": "Intaas ayaa hadda dhan",
+  "you.done_rows": "Safafka hoose had iyo jeer waxaa ku jira taxanayaal kale.",
+  "you.done_rows.movie": "Safafka hoose had iyo jeer waxaa ku jira filimaan kale.",
+  "you.done_tomorrow": "Soo jeedimo cusub berri ayay imanayaan.",
+  "you.building": "Wax yar sug",
+  "you.empty": "Weli soo jeedimo ma jiraan",
+  "you.empty_how": "Qiimee dhowr taxane oo kale oo aad aragtay, si wax loogu salayn karo soo jeedimaha.",
+  "you.empty_how.movie": "Qiimee dhowr filim oo kale oo aad aragtay, si wax loogu salayn karo soo jeedimaha.",
+  "you.empty_away": "HolyArrs hadda ma raadin karto taxanayaal. Soo jeedimahaagu way imanayaan marka ay awooddo.",
+  "you.empty_away.movie": "HolyArrs hadda ma raadin karto filimaan. Soo jeedimahaagu way imanayaan marka ay awooddo.",
+  "you.empty_go": "Tag Taxanayaashayda",
+  "you.empty_go.movie": "Tag Filimaantayda",
+  "you.list": "Ka dooro liis"
+}

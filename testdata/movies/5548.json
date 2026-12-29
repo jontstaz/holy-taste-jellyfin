@@ -1,0 +1,246 @@
+{
+ "tmdb_id": "5548",
+ "kind": "movie",
+ "name": "RoboCop",
+ "year": 1987,
+ "overview": "A stand-in for what RoboCop is about. Here it would mention experiment, christianity, cyborg, crime fighter. There is more to say on dystopia, allegory, giant robot, evil corporation. Then come cyberpunk, transhumanism, detroit, michigan, law enforcement. Here it would mention gentrification, christ allegory, corrupt system, megacorporation. There is more to say on ghosts of the past, shocking, christ figure, deep. Then come emotional, experiment, christianity, cyborg.",
+ "poster": "https://image.tmdb.org/t/p/w500/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/xcaX6BZ1JUPSVMH2gBkWIckLLaA.jpg",
+ "genres": [
+  "Action",
+  "Thriller",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "experiment",
+  "christianity",
+  "cyborg",
+  "crime fighter",
+  "dystopia",
+  "allegory",
+  "giant robot",
+  "evil corporation",
+  "cyberpunk",
+  "transhumanism",
+  "detroit, michigan",
+  "law enforcement",
+  "gentrification",
+  "christ allegory",
+  "corrupt system",
+  "megacorporation",
+  "ghosts of the past",
+  "shocking",
+  "christ figure",
+  "deep",
+  "emotional"
+ ],
+ "runtime_minutes": 102,
+ "status": "Released",
+ "score": 7.4,
+ "votes": 6196,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "5547",
+  "name": "RoboCop Collection",
+  "parts": [
+   {
+    "tmdb_id": "5548",
+    "kind": "movie",
+    "name": "RoboCop",
+    "year": 1987,
+    "poster": "https://image.tmdb.org/t/p/w342/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/xcaX6BZ1JUPSVMH2gBkWIckLLaA.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "5549",
+    "kind": "movie",
+    "name": "RoboCop 2",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w342/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cT0YCYCtAQC8wi56VWK1JRGgk3a.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "5550",
+    "kind": "movie",
+    "name": "RoboCop 3",
+    "year": 1993,
+    "poster": "https://image.tmdb.org/t/p/w342/ppLSSwCuC5ERRWbu9H3R8SPL9AM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uxYlITKYX1x1lhMpYiH60Z8Udu8.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "5549",
+   "kind": "movie",
+   "name": "RoboCop 2",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cT0YCYCtAQC8wi56VWK1JRGgk3a.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "31867",
+   "kind": "movie",
+   "name": "Repo Men",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/1ZA5kEKuA6HgbyzZXXlyU4piNI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wQLcXBc0b4yNT542qxcZfb0KM40.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "500664",
+   "kind": "movie",
+   "name": "Upgrade",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oiPUcD1IIZrYGTSIpvTmd3dRmPo.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "198184",
+   "kind": "movie",
+   "name": "Chappie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "12088",
+   "kind": "movie",
+   "name": "Fortress",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/evjpqWPUY4VpOdyLpeRfkGU8DiR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6SD8Z4aGvglKU7qIX0kwNT3n4be.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "605",
+   "kind": "movie",
+   "name": "The Matrix Revolutions",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "263115",
+   "kind": "movie",
+   "name": "Logan",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "624860",
+   "kind": "movie",
+   "name": "The Matrix Resurrections",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "12476",
+   "kind": "movie",
+   "name": "The Hidden",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/pCoFtULUIebq13EU9glcZjfdC1a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2NmdN2nUxoxRtZWa0qa2b9etoKy.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "280",
+   "kind": "movie",
+   "name": "Terminator 2: Judgment Day",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "410199",
+   "kind": "movie",
+   "name": "ARQ",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/mU4VeXVK18JtCZsy7i0zczlA9p7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oX6rYilUqQJMcMzCn6K61UifOnN.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "324670",
+   "kind": "movie",
+   "name": "Spectral",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cBrzOqgAJv1YG4Jww9dt1B54Sv8.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller",
+    "Action"
+   ]
+  }
+ ]
+}

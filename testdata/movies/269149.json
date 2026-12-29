@@ -1,0 +1,275 @@
+{
+ "tmdb_id": "269149",
+ "kind": "movie",
+ "name": "Zootopia",
+ "year": 2016,
+ "overview": "A stand-in for what Zootopia is about. Here it would mention sheep, allegory, lion, hippopotamus. There is more to say on cartoon, villain, bullying, polar bear. Then come con artist, anthropomorphism, revenge, conspiracy.",
+ "poster": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+ "genres": [
+  "Animation",
+  "Adventure",
+  "Family",
+  "Comedy"
+ ],
+ "keywords": [
+  "sheep",
+  "allegory",
+  "lion",
+  "hippopotamus",
+  "cartoon",
+  "villain",
+  "bullying",
+  "polar bear",
+  "con artist",
+  "anthropomorphism",
+  "revenge",
+  "conspiracy",
+  "urban",
+  "female protagonist",
+  "animals",
+  "rookie cop",
+  "missing person",
+  "fable",
+  "racial prejudice",
+  "injustice",
+  "reconciliation",
+  "female villain",
+  "buddy cop",
+  "stereotype",
+  "aftercreditsstinger",
+  "cartoon rabbit",
+  "villain arrested",
+  "discrimination",
+  "cartoon bear",
+  "cartoon animal",
+  "3d animation",
+  "cartoon fox",
+  "cartoon elephant"
+ ],
+ "runtime_minutes": 109,
+ "status": "Released",
+ "score": 7.8,
+ "votes": 18969,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "1084247",
+  "name": "Zootopia Collection",
+  "parts": [
+   {
+    "tmdb_id": "269149",
+    "kind": "movie",
+    "name": "Zootopia",
+    "year": 2016,
+    "poster": "https://image.tmdb.org/t/p/w342/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Family",
+     "Comedy"
+    ]
+   },
+   {
+    "tmdb_id": "1084242",
+    "kind": "movie",
+    "name": "Zootopia 2",
+    "year": 2025,
+    "poster": "https://image.tmdb.org/t/p/w342/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+    "genres": [
+     "Adventure",
+     "Animation",
+     "Comedy",
+     "Mystery",
+     "Family"
+    ]
+   },
+   {
+    "tmdb_id": "1591771",
+    "kind": "movie",
+    "name": "Zootopia 3",
+    "poster": "https://image.tmdb.org/t/p/w342/aNJ44VZZKegXliZLR9THlRB7f1f.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hKsxsZ6P2QjPxvkxzLDmMrUrRR8.jpg",
+    "genres": [
+     "Adventure",
+     "Animation",
+     "Comedy",
+     "Family"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "13682",
+   "kind": "movie",
+   "name": "Pooh's Heffalump Movie",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/5kd5JqccroxOnC9sVMP5NtLrbkr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wUFgVDjkSlUwX6ehWhOsy6JSnCx.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "1084242",
+   "kind": "movie",
+   "name": "Zootopia 2",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Mystery",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "11886",
+   "kind": "movie",
+   "name": "Robin Hood",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/x9AvkYek0bGdxQSZ8W3lAjGrREm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3WeFPoPVIGgMumjgLn0EPIfq53A.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "199753",
+   "kind": "movie",
+   "name": "Tom and Jerry's Giant Adventure",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/pwMfAavFAysc9cQELGerQErmQhE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xXY4XV7hhOH7QDVLb7yGU9n0YiE.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "420821",
+   "kind": "movie",
+   "name": "Chip 'n Dale: Rescue Rangers",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/7UGmn8TyWPPzkjhLUW58cOUHjPS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qK7Ssnrfvrt65F66A1thvehfQg2.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "774370",
+   "kind": "movie",
+   "name": "Dog Man",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/89wNiexZdvLQ41OQWIsQy4O6jAQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iXU87IdtNsYt7n6OigPJBDdbFf1.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "417859",
+   "kind": "movie",
+   "name": "Puss in Boots",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/7a5Jzjr9TmffGy76y1SZhn3sCiz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "343977",
+   "kind": "movie",
+   "name": "Tom and Jerry: Spy Quest",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/5tCVbv0OlEdhBSnK0f7xO39uLwn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vOjJf8avUb0yZbnpUBYq3y13wYj.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "385103",
+   "kind": "movie",
+   "name": "Scoob!",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/jHo2M1OiH9Re33jYtUQdfzPeUkx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sJjuXNHNT7PfzcgkqM3oSIkVOXB.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "20378",
+   "kind": "movie",
+   "name": "The Brave Little Toaster to the Rescue",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/zCJEMzVnxQC6fdxY9W3eDf3EFfl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7MrQ45WA5cvu2AQMU11dan8Jdzi.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "22582",
+   "kind": "movie",
+   "name": "Tom and Jerry: The Movie",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/k68ZB5trRKcEJSQdPiY6jtxVq14.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yEzr2mtAwutZyByQ2XnEK4zNhHP.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "270946",
+   "kind": "movie",
+   "name": "Penguins of Madagascar",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/msnknPOg9dx86b0YozXOFP8PgBI.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  }
+ ]
+}

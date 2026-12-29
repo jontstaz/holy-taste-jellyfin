@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Dein letzter Klick wurde vielleicht nicht gespeichert. Drück auf „Weitermachen“ und sieh nach.",
+  "line.search_away": "Die Suche hat nicht geantwortet. Versuch es gleich noch einmal.",
+  "line.search_off": "Serien sind in HolyArrs ausgeschaltet.",
+  "line.search_off.movie": "Filme sind in HolyArrs ausgeschaltet.",
+  "line.undo_late": "Seitdem wurde etwas anderes gespeichert, deshalb lässt sich das hier nicht mehr rückgängig machen.",
+  "line.no_name": "Serie {id} auf TMDB",
+  "line.no_name.movie": "Film {id} auf TMDB"
+}

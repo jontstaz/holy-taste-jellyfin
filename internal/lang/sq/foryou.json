@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Sugjerime të reja",
+  "you.answered": "{name}, me përgjigje",
+  "you.done": "Kaq për tani",
+  "you.done_rows": "Te rreshtat më poshtë ka gjithmonë edhe seriale të tjera.",
+  "you.done_rows.movie": "Te rreshtat më poshtë ka gjithmonë edhe filma të tjerë.",
+  "you.done_tomorrow": "Nesër vijnë sugjerime të reja.",
+  "you.building": "Një çast",
+  "you.empty": "Ende pa sugjerime",
+  "you.empty_how": "Vlerëso edhe disa seriale që ke parë, që sugjerimet të kenë ku të bazohen.",
+  "you.empty_how.movie": "Vlerëso edhe disa filma që ke parë, që sugjerimet të kenë ku të bazohen.",
+  "you.empty_away": "HolyArrs nuk kërkon dot seriale tani. Sugjerimet do të vijnë kur të mundet.",
+  "you.empty_away.movie": "HolyArrs nuk kërkon dot filma tani. Sugjerimet do të vijnë kur të mundet.",
+  "you.empty_go": "Shko te Serialet e mia",
+  "you.empty_go.movie": "Shko te Filmat e mi",
+  "you.list": "Zgjidh nga një listë"
+}

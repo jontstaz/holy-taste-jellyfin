@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Ukázat nové tipy",
+  "you.answered": "{name}: zodpovězeno",
+  "you.done": "To je zatím všechno",
+  "you.done_rows": "Další seriály najdete vždycky níže.",
+  "you.done_rows.movie": "Další filmy najdete vždycky níže.",
+  "you.done_tomorrow": "Nové tipy přijdou zítra.",
+  "you.building": "Okamžik",
+  "you.empty": "Zatím žádné tipy",
+  "you.empty_how": "Ohodnoťte ještě pár seriálů, které jste viděli, ať je z čeho vycházet.",
+  "you.empty_how.movie": "Ohodnoťte ještě pár filmů, které jste viděli, ať je z čeho vycházet.",
+  "you.empty_away": "HolyArrs teď nemůže vyhledávat seriály. Tipy přijdou, až to půjde.",
+  "you.empty_away.movie": "HolyArrs teď nemůže vyhledávat filmy. Tipy přijdou, až to půjde.",
+  "you.empty_go": "Přejít na Moje seriály",
+  "you.empty_go.movie": "Přejít na Moje filmy",
+  "you.list": "Vybrat ze seznamu"
+}

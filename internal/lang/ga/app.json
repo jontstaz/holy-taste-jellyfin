@@ -1,0 +1,20 @@
+{
+  "app.description": "Foghlaimíonn sé cad is aoibhinn leat, agus aimsíonn sé tuilleadh dá shórt duit.",
+  "app.recovered": "Rinneadh damáiste do na freagraí a shábháil tú, mar sin chuaigh {app} ar ais chuig an gcóip a bhí ann díreach roimhe. Seans go bhfuil an freagra deireanach ar iarraidh.",
+  "app.lost": "Rinneadh an oiread sin damáiste do na freagraí a shábháil tú nach féidir iad a dheisiú, mar sin tosóidh {app} as an nua. Tá na comhaid dhamáistithe fós ina fhillteán sonraí.",
+  "app.trouble": "Níor oibrigh sé sin. Triail arís.",
+  "app.carry_on": "Lean ort",
+  "app.starting": "Tá {app} ag lorg clár a mbeadh dúil agat iontu.",
+  "app.starting.movie": "Tá {app} ag lorg scannán a mbeadh dúil agat iontu.",
+  "tab.you": "Duitse",
+  "tab.want": "Le féachaint",
+  "tab.mine": "Mo chláir",
+  "tab.mine.movie": "Mo scannáin",
+  "side.label": "Cláir theilifíse nó scannáin",
+  "side.show": "Cláir theilifíse",
+  "side.movie": "Scannáin",
+  "kind.show": "Clár",
+  "kind.movie": "Scannán",
+  "say.undo": "Aisiompaigh",
+  "say.close": "Dún"
+}

@@ -1,0 +1,154 @@
+{
+ "tmdb_id": "107113",
+ "kind": "show",
+ "name": "Only Murders in the Building",
+ "year": 2021,
+ "overview": "A stand-in for what Only Murders in the Building is about. Here it would mention deaf, friendship, female protagonist, murderer.",
+ "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+ "genres": [
+  "Comedy",
+  "Mystery",
+  "Crime"
+ ],
+ "keywords": [
+  "deaf",
+  "friendship",
+  "female protagonist",
+  "murderer",
+  "lgbt",
+  "murder mystery",
+  "evidence",
+  "podcast",
+  "theater",
+  "bisexual woman",
+  "lighthearted"
+ ],
+ "votes": 2408,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 10
+  },
+  {
+   "number": 6,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "106454",
+   "kind": "show",
+   "name": "The Afterparty",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/9iAxAxeX5RjB39ckhxPMDCJPpG9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kbehRFMpW7VHsoLB0FM2wsdZsyd.jpg"
+  },
+  {
+   "tmdb_id": "120998",
+   "kind": "show",
+   "name": "Poker Face",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ccOzCmrglAjRGtqv5ClTaBEsWt8.jpg"
+  },
+  {
+   "tmdb_id": "242054",
+   "kind": "show",
+   "name": "The Residence",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/cJZbg425I9LF3SlJVQDOg4nJEvq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ycwQXWQry40VV12RDa3B4fF1yWB.jpg"
+  },
+  {
+   "tmdb_id": "69470",
+   "kind": "show",
+   "name": "Santa Clarita Diet",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/5rBjNm2sRubaXKBnU904NInFi7P.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zPCDfLwOEtEhddaT2xeO5ChErsV.jpg"
+  },
+  {
+   "tmdb_id": "73552",
+   "kind": "show",
+   "name": "Heathers",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/pbK7GvYCrkqUevhGLcNuyja3ngm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bsazBvyJQlor6PvA5pS6X3mRWmX.jpg"
+  },
+  {
+   "tmdb_id": "202224",
+   "kind": "show",
+   "name": "Grimsburg",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/j5UcgY1u00HTizz0Rf2WpVojK7N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vuHpCqV8f08NNw6yu4Nyb0sDQOm.jpg"
+  },
+  {
+   "tmdb_id": "95888",
+   "kind": "show",
+   "name": "Dead Still",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/y0hCyEGB0X5ULB0paAidp0YQ9In.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u2urmCBPhsVC37nwAlLSGEzPEKO.jpg"
+  },
+  {
+   "tmdb_id": "155594",
+   "kind": "show",
+   "name": "Murderville",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/q55FVqMOG5C091tGENGixgRggcx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wZ6r2aTwQeezt3QtKYO6czFEEWv.jpg"
+  },
+  {
+   "tmdb_id": "111838",
+   "kind": "show",
+   "name": "The Woman in the House Across the Street from the Girl in the Window",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/riSoMsWYkwqed4ul5PgHOnbIVFp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7I81Iey8vEk6IOfSXqulSckcCsZ.jpg"
+  },
+  {
+   "tmdb_id": "225780",
+   "kind": "show",
+   "name": "Deadloch",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/7rI7T4AfSzOx0Rqw73AusyIpeXf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cPp04nzDp2EREeGzzSYBJxx9jzi.jpg"
+  },
+  {
+   "tmdb_id": "67773",
+   "kind": "show",
+   "name": "Dirk Gently's Holistic Detective Agency",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/q8oMpXPEAUJJ0KztsRs5K51T2lo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ey9RcQXlp8hm0o7fFQfFza3JB5F.jpg"
+  },
+  {
+   "tmdb_id": "302074",
+   "kind": "show",
+   "name": "R.J. Decker",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uahJs4jteV8pfVXPlBgBzjmoqFa.jpg"
+  }
+ ]
+}

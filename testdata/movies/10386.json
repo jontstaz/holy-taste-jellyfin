@@ -1,0 +1,218 @@
+{
+ "tmdb_id": "10386",
+ "kind": "movie",
+ "name": "The Iron Giant",
+ "year": 1999,
+ "overview": "A stand-in for what The Iron Giant is about. Here it would mention friendship, small town, based on novel or book, self sacrifice. There is more to say on villain, maine, meteorite, robot. Then come crash landing, transforming robot, fear of unknown, 1950s.",
+ "poster": "https://image.tmdb.org/t/p/w500/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+ "genres": [
+  "Animation",
+  "Drama",
+  "Family",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "keywords": [
+  "friendship",
+  "small town",
+  "based on novel or book",
+  "self sacrifice",
+  "villain",
+  "maine",
+  "meteorite",
+  "robot",
+  "crash landing",
+  "transforming robot",
+  "fear of unknown",
+  "1950s",
+  "humanoid robot",
+  "talking robot",
+  "child protagonist",
+  "mother son relationship",
+  "robot companion",
+  "alien robot",
+  "child pet relationship",
+  "awestruck",
+  "hopeful",
+  "superhero robot",
+  "sentient robot",
+  "cold war backdrop",
+  "robot as protagonist",
+  "iron man"
+ ],
+ "runtime_minutes": 86,
+ "status": "Released",
+ "score": 8,
+ "votes": 6556,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1857",
+   "kind": "movie",
+   "name": "The Transformers: The Movie",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/xJ5W0mOAWCVaXmU0pBZh4NjSRv2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/e0djmN1YD6NcbLX6T0nSNKIvrrT.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "698687",
+   "kind": "movie",
+   "name": "Transformers One",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "438590",
+   "kind": "movie",
+   "name": "A-X-L",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/9kB56ZdMB6RgY5QtX9Bar45jCeI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2PCcEJ1lUJgir598yMGXkluJa6y.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "16248",
+   "kind": "movie",
+   "name": "D.A.R.Y.L.",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/87huhTOQijJy0pLhusZfest1MoZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6Ld4ivkOa2tmvP2F0Fo4eRiuMkz.jpg",
+   "genres": [
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "858035",
+   "kind": "movie",
+   "name": "Klara and the Sun",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1184918",
+   "kind": "movie",
+   "name": "The Wild Robot",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "777443",
+   "kind": "movie",
+   "name": "The Electric State",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/tn6gDIrQMwHSivF01igLfbggmYD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2n7lYEeIbucsEQCswRcVB6ZYmMP.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "13466",
+   "kind": "movie",
+   "name": "October Sky",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/umWrXCIWdcYPf764ruvMRCpG3cA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c6uIPrMgvDzhEGSKuZc8aw6NfC.jpg",
+   "genres": [
+    "Drama",
+    "History",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "877269",
+   "kind": "movie",
+   "name": "Strange World",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/a9x70QUXs6uEwtin1SGNKoFXoia.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5wDBVictj4wUYZ31gR5WzCM9dLD.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "10199",
+   "kind": "movie",
+   "name": "The Tale of Despereaux",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/6bBzgQ1uJabDHeGR9QvKrHvHYzG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zsroSDR1aERgORUtbHBczq7F0Ke.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "12244",
+   "kind": "movie",
+   "name": "9",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/3uqXGOH4BQ2CLJWkDJZ0PzbUzOn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bxgbXWG7dBgNpaFw4BLwzNS7qLk.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9016",
+   "kind": "movie",
+   "name": "Treasure Planet",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  }
+ ]
+}

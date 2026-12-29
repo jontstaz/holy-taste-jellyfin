@@ -1,0 +1,213 @@
+{
+ "tmdb_id": "97630",
+ "kind": "movie",
+ "name": "Zero Dark Thirty",
+ "year": 2012,
+ "overview": "A stand-in for what Zero Dark Thirty is about. Here it would mention hotel, van, mossad, central intelligence agency (cia). There is more to say on assassination, prisoner, car dealer, iraq.",
+ "poster": "https://image.tmdb.org/t/p/w500/wNSdSSxowM3WIqmPJNg3RagYbwP.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/evPzxMacNWsjkUKQO4NXKe5Rl6a.jpg",
+ "genres": [
+  "Thriller",
+  "Drama"
+ ],
+ "keywords": [
+  "hotel",
+  "van",
+  "mossad",
+  "central intelligence agency (cia)",
+  "assassination",
+  "prisoner",
+  "car dealer",
+  "iraq",
+  "pakistan",
+  "f word",
+  "man hunt",
+  "u.s. navy seal",
+  "female protagonist",
+  "gunfight",
+  "terrorism",
+  "raid",
+  "text message",
+  "monkey",
+  "dog",
+  "special forces",
+  "tied up",
+  "military",
+  "area 51",
+  "terrorist group",
+  "torturing",
+  "woman director",
+  "al qaeda",
+  "prison camp",
+  "suicide bombing",
+  "political thriller",
+  "ex special forces",
+  "post 9/11",
+  "helicopter crash",
+  "islamabad",
+  "bold",
+  "forceful"
+ ],
+ "runtime_minutes": 157,
+ "status": "Released",
+ "score": 7,
+ "votes": 5185,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "7485",
+   "kind": "movie",
+   "name": "Shooter",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/2aWGxo1E5polpBjPvtBRkWp7qaS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uy2trYgO8MOQfQXlvMaLhBnkUqg.jpg",
+   "genres": [
+    "Drama",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "345887",
+   "kind": "movie",
+   "name": "The Equalizer 2",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/cQvc9N6JiMVKqol3wcYrGshsIdZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "193756",
+   "kind": "movie",
+   "name": "Lone Survivor",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/zaBIrloyhGK7iNTZMb3f9SARsl8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/a66QNfdMrJ2IrneVMnzt0NnVmjG.jpg",
+   "genres": [
+    "War",
+    "Action",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "14637",
+   "kind": "movie",
+   "name": "Nothing but the Truth",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/ueJXKG3PFoDPEhcKtIjP52fCRQ5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/k5SLaqFAEdDLlMv6KaNOj5eL0SA.jpg",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "524348",
+   "kind": "movie",
+   "name": "The Report",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/sG5NI6TMNR9ftOdTIXmG0hrBYSY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fnTrZiCRXCk3I6mnYvJwiMZf6pF.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "130267",
+   "kind": "movie",
+   "name": "Seal Team Six: The Raid on Osama Bin Laden",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/hau6iHAIWJmlnaaZ0QRYZu9T6B1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3NV5ZCZMqd6Rqr6XtqEPMVkZpxf.jpg",
+   "genres": [
+    "Thriller",
+    "Action",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "811592",
+   "kind": "movie",
+   "name": "One Shot",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/3OXiTjU30gWtqxmx4BU9RVp2OTv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/srJ7haOhfykoPOYPQrstOaFem08.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "9691",
+   "kind": "movie",
+   "name": "Assassins",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/wPmZYnaQpxwoHmwNwVhZ2IY0UbF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sYpmWBe1IO7Fxthtw3UmlzQEylK.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9802",
+   "kind": "movie",
+   "name": "The Rock",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/eBcoxveWzzXQrCrwWMGAROcqgpP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qDVdTL1KqGmGLGsy7UPA3vksku7.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "9545",
+   "kind": "movie",
+   "name": "Sniper",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/ayYsC7Jp2BxhCLWghOBWzZlO4FI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qQksZdRMIaZwttaT0pzbyJklWQz.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "27342",
+   "kind": "movie",
+   "name": "Malone",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/uA32G48OnKutmWdifMSi9hp2jed.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uPeLGj9psrkOvvfsgn3isLnZHuJ.jpg",
+   "genres": [
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "18355",
+   "kind": "movie",
+   "name": "The Assignment",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/lhuV5cvxFhUrB6F4smVZGmdSwbT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c70FgVZ2e34xyJqN4rEGuiAAre2.jpg",
+   "genres": [
+    "Thriller",
+    "Action",
+    "Crime"
+   ]
+  }
+ ]
+}

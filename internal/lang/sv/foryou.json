@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Visa nya förslag",
+  "you.answered": "{name}, besvarad",
+  "you.done": "Det var allt för nu",
+  "you.done_rows": "Det finns alltid fler serier i raderna nedanför.",
+  "you.done_rows.movie": "Det finns alltid fler filmer i raderna nedanför.",
+  "you.done_tomorrow": "Nya förslag kommer i morgon.",
+  "you.building": "Ett ögonblick",
+  "you.empty": "Inga förslag ännu",
+  "you.empty_how": "Betygsätt några fler serier som du har sett, så finns det något att utgå från.",
+  "you.empty_how.movie": "Betygsätt några fler filmer som du har sett, så finns det något att utgå från.",
+  "you.empty_away": "HolyArrs kan inte söka efter serier just nu. Dina förslag kommer när det går igen.",
+  "you.empty_away.movie": "HolyArrs kan inte söka efter filmer just nu. Dina förslag kommer när det går igen.",
+  "you.empty_go": "Gå till Mina serier",
+  "you.empty_go.movie": "Gå till Mina filmer",
+  "you.list": "Välj från en lista"
+}

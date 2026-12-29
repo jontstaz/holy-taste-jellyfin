@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} (галасоў: {votes})",
+  "imdb.only.one": "IMDb {score}, пакуль толькі {n} голас",
+  "imdb.only.few": "IMDb {score}, пакуль толькі {n} галасы",
+  "imdb.only.many": "IMDb {score}, пакуль толькі {n} галасоў",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, мала галасоў",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

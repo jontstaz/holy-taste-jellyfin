@@ -1,0 +1,20 @@
+{
+  "app.description": "Lærer kva du elskar, og finn meir av det til deg.",
+  "app.recovered": "Dei lagra svara dine var skadde, så {app} gjekk tilbake til kopien frå rett før. Det siste svaret kan mangle.",
+  "app.lost": "Dei lagra svara dine var så skadde at dei ikkje kunne reparerast, så {app} startar på nytt. Dei skadde filene ligg framleis i datamappa til tillegget.",
+  "app.trouble": "Det gjekk ikkje. Prøv igjen.",
+  "app.carry_on": "Hald fram",
+  "app.starting": "{app} leitar etter seriar du kan kome til å elske.",
+  "app.starting.movie": "{app} leitar etter filmar du kan kome til å elske.",
+  "tab.you": "Til deg",
+  "tab.want": "Vil sjå",
+  "tab.mine": "Mine seriar",
+  "tab.mine.movie": "Mine filmar",
+  "side.label": "Seriar eller filmar",
+  "side.show": "TV-seriar",
+  "side.movie": "Filmar",
+  "kind.show": "Serie",
+  "kind.movie": "Film",
+  "say.undo": "Angre",
+  "say.close": "Lukk"
+}

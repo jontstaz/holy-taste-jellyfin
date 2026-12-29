@@ -1,0 +1,20 @@
+{
+  "app.description": "Aprende o que adora e encontra mais do género para si.",
+  "app.recovered": "As suas respostas guardadas estavam danificadas, por isso, {app} recuperou a cópia feita imediatamente antes. A última resposta pode estar em falta.",
+  "app.lost": "As suas respostas guardadas ficaram irremediavelmente danificadas, por isso {app} começa do zero. Os ficheiros danificados continuam na pasta de dados do complemento.",
+  "app.trouble": "Não resultou. Tente novamente.",
+  "app.carry_on": "Continuar",
+  "app.starting": "{app} está à procura de séries que pode vir a adorar.",
+  "app.starting.movie": "{app} está à procura de filmes que pode vir a adorar.",
+  "tab.you": "Para si",
+  "tab.want": "Quero ver",
+  "tab.mine": "As minhas séries",
+  "tab.mine.movie": "Os meus filmes",
+  "side.label": "Séries ou filmes",
+  "side.show": "Séries",
+  "side.movie": "Filmes",
+  "kind.show": "Série",
+  "kind.movie": "Filme",
+  "say.undo": "Anular",
+  "say.close": "Fechar"
+}

@@ -1,0 +1,155 @@
+{
+ "tmdb_id": "4589",
+ "kind": "show",
+ "name": "Arrested Development",
+ "year": 2003,
+ "overview": "A stand-in for what Arrested Development is about. Here it would mention prison, narration, dysfunctional family, dark comedy.",
+ "poster": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/q9yVRPakPnsIngnXwjW7F9GVcnD.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "prison",
+  "narration",
+  "dysfunctional family",
+  "dark comedy",
+  "family relationships",
+  "sexual humor",
+  "family conflict",
+  "psychotic",
+  "fake documentary",
+  "orange county, california",
+  "sitcom",
+  "deadpan",
+  "offbeat",
+  "sharp"
+ ],
+ "votes": 1849,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 5
+  },
+  {
+   "number": 1,
+   "episode_count": 22
+  },
+  {
+   "number": 2,
+   "episode_count": 18
+  },
+  {
+   "number": 3,
+   "episode_count": 13
+  },
+  {
+   "number": 4,
+   "episode_count": 15
+  },
+  {
+   "number": 5,
+   "episode_count": 16
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "4731",
+   "kind": "show",
+   "name": "Grounded for Life",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/sbcNGnpZsvZUuyHlGZ5LBbaEH6m.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9CunesiFEN5FOOLWhhhl1UVWUYZ.jpg"
+  },
+  {
+   "tmdb_id": "2710",
+   "kind": "show",
+   "name": "It's Always Sunny in Philadelphia",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/265v8OtLO4h8XgJu5eDRpJdf9e0.jpg"
+  },
+  {
+   "tmdb_id": "65493",
+   "kind": "show",
+   "name": "The Ranch",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/lrbHBAxF9Ir83rxgeBrfmEJriLt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rIycDdkLET20EVW2LPytLNuyOp3.jpg"
+  },
+  {
+   "tmdb_id": "1434",
+   "kind": "show",
+   "name": "Family Guy",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg"
+  },
+  {
+   "tmdb_id": "1772",
+   "kind": "show",
+   "name": "Kath & Kim",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/xFyuJN3vorUw1314UTNJ2AMATB3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/seNnrcp5lQ2bmSVrFPIJmDKVvQT.jpg"
+  },
+  {
+   "tmdb_id": "4415",
+   "kind": "show",
+   "name": "In Living Color",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/u5BZEJ9X6L24a1MUAun1SdkOFTn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hV1VPEmx2RZSL5XVWdw7U8IhlHo.jpg"
+  },
+  {
+   "tmdb_id": "33922",
+   "kind": "show",
+   "name": "Portlandia",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/pfaxCP6YqlFHCL3QytnTanwRTL5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kCOLltSpNznhpdHhxCsky3eU1jI.jpg"
+  },
+  {
+   "tmdb_id": "63522",
+   "kind": "show",
+   "name": "F is for Family",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/3gkdyR58Hm0gMkItqvyNz7zSTWH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bdntcURJ4dSr7zoLeyB6ZGrMynD.jpg"
+  },
+  {
+   "tmdb_id": "2187",
+   "kind": "show",
+   "name": "Reno 911!",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/jIoeMgmcGdgTDqQUq4sDWFNsPUD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tZ2kKliPcBVEKQOTYbndFdIKIB8.jpg"
+  },
+  {
+   "tmdb_id": "610",
+   "kind": "show",
+   "name": "Mr. Show with Bob and David",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/rNPF7Zad87aXa7bQt4W4AYmnwL4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pv8m2DVZewCU6BIC2oqPiZFgep2.jpg"
+  },
+  {
+   "tmdb_id": "69470",
+   "kind": "show",
+   "name": "Santa Clarita Diet",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/5rBjNm2sRubaXKBnU904NInFi7P.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zPCDfLwOEtEhddaT2xeO5ChErsV.jpg"
+  },
+  {
+   "tmdb_id": "69555",
+   "kind": "show",
+   "name": "Workin' Moms",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/1TJkVKx7IeLadTFxOpUN3QEGI7Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mANwSZL2IybGu12l6JT0bImiD7s.jpg"
+  }
+ ]
+}

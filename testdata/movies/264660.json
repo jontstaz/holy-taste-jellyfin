@@ -1,0 +1,205 @@
+{
+ "tmdb_id": "264660",
+ "kind": "movie",
+ "name": "Ex Machina",
+ "year": 2015,
+ "overview": "A stand-in for what Ex Machina is about. Here it would mention android, dancing, friendship, man vs machine. There is more to say on distrust, artificial intelligence (a.i.), isolation, technology. Then come manipulation, high technology, treason, deception. Here it would mention norway, laboratory, robot, power outage. There is more to say on surveillance, rich, surveillance camera, consciousness. Then come employer employee relationship, isolated house, wealthy man, existentialism.",
+ "poster": "https://image.tmdb.org/t/p/w500/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/uqOuJ50EtTj7kkDIXP8LCg7G45D.jpg",
+ "genres": [
+  "Drama",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "android",
+  "dancing",
+  "friendship",
+  "man vs machine",
+  "distrust",
+  "artificial intelligence (a.i.)",
+  "isolation",
+  "technology",
+  "manipulation",
+  "high technology",
+  "treason",
+  "deception",
+  "norway",
+  "laboratory",
+  "robot",
+  "power outage",
+  "surveillance",
+  "rich",
+  "surveillance camera",
+  "consciousness",
+  "employer employee relationship",
+  "isolated house",
+  "wealthy man",
+  "existentialism",
+  "lockdown",
+  "emotional intelligence",
+  "female cyborg",
+  "human android relationship",
+  "tech company",
+  "critical",
+  "intense"
+ ],
+ "runtime_minutes": 108,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 14988,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "606234",
+   "kind": "movie",
+   "name": "Archive",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/hmz9ySdCqW9FiHpM9JdSCkjQzFA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u9YEh2xVAPVTKoaMNlB5tH6pXkm.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "942199",
+   "kind": "movie",
+   "name": "Simulant",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/u7ZwH93eoSf4Cv1ZXJeUgjw4grF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bmStpqOfwZt7tUbGZXp3VbSL8a0.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1001835",
+   "kind": "movie",
+   "name": "Wifelike",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3xvdNyZ9WsVJpyeGhm85fukeZz4.jpg",
+   "genres": [
+    "Science Fiction",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "174675",
+   "kind": "movie",
+   "name": "The Machine",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/nNHAZaTrFVOjwLhkMYm4syUjNw8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A4s2K7dunF1IhtapkZnK1OmsrDT.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "983282",
+   "kind": "movie",
+   "name": "The Artifice Girl",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/A3qrVjsBd4IZ3QWHMs2x1dwRxuX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iUmJYNPuF5hMsTW3yy5FEo1miSW.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "198184",
+   "kind": "movie",
+   "name": "Chappie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "335984",
+   "kind": "movie",
+   "name": "Blade Runner 2049",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "137333",
+   "kind": "movie",
+   "name": "Uncanny",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/w9bUDD6uT3Fhs8L34nfMj18uqcR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tZEGrL1ej2xInHhESDsmtJMgjaP.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "12088",
+   "kind": "movie",
+   "name": "Fortress",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/evjpqWPUY4VpOdyLpeRfkGU8DiR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6SD8Z4aGvglKU7qIX0kwNT3n4be.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "765245",
+   "kind": "movie",
+   "name": "Swan Song",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/zzCdikGD9Qa5NT8lZtUv9dXNgsm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4iMURVQCxjyMH8Vr1Wd3GCsxE06.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "624860",
+   "kind": "movie",
+   "name": "The Matrix Resurrections",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "157834",
+   "kind": "movie",
+   "name": "The Zero Theorem",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/j2sEI9FOaJszidVatzIaaMPdLsm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6RcWkHz1LT8wJBlAwYRoq2nOzG6.jpg",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ]
+  }
+ ]
+}

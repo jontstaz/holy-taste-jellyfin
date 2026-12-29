@@ -1,0 +1,20 @@
+{
+  "app.description": "Uzzina, kas tev ļoti patīk, un atrod vēl ko tādu.",
+  "app.recovered": "Saglabātās atbildes bija bojātas, tāpēc {app} atgriezās pie iepriekšējās kopijas. Pēdējā atbilde, iespējams, nav saglabājusies.",
+  "app.lost": "Saglabātās atbildes bija neglābjami bojātas, tāpēc {app} sāk no jauna. Bojātie faili joprojām ir papildinājuma datu mapē.",
+  "app.trouble": "Neizdevās. Mēģini vēlreiz.",
+  "app.carry_on": "Turpināt",
+  "app.starting": "{app} meklē seriālus, kas tev varētu ļoti patikt.",
+  "app.starting.movie": "{app} meklē filmas, kas tev varētu ļoti patikt.",
+  "tab.you": "Tev",
+  "tab.want": "Gribu redzēt",
+  "tab.mine": "Mani seriāli",
+  "tab.mine.movie": "Manas filmas",
+  "side.label": "Seriāli vai filmas",
+  "side.show": "TV seriāli",
+  "side.movie": "Filmas",
+  "kind.show": "Seriāls",
+  "kind.movie": "Filma",
+  "say.undo": "Atsaukt",
+  "say.close": "Aizvērt"
+}

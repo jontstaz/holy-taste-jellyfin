@@ -1,0 +1,20 @@
+{
+  "app.description": "Megtanulja, mit imádsz, és talál neked még több ilyet.",
+  "app.recovered": "A mentett válaszaid megsérültek, ezért {app} visszaállt a közvetlenül előtte készült másolatra. Lehet, hogy az utolsó válasz hiányzik.",
+  "app.lost": "A mentett válaszaid helyrehozhatatlanul megsérültek, ezért {app} tiszta lappal indul. A sérült fájlok még megvannak az adatmappájában.",
+  "app.trouble": "Ez nem sikerült. Próbáld újra.",
+  "app.carry_on": "Folytatás",
+  "app.starting": "{app} olyan sorozatokat keres, amelyeket imádhatsz.",
+  "app.starting.movie": "{app} olyan filmeket keres, amelyeket imádhatsz.",
+  "tab.you": "Neked",
+  "tab.want": "Megnézném",
+  "tab.mine": "Sorozataim",
+  "tab.mine.movie": "Filmjeim",
+  "side.label": "Sorozatok vagy filmek",
+  "side.show": "Sorozatok",
+  "side.movie": "Filmek",
+  "kind.show": "Sorozat",
+  "kind.movie": "Film",
+  "say.undo": "Visszavonás",
+  "say.close": "Bezárás"
+}

@@ -1,0 +1,205 @@
+{
+ "tmdb_id": "807",
+ "kind": "movie",
+ "name": "Se7en",
+ "year": 1995,
+ "overview": "A stand-in for what Se7en is about. Here it would mention rage and hate, police, s.w.a.t., sadism. There is more to say on self-fulfilling prophecy, psychopath, detective, investigation. Then come insomnia, murder, serial killer, religion. Here it would mention shootout, corpse, seven deadly sins, disturbed. There is more to say on depravity, neo-noir, urban gothic, grimdark. Then come bold, cruel, frightened, seven: los siete pecados capitales.",
+ "poster": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+ "genres": [
+  "Crime",
+  "Mystery",
+  "Thriller"
+ ],
+ "keywords": [
+  "rage and hate",
+  "police",
+  "s.w.a.t.",
+  "sadism",
+  "self-fulfilling prophecy",
+  "psychopath",
+  "detective",
+  "investigation",
+  "insomnia",
+  "murder",
+  "serial killer",
+  "religion",
+  "shootout",
+  "corpse",
+  "seven deadly sins",
+  "disturbed",
+  "depravity",
+  "neo-noir",
+  "urban gothic",
+  "grimdark",
+  "bold",
+  "cruel",
+  "frightened",
+  "seven: los siete pecados capitales"
+ ],
+ "runtime_minutes": 127,
+ "status": "Released",
+ "score": 8.4,
+ "votes": 24555,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "398173",
+   "kind": "movie",
+   "name": "The House That Jack Built",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/bMUGNkPaHOurcBK9g3XpJx3fxuO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1UAjYFLLQYOzFd0Ud6YQq2HoubU.jpg",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1107166",
+   "kind": "movie",
+   "name": "Psycho Killer",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
+   "genres": [
+    "Crime",
+    "Horror",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "32076",
+   "kind": "movie",
+   "name": "The Believers",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/wMDOgjHoDdKKj3UNZzjP8AW0wxR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cxzMbuaAMaZkM8q8vF27lfdK2yv.jpg",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1029281",
+   "kind": "movie",
+   "name": "Strange Darling",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/I4ofwq3XfmwXAETUs5pjubcMJ0.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "951491",
+   "kind": "movie",
+   "name": "Saw X",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/u7Lp1Hi8aBS73jv4KRMIv5aK4ax.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uUJp5I4IbzuhdUiEx4R9OAoFpbz.jpg",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "37414",
+   "kind": "movie",
+   "name": "The Killer Inside Me",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/koG0cH736rdOOGWXAKtMa9x3T66.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kqpPpOmT8TjgWrIvae2nWGwBPAS.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "18405",
+   "kind": "movie",
+   "name": "The Last House on the Left",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/2Y35XCUS8U8vC8vs0HDEVkPu1BM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iiMR0RygNN3GTy8mjZOzXc5Q4jx.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Horror",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "11917",
+   "kind": "movie",
+   "name": "Saw V",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/rKl79KqLXg60KFyKsLe4wSSjQ08.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jIjVPKDow5ai8dbs4PgWmtqg9Ol.jpg",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "31583",
+   "kind": "movie",
+   "name": "Kill Me Again",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/vuYSteL8OqGLXhXfnnBVtxjxyuN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7SLDr3SA3NSpl6il6uIhR2VuDrH.jpg",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "9740",
+   "kind": "movie",
+   "name": "Hannibal",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/v5wAZwRqpGWmyAaaJ8BBHYuNXnj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fM736e6Za4tofRqPFguhdE3MjpO.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "214",
+   "kind": "movie",
+   "name": "Saw III",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/4iO9n24Rb10peXV0JH2EldIOrAp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qx8Pb3nVnHLBizI9792pbRN5nnm.jpg",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "298250",
+   "kind": "movie",
+   "name": "Jigsaw",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/7RwHxhdUNS996JPFNB9a7CJtlwR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ucLGZ3zBRFDhdlRNhvXdkjXkNyd.jpg",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "tmdb_id": "73375",
+ "kind": "show",
+ "name": "Tom Clancy's Jack Ryan",
+ "year": 2018,
+ "overview": "A stand-in for what Tom Clancy's Jack Ryan is about. Here it would mention central intelligence agency (cia), based on novel or book, intelligence, espionage. There is more to say on jack ryan, national security, ex military, analyst. Then come counterterrorism, government agency, intelligence service, cia analyst. Here it would mention central intelligence agency (cia), based on novel or book, intelligence, espionage.",
+ "poster": "https://image.tmdb.org/t/p/w500/cO4py3L3q5GNPrA0qr1wVDrosK1.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/2y2TbzeKZHYqTN5gb4nBv9dKk1f.jpg",
+ "genres": [
+  "Action & Adventure",
+  "Drama"
+ ],
+ "keywords": [
+  "central intelligence agency (cia)",
+  "based on novel or book",
+  "intelligence",
+  "espionage",
+  "jack ryan",
+  "national security",
+  "ex military",
+  "analyst",
+  "counterterrorism",
+  "government agency",
+  "intelligence service",
+  "cia analyst"
+ ],
+ "votes": 1978,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 8
+  },
+  {
+   "number": 2,
+   "episode_count": 8
+  },
+  {
+   "number": 3,
+   "episode_count": 8
+  },
+  {
+   "number": 4,
+   "episode_count": 6
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "111800",
+   "kind": "show",
+   "name": "The Old Man",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/8Ec9zCZl2Go8WhDN1JWjjgQRlEi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x5VGLsI5Hgc1UgbQUCYIS6SIfYf.jpg"
+  },
+  {
+   "tmdb_id": "71146",
+   "kind": "show",
+   "name": "Condor",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fc9ebsTmVCvv6jjD2qT7rWazaej.jpg"
+  },
+  {
+   "tmdb_id": "61703",
+   "kind": "show",
+   "name": "Allegiance",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/a3JebriAnBipohn5qtWuezuA0D6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rgZlOP9IF7GAC7rsLpM6BUpKK23.jpg"
+  },
+  {
+   "tmdb_id": "210916",
+   "kind": "show",
+   "name": "The Recruit",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/mLbFg0u2DPYuB5CILzwWk3kdI8b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rey2eh6752C2UbGYRileKk1PVTo.jpg"
+  },
+  {
+   "tmdb_id": "4297",
+   "kind": "show",
+   "name": "The Equalizer",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/7nrKPxGJWYe5cacNN9AV9bVplNZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iq7kBdJfpbyt9hMZUaF6B0osr3v.jpg"
+  },
+  {
+   "tmdb_id": "1407",
+   "kind": "show",
+   "name": "Homeland",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/391ixi0wVbFtFLQnOy8ZncWv2io.jpg"
+  },
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  },
+  {
+   "tmdb_id": "129552",
+   "kind": "show",
+   "name": "The Night Agent",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gklrevVndG98GHGDwfm8y8kxESo.jpg"
+  },
+  {
+   "tmdb_id": "81946",
+   "kind": "show",
+   "name": "The Enemy Within",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/AaEEjBDTuoLA9e0e4EQDBRxwDtZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9UuxhDL3T8XRbO4rJcMhGAGi0AK.jpg"
+  },
+  {
+   "tmdb_id": "262793",
+   "kind": "show",
+   "name": "PONIES",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/5SFjDV42IMWpZDAcu3fT9LUpFHY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/Ak7AdQpvmZpSe9WYBd5KrgjSsSX.jpg"
+  },
+  {
+   "tmdb_id": "61859",
+   "kind": "show",
+   "name": "The Night Manager",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg"
+  },
+  {
+   "tmdb_id": "1411",
+   "kind": "show",
+   "name": "Person of Interest",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/f8aIvYk5h7Z8EP3dinCmVgQFYow.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/efeMgQn6iRALsOqDa2cqlf6Pw5O.jpg"
+  }
+ ]
+}

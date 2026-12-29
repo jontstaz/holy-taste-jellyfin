@@ -1,0 +1,11 @@
+{
+  "imdb.votes": "IMDb {score} (voti: {votes})",
+  "imdb.only.one": "IMDb {score}, s'issa {n} vot biss",
+  "imdb.only.two": "IMDb {score}, s'issa żewġ voti biss",
+  "imdb.only.few": "IMDb {score}, s'issa {n} voti biss",
+  "imdb.only.many": "IMDb {score}, s'issa {n}-il vot biss",
+  "imdb.only.other": "IMDb {score}, s'issa {n} vot biss",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ftit voti",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

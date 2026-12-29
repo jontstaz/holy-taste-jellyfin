@@ -1,0 +1,166 @@
+{
+ "tmdb_id": "4556",
+ "kind": "show",
+ "name": "Scrubs",
+ "year": 2001,
+ "overview": "A stand-in for what Scrubs is about. Here it would mention friendship, hospital, doctor, medical student. There is more to say on mental hospital, sitcom, dramedy, medical drama.",
+ "poster": "https://image.tmdb.org/t/p/w500/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "friendship",
+  "hospital",
+  "doctor",
+  "medical student",
+  "mental hospital",
+  "sitcom",
+  "dramedy",
+  "medical drama",
+  "workplace comedy"
+ ],
+ "votes": 364,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 77
+  },
+  {
+   "number": 1,
+   "episode_count": 24
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 22
+  },
+  {
+   "number": 4,
+   "episode_count": 25
+  },
+  {
+   "number": 5,
+   "episode_count": 24
+  },
+  {
+   "number": 6,
+   "episode_count": 22
+  },
+  {
+   "number": 7,
+   "episode_count": 11
+  },
+  {
+   "number": 8,
+   "episode_count": 18
+  },
+  {
+   "number": 9,
+   "episode_count": 13
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "295778",
+   "kind": "show",
+   "name": "Scrubs",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg"
+  },
+  {
+   "tmdb_id": "1456",
+   "kind": "show",
+   "name": "Green Wing",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/eMGFMe8m3y58R4N45oLySzdyTpv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z5LaefJhBfcmx1yBu8AS9JnhB22.jpg"
+  },
+  {
+   "tmdb_id": "4477",
+   "kind": "show",
+   "name": "Becker",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/w8qCJKotfqh5M2oMsbFNt5xuWP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5PD0MeGsoKFGZBn6BSc3VaMlEAN.jpg"
+  },
+  {
+   "tmdb_id": "115",
+   "kind": "show",
+   "name": "A Different World",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/v7fuifcJjcqQxAsOjPviupcmFIZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ebTL1Lyvr0LVBrMlhgQp6lqijC6.jpg"
+  },
+  {
+   "tmdb_id": "44857",
+   "kind": "show",
+   "name": "The Mindy Project",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/A3txgCPox6hJlOZ0TDTOxch7rVa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/Anedep7H7KwaakxhLc1TA6GfWHb.jpg"
+  },
+  {
+   "tmdb_id": "1964",
+   "kind": "show",
+   "name": "The Jeffersons",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/iFjIaWr9qDKMLnnh8tHwO6Tzp6D.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/JdMKUtYVUKUqXaMh2ZzlxAphR8.jpg"
+  },
+  {
+   "tmdb_id": "60766",
+   "kind": "show",
+   "name": "Sirens",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/4CRCQbyI3zBpFczioXYRgJQI02t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qz9K2gCXWFv6HaxsypIPKnHLGDt.jpg"
+  },
+  {
+   "tmdb_id": "4454",
+   "kind": "show",
+   "name": "Will & Grace",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/aEaYdyHcpHN3fIXHhXHtXOs8Rtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
+  },
+  {
+   "tmdb_id": "1100",
+   "kind": "show",
+   "name": "How I Met Your Mother",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg"
+  },
+  {
+   "tmdb_id": "1530",
+   "kind": "show",
+   "name": "My Three Sons",
+   "year": 1960,
+   "poster": "https://image.tmdb.org/t/p/w342/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9Mk99zaaymurtHuYCW6r8SBVXW0.jpg"
+  },
+  {
+   "tmdb_id": "3497",
+   "kind": "show",
+   "name": "Moesha",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/4VkrnPGgbYP2XbkUGZDC58qOt0j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/afT1fQWow6QSVXxrFfEoTM0tJsx.jpg"
+  },
+  {
+   "tmdb_id": "1400",
+   "kind": "show",
+   "name": "Seinfeld",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg"
+  }
+ ]
+}

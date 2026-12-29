@@ -1,0 +1,190 @@
+{
+ "tmdb_id": "296098",
+ "kind": "movie",
+ "name": "Bridge of Spies",
+ "year": 2015,
+ "overview": "A stand-in for what Bridge of Spies is about. Here it would mention central intelligence agency (cia), spy, cold war, soviet union. There is more to say on pilot, based on true story, lawyer, american. Then come courtroom, russian spy, legal drama, central intelligence agency (cia). Here it would mention spy, cold war, soviet union, pilot. There is more to say on based on true story, lawyer, american, courtroom. Then come russian spy, legal drama, central intelligence agency (cia), spy.",
+ "poster": "https://image.tmdb.org/t/p/w500/fmOOjHAQzxr0c1sfcY4qkiSRBH6.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/12M3SvYO4WMdlXCajWklz1zUAly.jpg",
+ "genres": [
+  "Thriller",
+  "Drama"
+ ],
+ "keywords": [
+  "central intelligence agency (cia)",
+  "spy",
+  "cold war",
+  "soviet union",
+  "pilot",
+  "based on true story",
+  "lawyer",
+  "american",
+  "courtroom",
+  "russian spy",
+  "legal drama"
+ ],
+ "runtime_minutes": 141,
+ "status": "Released",
+ "score": 7.2,
+ "votes": 7616,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "522241",
+   "kind": "movie",
+   "name": "The Courier",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/zFIjKtZrzhmc7HecdFXXjsLR2Ig.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sFEDBymGs32vSZ5rkfGWYpQpaEf.jpg",
+   "genres": [
+    "Thriller",
+    "History",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1087891",
+   "kind": "movie",
+   "name": "The Amateur",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/SNEoUInCa5fAgwuEBMIMBGvkkh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aD7FXrm2GErTmzrIFBntPyhAqS9.jpg",
+   "genres": [
+    "Thriller",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "26578",
+   "kind": "movie",
+   "name": "The Falcon and the Snowman",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/oDeaorrKpjzYgH1c9ePoJ3x9qvw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qmy3lk8YY9tBFfwMoPavUEM59u5.jpg",
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "137094",
+   "kind": "movie",
+   "name": "Jack Ryan: Shadow Recruit",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/m7HcLUodrD4lM4s0Hui1tzO2pjO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6KaCzcVKsdxlsTIq35xAix5U3Nb.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2370",
+   "kind": "movie",
+   "name": "Topaz",
+   "year": 1969,
+   "poster": "https://image.tmdb.org/t/p/w342/8u7vxykCVZoaxNocLbpstv3IFNK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3NSwwxsu8YXIqnGOrfREEsXWkT7.jpg",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "4169",
+   "kind": "movie",
+   "name": "Breach",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/m2iVkJPxDrrink7NiE412nFBMQj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8WneCViPYXAcnJcJ2VZuAPPHQ5p.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Crime",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "4614",
+   "kind": "movie",
+   "name": "The Sum of All Fears",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/3E4LW4bjRhEMDeeXeIsmkJ94v8K.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/455z1puGQRuMKumAaDttSEEzqg1.jpg",
+   "genres": [
+    "Thriller",
+    "Action",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "9331",
+   "kind": "movie",
+   "name": "Clear and Present Danger",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/6xTM8FPxrLRYwz6I3fqtwh7xybs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aodd9Yc17u9ZKVoMTWEqabrGi1F.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2503",
+   "kind": "movie",
+   "name": "The Bourne Ultimatum",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eeg7RNruMF3oeVMjBNNs6Det0ck.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "46041",
+   "kind": "movie",
+   "name": "The Quiller Memorandum",
+   "year": 1966,
+   "poster": "https://image.tmdb.org/t/p/w342/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vF1ykw0QKK9X9o7Ki199GJGwlcR.jpg",
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "31067",
+   "kind": "movie",
+   "name": "Fail Safe",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/hg2R1TllSeXGeHYJjIqWuIJ6SKF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hf5STxQfmXIXu18U6iZVvJlqGYE.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "12505",
+   "kind": "movie",
+   "name": "Little Nikita",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/xdzugDI6avIlba05pstUFqh2mI2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oMKWgAANc2nE5Kdw8LVeVFlSz4R.jpg",
+   "genres": [
+    "Drama",
+    "Action",
+    "Thriller"
+   ]
+  }
+ ]
+}

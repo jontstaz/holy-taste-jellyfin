@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Gosi aro ọhụrụ",
+  "you.answered": "{name}, azaala ya",
+  "you.done": "Ọ zuola maka ugbu a",
+  "you.done_rows": "E nwere usoro TV ndị ọzọ n'ahịrị ndị dị n'okpuru mgbe niile.",
+  "you.done_rows.movie": "E nwere ihe nkiri ndị ọzọ n'ahịrị ndị dị n'okpuru mgbe niile.",
+  "you.done_tomorrow": "Aro ọhụrụ ga-abịa echi.",
+  "you.building": "Chere ntakịrị",
+  "you.empty": "O nwebeghị aro",
+  "you.empty_how": "Nye usoro TV ole na ole ọzọ ị lelarala akara mmasị, ka e nwee ihe a ga-adabere na ya.",
+  "you.empty_how.movie": "Nye ihe nkiri ole na ole ọzọ ị lelarala akara mmasị, ka e nwee ihe a ga-adabere na ya.",
+  "you.empty_away": "HolyArrs enweghị ike ịchọ usoro TV ugbu a. Aro gị ga-abịa mgbe o nwere ike.",
+  "you.empty_away.movie": "HolyArrs enweghị ike ịchọ ihe nkiri ugbu a. Aro gị ga-abịa mgbe o nwere ike.",
+  "you.empty_go": "Gaa n'Usoro TV m",
+  "you.empty_go.movie": "Gaa n'Ihe nkiri m",
+  "you.list": "Họrọ na ndepụta"
+}

@@ -1,0 +1,267 @@
+{
+ "tmdb_id": "679",
+ "kind": "movie",
+ "name": "Aliens",
+ "year": 1986,
+ "overview": "A stand-in for what Aliens is about. Here it would mention android, space marine, extraterrestrial technology, spaceman. There is more to say on space travel, settler, colony, cryogenics. Then come vacuum, space colony, warrior woman, sequel. Here it would mention alien, space, female protagonist, creature.",
+ "poster": "https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+ "genres": [
+  "Action",
+  "Thriller",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "android",
+  "space marine",
+  "extraterrestrial technology",
+  "spaceman",
+  "space travel",
+  "settler",
+  "colony",
+  "cryogenics",
+  "vacuum",
+  "space colony",
+  "warrior woman",
+  "sequel",
+  "alien",
+  "space",
+  "female protagonist",
+  "creature",
+  "desolate",
+  "female hero",
+  "military sci-fi",
+  "desolate planet",
+  "critical",
+  "sinister",
+  "sci-fi horror",
+  "assertive",
+  "commanding",
+  "empathetic",
+  "exhilarated",
+  "action horror",
+  "sci-fi action"
+ ],
+ "runtime_minutes": 137,
+ "status": "Released",
+ "score": 8,
+ "votes": 11560,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "8091",
+  "name": "Alien Collection",
+  "parts": [
+   {
+    "tmdb_id": "348",
+    "kind": "movie",
+    "name": "Alien",
+    "year": 1979,
+    "poster": "https://image.tmdb.org/t/p/w342/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+    "genres": [
+     "Horror",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "679",
+    "kind": "movie",
+    "name": "Aliens",
+    "year": 1986,
+    "poster": "https://image.tmdb.org/t/p/w342/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "8077",
+    "kind": "movie",
+    "name": "Alien³",
+    "year": 1992,
+    "poster": "https://image.tmdb.org/t/p/w342/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mqmQWkg8djY2G7v2xTmW9csE3K.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Horror"
+    ]
+   },
+   {
+    "tmdb_id": "8078",
+    "kind": "movie",
+    "name": "Alien Resurrection",
+    "year": 1997,
+    "poster": "https://image.tmdb.org/t/p/w342/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dNuNqjLVfapuv0bZG55R06TQD4Z.jpg",
+    "genres": [
+     "Science Fiction",
+     "Horror",
+     "Action"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "848326",
+   "kind": "movie",
+   "name": "Rebel Moon - Part One: A Child of Fire",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "8078",
+   "kind": "movie",
+   "name": "Alien Resurrection",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dNuNqjLVfapuv0bZG55R06TQD4Z.jpg",
+   "genres": [
+    "Science Fiction",
+    "Horror",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "87421",
+   "kind": "movie",
+   "name": "Riddick",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/pUul9pGWOKT7X0smkTvsIEIQxcP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/naGU49u4BXynQ1o5L755pfs8dom.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "8077",
+   "kind": "movie",
+   "name": "Alien³",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mqmQWkg8djY2G7v2xTmW9csE3K.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "1241470",
+   "kind": "movie",
+   "name": "Osiris",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/3YtZHtXPNG5AleisgEatEfZOT2w.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ySHUoK4utUOiSfCinw81H1TsV0E.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "597890",
+   "kind": "movie",
+   "name": "Voyagers",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/gn2vCmWO7jQBBto9SYuBHYZARaU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sOA1ubMAQ6dCIrjoFIEDt3FCxFf.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "34851",
+   "kind": "movie",
+   "name": "Predators",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/wdniP8NDaJIydi1hMxhpbJMUfr6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yVSgw4UyXWg0Edl7KMehdhhgIwL.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "605722",
+   "kind": "movie",
+   "name": "Long Distance",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/m5NKltgQqqyoWJNuK18IqEGRG7J.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1QV5TIM7pVm0wcWthKIAj7cXjbJ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Comedy",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "19898",
+   "kind": "movie",
+   "name": "Pandorum",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/mNMfa6r3pl0EzFIKEkVcxyr6Rc7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2M5V8VcK02o4R5cxe7Ew1ltaxKr.jpg",
+   "genres": [
+    "Action",
+    "Horror",
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2787",
+   "kind": "movie",
+   "name": "Pitch Black",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/3AnlxZ5CZnhKKzjgFyY6EHxmOyl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bMJdVmo6QqoUHpUsjWyei6MN02x.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "11954",
+   "kind": "movie",
+   "name": "Lifeforce",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/AeLmyhJNQd2BMFGER36ctAeDhIp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8SnnGg0cqfa3bmorOERNrXvZ8Mn.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "1307118",
+   "kind": "movie",
+   "name": "Soulm8te",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ]
+  }
+ ]
+}

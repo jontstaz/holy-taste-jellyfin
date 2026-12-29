@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "የመጨረሻው ጠቅታዎ አልተቀመጠ ይሆናል። «ቀጥል»ን ተጭነው ይመልከቱ።",
+  "line.search_away": "ፍለጋው ምላሽ አላገኘም። ከትንሽ ቆይታ በኋላ እንደገና ይሞክሩ።",
+  "line.search_off": "ተከታታዮች በHolyArrs ውስጥ ተዘግተዋል።",
+  "line.search_off.movie": "ፊልሞች በHolyArrs ውስጥ ተዘግተዋል።",
+  "line.undo_late": "ከዚያ ወዲህ ሌላ ነገር ስለተቀመጠ ይህን ከእንግዲህ እዚህ መቀልበስ አይቻልም።",
+  "line.no_name": "ተከታታይ {id} በTMDB ላይ",
+  "line.no_name.movie": "ፊልም {id} በTMDB ላይ"
+}

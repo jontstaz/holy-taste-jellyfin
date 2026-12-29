@@ -1,0 +1,9 @@
+{
+  "who.title": "Kiu spektas?",
+  "who.about": "Ĉiu ĉi tie havas sian propran paĝon. Premu vian nomon por malfermi la vian.",
+  "who.again": "Du el ĉi tiuj paĝoj malfermiĝis samtempe, do {app} ne certas, kiu estas via. Premu vian nomon ankoraŭfoje.",
+  "who.not_you": "Ĉu ne vi?",
+  "who.missing": "Ĉu vi ne estas en la listo? Remalfermu ĉi tiun paĝon post minuto.",
+  "who.unknown": "Demandu la posedanton de ĉi tiu servilo",
+  "who.no_names": "HolyArrs ne donis la nomojn de la homoj ĉi tie, do {app} ne povas scii, kiu vi estas. Reprovu post minuto. Se tio ne helpas, la posedanto povas esplori la aferon."
+}

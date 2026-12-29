@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "마지막으로 누른 내용이 저장되지 않았을 수 있습니다. ‘계속하기’를 눌러 확인해 보세요.",
+  "line.search_away": "검색 응답이 없습니다. 잠시 후 다시 시도해 주세요.",
+  "line.search_off": "HolyArrs에서 TV 시리즈가 꺼져 있습니다.",
+  "line.search_off.movie": "HolyArrs에서 영화가 꺼져 있습니다.",
+  "line.undo_late": "그 뒤에 다른 내용이 저장되어 여기서는 더 이상 실행 취소할 수 없습니다.",
+  "line.no_name": "TMDB {id}번 시리즈",
+  "line.no_name.movie": "TMDB {id}번 영화"
+}

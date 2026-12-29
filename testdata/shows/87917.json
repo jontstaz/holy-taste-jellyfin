@@ -1,0 +1,161 @@
+{
+ "tmdb_id": "87917",
+ "kind": "show",
+ "name": "For All Mankind",
+ "year": 2019,
+ "overview": "A stand-in for what For All Mankind is about. Here it would mention moon, planet mars, 1970s, nasa. There is more to say on cold war, space war, dystopia, politics. Then come moon landing, alternate history, astronaut, space race.",
+ "poster": "https://image.tmdb.org/t/p/w500/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/9OQ5BIITkJwRJo9JA6AlCfJIGBQ.jpg",
+ "genres": [
+  "Drama",
+  "Sci-Fi & Fantasy",
+  "War & Politics"
+ ],
+ "keywords": [
+  "moon",
+  "planet mars",
+  "1970s",
+  "nasa",
+  "cold war",
+  "space war",
+  "dystopia",
+  "politics",
+  "moon landing",
+  "alternate history",
+  "astronaut",
+  "space race",
+  "moon colony",
+  "1980s",
+  "1990s",
+  "2000s",
+  "2010s",
+  "2020s"
+ ],
+ "votes": 1113,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 37
+  },
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "252107",
+   "kind": "show",
+   "name": "Star City",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/jjJZyBCDgyYylGdtctuqEYcO7Lc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rhJAGhOvkR8270bdXSSCzQSPY1a.jpg"
+  },
+  {
+   "tmdb_id": "62017",
+   "kind": "show",
+   "name": "The Man in the High Castle",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/xhoDZbMNeyCA0BGPZQsdIiO43Dp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pLio7Lod6YoNMM7ybFVjIJjwIxe.jpg"
+  },
+  {
+   "tmdb_id": "63639",
+   "kind": "show",
+   "name": "The Expanse",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8djpxDeWpINnGhjpFXQjnBe6zbx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7yKtaRij2giAj0s09F6gmB8XIje.jpg"
+  },
+  {
+   "tmdb_id": "34967",
+   "kind": "show",
+   "name": "Falling Skies",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/uP6p0aWcIpYwA0HjY4bYR4naz5g.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lUincM93AWXWQbq0Y3PIKu10HEL.jpg"
+  },
+  {
+   "tmdb_id": "48866",
+   "kind": "show",
+   "name": "The 100",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/wHIMMLFsk32wIzDmawWkYVbxFCS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8ZerYKvIaNUJZvAHXYTQu4qTwFw.jpg"
+  },
+  {
+   "tmdb_id": "127235",
+   "kind": "show",
+   "name": "Invasion",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/1PdNB3rYTcf8VXc8rcmZ0SeYxSq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i9IEOD1Li1y89xRHKH9kiE8dt9z.jpg"
+  },
+  {
+   "tmdb_id": "62425",
+   "kind": "show",
+   "name": "Dark Matter",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/oWYOFBvIMkW64n51uD4mdje6k2u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4wwWDjLfJVMt2hh8DIa2rzEx5VS.jpg"
+  },
+  {
+   "tmdb_id": "106379",
+   "kind": "show",
+   "name": "Fallout",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
+  },
+  {
+   "tmdb_id": "85949",
+   "kind": "show",
+   "name": "Star Trek: Picard",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/nIlAKIrLKxOeoEnc0Urb65yNCp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lodNd9ITHf32q8ybHArHqoWOcXf.jpg"
+  },
+  {
+   "tmdb_id": "62858",
+   "kind": "show",
+   "name": "Colony",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/qfS0mp22XfTig2EK3jWKiyx7kNy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cAgRehPSCjCVrP25zfeffbuptYY.jpg"
+  },
+  {
+   "tmdb_id": "79680",
+   "kind": "show",
+   "name": "Snowpiercer",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/exKzfiKzMdQBHrdd7zNmKauJkbg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h8dzXytAPFkAHv1kZAN1SshXI68.jpg"
+  },
+  {
+   "tmdb_id": "85723",
+   "kind": "show",
+   "name": "Raised by Wolves",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/mTvSVKMn2Npf6zvYNbGMJnYLtvp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/na2xUduK8HviOFT97TiFG2MkJmY.jpg"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Potser no s'ha desat l'últim clic. Prem «Continua» i comprova-ho.",
+  "line.search_away": "La cerca no ha respost. Torna-ho a provar d'aquí a un moment.",
+  "line.search_off": "Les sèries estan desactivades a HolyArrs.",
+  "line.search_off.movie": "Les pel·lícules estan desactivades a HolyArrs.",
+  "line.undo_late": "Després s'ha desat una altra cosa, així que això ja no es pot desfer aquí.",
+  "line.no_name": "Sèrie {id} a TMDB",
+  "line.no_name.movie": "Pel·lícula {id} a TMDB"
+}

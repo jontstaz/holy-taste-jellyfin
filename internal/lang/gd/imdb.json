@@ -1,0 +1,10 @@
+{
+  "imdb.votes": "IMDb {score} (bhòtaichean: {votes})",
+  "imdb.only.one": "IMDb {score}, gun ach {n} bhòt fhathast",
+  "imdb.only.two": "IMDb {score}, gun ach {n} bhòt fhathast",
+  "imdb.only.few": "IMDb {score}, gun ach {n} bhòtaichean fhathast",
+  "imdb.only.other": "IMDb {score}, gun ach {n} bhòt fhathast",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, beagan bhòt",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

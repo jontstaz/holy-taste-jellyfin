@@ -1,0 +1,233 @@
+{
+ "tmdb_id": "62",
+ "kind": "movie",
+ "name": "2001: A Space Odyssey",
+ "year": 1968,
+ "overview": "A stand-in for what 2001: A Space Odyssey is about. Here it would mention man vs machine, moon, jupiter, artificial intelligence (a.i.). There is more to say on based on novel or book, technology, super computer, space travel.",
+ "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+ "genres": [
+  "Science Fiction",
+  "Mystery",
+  "Adventure"
+ ],
+ "keywords": [
+  "man vs machine",
+  "moon",
+  "jupiter",
+  "artificial intelligence (a.i.)",
+  "based on novel or book",
+  "technology",
+  "super computer",
+  "space travel",
+  "space mission",
+  "moon base",
+  "astronaut",
+  "evolution",
+  "monolith",
+  "space station",
+  "space opera",
+  "philosophical",
+  "2000s",
+  "ai rebellion",
+  "suspenseful",
+  "complicated",
+  "metrocolor"
+ ],
+ "runtime_minutes": 149,
+ "status": "Released",
+ "score": 8,
+ "votes": 13340,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "4438",
+  "name": "The Space Odyssey Series",
+  "parts": [
+   {
+    "tmdb_id": "62",
+    "kind": "movie",
+    "name": "2001: A Space Odyssey",
+    "year": 1968,
+    "poster": "https://image.tmdb.org/t/p/w342/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+    "genres": [
+     "Science Fiction",
+     "Mystery",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "4437",
+    "kind": "movie",
+    "name": "2010",
+    "year": 1984,
+    "poster": "https://image.tmdb.org/t/p/w342/mEWKXuCMv7mFMxXVSTI3v8UOQuq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8zvo2J1rKbzcfxaX9lHRgHgOEf0.jpg",
+    "genres": [
+     "Thriller",
+     "Science Fiction"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "152",
+   "kind": "movie",
+   "name": "Star Trek: The Motion Picture",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rPaOAtK6OpnHQ9r61WPM4WWNxaH.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "670292",
+   "kind": "movie",
+   "name": "The Creator",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kjQBrc00fB2RjHZB3PGR4w9ibpz.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "830",
+   "kind": "movie",
+   "name": "Forbidden Planet",
+   "year": 1956,
+   "poster": "https://image.tmdb.org/t/p/w342/aq0OQfRS7hDDI8vyD0ICbH9eguC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/o2Vx6xE0IHizkYMFqXau2YKLfQp.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "522402",
+   "kind": "movie",
+   "name": "Finch",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uoc358GH6Yl7TufbUKHkETPu64B.jpg",
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "200",
+   "kind": "movie",
+   "name": "Star Trek: Insurrection",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/xQCMAHeg5M9HpDIqanYbWdr4brB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vsjuHP9RQZJgYUvvSlO3mjJpXkq.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1090",
+   "kind": "movie",
+   "name": "The Thirteenth Floor",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/7oaie3ZBc9UuWZLF24crro1pone.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nJ0jz1J3zNja31UEMeklhgFeMw5.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "188927",
+   "kind": "movie",
+   "name": "Star Trek Beyond",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/wI5VghYNYLktDRPUa5rrVcVA1h7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nkr43pY7ZzUt9b0kDFwJLVuDP8G.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "871",
+   "kind": "movie",
+   "name": "Planet of the Apes",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5t6ImiTApy90YJ2QgYOCkjeav58.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Drama",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "181812",
+   "kind": "movie",
+   "name": "Star Wars: The Rise of Skywalker",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/auJKGst3vXpJozHZh4nMFs0xWIU.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "9570",
+   "kind": "movie",
+   "name": "The Black Hole",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/gCqOJWvOK5UPospyrLANKfwRBlG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dfNNSNVdbaFgDt4DLJf55CZsB5L.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "2103",
+   "kind": "movie",
+   "name": "Solaris",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/drdrB1hEZmzFlK1xtW5HMxK3LUJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/avjG5EPgWXyLvsUId6hEn0iqT4A.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "687163",
+   "kind": "movie",
+   "name": "Project Hail Mary",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+   ]
+  }
+ ]
+}

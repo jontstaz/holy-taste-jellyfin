@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Baliteke zure azken klika gorde ez izana. Sakatu «Jarraitu» eta begiratu.",
+  "line.search_away": "Bilaketak ez du erantzun. Saiatu berriro pixka bat barru.",
+  "line.search_off": "Telesailak desaktibatuta daude HolyArrsen.",
+  "line.search_off.movie": "Filmak desaktibatuta daude HolyArrsen.",
+  "line.undo_late": "Ordutik beste zerbait gorde da, eta hau ezin da jada hemen desegin.",
+  "line.no_name": "TMDBko {id} telesaila",
+  "line.no_name.movie": "TMDBko {id} filma"
+}

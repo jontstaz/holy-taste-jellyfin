@@ -1,0 +1,9 @@
+{
+  "who.title": "Cò thu?",
+  "who.about": "Tha duilleag fhèin aig gach duine an seo. Thoir gnogag air d’ ainm gus an tè agad fhosgladh.",
+  "who.again": "Chaidh dà dhuilleag dhen t-seòrsa seo fhosgladh aig an aon àm, agus mar sin chan eil {app} cinnteach dè an tè agadsa. Thoir gnogag air d’ ainm aon turas eile.",
+  "who.not_you": "Nach tusa a th’ ann?",
+  "who.missing": "Nach eil thu air an liosta? Fosgail an duilleag seo a-rithist an ceann mionaid.",
+  "who.unknown": "Faighnich de shealbhadair an fhrithealaiche seo",
+  "who.no_names": "Cha tug HolyArrs seachad ainmean nan daoine an seo, agus mar sin chan urrainn dha {app} innse cò thu. Feuch ris a-rithist an ceann mionaid. Mura cuidich sin, ’s urrainn dhan t-sealbhadair sùil a thoirt air."
+}

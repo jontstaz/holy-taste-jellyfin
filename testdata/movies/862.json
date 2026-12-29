@@ -1,0 +1,288 @@
+{
+ "tmdb_id": "862",
+ "kind": "movie",
+ "name": "Toy Story",
+ "year": 1995,
+ "overview": "A stand-in for what Toy Story is about. Here it would mention rescue, friendship, mission, jealousy. There is more to say on villain, bullying, elementary school, rivalry. Then come anthropomorphism, friends, computer animation, buddy. Here it would mention walkie talkie, toy car, boy next door, new toy.",
+ "poster": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+ "genres": [
+  "Family",
+  "Comedy",
+  "Animation",
+  "Adventure"
+ ],
+ "keywords": [
+  "rescue",
+  "friendship",
+  "mission",
+  "jealousy",
+  "villain",
+  "bullying",
+  "elementary school",
+  "rivalry",
+  "anthropomorphism",
+  "friends",
+  "computer animation",
+  "buddy",
+  "walkie talkie",
+  "toy car",
+  "boy next door",
+  "new toy",
+  "neighborhood",
+  "toy comes to life",
+  "resourcefulness",
+  "toy",
+  "3d animation",
+  "pixar"
+ ],
+ "runtime_minutes": 81,
+ "status": "Released",
+ "score": 8,
+ "votes": 21068,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "10194",
+  "name": "Toy Story Collection",
+  "parts": [
+   {
+    "tmdb_id": "862",
+    "kind": "movie",
+    "name": "Toy Story",
+    "year": 1995,
+    "poster": "https://image.tmdb.org/t/p/w342/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+    "genres": [
+     "Family",
+     "Comedy",
+     "Animation",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "863",
+    "kind": "movie",
+    "name": "Toy Story 2",
+    "year": 1999,
+    "poster": "https://image.tmdb.org/t/p/w342/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family"
+    ]
+   },
+   {
+    "tmdb_id": "10193",
+    "kind": "movie",
+    "name": "Toy Story 3",
+    "year": 2010,
+    "poster": "https://image.tmdb.org/t/p/w342/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
+    "genres": [
+     "Animation",
+     "Family",
+     "Comedy"
+    ]
+   },
+   {
+    "tmdb_id": "301528",
+    "kind": "movie",
+    "name": "Toy Story 4",
+    "year": 2019,
+    "poster": "https://image.tmdb.org/t/p/w342/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+    "genres": [
+     "Family",
+     "Comedy",
+     "Animation",
+     "Adventure"
+    ]
+   },
+   {
+    "tmdb_id": "1084244",
+    "kind": "movie",
+    "name": "Toy Story 5",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w342/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+    "genres": [
+     "Animation",
+     "Family",
+     "Comedy",
+     "Adventure"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "1084244",
+   "kind": "movie",
+   "name": "Toy Story 5",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "301528",
+   "kind": "movie",
+   "name": "Toy Story 4",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "10193",
+   "kind": "movie",
+   "name": "Toy Story 3",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "863",
+   "kind": "movie",
+   "name": "Toy Story 2",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "137116",
+   "kind": "movie",
+   "name": "Smurfs: The Lost Village",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/swt9crREg1UcKgg3wGWfoFNlXOz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sN1sIv6YZTpdBr7D9mQBxGzRnLL.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "25475",
+   "kind": "movie",
+   "name": "Tinker Bell and the Lost Treasure",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/hg1959yuBkHb4BKbIvETQSfxGCT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/76BYV87P0RsgMGCd9DwqcYqyXVS.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "585",
+   "kind": "movie",
+   "name": "Monsters, Inc.",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "177572",
+   "kind": "movie",
+   "name": "Big Hero 6",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/2mxS4wUimwlLmI1xp6QW6NSU361.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Animation",
+    "Action",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "385103",
+   "kind": "movie",
+   "name": "Scoob!",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/jHo2M1OiH9Re33jYtUQdfzPeUkx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sJjuXNHNT7PfzcgkqM3oSIkVOXB.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "13417",
+   "kind": "movie",
+   "name": "Kronk's New Groove",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/kyMrt0RPVC8LDpdMrk1DjN6Gqdu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ypekeDgHaJEzUNCo9fbRuyNk3Uy.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "335360",
+   "kind": "movie",
+   "name": "My Little Pony: The Movie",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/AiJRCzcZSVs9xPHoEKZRp80TyTA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t9QTd0V3rbv6W25QbHJuC6zbIo1.jpg",
+   "genres": [
+    "Family",
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "412117",
+   "kind": "movie",
+   "name": "The Secret Life of Pets 2",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zDIievPXqjfjLogXFqnnopU0OkK.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  }
+ ]
+}

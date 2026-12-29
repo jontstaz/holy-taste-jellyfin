@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (amavoti: {votes})",
+  "imdb.only.one": "IMDb {score}, amavoti okwamanje: {n} kuphela",
+  "imdb.only.other": "IMDb {score}, amavoti angu-{n} kuphela okwamanje",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ambalwa",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

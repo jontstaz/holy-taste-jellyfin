@@ -1,0 +1,20 @@
+{
+  "app.description": "Nəyi sevdiyinizi öyrənir və sizə bənzərlərini tapır.",
+  "app.recovered": "Saxlanmış cavablarınız zədələnmişdi, ona görə {app} bir az əvvəlki nüsxəyə qayıtdı. Son cavab itmiş ola bilər.",
+  "app.lost": "Saxlanmış cavablarınız bərpa olunmayacaq dərəcədə zədələnib, ona görə {app} sıfırdan başlayır. Zədələnmiş fayllar hələ də onun məlumat qovluğundadır.",
+  "app.trouble": "Alınmadı. Yenidən cəhd edin.",
+  "app.carry_on": "Davam et",
+  "app.starting": "{app} sevə biləcəyiniz serialları axtarır.",
+  "app.starting.movie": "{app} sevə biləcəyiniz filmləri axtarır.",
+  "tab.you": "Sizin üçün",
+  "tab.want": "Baxmaq istəyirəm",
+  "tab.mine": "Seriallarım",
+  "tab.mine.movie": "Filmlərim",
+  "side.label": "Seriallar və ya filmlər",
+  "side.show": "Seriallar",
+  "side.movie": "Filmlər",
+  "kind.show": "Serial",
+  "kind.movie": "Film",
+  "say.undo": "Geri al",
+  "say.close": "Bağla"
+}

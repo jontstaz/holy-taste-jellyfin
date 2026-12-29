@@ -1,0 +1,7 @@
+{
+  "you.fresh": "Show new picks",
+  "you.answered": "{name}, answered",
+  "you.done": "That's all for now", "you.done_rows": "There are always more shows in the rows below.", "you.done_rows.movie": "There are always more movies in the rows below.", "you.done_tomorrow": "New picks come tomorrow.",
+  "you.building": "One moment",
+  "you.empty": "No picks yet", "you.empty_how": "Rate a few more shows you've seen, so there is something to go on.", "you.empty_how.movie": "Rate a few more movies you've seen, so there is something to go on.", "you.empty_away": "HolyArrs can't look up shows right now. Your picks come when it can.", "you.empty_away.movie": "HolyArrs can't look up movies right now. Your picks come when it can.", "you.empty_go": "Go to My shows", "you.empty_go.movie": "Go to My movies", "you.list": "Pick from a list"
+}

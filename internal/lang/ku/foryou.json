@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Pêşniyarên nû bîne",
+  "you.answered": "{name}, bersiv hat dayîn",
+  "you.done": "Ji bo niha ev qas",
+  "you.done_rows": "Di rêzên jêrîn de her tim hê rêzefîlm hene.",
+  "you.done_rows.movie": "Di rêzên jêrîn de her tim hê fîlm hene.",
+  "you.done_tomorrow": "Pêşniyarên nû sibê tên.",
+  "you.building": "Kêliyekê",
+  "you.empty": "Hê pêşniyar tune",
+  "you.empty_how": "Çend rêzefîlmên din ên ku te dîtine binirxîne, da ku pêşniyar li ser tiştekî bên avakirin.",
+  "you.empty_how.movie": "Çend fîlmên din ên ku te dîtine binirxîne, da ku pêşniyar li ser tiştekî bên avakirin.",
+  "you.empty_away": "HolyArrs niha nikare li rêzefîlman bigere. Gava ku bikaribe, pêşniyarên te dê bên.",
+  "you.empty_away.movie": "HolyArrs niha nikare li fîlman bigere. Gava ku bikaribe, pêşniyarên te dê bên.",
+  "you.empty_go": "Biçe Rêzefîlmên min",
+  "you.empty_go.movie": "Biçe Fîlmên min",
+  "you.list": "Ji lîsteyekê hilbijêre"
+}

@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Sýna nýjar tillögur",
+  "you.answered": "{name}, búið að svara",
+  "you.done": "Þá er það komið í bili",
+  "you.done_rows": "Það eru alltaf fleiri þættir í röðunum fyrir neðan.",
+  "you.done_rows.movie": "Það eru alltaf fleiri kvikmyndir í röðunum fyrir neðan.",
+  "you.done_tomorrow": "Nýjar tillögur koma á morgun.",
+  "you.building": "Augnablik",
+  "you.empty": "Engar tillögur enn",
+  "you.empty_how": "Gefðu einkunn fyrir fleiri þætti sem þú hefur séð, svo það sé eitthvað til að byggja á.",
+  "you.empty_how.movie": "Gefðu einkunn fyrir fleiri kvikmyndir sem þú hefur séð, svo það sé eitthvað til að byggja á.",
+  "you.empty_away": "HolyArrs getur ekki flett upp þáttum núna. Tillögurnar koma þegar það tekst.",
+  "you.empty_away.movie": "HolyArrs getur ekki flett upp kvikmyndum núna. Tillögurnar koma þegar það tekst.",
+  "you.empty_go": "Fara í „Mínir þættir“",
+  "you.empty_go.movie": "Fara í „Mínar kvikmyndir“",
+  "you.list": "Velja af lista"
+}

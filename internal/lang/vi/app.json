@@ -1,0 +1,20 @@
+{
+  "app.description": "Hiểu bạn thích gì và tìm thêm cho bạn những phim như thế.",
+  "app.recovered": "Các câu trả lời đã lưu của bạn bị hỏng, nên {app} đã dùng lại bản sao ngay trước đó. Có thể thiếu câu trả lời cuối cùng.",
+  "app.lost": "Các câu trả lời đã lưu của bạn bị hỏng không sửa được, nên {app} bắt đầu lại từ đầu. Các tệp hỏng vẫn còn trong thư mục dữ liệu.",
+  "app.trouble": "Không được rồi. Hãy thử lại.",
+  "app.carry_on": "Tiếp tục",
+  "app.starting": "{app} đang tìm những phim bộ bạn có thể sẽ rất thích.",
+  "app.starting.movie": "{app} đang tìm những phim bạn có thể sẽ rất thích.",
+  "tab.you": "Cho bạn",
+  "tab.want": "Muốn xem",
+  "tab.mine": "Phim bộ của tôi",
+  "tab.mine.movie": "Phim của tôi",
+  "side.label": "Phim bộ hoặc phim",
+  "side.show": "Phim bộ",
+  "side.movie": "Phim",
+  "kind.show": "Phim bộ",
+  "kind.movie": "Phim",
+  "say.undo": "Hoàn tác",
+  "say.close": "Đóng"
+}

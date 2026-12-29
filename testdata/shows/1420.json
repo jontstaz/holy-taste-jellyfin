@@ -1,0 +1,151 @@
+{
+ "tmdb_id": "1420",
+ "kind": "show",
+ "name": "New Girl",
+ "year": 2011,
+ "overview": "A stand-in for what New Girl is about. Here it would mention roommates, friends, apartment building, group of friends. There is more to say on twenty something, sitcom, roommates, friends. Then come apartment building, group of friends, twenty something, sitcom. Here it would mention roommates, friends, apartment building, group of friends. There is more to say on twenty something, sitcom, roommates, friends.",
+ "poster": "https://image.tmdb.org/t/p/w500/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "roommates",
+  "friends",
+  "apartment building",
+  "group of friends",
+  "twenty something",
+  "sitcom"
+ ],
+ "votes": 1817,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 1,
+   "episode_count": 24
+  },
+  {
+   "number": 2,
+   "episode_count": 25
+  },
+  {
+   "number": 3,
+   "episode_count": 23
+  },
+  {
+   "number": 4,
+   "episode_count": 22
+  },
+  {
+   "number": 5,
+   "episode_count": 22
+  },
+  {
+   "number": 6,
+   "episode_count": 22
+  },
+  {
+   "number": 7,
+   "episode_count": 8
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "2686",
+   "kind": "show",
+   "name": "Three's Company",
+   "year": 1977,
+   "poster": "https://image.tmdb.org/t/p/w342/6xn9XQ5iwJIa1FkoZAFtnh5tAQl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4ubxzr6wNZElImE3EOUsjxvVjYw.jpg"
+  },
+  {
+   "tmdb_id": "32829",
+   "kind": "show",
+   "name": "Happy Endings",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/lY44BjOnwCqtUO4VoKOz7IcG9RC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vXO3m7GNvUhXQwNmqRD8aOGLifh.jpg"
+  },
+  {
+   "tmdb_id": "40505",
+   "kind": "show",
+   "name": "The Exes",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/ngvNlJKZ0mb9Y9dym0tXxnfE3Hi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/b9jS70kNYCh4js0drvmmHWHLcIg.jpg"
+  },
+  {
+   "tmdb_id": "2755",
+   "kind": "show",
+   "name": "Rules of Engagement",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/tRma9RQCgwLXqkDrCPyrQwsazuJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xYnYBGtDsuduzIznvVKeLnpEtXt.jpg"
+  },
+  {
+   "tmdb_id": "4454",
+   "kind": "show",
+   "name": "Will & Grace",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/aEaYdyHcpHN3fIXHhXHtXOs8Rtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
+  },
+  {
+   "tmdb_id": "61725",
+   "kind": "show",
+   "name": "The Odd Couple",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/24HI3P1UtxJy019gYQSNd1FbXdN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cRXJ2WyuIRF3tVCt5LXXZ9CzNVm.jpg"
+  },
+  {
+   "tmdb_id": "1418",
+   "kind": "show",
+   "name": "The Big Bang Theory",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/euKFiO5M125rpngFRBbSW83beeI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg"
+  },
+  {
+   "tmdb_id": "33",
+   "kind": "show",
+   "name": "What I Like About You",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/zSBXCHUwMR3uCCeheTCeb6lzpEI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7Ls73KYosHXFYOmgUE6zSflRJpA.jpg"
+  },
+  {
+   "tmdb_id": "1786",
+   "kind": "show",
+   "name": "Perfect Strangers",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/wZ7RomWxcrdMwK63XzVeQGFK6Dy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/o76eZkTfIAtcGsN3MCVtKDfDTNf.jpg"
+  },
+  {
+   "tmdb_id": "115",
+   "kind": "show",
+   "name": "A Different World",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/v7fuifcJjcqQxAsOjPviupcmFIZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ebTL1Lyvr0LVBrMlhgQp6lqijC6.jpg"
+  },
+  {
+   "tmdb_id": "5371",
+   "kind": "show",
+   "name": "iCarly",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/zswxst53aM8g2LysdVbtQNJAiKM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u3rph1KVUOKbOtrPIgCb27H08Fy.jpg"
+  },
+  {
+   "tmdb_id": "75",
+   "kind": "show",
+   "name": "Two Guys and a Girl",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/ulm7wLxyxDNO8kEe12oTM5efWfb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4xQf8p7jjf1BW4zs8jlituUrvbr.jpg"
+  }
+ ]
+}

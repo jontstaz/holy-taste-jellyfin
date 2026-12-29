@@ -1,0 +1,20 @@
+{
+  "app.description": "Lernas, kion vi amas, kaj trovas por vi pli da tio.",
+  "app.recovered": "Viaj konservitaj respondoj estis difektitaj, do {app} revenis al la antaŭa kopio. Eble mankas la lasta respondo.",
+  "app.lost": "Viaj konservitaj respondoj difektiĝis neripareble, do {app} komencas denove de nulo. La difektitaj dosieroj ankoraŭ estas en ĝia datumdosierujo.",
+  "app.trouble": "Tio ne funkciis. Reprovu.",
+  "app.carry_on": "Daŭrigi",
+  "app.starting": "{app} serĉas seriojn, kiujn vi eble amos.",
+  "app.starting.movie": "{app} serĉas filmojn, kiujn vi eble amos.",
+  "tab.you": "Por vi",
+  "tab.want": "Volas spekti",
+  "tab.mine": "Miaj serioj",
+  "tab.mine.movie": "Miaj filmoj",
+  "side.label": "Serioj aŭ filmoj",
+  "side.show": "Serioj",
+  "side.movie": "Filmoj",
+  "kind.show": "Serio",
+  "kind.movie": "Filmo",
+  "say.undo": "Malfari",
+  "say.close": "Fermi"
+}

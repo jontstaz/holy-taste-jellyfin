@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Lehet, hogy az utolsó kattintásod nem mentődött el. Nyomj a „Folytatás” gombra, és nézd meg.",
+  "line.search_away": "A keresés nem kapott választ. Próbáld újra egy kicsit később.",
+  "line.search_off": "A sorozatok ki vannak kapcsolva a HolyArrsban.",
+  "line.search_off.movie": "A filmek ki vannak kapcsolva a HolyArrsban.",
+  "line.undo_late": "Azóta más is mentésre került, ezért ezt itt már nem lehet visszavonni.",
+  "line.no_name": "{id} számú sorozat a TMDB-n",
+  "line.no_name.movie": "{id} számú film a TMDB-n"
+}

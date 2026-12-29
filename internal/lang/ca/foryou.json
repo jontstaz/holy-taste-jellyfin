@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Mostra nous suggeriments",
+  "you.answered": "{name}, amb resposta",
+  "you.done": "Això és tot per ara",
+  "you.done_rows": "A les files de sota sempre hi ha més sèries.",
+  "you.done_rows.movie": "A les files de sota sempre hi ha més pel·lícules.",
+  "you.done_tomorrow": "Demà hi haurà suggeriments nous.",
+  "you.building": "Un moment",
+  "you.empty": "Encara no hi ha suggeriments",
+  "you.empty_how": "Valora unes quantes sèries més que hagis vist, per tenir per on començar.",
+  "you.empty_how.movie": "Valora unes quantes pel·lícules més que hagis vist, per tenir per on començar.",
+  "you.empty_away": "HolyArrs no pot cercar sèries ara mateix. Els suggeriments arribaran quan pugui.",
+  "you.empty_away.movie": "HolyArrs no pot cercar pel·lícules ara mateix. Els suggeriments arribaran quan pugui.",
+  "you.empty_go": "Ves a Les meves sèries",
+  "you.empty_go.movie": "Ves a Pel·lis meves",
+  "you.list": "Tria d'una llista"
+}

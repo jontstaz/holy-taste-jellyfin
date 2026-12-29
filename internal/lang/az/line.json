@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Son dəyişikliyiniz saxlanmamış ola bilər. «Davam et» düyməsini basıb yoxlayın.",
+  "line.search_away": "Axtarışdan cavab gəlmədi. Bir azdan yenidən cəhd edin.",
+  "line.search_off": "HolyArrs-da seriallar söndürülüb.",
+  "line.search_off.movie": "HolyArrs-da filmlər söndürülüb.",
+  "line.undo_late": "O vaxtdan bəri başqa dəyişiklik saxlanılıb, ona görə bunu artıq burada geri almaq olmur.",
+  "line.no_name": "TMDB-də {id} nömrəli serial",
+  "line.no_name.movie": "TMDB-də {id} nömrəli film"
+}

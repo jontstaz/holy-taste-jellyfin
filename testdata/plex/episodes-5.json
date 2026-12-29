@@ -1,0 +1,4 @@
+{"MediaContainer": {"size": 2, "totalSize": 2, "offset": 0, "librarySectionID": 5, "Metadata": [
+ {"ratingKey": "5003", "grandparentRatingKey": "500", "type": "episode", "title": "Three", "index": 3, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764576000, "duration": 3720000},
+ {"ratingKey": "5004", "grandparentRatingKey": "500", "type": "episode", "title": "Four", "index": 4, "parentIndex": 1, "viewCount": 1, "lastViewedAt": 1764579600, "duration": 3900000}
+]}}

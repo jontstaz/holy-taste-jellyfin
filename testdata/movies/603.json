@@ -1,0 +1,254 @@
+{
+ "tmdb_id": "603",
+ "kind": "movie",
+ "name": "The Matrix",
+ "year": 1999,
+ "overview": "A stand-in for what The Matrix is about. Here it would mention man vs machine, martial arts, fortune teller, artificial intelligence (a.i.). There is more to say on saving the world, prophecy, philosophy, dystopia.",
+ "poster": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+ "genres": [
+  "Action",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "man vs machine",
+  "martial arts",
+  "fortune teller",
+  "artificial intelligence (a.i.)",
+  "saving the world",
+  "prophecy",
+  "philosophy",
+  "dystopia",
+  "allegory",
+  "insurgence",
+  "chosen one",
+  "simulated reality ",
+  "cyberpunk",
+  "christ allegory",
+  "messiah",
+  "gnosticism",
+  "christ figure",
+  "wonder",
+  "christian allegory"
+ ],
+ "runtime_minutes": 136,
+ "status": "Released",
+ "score": 8.3,
+ "votes": 29654,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "2344",
+  "name": "The Matrix Collection",
+  "parts": [
+   {
+    "tmdb_id": "603",
+    "kind": "movie",
+    "name": "The Matrix",
+    "year": 1999,
+    "poster": "https://image.tmdb.org/t/p/w342/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "genres": [
+     "Action",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "604",
+    "kind": "movie",
+    "name": "The Matrix Reloaded",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "605",
+    "kind": "movie",
+    "name": "The Matrix Revolutions",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "624860",
+    "kind": "movie",
+    "name": "The Matrix Resurrections",
+    "year": 2021,
+    "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Adventure"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "605",
+   "kind": "movie",
+   "name": "The Matrix Revolutions",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "624860",
+   "kind": "movie",
+   "name": "The Matrix Resurrections",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "534",
+   "kind": "movie",
+   "name": "Terminator Salvation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "218",
+   "kind": "movie",
+   "name": "The Terminator",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "296",
+   "kind": "movie",
+   "name": "Terminator 3: Rise of the Machines",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/voVkSwgFYv9GOpRNfUAwj6qYRTL.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "20504",
+   "kind": "movie",
+   "name": "The Book of Eli",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/1H1y9ZiqNFaLgQiRDDZLA55PviW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aPrrrGtSjXbw8XnpzsVJgF0ioq3.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1738",
+   "kind": "movie",
+   "name": "Next",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/wtBOCJBCP0MWNjmBwjMAzbwgtTK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1uPcQNsgZIMRZl07rbIuw7EEtwX.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "198184",
+   "kind": "movie",
+   "name": "Chappie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+   "genres": [
+    "Crime",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "280",
+   "kind": "movie",
+   "name": "Terminator 2: Judgment Day",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "83542",
+   "kind": "movie",
+   "name": "Cloud Atlas",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/8naVv2Xu3rWI5JKHz0vCujx6GaJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sFDntG0Z0Wjrsz26TVptfs5OSLT.jpg",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "10366",
+   "kind": "movie",
+   "name": "Universal Soldier: The Return",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/qlcPJK0Me8aUtDPwk3TqN2RdKH4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7mTsm6R2LAOxOsQ1BooJ27WwzAl.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1119449",
+   "kind": "movie",
+   "name": "Good Luck, Have Fun, Don't Die",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Comedy"
+   ]
+  }
+ ]
+}

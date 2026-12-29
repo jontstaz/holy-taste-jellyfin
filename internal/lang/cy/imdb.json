@@ -1,0 +1,12 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} pleidlais)",
+  "imdb.only.zero": "IMDb {score}, dim ond {n} pleidlais hyd yma",
+  "imdb.only.one": "IMDb {score}, dim ond {n} bleidlais hyd yma",
+  "imdb.only.two": "IMDb {score}, dim ond {n} bleidlais hyd yma",
+  "imdb.only.few": "IMDb {score}, dim ond {n} pleidlais hyd yma",
+  "imdb.only.many": "IMDb {score}, dim ond {n} phleidlais hyd yma",
+  "imdb.only.other": "IMDb {score}, dim ond {n} pleidlais hyd yma",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, ambell farn",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

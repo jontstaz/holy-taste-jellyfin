@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Basin wala ma-save ang imong kataposang pislit. Pislita ang “Padayon” ug tan-awa.",
+  "line.search_away": "Walay tubag ang pagpangita. Sulayi pag-usab sa makadiyot.",
+  "line.search_off": "Naka-off ang mga show sa HolyArrs.",
+  "line.search_off.movie": "Naka-off ang mga pelikula sa HolyArrs.",
+  "line.undo_late": "Naay lain nga na-save human niadto, mao nga dili na kini ma-undo dinhi.",
+  "line.no_name": "Show {id} sa TMDB",
+  "line.no_name.movie": "Pelikula {id} sa TMDB"
+}

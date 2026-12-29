@@ -1,0 +1,215 @@
+{
+ "tmdb_id": "18",
+ "kind": "movie",
+ "name": "The Fifth Element",
+ "year": 1997,
+ "overview": "A stand-in for what The Fifth Element is about. Here it would mention new york city, flying car, taxi, egypt. There is more to say on race against time, saving the world, cyborg, dystopia.",
+ "poster": "https://image.tmdb.org/t/p/w500/fPtlCO1yQtnoLHOwKtWz7db6RGU.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/jW21PoKwqs79wk6bfiYezox63mK.jpg",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "keywords": [
+  "new york city",
+  "flying car",
+  "taxi",
+  "egypt",
+  "race against time",
+  "saving the world",
+  "cyborg",
+  "dystopia",
+  "anti hero",
+  "stowaway",
+  "space travel",
+  "chosen one",
+  "arms dealer",
+  "alien life-form",
+  "end of the world",
+  "priest",
+  "shootout",
+  "police chase",
+  "cab driver",
+  "cyberpunk",
+  "archaeologist",
+  "space opera",
+  "military",
+  "opera singer",
+  "futuristic city",
+  "ancient evil",
+  "cruise liner",
+  "hieroglyphics",
+  "spaceship",
+  "good versus evil",
+  "science fantasy",
+  "hilarious"
+ ],
+ "runtime_minutes": 126,
+ "status": "Released",
+ "score": 7.6,
+ "votes": 12529,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "200",
+   "kind": "movie",
+   "name": "Star Trek: Insurrection",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/xQCMAHeg5M9HpDIqanYbWdr4brB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vsjuHP9RQZJgYUvvSlO3mjJpXkq.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "87101",
+   "kind": "movie",
+   "name": "Terminator Genisys",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "696806",
+   "kind": "movie",
+   "name": "The Adam Project",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ewUqXnwiRLhgmGhuksOdLgh49Ch.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "11228",
+   "kind": "movie",
+   "name": "Daylight",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/bRWNxtm3q0QvIIM52uQqRIEvpl2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9BQI665Vt8ib4X2HwC35XPn9ydo.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "49521",
+   "kind": "movie",
+   "name": "Man of Steel",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/8GFtkImmK0K1VaUChR0n9O61CFU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "604",
+   "kind": "movie",
+   "name": "The Matrix Reloaded",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "926",
+   "kind": "movie",
+   "name": "Galaxy Quest",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/fZXSwgZknp81vmciTb86rw0MejV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yzQ0mkz1OUJKtUK1NWp53jiGcaJ.jpg",
+   "genres": [
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "181812",
+   "kind": "movie",
+   "name": "Star Wars: The Rise of Skywalker",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/auJKGst3vXpJozHZh4nMFs0xWIU.jpg",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "13475",
+   "kind": "movie",
+   "name": "Star Trek",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/lV5OpzAss1z06YNagOVap1I35mH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1267",
+   "kind": "movie",
+   "name": "Meet the Robinsons",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/naya0zF4kT401Sx15AtwB9vpcJr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AsWuvFnzgmG6kZMIpJO7HZpvYRB.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "1924",
+   "kind": "movie",
+   "name": "Superman",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/d7px1FQxW4tngdACVRsCSaZq0Xl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5PfHGXosySGs0l1JfeREspy3v6G.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "2135",
+   "kind": "movie",
+   "name": "The Time Machine",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/iYayQahkghlbAsfOQX8b5eBzGVy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i0eOILDW8HipIkOUSKhB1dvZzNJ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  }
+ ]
+}

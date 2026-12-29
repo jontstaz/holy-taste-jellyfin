@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} (balsų: {votes})",
+  "imdb.only.one": "IMDb {score}, kol kas tik {n} balsas",
+  "imdb.only.few": "IMDb {score}, kol kas tik {n} balsai",
+  "imdb.only.other": "IMDb {score}, kol kas tik {n} balsų",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, mažai balsų",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

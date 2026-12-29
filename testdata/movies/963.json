@@ -1,0 +1,197 @@
+{
+ "tmdb_id": "963",
+ "kind": "movie",
+ "name": "The Maltese Falcon",
+ "year": 1941,
+ "overview": "A stand-in for what The Maltese Falcon is about. Here it would mention based on novel or book, san francisco, california, loss of loved one, detective.",
+ "poster": "https://image.tmdb.org/t/p/w500/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/5lMm0MmAviP6DF45nxBVOT9LCwK.jpg",
+ "genres": [
+  "Mystery",
+  "Crime",
+  "Thriller"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "san francisco, california",
+  "loss of loved one",
+  "detective",
+  "film noir",
+  "murder",
+  "statuette",
+  "whodunit",
+  "black and white",
+  "private detective",
+  "black bird",
+  "private eye",
+  "dreary"
+ ],
+ "runtime_minutes": 100,
+ "status": "Released",
+ "score": 7.7,
+ "votes": 2024,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "42228",
+   "kind": "movie",
+   "name": "The Late Show",
+   "year": 1977,
+   "poster": "https://image.tmdb.org/t/p/w342/qii8jbAjid9MzBx7tUJf7URf8LO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vpqh9HXaadKp7RBIxphzeaTbdfW.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "28663",
+   "kind": "movie",
+   "name": "Woman on the Run",
+   "year": 1950,
+   "poster": "https://image.tmdb.org/t/p/w342/6wp0FpyQvYVphtUSvANiCarawop.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4vRFZeIcstzgRKLdhwxpbjD2ZHC.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "6028",
+   "kind": "movie",
+   "name": "The Mirror Crack'd",
+   "year": 1980,
+   "poster": "https://image.tmdb.org/t/p/w342/5rirt2BbnEDzgWfUzsAew0qHm1N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zAd78FMw4U9ltGD01AKs3qnLZXf.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "426",
+   "kind": "movie",
+   "name": "Vertigo",
+   "year": 1958,
+   "poster": "https://image.tmdb.org/t/p/w342/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "1100795",
+   "kind": "movie",
+   "name": "Mr. Monk's Last Case: A Monk Movie",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/gj74sUGsPMg5qDQooh8GTs4MvbP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AhmzDeQR3VF0Xp2dMVFPIOxNyFg.jpg",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "33421",
+   "kind": "movie",
+   "name": "The Pearl of Death",
+   "year": 1944,
+   "poster": "https://image.tmdb.org/t/p/w342/36crcUCyyKZritifPJNlXMfsp9a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/308vtODqXf6ot8Tat8TMIbi0550.jpg",
+   "genres": [
+    "Thriller",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "845",
+   "kind": "movie",
+   "name": "Strangers on a Train",
+   "year": 1951,
+   "poster": "https://image.tmdb.org/t/p/w342/ihC083U7ef56Ui4x0P0dobojrZ1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8Tnn2UOlecCKNLKG8ZK5Mu6bK94.jpg",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "15659",
+   "kind": "movie",
+   "name": "Foul Play",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/mk3enoeLNRXRnYGxKcvPXYY1xci.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dvIvwj6tZ60do6pCMHQOL6onpqq.jpg",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "17131",
+   "kind": "movie",
+   "name": "The Glass Key",
+   "year": 1942,
+   "poster": "https://image.tmdb.org/t/p/w342/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jkGg59usMSBG36TLfA3KaaHAZnP.jpg",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "272418",
+   "kind": "movie",
+   "name": "Man from Reno",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/rGEpX7QKULl24gQLpVODWcPuW2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yOIWkHRtWKa0JLtqXDnD2OaqWzM.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "4176",
+   "kind": "movie",
+   "name": "Murder on the Orient Express",
+   "year": 1974,
+   "poster": "https://image.tmdb.org/t/p/w342/6tHXXo9kciCKGp3kF0ffY9mjuOA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tAXK5R0ytrN2l2qgGfyxums5J0w.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "14043",
+   "kind": "movie",
+   "name": "Nancy Drew",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/a1aAZolyLFRwKhs0IWhFyTa8Z2Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v8QN8VZmKPPzcA6Z0RXTU9ohDy1.jpg",
+   "genres": [
+    "Family",
+    "Adventure",
+    "Crime",
+    "Mystery",
+    "Comedy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Mga bagong mungkahi",
+  "you.answered": "{name}, nasagot na",
+  "you.done": "Iyan muna sa ngayon",
+  "you.done_rows": "Marami pang show sa mga hanay sa ibaba.",
+  "you.done_rows.movie": "Marami pang pelikula sa mga hanay sa ibaba.",
+  "you.done_tomorrow": "May mga bagong mungkahi bukas.",
+  "you.building": "Sandali lang",
+  "you.empty": "Wala pang mungkahi",
+  "you.empty_how": "Mag-rate pa ng ilang show na napanood mo, para may mapagbasehan.",
+  "you.empty_how.movie": "Mag-rate pa ng ilang pelikulang napanood mo, para may mapagbasehan.",
+  "you.empty_away": "Hindi makahanap ng mga show ang HolyArrs sa ngayon. Darating ang mga mungkahi sa iyo kapag kaya na nito.",
+  "you.empty_away.movie": "Hindi makahanap ng mga pelikula ang HolyArrs sa ngayon. Darating ang mga mungkahi sa iyo kapag kaya na nito.",
+  "you.empty_go": "Pumunta sa Mga show ko",
+  "you.empty_go.movie": "Pumunta sa Mga pelikula ko",
+  "you.list": "Pumili sa listahan"
+}

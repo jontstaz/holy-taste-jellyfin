@@ -1,0 +1,171 @@
+{
+ "tmdb_id": "1407",
+ "kind": "show",
+ "name": "Homeland",
+ "year": 2011,
+ "overview": "A stand-in for what Homeland is about. Here it would mention central intelligence agency (cia), war on terror, espionage, conspiracy. There is more to say on marine, psychological thriller, terrorism, national security. Then come political thriller, political, psychological, conspiracy thriller.",
+ "poster": "https://image.tmdb.org/t/p/w500/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/391ixi0wVbFtFLQnOy8ZncWv2io.jpg",
+ "genres": [
+  "Drama",
+  "War & Politics",
+  "Crime"
+ ],
+ "keywords": [
+  "central intelligence agency (cia)",
+  "war on terror",
+  "espionage",
+  "conspiracy",
+  "marine",
+  "psychological thriller",
+  "terrorism",
+  "national security",
+  "political thriller",
+  "political",
+  "psychological",
+  "conspiracy thriller",
+  "political conspiracy",
+  "absurd",
+  "hum",
+  "melodramatic"
+ ],
+ "votes": 2834,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 15
+  },
+  {
+   "number": 1,
+   "episode_count": 12
+  },
+  {
+   "number": 2,
+   "episode_count": 12
+  },
+  {
+   "number": 3,
+   "episode_count": 12
+  },
+  {
+   "number": 4,
+   "episode_count": 12
+  },
+  {
+   "number": 5,
+   "episode_count": 12
+  },
+  {
+   "number": 6,
+   "episode_count": 12
+  },
+  {
+   "number": 7,
+   "episode_count": 12
+  },
+  {
+   "number": 8,
+   "episode_count": 12
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "294607",
+   "kind": "show",
+   "name": "Trinity",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
+  },
+  {
+   "tmdb_id": "113962",
+   "kind": "show",
+   "name": "Lioness",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg"
+  },
+  {
+   "tmdb_id": "71146",
+   "kind": "show",
+   "name": "Condor",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fc9ebsTmVCvv6jjD2qT7rWazaej.jpg"
+  },
+  {
+   "tmdb_id": "216082",
+   "kind": "show",
+   "name": "Zero Day",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/odIyR46aAX59dvQ1ON4P53ow1aE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t4JPNpET4aEmMA4Fg7Bfc7tI6jQ.jpg"
+  },
+  {
+   "tmdb_id": "34639",
+   "kind": "show",
+   "name": "XIII: The Series",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/jGr9iZFXCl8XOnHOAj17AYz85fr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5XGftDCYAaAeZJtiacNF5ORV4VD.jpg"
+  },
+  {
+   "tmdb_id": "80307",
+   "kind": "show",
+   "name": "Bodyguard",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/5DUJTrHTRLHLCKWriPhdusQogAv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tvYf5SOIgAumuVoYn2eYKlotAbf.jpg"
+  },
+  {
+   "tmdb_id": "61859",
+   "kind": "show",
+   "name": "The Night Manager",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg"
+  },
+  {
+   "tmdb_id": "114922",
+   "kind": "show",
+   "name": "Citadel",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mce2ZupMnD6fmIT5AcpriP3zNTA.jpg"
+  },
+  {
+   "tmdb_id": "93166",
+   "kind": "show",
+   "name": "The Capture",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/6keUrgntgKt299a39UJCDYldb8b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5bQ4eGwQy0jTeMzk7XE1ES0xSb6.jpg"
+  },
+  {
+   "tmdb_id": "1411",
+   "kind": "show",
+   "name": "Person of Interest",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/f8aIvYk5h7Z8EP3dinCmVgQFYow.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/efeMgQn6iRALsOqDa2cqlf6Pw5O.jpg"
+  },
+  {
+   "tmdb_id": "210916",
+   "kind": "show",
+   "name": "The Recruit",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/mLbFg0u2DPYuB5CILzwWk3kdI8b.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rey2eh6752C2UbGYRileKk1PVTo.jpg"
+  },
+  {
+   "tmdb_id": "207334",
+   "kind": "show",
+   "name": "The Veil",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/6aM5Lyp3zUtPyc0WVofES6UrV06.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/im2F02rDRz9CcMrlKuroeNBVyPu.jpg"
+  }
+ ]
+}

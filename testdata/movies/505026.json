@@ -1,0 +1,239 @@
+{
+ "tmdb_id": "505026",
+ "kind": "movie",
+ "name": "Death on the Nile",
+ "year": 2022,
+ "overview": "A stand-in for what Death on the Nile is about. Here it would mention egypt, based on novel or book, detective, honeymoon. There is more to say on nile, sequel, remake, mysterious. Then come murder mystery, 1930s, frustrated, egypt.",
+ "poster": "https://image.tmdb.org/t/p/w500/kVr5zIAFSPRQ57Y1zE7KzmhzdMQ.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/lRbDyjI7HEaXxflFQbYpqHRGFBJ.jpg",
+ "genres": [
+  "Mystery",
+  "Crime",
+  "Thriller"
+ ],
+ "keywords": [
+  "egypt",
+  "based on novel or book",
+  "detective",
+  "honeymoon",
+  "nile",
+  "sequel",
+  "remake",
+  "mysterious",
+  "murder mystery",
+  "1930s",
+  "frustrated"
+ ],
+ "runtime_minutes": 127,
+ "status": "Released",
+ "score": 6.4,
+ "votes": 4545,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "735384",
+  "name": "Hercule Poirot (Kenneth Branagh) Collection",
+  "parts": [
+   {
+    "tmdb_id": "392044",
+    "kind": "movie",
+    "name": "Murder on the Orient Express",
+    "year": 2017,
+    "poster": "https://image.tmdb.org/t/p/w342/7GtdJU6iAg6fjQu3E3zta3bIAQh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/IQyEvPTYvrzsa7qstRj6VLQupr.jpg",
+    "genres": [
+     "Mystery",
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "505026",
+    "kind": "movie",
+    "name": "Death on the Nile",
+    "year": 2022,
+    "poster": "https://image.tmdb.org/t/p/w342/kVr5zIAFSPRQ57Y1zE7KzmhzdMQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lRbDyjI7HEaXxflFQbYpqHRGFBJ.jpg",
+    "genres": [
+     "Mystery",
+     "Crime",
+     "Thriller"
+    ]
+   },
+   {
+    "tmdb_id": "945729",
+    "kind": "movie",
+    "name": "A Haunting in Venice",
+    "year": 2023,
+    "poster": "https://image.tmdb.org/t/p/w342/l6iwxT0NbVw6QiF08YTIuTnXS82.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qB9wshRySHgN2MibLOlsW6YalqD.jpg",
+    "genres": [
+     "Mystery",
+     "Thriller",
+     "Crime"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "4193",
+   "kind": "movie",
+   "name": "Evil Under the Sun",
+   "year": 1982,
+   "poster": "https://image.tmdb.org/t/p/w342/rQNMZoVVURf9YyYiBTsrOTEKALH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kv20JYfmzLyYi1vV0ocryyju3zl.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "6103",
+   "kind": "movie",
+   "name": "Thirteen at Dinner",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/id2wDf7mKgI5oHIRefIz31hhrXC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7OUMUPYW1EZ34WdY6mnCWpV0jZd.jpg",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "6107",
+   "kind": "movie",
+   "name": "Murder in Three Acts",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/2qEaWC5N5q2VcAsphXkljZlfvFH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rMMcyGgq0qO7o7dzUFmlx5LxxnA.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "4281",
+   "kind": "movie",
+   "name": "Appointment with Death",
+   "year": 1988,
+   "poster": "https://image.tmdb.org/t/p/w342/fnHtgkOgYznDOh9lmK5MLiJpxVU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6dvsiXD3FrKLWlodqH5OvfZQqv7.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "20408",
+   "kind": "movie",
+   "name": "Terror by Night",
+   "year": 1946,
+   "poster": "https://image.tmdb.org/t/p/w342/cjGgLJ2GViKy0bla8OfaAhOBAJw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xMm9Bb8EqJuceDYkEWRjJlZElVI.jpg",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "32080",
+   "kind": "movie",
+   "name": "The Seven-Ups",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/Am1TyZKV2ayIwGM76rB5CAw36Gj.jpg",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "1202033",
+   "kind": "movie",
+   "name": "Enola Holmes 3",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
+   "genres": [
+    "Adventure",
+    "Crime",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "160139",
+   "kind": "movie",
+   "name": "Night Train to Lisbon",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/eiRx3hjU2eTUQsTx8PNn6P0L2IY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rX0EqXVwtTUhVb8Va4WPMiUmHWg.jpg",
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "661329",
+   "kind": "movie",
+   "name": "Riddled with Deceit: A Martha's Vineyard Mystery",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bcJhfQanCg6eCZuF95Vu6foeJin.jpg",
+   "genres": [
+    "Mystery",
+    "Drama",
+    "Crime",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "416417",
+   "kind": "movie",
+   "name": "Miss Marple: They Do It with Mirrors",
+   "year": 1992,
+   "poster": "https://image.tmdb.org/t/p/w342/dVsTv0I24Z3QHTCW6aXv9QzIyT0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fBwp5YvMxbH84kN21DN33E7cyYg.jpg",
+   "genres": [
+    "Mystery",
+    "Drama",
+    "Crime",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "829280",
+   "kind": "movie",
+   "name": "Enola Holmes 2",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rjlG7C5GZfXutoVoE3BJaYGUhk4.jpg",
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "14979",
+   "kind": "movie",
+   "name": "Thick as Thieves",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/4TOJiqayrIZQGtmmGjM3d7lp5gM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/de49MfZzcVWpBl84NJGxmwc9PgZ.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  }
+ ]
+}

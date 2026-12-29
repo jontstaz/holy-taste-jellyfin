@@ -1,0 +1,173 @@
+{
+ "tmdb_id": "2316",
+ "kind": "show",
+ "name": "The Office",
+ "year": 2005,
+ "overview": "A stand-in for what The Office is about. Here it would mention office, work, boss, friends. There is more to say on remake, salesman, mockumentary, family.",
+ "poster": "https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "office",
+  "work",
+  "boss",
+  "friends",
+  "remake",
+  "salesman",
+  "mockumentary",
+  "family",
+  "employer employee relationship",
+  "paper",
+  "sitcom",
+  "employment",
+  "workplace comedy",
+  "comedy",
+  "saleswoman",
+  "sales"
+ ],
+ "votes": 5867,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 106
+  },
+  {
+   "number": 1,
+   "episode_count": 6
+  },
+  {
+   "number": 2,
+   "episode_count": 22
+  },
+  {
+   "number": 3,
+   "episode_count": 23
+  },
+  {
+   "number": 4,
+   "episode_count": 14
+  },
+  {
+   "number": 5,
+   "episode_count": 26
+  },
+  {
+   "number": 6,
+   "episode_count": 24
+  },
+  {
+   "number": 7,
+   "episode_count": 24
+  },
+  {
+   "number": 8,
+   "episode_count": 24
+  },
+  {
+   "number": 9,
+   "episode_count": 23
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "2996",
+   "kind": "show",
+   "name": "The Office",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/oX2JKE1RzAONMbYlujHx0hRAJo1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9GWU1AyNqUYIUl1tU7CvXEHUVs9.jpg"
+  },
+  {
+   "tmdb_id": "110",
+   "kind": "show",
+   "name": "Less than Perfect",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/xKKV8RNURtXipLmxa26PfazWuYy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ipDqtcBJMZEpnPBwQjT6nIclcQE.jpg"
+  },
+  {
+   "tmdb_id": "62479",
+   "kind": "show",
+   "name": "W1A",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/dHnXjiXL9YCxRFlgUCVADAKq8AM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kmBwTyoI7yQ31iGKb0vJ0AREr0Q.jpg"
+  },
+  {
+   "tmdb_id": "2490",
+   "kind": "show",
+   "name": "The IT Crowd",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/qtxL0ZLAZN1nd0kOpcu8V32bsU4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eSgGtHV6Qk3QhV1fr2B66ykMIph.jpg"
+  },
+  {
+   "tmdb_id": "8592",
+   "kind": "show",
+   "name": "Parks and Recreation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v7FPlZuuwJZ6YwJggf3Jx5pZNAz.jpg"
+  },
+  {
+   "tmdb_id": "4608",
+   "kind": "show",
+   "name": "30 Rock",
+   "year": 2006,
+   "poster": "https://image.tmdb.org/t/p/w342/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cK5AbLFBY2JDoqEdVXk0697e2SV.jpg"
+  },
+  {
+   "tmdb_id": "4956",
+   "kind": "show",
+   "name": "Dilbert",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/oS6RTmGw0NueQbUiHGfIJ3QvbD0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xQAR02lSpL5dW0LXHLNrFM5b7Bq.jpg"
+  },
+  {
+   "tmdb_id": "4277",
+   "kind": "show",
+   "name": "Archie Bunker's Place",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/kjNp6j9XIfUtNrIJWOC9uzfvZN4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/azDlPDaWs0d7yxVA4Kr3ka8l2kE.jpg"
+  },
+  {
+   "tmdb_id": "971",
+   "kind": "show",
+   "name": "WKRP in Cincinnati",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/dP3eGvgzztqbSr73UDNLh0o35hS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w3ihDcCxjbVXPLUY1v4Dwb0OJzj.jpg"
+  },
+  {
+   "tmdb_id": "7777",
+   "kind": "show",
+   "name": "Better Off Ted",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/tvmafNGqMFA03fJcbUXxjgzSToX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mpUcBHfzKpSo72rwo2EaaGkeSX1.jpg"
+  },
+  {
+   "tmdb_id": "2962",
+   "kind": "show",
+   "name": "The Mary Tyler Moore Show",
+   "year": 1970,
+   "poster": "https://image.tmdb.org/t/p/w342/nFsgsmK7isjtdEVTL35mJEQZHuO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hiReFpcc4NZOZdbtyOYrcZ5vCv3.jpg"
+  },
+  {
+   "tmdb_id": "1558",
+   "kind": "show",
+   "name": "Home Improvement",
+   "year": 1991,
+   "poster": "https://image.tmdb.org/t/p/w342/aBBXL6YIYbUPBRAVYdEUW46oqsA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/w0s1EmnmgkBYMSqZIrYgbiRt3j6.jpg"
+  }
+ ]
+}

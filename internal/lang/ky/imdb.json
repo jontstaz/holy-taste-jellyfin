@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} добуш)",
+  "imdb.only.one": "IMDb {score}, азырынча {n} гана добуш",
+  "imdb.only.other": "IMDb {score}, азырынча {n} гана добуш",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, добуш аз",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

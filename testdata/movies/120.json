@@ -1,0 +1,254 @@
+{
+ "tmdb_id": "120",
+ "kind": "movie",
+ "name": "The Lord of the Rings: The Fellowship of the Ring",
+ "year": 2001,
+ "overview": "A stand-in for what The Lord of the Rings: The Fellowship of the Ring is about. Here it would mention based on novel or book, elves, dwarf, magic. There is more to say on obsession, bravery, castle, troll. Then come battle, demon, uncle nephew relationship, fantasy world. Here it would mention dark fantasy, journey, companionship, magical creature. There is more to say on live action and animation, hero's journey, wraith, sword and sorcery.",
+ "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+ "genres": [
+  "Adventure",
+  "Fantasy",
+  "Action"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "elves",
+  "dwarf",
+  "magic",
+  "obsession",
+  "bravery",
+  "castle",
+  "troll",
+  "battle",
+  "demon",
+  "uncle nephew relationship",
+  "fantasy world",
+  "dark fantasy",
+  "journey",
+  "companionship",
+  "magical creature",
+  "live action and animation",
+  "hero's journey",
+  "wraith",
+  "sword and sorcery",
+  "trekking",
+  "good versus evil",
+  "magical ring",
+  "tolkien",
+  "epic fantasy",
+  "epic",
+  "hobbit"
+ ],
+ "runtime_minutes": 179,
+ "status": "Released",
+ "score": 8.5,
+ "votes": 29253,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "119",
+  "name": "The Lord of the Rings Collection",
+  "parts": [
+   {
+    "tmdb_id": "120",
+    "kind": "movie",
+    "name": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "poster": "https://image.tmdb.org/t/p/w342/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Action"
+    ]
+   },
+   {
+    "tmdb_id": "121",
+    "kind": "movie",
+    "name": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "poster": "https://image.tmdb.org/t/p/w342/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Action"
+    ]
+   },
+   {
+    "tmdb_id": "122",
+    "kind": "movie",
+    "name": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "poster": "https://image.tmdb.org/t/p/w342/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Action"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "121",
+   "kind": "movie",
+   "name": "The Lord of the Rings: The Two Towers",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "122",
+   "kind": "movie",
+   "name": "The Lord of the Rings: The Return of the King",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "123",
+   "kind": "movie",
+   "name": "The Lord of the Rings",
+   "year": 1978,
+   "poster": "https://image.tmdb.org/t/p/w342/9DWamUNW6OV5U4iGvbXmAD1SHCS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x1iOj7itb8vu0eAmVw05zaiPY1H.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "49051",
+   "kind": "movie",
+   "name": "The Hobbit: An Unexpected Journey",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/e9XpCB9XoTSvek6O7PNvJMhSlIK.jpg",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "122917",
+   "kind": "movie",
+   "name": "The Hobbit: The Battle of the Five Armies",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/xT98tLqatZPQApyRmlPL12LtiWp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "57158",
+   "kind": "movie",
+   "name": "The Hobbit: The Desolation of Smaug",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5ZYxL6k4ZHrEmrFvmY4HZVzerxG.jpg",
+   "genres": [
+    "Fantasy",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "68735",
+   "kind": "movie",
+   "name": "Warcraft",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/eGi5aoxaZveqNLtE7BZJCuWwR3G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aTGvZ3F8QnAD8cPpJRaaqRRxFK6.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "411",
+   "kind": "movie",
+   "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "11188",
+   "kind": "movie",
+   "name": "Ring of the Nibelungs",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/jQEOhDR05dhGcRQA4TIGVs0Q46d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/275B5XWawsMRVErkjbfLkU5q2CH.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "763215",
+   "kind": "movie",
+   "name": "Damsel",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/AgHbB9DCE9aE57zkHjSmseszh6e.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/deLWkOLZmBNkm8p16igfapQyqeq.jpg",
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "8840",
+   "kind": "movie",
+   "name": "DragonHeart",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/tlA0OkSlAShVytfZ591kZBc4gwF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xbqluNfftDJtxDsqcpx9kKme4LF.jpg",
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "1729",
+   "kind": "movie",
+   "name": "The Forbidden Kingdom",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/z8chF1Z7hyuSVqLYTgElkQZh2VB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9a59H9qoAzMcj1NWurMgvg9iLaT.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  }
+ ]
+}

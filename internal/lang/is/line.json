@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Ekki er víst að síðasti smellurinn hafi vistast. Ýttu á „Halda áfram“ og athugaðu málið.",
+  "line.search_away": "Ekkert svar fékkst við leitinni. Reyndu aftur eftir smá stund.",
+  "line.search_off": "Slökkt er á sjónvarpsþáttum í HolyArrs.",
+  "line.search_off.movie": "Slökkt er á kvikmyndum í HolyArrs.",
+  "line.undo_late": "Annað hefur verið vistað síðan, svo ekki er lengur hægt að afturkalla þetta hér.",
+  "line.no_name": "Þáttur {id} á TMDB",
+  "line.no_name.movie": "Kvikmynd {id} á TMDB"
+}

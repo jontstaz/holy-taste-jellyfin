@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Your last click may not have been saved. Carry on and have a look.",
+  "line.search_away": "The search got no answer. Try again in a moment.",
+  "line.search_off": "Shows are switched off in HolyArrs.",
+  "line.search_off.movie": "Movies are switched off in HolyArrs.",
+  "line.undo_late": "Something else was saved since then, so this can't be undone here any more.",
+  "line.no_name": "Show {id} on TMDB",
+  "line.no_name.movie": "Movie {id} on TMDB"
+}

@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} (voĉoj: {votes})",
+  "imdb.only.one": "IMDb {score}, ĝis nun nur {n} voĉo",
+  "imdb.only.other": "IMDb {score}, ĝis nun nur {n} voĉoj",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, eta voĉaro",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

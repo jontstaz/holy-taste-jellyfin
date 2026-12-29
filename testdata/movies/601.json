@@ -1,0 +1,201 @@
+{
+ "tmdb_id": "601",
+ "kind": "movie",
+ "name": "E.T. the Extra-Terrestrial",
+ "year": 1982,
+ "overview": "A stand-in for what E.T. the Extra-Terrestrial is about. Here it would mention farewell, california, space marine, operation. There is more to say on flying saucer, nasa, homesickness, loss of loved one. Then come prosecution, halloween, alien, extraterrestrial. Here it would mention single mother, alien contact, homesick, empathy.",
+ "poster": "https://image.tmdb.org/t/p/w500/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+ "genres": [
+  "Adventure",
+  "Science Fiction",
+  "Family"
+ ],
+ "keywords": [
+  "farewell",
+  "california",
+  "space marine",
+  "operation",
+  "flying saucer",
+  "nasa",
+  "homesickness",
+  "loss of loved one",
+  "prosecution",
+  "halloween",
+  "alien",
+  "extraterrestrial",
+  "single mother",
+  "alien contact",
+  "homesick",
+  "empathy",
+  "alien friendship",
+  "child protagonist"
+ ],
+ "runtime_minutes": 115,
+ "status": "Released",
+ "score": 7.5,
+ "votes": 12572,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "10122",
+   "kind": "movie",
+   "name": "Flight of the Navigator",
+   "year": 1986,
+   "poster": "https://image.tmdb.org/t/p/w342/tdRgQWMximj0tL6OWu9kRTtePmI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i4f3rnvwY70SMsajTt3LIlmYdBf.jpg",
+   "genres": [
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "552524",
+   "kind": "movie",
+   "name": "Lilo & Stitch",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/ckQzKpQJO4ZQDCN5evdpKcfm7Ys.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+   "genres": [
+    "Family",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "238603",
+   "kind": "movie",
+   "name": "Earth to Echo",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/yiNPza51nLvVTWTB9q4ifzfUlml.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xqCU96foxW8w2dhaEhP3vr1Sx4R.jpg",
+   "genres": [
+    "Family",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1518204",
+   "kind": "movie",
+   "name": "Allen",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "687163",
+   "kind": "movie",
+   "name": "Project Hail Mary",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "157",
+   "kind": "movie",
+   "name": "Star Trek III: The Search for Spock",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/yqEj0oPfKBMCz7YcCARHDgH7VFm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hFXXFpqrD0tvZPhILN4uqtNZDpY.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "620705",
+   "kind": "movie",
+   "name": "Crater",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/n8ZpMwYT02XjpQHpSxn1eJw5Zpz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wUMDnvi1xa8iMEpRDVAXrcAtqus.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "840464",
+   "kind": "movie",
+   "name": "Greenland 2: Migration",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
+   "genres": [
+    "Adventure",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "152",
+   "kind": "movie",
+   "name": "Star Trek: The Motion Picture",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rPaOAtK6OpnHQ9r61WPM4WWNxaH.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "76600",
+   "kind": "movie",
+   "name": "Avatar: The Way of Water",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "193",
+   "kind": "movie",
+   "name": "Star Trek: Generations",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/wqU1XiJgvgJVrFCWjZEqat3icMT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mNdsbVuRdsyo8eitW2IBW2BWRkU.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "118340",
+   "kind": "movie",
+   "name": "Guardians of the Galaxy",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Adventure"
+   ]
+  }
+ ]
+}

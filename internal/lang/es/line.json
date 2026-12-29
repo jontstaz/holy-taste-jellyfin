@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Puede que tu último clic no se haya guardado. Pulsa «Continuar» y compruébalo.",
+  "line.search_away": "La búsqueda no ha respondido. Inténtalo de nuevo en un momento.",
+  "line.search_off": "Las series están desactivadas en HolyArrs.",
+  "line.search_off.movie": "Las películas están desactivadas en HolyArrs.",
+  "line.undo_late": "Desde entonces se ha guardado otra cosa, así que esto ya no se puede deshacer aquí.",
+  "line.no_name": "Serie {id} en TMDB",
+  "line.no_name.movie": "Película {id} en TMDB"
+}

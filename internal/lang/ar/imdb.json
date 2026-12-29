@@ -1,0 +1,12 @@
+{
+  "imdb.votes": "IMDb {score} (عدد الأصوات: {votes})",
+  "imdb.only.zero": "IMDb {score}، {n} صوت فقط حتى الآن",
+  "imdb.only.one": "IMDb {score}، صوت واحد فقط حتى الآن",
+  "imdb.only.two": "IMDb {score}، صوتان فقط حتى الآن",
+  "imdb.only.few": "IMDb {score}، {n} أصوات فقط حتى الآن",
+  "imdb.only.many": "IMDb {score}، {n} صوتًا فقط حتى الآن",
+  "imdb.only.other": "IMDb {score}، {n} صوت فقط حتى الآن",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}، أصوات قليلة",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

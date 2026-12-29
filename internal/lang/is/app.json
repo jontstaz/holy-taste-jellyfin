@@ -1,0 +1,20 @@
+{
+  "app.description": "Lærir hvað þú elskar og finnur meira af því fyrir þig.",
+  "app.recovered": "Vistuðu svörin þín skemmdust, svo {app} notaði afritið sem var tekið rétt á undan. Síðasta svarið gæti vantað.",
+  "app.lost": "Vistuðu svörin þín skemmdust svo mikið að ekki er hægt að laga þau, svo {app} byrjar upp á nýtt. Skemmdu skrárnar eru enn í gagnamöppunni.",
+  "app.trouble": "Þetta tókst ekki. Reyndu aftur.",
+  "app.carry_on": "Halda áfram",
+  "app.starting": "{app} leitar að þáttum sem þú gætir elskað.",
+  "app.starting.movie": "{app} leitar að kvikmyndum sem þú gætir elskað.",
+  "tab.you": "Fyrir þig",
+  "tab.want": "Langar að sjá",
+  "tab.mine": "Mínir þættir",
+  "tab.mine.movie": "Mínar kvikmyndir",
+  "side.label": "Sjónvarpsþættir eða kvikmyndir",
+  "side.show": "Sjónvarpsþættir",
+  "side.movie": "Kvikmyndir",
+  "kind.show": "Þáttur",
+  "kind.movie": "Kvikmynd",
+  "say.undo": "Afturkalla",
+  "say.close": "Loka"
+}

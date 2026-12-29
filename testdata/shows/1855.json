@@ -1,0 +1,179 @@
+{
+ "tmdb_id": "1855",
+ "kind": "show",
+ "name": "Star Trek: Voyager",
+ "year": 1995,
+ "overview": "A stand-in for what Star Trek: Voyager is about. Here it would mention time warp, spacecraft, hologram, space travel. There is more to say on galaxy, space, alien, alien planet.",
+ "poster": "https://image.tmdb.org/t/p/w500/gNS5tRSG3UlXodCxznKKOKweqxh.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/7YFranrnnIcCrgsLYQsoq8aE3Ir.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Drama",
+  "Action & Adventure"
+ ],
+ "keywords": [
+  "time warp",
+  "spacecraft",
+  "hologram",
+  "space travel",
+  "galaxy",
+  "space",
+  "alien",
+  "alien planet",
+  "mission",
+  "alien contact",
+  "space opera",
+  "speculative",
+  "trapped in space",
+  "meditative",
+  "distant  planet",
+  "philosophical",
+  "imaginative",
+  "spaceship",
+  "introspective",
+  "serious",
+  "exciting",
+  "hilarious",
+  "adventure",
+  "bold",
+  "compassionate",
+  "complicated",
+  "empathetic",
+  "optimistic"
+ ],
+ "votes": 1211,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 90
+  },
+  {
+   "number": 1,
+   "episode_count": 15
+  },
+  {
+   "number": 2,
+   "episode_count": 26
+  },
+  {
+   "number": 3,
+   "episode_count": 26
+  },
+  {
+   "number": 4,
+   "episode_count": 26
+  },
+  {
+   "number": 5,
+   "episode_count": 25
+  },
+  {
+   "number": 6,
+   "episode_count": 26
+  },
+  {
+   "number": 7,
+   "episode_count": 24
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "253",
+   "kind": "show",
+   "name": "Star Trek",
+   "year": 1966,
+   "poster": "https://image.tmdb.org/t/p/w342/f2wbC7fxiOJqzTb6HPr4N6bsjLF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ywK4VrR7vL56mDGXDLMtFypwqA8.jpg"
+  },
+  {
+   "tmdb_id": "121",
+   "kind": "show",
+   "name": "Doctor Who",
+   "year": 1963,
+   "poster": "https://image.tmdb.org/t/p/w342/xinqAmYrZ1TEwowcQhgTkZVtVE0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8VWgyQjExeMgeg6Qzv6agduMU1A.jpg"
+  },
+  {
+   "tmdb_id": "655",
+   "kind": "show",
+   "name": "Star Trek: The Next Generation",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/vkLzXddgUKH5VcpnYiRzpJFrZhz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qmliLoo6GVheM2FihatlAXxCKyF.jpg"
+  },
+  {
+   "tmdb_id": "103516",
+   "kind": "show",
+   "name": "Star Trek: Strange New Worlds",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fZJs6xgU9dqIg9phIXjZAZOInzy.jpg"
+  },
+  {
+   "tmdb_id": "314",
+   "kind": "show",
+   "name": "Star Trek: Enterprise",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/tsbBTABtNgu0ycsFpnIhiQ5woOM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gH5HQbMsSfPc0R41JYTefjB7klZ.jpg"
+  },
+  {
+   "tmdb_id": "580",
+   "kind": "show",
+   "name": "Star Trek: Deep Space Nine",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/vE6138ykaEXQkCSEHyuBIgfGlUZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cm3srKkyVn8zUK40ox8ZNjRJRdE.jpg"
+  },
+  {
+   "tmdb_id": "4271",
+   "kind": "show",
+   "name": "Farscape",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/fCJx7cCXKOEkmCVIIyP8qk0Pb7Y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uo4wPlubpUwjlLm39PF8BxXCqLm.jpg"
+  },
+  {
+   "tmdb_id": "1437",
+   "kind": "show",
+   "name": "Firefly",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/te4VJNMipsFQofCkiytuyswGDlV.jpg"
+  },
+  {
+   "tmdb_id": "6357",
+   "kind": "show",
+   "name": "The Twilight Zone",
+   "year": 1959,
+   "poster": "https://image.tmdb.org/t/p/w342/7uY4pCOxbEdv4M8jTE4uMPVoSIW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zAgcM7zwWAVOIT9dMMzQx7e4vdX.jpg"
+  },
+  {
+   "tmdb_id": "60554",
+   "kind": "show",
+   "name": "Star Wars Rebels",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/eLrScs6Bs26JMcS8hiZhf7YRROr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8BNjxMJMFp0BgqMh4PyuwZMXxh1.jpg"
+  },
+  {
+   "tmdb_id": "3137",
+   "kind": "show",
+   "name": "Babylon 5",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/igMma1RWBO1dhCFFKqpKnvJGqMn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ymdCZck7hy7EDxUTR4Uq1MisfyX.jpg"
+  },
+  {
+   "tmdb_id": "1992",
+   "kind": "show",
+   "name": "Star Trek",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/kvWG0bsLVQt23gZO6DI1mPosLxZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vmcng2XQ2PoTAOB2b4Axh7Wmmjj.jpg"
+  }
+ ]
+}

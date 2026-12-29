@@ -1,0 +1,9 @@
+{
+  "who.title": "Kuka katsoo?",
+  "who.about": "Jokaisella täällä on oma sivunsa. Avaa omasi napauttamalla nimeäsi.",
+  "who.again": "Kaksi näistä sivuista avattiin samalla hetkellä, joten {app} ei tiedä varmasti, kumpi on sinun. Napauta nimeäsi vielä kerran.",
+  "who.not_you": "Väärä henkilö?",
+  "who.missing": "Puuttuuko nimesi listalta? Avaa tämä sivu hetken päästä uudelleen.",
+  "who.unknown": "Kysy tämän palvelimen omistajalta",
+  "who.no_names": "HolyArrs ei antanut tämän palvelimen käyttäjien nimiä, joten {app} ei voi tietää, kuka olet. Yritä hetken päästä uudelleen. Jos se ei auta, omistaja voi selvittää asiaa."
+}

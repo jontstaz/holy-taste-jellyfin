@@ -1,0 +1,20 @@
+{
+  "app.description": "Aprende qué te encanta y encuentra más para ti.",
+  "app.recovered": "Tus respuestas guardadas estaban dañadas, así que {app} volvió a la copia anterior. Puede que falte la última respuesta.",
+  "app.lost": "Tus respuestas guardadas se dañaron sin remedio, así que {app} empieza de cero. Los archivos dañados siguen en su carpeta de datos.",
+  "app.trouble": "No funcionó. Inténtalo de nuevo.",
+  "app.carry_on": "Continuar",
+  "app.starting": "{app} está buscando series que te pueden encantar.",
+  "app.starting.movie": "{app} está buscando películas que te pueden encantar.",
+  "tab.you": "Para ti",
+  "tab.want": "Quiero ver",
+  "tab.mine": "Mis series",
+  "tab.mine.movie": "Mis películas",
+  "side.label": "Series o películas",
+  "side.show": "Series",
+  "side.movie": "Películas",
+  "kind.show": "Serie",
+  "kind.movie": "Película",
+  "say.undo": "Deshacer",
+  "say.close": "Cerrar"
+}

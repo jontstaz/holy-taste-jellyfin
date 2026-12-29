@@ -1,0 +1,20 @@
+{
+  "app.description": "Mengenali apa yang anda sangat suka, dan mencari lebih banyak lagi untuk anda.",
+  "app.recovered": "Jawapan anda yang disimpan telah rosak, jadi {app} kembali kepada salinan sejurus sebelum itu. Jawapan terakhir mungkin tiada.",
+  "app.lost": "Jawapan anda yang disimpan rosak dan tidak dapat dibaiki, jadi {app} bermula semula. Fail yang rosak masih ada dalam folder datanya.",
+  "app.trouble": "Tidak berjaya. Cuba lagi.",
+  "app.carry_on": "Teruskan",
+  "app.starting": "{app} sedang mencari siri yang mungkin anda sangat suka.",
+  "app.starting.movie": "{app} sedang mencari filem yang mungkin anda sangat suka.",
+  "tab.you": "Untuk anda",
+  "tab.want": "Mahu tonton",
+  "tab.mine": "Siri saya",
+  "tab.mine.movie": "Filem saya",
+  "side.label": "Siri TV atau filem",
+  "side.show": "Siri TV",
+  "side.movie": "Filem",
+  "kind.show": "Siri",
+  "kind.movie": "Filem",
+  "say.undo": "Buat asal",
+  "say.close": "Tutup"
+}

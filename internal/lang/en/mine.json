@@ -1,0 +1,10 @@
+{
+  "mine.find": "Find a show you've seen", "mine.find.movie": "Find a movie you've seen",
+  "mine.all": "All", "mine.unrated": "Not rated", "mine.loved": "Loved", "mine.liked": "Liked", "mine.disliked": "Didn't like", "mine.not_for_me": "Not for me",
+  "mine.is.unrated": "Not rated yet", "mine.is.loved": "Loved", "mine.is.liked": "Liked", "mine.is.disliked": "Didn't like", "mine.is.dropped": "Dropped", "mine.is.not_for_me": "Not for me",
+  "mine.empty": "Nothing here yet. Search above for a show you've seen.", "mine.empty.movie": "Nothing here yet. Search above for a movie you've seen.", "mine.searching": "Looking for more shows...", "mine.searching.movie": "Looking for more movies...", "mine.none": "No show found.", "mine.none.movie": "No movie found.", "mine.found.one": "{n} show found.", "mine.found.other": "{n} shows found.", "mine.found.movie.one": "{n} movie found.", "mine.found.movie.other": "{n} movies found.", "mine.others": "Not in your shows yet", "mine.others.movie": "Not in your movies yet",
+  "mine.watched.one": "You watched {seen} of {n} episode", "mine.watched.other": "You watched {seen} of {n} episodes", "mine.watched_it": "You watched it", "mine.binged": "You binged this", "mine.from_episodes": "From your episode ratings",
+  "mine.never": "You said this isn't for you, so it's never suggested.", "mine.again": "Suggest it again", "mine.back": "This can be suggested again.",
+  "mine.saved": "Saved", "mine.cleared": "Rating removed", "mine.retry": "Try again",
+  "mine.plex_ok": "Plex is up to date", "mine.plex_new": "Plex is not checked yet", "mine.plex_off": "Plex is not connected"
+}

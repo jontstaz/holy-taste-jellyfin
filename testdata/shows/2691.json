@@ -1,0 +1,182 @@
+{
+ "tmdb_id": "2691",
+ "kind": "show",
+ "name": "Two and a Half Men",
+ "year": 2003,
+ "overview": "A stand-in for what Two and a Half Men is about. Here it would mention sibling relationship, california, composer, roommates. There is more to say on evil mother, malibu, advertising, drinking.",
+ "poster": "https://image.tmdb.org/t/p/w500/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
+ "genres": [
+  "Comedy"
+ ],
+ "keywords": [
+  "sibling relationship",
+  "california",
+  "composer",
+  "roommates",
+  "evil mother",
+  "malibu",
+  "advertising",
+  "drinking",
+  "beach house",
+  "family conflict",
+  "sitcom",
+  "living with sibling",
+  "rich brother"
+ ],
+ "votes": 3902,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 41
+  },
+  {
+   "number": 1,
+   "episode_count": 24
+  },
+  {
+   "number": 2,
+   "episode_count": 24
+  },
+  {
+   "number": 3,
+   "episode_count": 24
+  },
+  {
+   "number": 4,
+   "episode_count": 24
+  },
+  {
+   "number": 5,
+   "episode_count": 19
+  },
+  {
+   "number": 6,
+   "episode_count": 24
+  },
+  {
+   "number": 7,
+   "episode_count": 22
+  },
+  {
+   "number": 8,
+   "episode_count": 16
+  },
+  {
+   "number": 9,
+   "episode_count": 24
+  },
+  {
+   "number": 10,
+   "episode_count": 23
+  },
+  {
+   "number": 11,
+   "episode_count": 22
+  },
+  {
+   "number": 12,
+   "episode_count": 16
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "85519",
+   "kind": "show",
+   "name": "The Other Two",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/ApxMECghkUmVVNugyrIu1skZbKH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/A9viBPeA6GRN8cdFnUIOZUv4KuW.jpg"
+  },
+  {
+   "tmdb_id": "18202",
+   "kind": "show",
+   "name": "Cougar Town",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/oIRB1s2pXir3bIsJG5hGTTu9C3w.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xhsb33U6yTkKimzAVVrJTLd3pfS.jpg"
+  },
+  {
+   "tmdb_id": "62019",
+   "kind": "show",
+   "name": "Uncle",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/7PHBo0lxDOy48ZlGWk5fdOdMCdR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nIhIyk6nz4sx4w7PRsgN98SqURT.jpg"
+  },
+  {
+   "tmdb_id": "64043",
+   "kind": "show",
+   "name": "Casual",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/wWxTA0T98HRaIqP01iQtuY9QlOC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bJfLBmMBVitfEqrSi29CNoBVz0z.jpg"
+  },
+  {
+   "tmdb_id": "243316",
+   "kind": "show",
+   "name": "The Four Seasons",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/w09XeYl096pwES8riRMZwEA9rnh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xJATsbyFLf4LMtJBOco08RNxqPE.jpg"
+  },
+  {
+   "tmdb_id": "64551",
+   "kind": "show",
+   "name": "Baskets",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/kkbttiaCH1brriYAoBFVvNHHOcn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jHh3HpkESZVKi9pCMt5GFaC4uXx.jpg"
+  },
+  {
+   "tmdb_id": "260458",
+   "kind": "show",
+   "name": "Adults",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/h8GrwttOjjQEoQJ72W9ugkyIVaB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/plx2cifejzcbGPYDtpsYS2mpajB.jpg"
+  },
+  {
+   "tmdb_id": "2710",
+   "kind": "show",
+   "name": "It's Always Sunny in Philadelphia",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/265v8OtLO4h8XgJu5eDRpJdf9e0.jpg"
+  },
+  {
+   "tmdb_id": "43275",
+   "kind": "show",
+   "name": "Ben and Kate",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/uhzXOjujMk1c0Olp3Cha9lpNB4v.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iafquqqaZLl79yaOOKlbeD5sd3c.jpg"
+  },
+  {
+   "tmdb_id": "1088",
+   "kind": "show",
+   "name": "Dream On",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/8aiG4OUBXj5yMFrBIpYIXMtxCJv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oLrKqDLFdAdbNe2KurNBDDtrE6d.jpg"
+  },
+  {
+   "tmdb_id": "4546",
+   "kind": "show",
+   "name": "Curb Your Enthusiasm",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/pjRRB1NCFJzCb0euvpia4rKDov1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u98PeujOJCXCowph9mxRzo9Nw1s.jpg"
+  },
+  {
+   "tmdb_id": "51345",
+   "kind": "show",
+   "name": "Undateable",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/4f8ZWo6ROu0zs1OtqRVAZ9SzbzZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/e9UiAUMrhjZ9wh4lxzvXCBFzar6.jpg"
+  }
+ ]
+}

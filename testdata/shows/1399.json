@@ -1,0 +1,161 @@
+{
+ "tmdb_id": "1399",
+ "kind": "show",
+ "name": "Game of Thrones",
+ "year": 2011,
+ "overview": "A stand-in for what Game of Thrones is about. Here it would mention based on novel or book, kingdom, dragon, king. There is more to say on intrigue, fantasy world, based on novel or book, kingdom. Then come dragon, king, intrigue, fantasy world. Here it would mention based on novel or book, kingdom, dragon, king. There is more to say on intrigue, fantasy world, based on novel or book, kingdom.",
+ "poster": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Drama",
+  "Action & Adventure"
+ ],
+ "keywords": [
+  "based on novel or book",
+  "kingdom",
+  "dragon",
+  "king",
+  "intrigue",
+  "fantasy world"
+ ],
+ "votes": 28439,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 300
+  },
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  },
+  {
+   "number": 4,
+   "episode_count": 10
+  },
+  {
+   "number": 5,
+   "episode_count": 10
+  },
+  {
+   "number": 6,
+   "episode_count": 10
+  },
+  {
+   "number": 7,
+   "episode_count": 7
+  },
+  {
+   "number": 8,
+   "episode_count": 6
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "94997",
+   "kind": "show",
+   "name": "House of the Dragon",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg"
+  },
+  {
+   "tmdb_id": "7704",
+   "kind": "show",
+   "name": "Legend of the Seeker",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/ibclBUwEjsvfi8hpdO2i9jdOMUI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4XKzTeqiZOvmvs8iSh6GK4l3Hii.jpg"
+  },
+  {
+   "tmdb_id": "71912",
+   "kind": "show",
+   "name": "The Witcher",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/AoGsDM02UVt0npBA8OvpDcZbaMi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/foGkPxpw9h8zln81j63mix5B7m8.jpg"
+  },
+  {
+   "tmdb_id": "62417",
+   "kind": "show",
+   "name": "Emerald City",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/xjJSsAMd1kQrIslv4qHSMyGx9UT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8mlPjKqMROLwpuuvKb0qXIFXAwf.jpg"
+  },
+  {
+   "tmdb_id": "71914",
+   "kind": "show",
+   "name": "The Wheel of Time",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/ihBi24EIr5kwAeY2PqmsgAcCj4n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1P3QtW1IkivqDrKbbwuR0zCYIf8.jpg"
+  },
+  {
+   "tmdb_id": "90228",
+   "kind": "show",
+   "name": "Dune: Prophecy",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/oWVohNsxkxA3u92EzRo8fTuXIS0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lBoHzOgft2QfpjkVVvZCqeM4ttT.jpg"
+  },
+  {
+   "tmdb_id": "63333",
+   "kind": "show",
+   "name": "The Last Kingdom",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg"
+  },
+  {
+   "tmdb_id": "85273",
+   "kind": "show",
+   "name": "NOS4A2",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/gnosVTTRTCqooJuipwU6C0bgOGf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/enRS7bE43q7VmurYqlyroOeZLGa.jpg"
+  },
+  {
+   "tmdb_id": "76479",
+   "kind": "show",
+   "name": "The Boys",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg"
+  },
+  {
+   "tmdb_id": "128839",
+   "kind": "show",
+   "name": "La Brea",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/wEo5pzSZ3MF4EzNvY2R1OZNX266.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qhaPuyznsxb13wSQbpqSDqtNuX8.jpg"
+  },
+  {
+   "tmdb_id": "106541",
+   "kind": "show",
+   "name": "The Witcher: Blood Origin",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/vpfJK9F0UJNcAIIeC42oJyKMnZQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hoVuI69nygLQBJ4FqgRKnukDeKt.jpg"
+  },
+  {
+   "tmdb_id": "224372",
+   "kind": "show",
+   "name": "A Knight of the Seven Kingdoms",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg"
+  }
+ ]
+}

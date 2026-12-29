@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} (voturi: {votes})",
+  "imdb.only.one": "IMDb {score}, doar un vot deocamdată",
+  "imdb.only.few": "IMDb {score}, doar {n} voturi deocamdată",
+  "imdb.only.other": "IMDb {score}, doar {n} de voturi deocamdată",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, puține note",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

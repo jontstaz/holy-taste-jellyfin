@@ -1,0 +1,254 @@
+{
+ "tmdb_id": "165",
+ "kind": "movie",
+ "name": "Back to the Future Part II",
+ "year": 1989,
+ "overview": "A stand-in for what Back to the Future Part II is about. Here it would mention flying car, skateboarding, car race, lightning. There is more to say on guitar, inventor, time travel, diner. Then come car crash, sequel, alternate history, thunderstorm. Here it would mention tunnel, high school dance, angry, kids. There is more to say on hoverboard, 2010s, lighthearted, enthusiastic.",
+ "poster": "https://image.tmdb.org/t/p/w500/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/w6tPctxWAsHoQXeKxxNOT6lYKpx.jpg",
+ "genres": [
+  "Adventure",
+  "Comedy",
+  "Science Fiction"
+ ],
+ "keywords": [
+  "flying car",
+  "skateboarding",
+  "car race",
+  "lightning",
+  "guitar",
+  "inventor",
+  "time travel",
+  "diner",
+  "car crash",
+  "sequel",
+  "alternate history",
+  "thunderstorm",
+  "tunnel",
+  "high school dance",
+  "angry",
+  "kids",
+  "hoverboard",
+  "2010s",
+  "lighthearted",
+  "enthusiastic"
+ ],
+ "runtime_minutes": 108,
+ "status": "Released",
+ "score": 7.8,
+ "votes": 14709,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "264",
+  "name": "Back to the Future Collection",
+  "parts": [
+   {
+    "tmdb_id": "105",
+    "kind": "movie",
+    "name": "Back to the Future",
+    "year": 1985,
+    "poster": "https://image.tmdb.org/t/p/w342/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "165",
+    "kind": "movie",
+    "name": "Back to the Future Part II",
+    "year": 1989,
+    "poster": "https://image.tmdb.org/t/p/w342/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/w6tPctxWAsHoQXeKxxNOT6lYKpx.jpg",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Science Fiction"
+    ]
+   },
+   {
+    "tmdb_id": "196",
+    "kind": "movie",
+    "name": "Back to the Future Part III",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w342/crzoVQnMzIrRfHtQw0tLBirNfVg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/AtF7TESJEMmImBRUj9Z7HmW2ZH0.jpg",
+    "genres": [
+     "Comedy",
+     "Science Fiction",
+     "Western"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "105",
+   "kind": "movie",
+   "name": "Back to the Future",
+   "year": 1985,
+   "poster": "https://image.tmdb.org/t/p/w342/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "696806",
+   "kind": "movie",
+   "name": "The Adam Project",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ewUqXnwiRLhgmGhuksOdLgh49Ch.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "1267",
+   "kind": "movie",
+   "name": "Meet the Robinsons",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/naya0zF4kT401Sx15AtwB9vpcJr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/AsWuvFnzgmG6kZMIpJO7HZpvYRB.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "354857",
+   "kind": "movie",
+   "name": "Regular Show: The Movie",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/p44RoW4naoE1nlSGOqqT0J2pc09.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/An1FS6Baec7uogTcQyEYqruYAtM.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "41154",
+   "kind": "movie",
+   "name": "Men in Black 3",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/90DdoEStzeObs96fsYf4GG544iN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5AhpUb8CAP0jZ4Wrn7AsRUYjZxB.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1498",
+   "kind": "movie",
+   "name": "Teenage Mutant Ninja Turtles",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/shfAU6xIIEAEtsloIT3n9Fscz2E.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yeseBygV4Ha5wqCiWgxuH8uBUoF.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "14821",
+   "kind": "movie",
+   "name": "Escape to Witch Mountain",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/cXicoCiCfO6FDfv6ozwcfQCnhVW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3m45wVVHCX6iIKFHG6NBd3TkRHZ.jpg",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "49013",
+   "kind": "movie",
+   "name": "Cars 2",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/robYRZk9LxJTwD7GlZCginji5k.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "428078",
+   "kind": "movie",
+   "name": "Mortal Engines",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/gLhYg9NIvIPKVRTtvzCWnp1qJWG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rm2oMykm5nX6SzXFr7TGHkO6r8Z.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "280217",
+   "kind": "movie",
+   "name": "The Lego Movie 2: The Second Part",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/QTESAsBVZwjtGJNDP7utiGV37z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2U2h8PpsaWn90jdtyG0tu9ZxttZ.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "1148365",
+   "kind": "movie",
+   "name": "Matchbox the Movie",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "11708",
+   "kind": "movie",
+   "name": "Chitty Chitty Bang Bang",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/wJ62FzGeCAs6PjCIK1as6xzdIY5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vOl8p3u3MKjACtpTn6CV3BB7HY.jpg",
+   "genres": [
+    "Family",
+    "Adventure",
+    "Fantasy",
+    "Comedy"
+   ]
+  }
+ ]
+}

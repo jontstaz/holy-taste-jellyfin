@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "最後の操作が保存されていないかもしれません。「続ける」を押して確認してください。",
+  "line.search_away": "検索の応答がありませんでした。しばらくしてからもう一度お試しください。",
+  "line.search_off": "HolyArrs で TV 番組がオフになっています。",
+  "line.search_off.movie": "HolyArrs で映画がオフになっています。",
+  "line.undo_late": "その後に別の内容が保存されたため、ここではもう元に戻せません。",
+  "line.no_name": "TMDB の番組 {id}",
+  "line.no_name.movie": "TMDB の映画 {id}"
+}

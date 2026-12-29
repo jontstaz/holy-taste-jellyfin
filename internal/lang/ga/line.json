@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Seans nár sábháladh an rud deireanach a bhrúigh tú. Brúigh “Lean ort” agus féach.",
+  "line.search_away": "Ní bhfuarthas freagra ar an gcuardach. Triail arís i gceann nóiméid.",
+  "line.search_off": "Tá cláir theilifíse múchta i HolyArrs.",
+  "line.search_off.movie": "Tá scannáin múchta i HolyArrs.",
+  "line.undo_late": "Sábháladh rud éigin eile ó shin, mar sin ní féidir é seo a aisiompú anseo a thuilleadh.",
+  "line.no_name": "Clár {id} ar TMDB",
+  "line.no_name.movie": "Scannán {id} ar TMDB"
+}

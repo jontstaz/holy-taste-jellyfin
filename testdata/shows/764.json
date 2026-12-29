@@ -1,0 +1,235 @@
+{
+ "tmdb_id": "764",
+ "kind": "show",
+ "name": "Midsomer Murders",
+ "year": 1997,
+ "overview": "A stand-in for what Midsomer Murders is about. Here it would mention england, murder, police detective, murder investigation. There is more to say on police inspector, midsomer, amused, cosy crime. Then come england, murder, police detective, murder investigation.",
+ "poster": "https://image.tmdb.org/t/p/w500/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Mystery"
+ ],
+ "keywords": [
+  "england",
+  "murder",
+  "police detective",
+  "murder investigation",
+  "police inspector",
+  "midsomer",
+  "amused",
+  "cosy crime"
+ ],
+ "votes": 394,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 1
+  },
+  {
+   "number": 1,
+   "episode_count": 5
+  },
+  {
+   "number": 2,
+   "episode_count": 4
+  },
+  {
+   "number": 3,
+   "episode_count": 4
+  },
+  {
+   "number": 4,
+   "episode_count": 6
+  },
+  {
+   "number": 5,
+   "episode_count": 4
+  },
+  {
+   "number": 6,
+   "episode_count": 5
+  },
+  {
+   "number": 7,
+   "episode_count": 6
+  },
+  {
+   "number": 8,
+   "episode_count": 9
+  },
+  {
+   "number": 9,
+   "episode_count": 8
+  },
+  {
+   "number": 10,
+   "episode_count": 8
+  },
+  {
+   "number": 11,
+   "episode_count": 7
+  },
+  {
+   "number": 12,
+   "episode_count": 7
+  },
+  {
+   "number": 13,
+   "episode_count": 8
+  },
+  {
+   "number": 14,
+   "episode_count": 8
+  },
+  {
+   "number": 15,
+   "episode_count": 6
+  },
+  {
+   "number": 16,
+   "episode_count": 5
+  },
+  {
+   "number": 17,
+   "episode_count": 4
+  },
+  {
+   "number": 18,
+   "episode_count": 6
+  },
+  {
+   "number": 19,
+   "episode_count": 6
+  },
+  {
+   "number": 20,
+   "episode_count": 6
+  },
+  {
+   "number": 21,
+   "episode_count": 4
+  },
+  {
+   "number": 22,
+   "episode_count": 6
+  },
+  {
+   "number": 23,
+   "episode_count": 4
+  },
+  {
+   "number": 24,
+   "episode_count": 4
+  },
+  {
+   "number": 25,
+   "episode_count": 4
+  },
+  {
+   "number": 26,
+   "episode_count": 4
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "39185",
+   "kind": "show",
+   "name": "Vera",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/yeYImRVVEX6LM2151oEkmNUKLVR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wR5x19DbeD2FiwU2fbYvXVtx1we.jpg"
+  },
+  {
+   "tmdb_id": "2343",
+   "kind": "show",
+   "name": "Lewis",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/etyCA64joFB2jGJFWZPUYczVbvf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hpEz9LVpzXTV6o1ZVi120WyTQSJ.jpg"
+  },
+  {
+   "tmdb_id": "1167",
+   "kind": "show",
+   "name": "The Inspector Lynley Mysteries",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/d68bISjO6e6cOtgeygJO471FUIh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bWTk5MoSYmtr34EQWXsEAFBeNiS.jpg"
+  },
+  {
+   "tmdb_id": "3216",
+   "kind": "show",
+   "name": "Baretta",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wixjwQv8aPfIwbc7euj0fPPsMjT.jpg"
+  },
+  {
+   "tmdb_id": "6204",
+   "kind": "show",
+   "name": "Murphy's Law",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/ujGg6IKiEoE5aqkddHepSWPfqXb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wVA9YbKbH7qbSpsESHoUXJVWRO0.jpg"
+  },
+  {
+   "tmdb_id": "33091",
+   "kind": "show",
+   "name": "The Glades",
+   "year": 2010,
+   "poster": "https://image.tmdb.org/t/p/w342/44mkq0KpOngpJSs22m0LdP37Jpp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kcl9SVzvtMJCGwx5PD1x04Ijnw7.jpg"
+  },
+  {
+   "tmdb_id": "61457",
+   "kind": "show",
+   "name": "Grantchester",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/5Itrb1x7OiA5A0XUreRuevR1hA6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gBdiLRV3OZLfpsLHTsYKzPMFe5q.jpg"
+  },
+  {
+   "tmdb_id": "61565",
+   "kind": "show",
+   "name": "The Brokenwood Mysteries",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/eWrrFMrBjZXtpXJzAtDz7MfoEQB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eUr4FdIkP2fgyrnH76Xb1OTxbwk.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "790",
+   "kind": "show",
+   "name": "Agatha Christie's Poirot",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg"
+  },
+  {
+   "tmdb_id": "93168",
+   "kind": "show",
+   "name": "A Confession",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/6c6q8m5PCiXv3TlxmM0vIcLylb0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9TyOYxzQr0SOmruw2i9F4vb1wXW.jpg"
+  },
+  {
+   "tmdb_id": "45194",
+   "kind": "show",
+   "name": "Dragnet",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/tvozcbojiCAHIFar7kdaGfwSWew.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/k7w3VSy1F4pW5HeoZjk2wn73AXS.jpg"
+  }
+ ]
+}

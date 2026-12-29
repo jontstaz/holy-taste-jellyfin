@@ -1,0 +1,169 @@
+{
+ "tmdb_id": "44264",
+ "kind": "show",
+ "name": "Endeavour",
+ "year": 2013,
+ "overview": "A stand-in for what Endeavour is about. Here it would mention detective, melancholy, police, oxford. There is more to say on prequel, period drama, nostalgic, 1960s.",
+ "poster": "https://image.tmdb.org/t/p/w500/suX3F5e8XN9emrb52CQSwt2mRwx.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/2qhLtfvE4wlBxTVECT90xxYCX8d.jpg",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Mystery"
+ ],
+ "keywords": [
+  "detective",
+  "melancholy",
+  "police",
+  "oxford",
+  "prequel",
+  "period drama",
+  "nostalgic",
+  "1960s",
+  "reflective",
+  "didactic"
+ ],
+ "votes": 303,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 3
+  },
+  {
+   "number": 1,
+   "episode_count": 4
+  },
+  {
+   "number": 2,
+   "episode_count": 4
+  },
+  {
+   "number": 3,
+   "episode_count": 4
+  },
+  {
+   "number": 4,
+   "episode_count": 4
+  },
+  {
+   "number": 5,
+   "episode_count": 6
+  },
+  {
+   "number": 6,
+   "episode_count": 4
+  },
+  {
+   "number": 7,
+   "episode_count": 3
+  },
+  {
+   "number": 8,
+   "episode_count": 3
+  },
+  {
+   "number": 9,
+   "episode_count": 3
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "3216",
+   "kind": "show",
+   "name": "Baretta",
+   "year": 1975,
+   "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wixjwQv8aPfIwbc7euj0fPPsMjT.jpg"
+  },
+  {
+   "tmdb_id": "2343",
+   "kind": "show",
+   "name": "Lewis",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/etyCA64joFB2jGJFWZPUYczVbvf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hpEz9LVpzXTV6o1ZVi120WyTQSJ.jpg"
+  },
+  {
+   "tmdb_id": "13266",
+   "kind": "show",
+   "name": "Inspector George Gently",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/3xfuZKWVxNnXhL8C6wVSnfM9Uj9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1P6x7gNgnFvlZTcRIak0HQadZbx.jpg"
+  },
+  {
+   "tmdb_id": "6204",
+   "kind": "show",
+   "name": "Murphy's Law",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/ujGg6IKiEoE5aqkddHepSWPfqXb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wVA9YbKbH7qbSpsESHoUXJVWRO0.jpg"
+  },
+  {
+   "tmdb_id": "790",
+   "kind": "show",
+   "name": "Agatha Christie's Poirot",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg"
+  },
+  {
+   "tmdb_id": "587",
+   "kind": "show",
+   "name": "Barnaby Jones",
+   "year": 1973,
+   "poster": "https://image.tmdb.org/t/p/w342/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wofevfOdZrHPqFnhZTkHHV25IOO.jpg"
+  },
+  {
+   "tmdb_id": "61457",
+   "kind": "show",
+   "name": "Grantchester",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/5Itrb1x7OiA5A0XUreRuevR1hA6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gBdiLRV3OZLfpsLHTsYKzPMFe5q.jpg"
+  },
+  {
+   "tmdb_id": "241549",
+   "kind": "show",
+   "name": "Murder in a Small Town",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5puZfo53LmwAkqOGObg59X3qmC7.jpg"
+  },
+  {
+   "tmdb_id": "1167",
+   "kind": "show",
+   "name": "The Inspector Lynley Mysteries",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/d68bISjO6e6cOtgeygJO471FUIh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bWTk5MoSYmtr34EQWXsEAFBeNiS.jpg"
+  },
+  {
+   "tmdb_id": "764",
+   "kind": "show",
+   "name": "Midsomer Murders",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg"
+  },
+  {
+   "tmdb_id": "4464",
+   "kind": "show",
+   "name": "Homicide: Life on the Street",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sEkUddzvrgRd70o28aRiZdwdq2p.jpg"
+  },
+  {
+   "tmdb_id": "4582",
+   "kind": "show",
+   "name": "Ironside",
+   "year": 1967,
+   "poster": "https://image.tmdb.org/t/p/w342/Fu9Sv0pQ0s89uWwwXcaG0kiNW7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7lYBvjfgrguOUgnS9NrpysHtaCq.jpg"
+  }
+ ]
+}

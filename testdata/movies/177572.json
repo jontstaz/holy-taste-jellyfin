@@ -1,0 +1,226 @@
+{
+ "tmdb_id": "177572",
+ "kind": "movie",
+ "name": "Big Hero 6",
+ "year": 2014,
+ "overview": "A stand-in for what Big Hero 6 is about. Here it would mention friendship, martial arts, hero, sibling relationship. There is more to say on san francisco, california, superhero, talent, cartoon.",
+ "poster": "https://image.tmdb.org/t/p/w500/2mxS4wUimwlLmI1xp6QW6NSU361.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
+ "genres": [
+  "Adventure",
+  "Family",
+  "Animation",
+  "Action",
+  "Comedy"
+ ],
+ "keywords": [
+  "friendship",
+  "martial arts",
+  "hero",
+  "sibling relationship",
+  "san francisco, california",
+  "superhero",
+  "talent",
+  "cartoon",
+  "villain",
+  "based on comic",
+  "coming of age",
+  "revenge",
+  "tokyo, japan",
+  "best friend",
+  "another dimension",
+  "robot",
+  "east asian lead",
+  "boy genius",
+  "super villain",
+  "aftercreditsstinger",
+  "villain arrested",
+  "supervillain",
+  "moral dilemma",
+  "teen superhero",
+  "dead brother",
+  "3d animation"
+ ],
+ "runtime_minutes": 102,
+ "status": "Released",
+ "score": 7.7,
+ "votes": 17280,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1226863",
+   "kind": "movie",
+   "name": "The Super Mario Galaxy Movie",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Fantasy",
+    "Animation"
+   ]
+  },
+  {
+   "tmdb_id": "1273",
+   "kind": "movie",
+   "name": "TMNT",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/poi1xctCgyzTRkNwiVYp6auQNhj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lzDf3xaKAB2AtXWxcHHdh0CmqjL.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "614930",
+   "kind": "movie",
+   "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+   "year": 2023,
+   "poster": "https://image.tmdb.org/t/p/w342/gyh0eECE2IqrW8GWl3KoHBfc45j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2Cpg8hUn60PK9CW9d5SWf605Ah8.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "829402",
+   "kind": "movie",
+   "name": "Ultraman: Rising",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/j886YEkIUsiImY53px5VHKD4lRa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wdUnHg8bOmTkHzkvxSY9sCeqJ6q.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Family",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "385103",
+   "kind": "movie",
+   "name": "Scoob!",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/jHo2M1OiH9Re33jYtUQdfzPeUkx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sJjuXNHNT7PfzcgkqM3oSIkVOXB.jpg",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "14613",
+   "kind": "movie",
+   "name": "Next Avengers: Heroes of Tomorrow",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/1y4J9HZJoTIMdt77wCq80uXaQJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iYY8wiLHASWDxhGWTXfqr4XOAGG.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "71689",
+   "kind": "movie",
+   "name": "Phineas and Ferb the Movie: Across the 2nd Dimension",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/updMFSOZwEftfkJRpozwBlRlYI2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uxezSInaPoH20CyHx4TuY1LzGly.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "698687",
+   "kind": "movie",
+   "name": "Transformers One",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "324857",
+   "kind": "movie",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "9806",
+   "kind": "movie",
+   "name": "The Incredibles",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "228165",
+   "kind": "movie",
+   "name": "The SpongeBob Movie: Sponge Out of Water",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/2WDmjUlSAPlA27i2OwEC7sRTFw3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sqcqFzAj3IPSFprQSLHr5JOBU4m.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "862",
+   "kind": "movie",
+   "name": "Toy Story",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Animation",
+    "Adventure"
+   ]
+  }
+ ]
+}

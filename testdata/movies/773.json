@@ -1,0 +1,177 @@
+{
+ "tmdb_id": "773",
+ "kind": "movie",
+ "name": "Little Miss Sunshine",
+ "year": 2006,
+ "overview": "A stand-in for what Little Miss Sunshine is about. Here it would mention california, husband wife relationship, sibling relationship, literature professor.",
+ "poster": "https://image.tmdb.org/t/p/w500/niNdhTpPHSgw22tK0PLjQMV640v.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/wxY56tl2Rj0GRCQZ9pome0bi7JS.jpg",
+ "genres": [
+  "Comedy",
+  "Drama"
+ ],
+ "keywords": [
+  "california",
+  "husband wife relationship",
+  "sibling relationship",
+  "literature professor",
+  "family's daily life",
+  "highway",
+  "beauty contest",
+  "beauty queen contest",
+  "dysfunctional family",
+  "road trip",
+  "family relationships",
+  "family holiday",
+  "road movie",
+  "woman director"
+ ],
+ "runtime_minutes": 102,
+ "status": "Released",
+ "score": 7.7,
+ "votes": 8345,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "652962",
+   "kind": "movie",
+   "name": "Half Brothers",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/Apl0WFx61trVOoxvc8Erd5cbP8X.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/s2rvxRvXfcFQxdY4mNUN3S9V9xn.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "977262",
+   "kind": "movie",
+   "name": "Ezra",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/uXSajviZLZhYUSNL41y1PJ9RisB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iTtwta5u2IjyPtFcEGyGhyfMeAL.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "65015",
+   "kind": "movie",
+   "name": "Sweetie",
+   "year": 1989,
+   "poster": "https://image.tmdb.org/t/p/w342/25lpQtxNWXzOimnXmbwF0Y0GYej.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/16idNRmOLHtNymKpsn0TnxltbQr.jpg",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "14976",
+   "kind": "movie",
+   "name": "Rachel Getting Married",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/bumaq3lqe4YSsq6LlYoge7e9ABk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/a7lZSjySyf2OLMj5VLkYTDS0kbr.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "2196",
+   "kind": "movie",
+   "name": "Death at a Funeral",
+   "year": 2007,
+   "poster": "https://image.tmdb.org/t/p/w342/xyTxrJnjbSJQzcbKIP6S1uqLuxy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lIXNL1uoEyuTLqaTAqtBYoc71WF.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "646453",
+   "kind": "movie",
+   "name": "Ana",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/bYHxq8yNLTr7LZP2wBjpMPkW6EV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gsS1FO4yWMlhrxcDQNVTNzmZoUm.jpg",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "87567",
+   "kind": "movie",
+   "name": "The Big Wedding",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/ooSGwWVJRp81ErEH7VmTmVwjoMc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/65XErolCI3Zg3EeNgzf6oJMAm0s.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "632856",
+   "kind": "movie",
+   "name": "Spirited",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/h3zAzTMs5EP3cKusOxFNGSFE1WI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fHDvGGPFry65ou79WLi6JsjCZrM.jpg",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "27472",
+   "kind": "movie",
+   "name": "The Odd Couple II",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/aTajf9LOrL1pok7KnzoHKFJJyWD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hJQ8SRUp8DgNaqgszlwh9RUUXJB.jpg",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "655",
+   "kind": "movie",
+   "name": "Paris, Texas",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fWrq3u16gaBJ6nYNWcR3XaOhQPq.jpg",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "607259",
+   "kind": "movie",
+   "name": "Fatherhood",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/wvqO1gTAMZIFGi3Ioq1BN6KV95R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/miOnymJ0dN2psWBB8Vleo3fUyrc.jpg",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "346134",
+   "kind": "movie",
+   "name": "Miss Stevens",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/7pWcZa8ANeRCIlddbBZu8QconsU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lWkb8EgpzzepKfufkA8Zr1sIxHg.jpg",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  }
+ ]
+}

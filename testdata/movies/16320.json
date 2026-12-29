@@ -1,0 +1,197 @@
+{
+ "tmdb_id": "16320",
+ "kind": "movie",
+ "name": "Serenity",
+ "year": 2005,
+ "overview": "A stand-in for what Serenity is about. Here it would mention spacecraft, martial arts, telepathy, dystopia. There is more to say on fugitive, space western, planet, cannibal. Then come space opera, operative, ex soldier, firefly. Here it would mention browncoat, awestruck, spacecraft, martial arts. There is more to say on telepathy, dystopia, fugitive, space western.",
+ "poster": "https://image.tmdb.org/t/p/w500/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/3aGsZdB5ud6LmU9lppwTLh2fqH1.jpg",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure",
+  "Thriller"
+ ],
+ "keywords": [
+  "spacecraft",
+  "martial arts",
+  "telepathy",
+  "dystopia",
+  "fugitive",
+  "space western",
+  "planet",
+  "cannibal",
+  "space opera",
+  "operative",
+  "ex soldier",
+  "firefly",
+  "browncoat",
+  "awestruck"
+ ],
+ "runtime_minutes": 119,
+ "status": "Released",
+ "score": 7.4,
+ "votes": 4133,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "1241470",
+   "kind": "movie",
+   "name": "Osiris",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/3YtZHtXPNG5AleisgEatEfZOT2w.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ySHUoK4utUOiSfCinw81H1TsV0E.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "784993",
+   "kind": "movie",
+   "name": "Stargate SG-1: Children of the Gods",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/1snwRCkOwMiAjYxiDVMPX0qDwZL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bEYwyRRZNCTpMgyxi0bO89O76W8.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science Fiction",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "87421",
+   "kind": "movie",
+   "name": "Riddick",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/pUul9pGWOKT7X0smkTvsIEIQxcP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/naGU49u4BXynQ1o5L755pfs8dom.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "605722",
+   "kind": "movie",
+   "name": "Long Distance",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/m5NKltgQqqyoWJNuK18IqEGRG7J.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1QV5TIM7pVm0wcWthKIAj7cXjbJ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Comedy",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "324670",
+   "kind": "movie",
+   "name": "Spectral",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cBrzOqgAJv1YG4Jww9dt1B54Sv8.jpg",
+   "genres": [
+    "Science Fiction",
+    "Thriller",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "636706",
+   "kind": "movie",
+   "name": "Spaceman",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/f46WvKEsBn98WJbPJcO47ZoKn6B.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9ZFNRs58TTnvf3utagd0uSJluXa.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "106",
+   "kind": "movie",
+   "name": "Predator",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/YL3GPOiDcNraIJOVDCZsoOBoDy.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "8069",
+   "kind": "movie",
+   "name": "Barbarella",
+   "year": 1968,
+   "poster": "https://image.tmdb.org/t/p/w342/facTz5BZz4AkJal1FWgjYciekih.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gY8essk1UcNZMK3VRkPpdaUQLDQ.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "tmdb_id": "16068",
+   "kind": "movie",
+   "name": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1ola13YEBnxBIigCg5TI8w05PAe.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "830",
+   "kind": "movie",
+   "name": "Forbidden Planet",
+   "year": 1956,
+   "poster": "https://image.tmdb.org/t/p/w342/aq0OQfRS7hDDI8vyD0ICbH9eguC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/o2Vx6xE0IHizkYMFqXau2YKLfQp.jpg",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "491854",
+   "kind": "movie",
+   "name": "Foxtrot Six",
+   "year": 2019,
+   "poster": "https://image.tmdb.org/t/p/w342/o7c8FKCZFIrLKrZSzgqufvNo4mr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5d3v2DhPsh2fO0kb2zUuFp6KovA.jpg",
+   "genres": [
+    "Action",
+    "Drama",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "8078",
+   "kind": "movie",
+   "name": "Alien Resurrection",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dNuNqjLVfapuv0bZG55R06TQD4Z.jpg",
+   "genres": [
+    "Science Fiction",
+    "Horror",
+    "Action"
+   ]
+  }
+ ]
+}

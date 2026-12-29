@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Yangi tavsiyalar",
+  "you.answered": "{name}, javob berilgan",
+  "you.done": "Hozircha shu",
+  "you.done_rows": "Pastdagi qatorlarda yana koʻplab seriallar bor.",
+  "you.done_rows.movie": "Pastdagi qatorlarda yana koʻplab filmlar bor.",
+  "you.done_tomorrow": "Yangi tavsiyalar ertaga chiqadi.",
+  "you.building": "Bir lahza",
+  "you.empty": "Hali tavsiyalar yoʻq",
+  "you.empty_how": "Tavsiya berishga asos boʻlishi uchun koʻrgan seriallaringizdan yana bir nechtasini baholang.",
+  "you.empty_how.movie": "Tavsiya berishga asos boʻlishi uchun koʻrgan filmlaringizdan yana bir nechtasini baholang.",
+  "you.empty_away": "HolyArrs hozir serial qidira olmayapti. Imkon boʻlishi bilan tavsiyalar chiqadi.",
+  "you.empty_away.movie": "HolyArrs hozir film qidira olmayapti. Imkon boʻlishi bilan tavsiyalar chiqadi.",
+  "you.empty_go": "“Seriallarim”ga oʻtish",
+  "you.empty_go.movie": "“Filmlarim”ga oʻtish",
+  "you.list": "Roʻyxatdan tanlash"
+}

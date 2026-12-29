@@ -1,0 +1,20 @@
+{
+  "app.description": "Inaalam ang gustong-gusto mo, at hinahanapan ka pa ng ganoon.",
+  "app.recovered": "Nasira ang mga nai-save mong sagot, kaya bumalik ang {app} sa kopya bago nito. Baka wala ang huling sagot.",
+  "app.lost": "Nasira ang mga nai-save mong sagot at hindi na maaayos, kaya magsisimula ulit ang {app} sa umpisa. Nasa data folder pa rin nito ang mga sirang file.",
+  "app.trouble": "Hindi iyon gumana. Subukan ulit.",
+  "app.carry_on": "Magpatuloy",
+  "app.starting": "Naghahanap ang {app} ng mga show na baka magustuhan mo.",
+  "app.starting.movie": "Naghahanap ang {app} ng mga pelikulang baka magustuhan mo.",
+  "tab.you": "Para sa iyo",
+  "tab.want": "Gustong panoorin",
+  "tab.mine": "Mga show ko",
+  "tab.mine.movie": "Mga pelikula ko",
+  "side.label": "Mga show o pelikula",
+  "side.show": "Mga TV show",
+  "side.movie": "Mga Pelikula",
+  "kind.show": "Show",
+  "kind.movie": "Pelikula",
+  "say.undo": "I-undo",
+  "say.close": "Isara"
+}

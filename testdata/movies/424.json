@@ -1,0 +1,203 @@
+{
+ "tmdb_id": "424",
+ "kind": "movie",
+ "name": "Schindler's List",
+ "year": 1993,
+ "overview": "A stand-in for what Schindler's List is about. Here it would mention factory, hero, based on novel or book, nazi. There is more to say on concentration camp, ss (nazi schutzstaffel), holocaust (shoah), world war ii.",
+ "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+ "genres": [
+  "Drama",
+  "History",
+  "War"
+ ],
+ "keywords": [
+  "factory",
+  "hero",
+  "based on novel or book",
+  "nazi",
+  "concentration camp",
+  "ss (nazi schutzstaffel)",
+  "holocaust (shoah)",
+  "world war ii",
+  "ghetto",
+  "jew persecution",
+  "kraków, poland",
+  "defense industry",
+  "auschwitz-birkenau concentration camp",
+  "biography",
+  "based on true story",
+  "industrialist",
+  "historical fiction",
+  "black and white",
+  "train",
+  "period drama",
+  "poland",
+  "evil",
+  "historical drama"
+ ],
+ "runtime_minutes": 195,
+ "status": "Released",
+ "score": 8.6,
+ "votes": 18404,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "31169",
+   "kind": "movie",
+   "name": "The Courageous Heart of Irena Sendler",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/jfvvws0sCNbNNxY9llsBqmeERxv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3pJ2BuyO8HpKFdVshE3rNkBlf4f.jpg",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "1419826",
+   "kind": "movie",
+   "name": "The World Will Tremble",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/nSVqv6Bx0fDZS55SynC7Kxspw2r.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/a3bAi97mvFrX6iCCBeXiqRzwGHa.jpg",
+   "genres": [
+    "Drama",
+    "War",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "15192",
+   "kind": "movie",
+   "name": "The Grey Zone",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/8jRsWnpciWHRy0MC7K5eMDKKqPw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mbkRfz30Ywyck2dWrjOlNmxXgVw.jpg",
+   "genres": [
+    "Drama",
+    "War",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "12900",
+   "kind": "movie",
+   "name": "Conspiracy",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/77uU3sPxufJEgK5SmqeJIdHeNSU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iESnRGuIiXKeNo3pKMRaZStXyH6.jpg",
+   "genres": [
+    "History",
+    "Drama",
+    "War",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "491926",
+   "kind": "movie",
+   "name": "Resistance",
+   "year": 2020,
+   "poster": "https://image.tmdb.org/t/p/w342/As22MQ8G3ILsdzsSIv1u9qEz6hE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vNeEaRg6WWDSOGOwXuaZ2UziMWY.jpg",
+   "genres": [
+    "War",
+    "History",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "18516",
+   "kind": "movie",
+   "name": "Adam Resurrected",
+   "year": 2008,
+   "poster": "https://image.tmdb.org/t/p/w342/k0Di5lSe0oIzpJle2O9T5di4w3M.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jBhZq4RpXnVA7mcpjgsGwIwXjnq.jpg",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "423",
+   "kind": "movie",
+   "name": "The Pianist",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/c0fB9xk7D1aVb3Bg2rk2SVJcGn.jpg",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "tmdb_id": "1214931",
+   "kind": "movie",
+   "name": "Nuremberg",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
+   "genres": [
+    "History",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "25318",
+   "kind": "movie",
+   "name": "Escape from Sobibor",
+   "year": 1987,
+   "poster": "https://image.tmdb.org/t/p/w342/sAeljrIHTtKgJ2BaVoa9oCTmD4u.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sOhrxGvSJOaAJdBXHu1vQImfGuj.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War",
+    "TV Movie"
+   ]
+  },
+  {
+   "tmdb_id": "1026880",
+   "kind": "movie",
+   "name": "Irena's Vow",
+   "year": 2024,
+   "poster": "https://image.tmdb.org/t/p/w342/lN6iCgTgpNlylelUctrA29wJx4W.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2NR3jzedZIcnfMvj9ii2CSbPMMj.jpg",
+   "genres": [
+    "War",
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "715931",
+   "kind": "movie",
+   "name": "Emancipation",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/AkdNXEquLf4GIkwh1dcSB7j0FTY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1jZ3wNpON50whGEH7YOcTQrU45B.jpg",
+   "genres": [
+    "Drama",
+    "War",
+    "History"
+   ]
+  },
+  {
+   "tmdb_id": "11248",
+   "kind": "movie",
+   "name": "Fatherland",
+   "year": 1994,
+   "poster": "https://image.tmdb.org/t/p/w342/8HbeLtS7FRaQ6Ys8Qf62HW1VBSn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/znWxInJXM4GZ3SzMYbfRZMjlEtQ.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Action",
+    "TV Movie",
+    "War"
+   ]
+  }
+ ]
+}

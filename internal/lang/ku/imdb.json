@@ -1,0 +1,8 @@
+{
+  "imdb.votes": "IMDb {score} ({votes} deng)",
+  "imdb.only.one": "IMDb {score}, heta niha tenê {n} deng",
+  "imdb.only.other": "IMDb {score}, heta niha tenê {n} deng",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, deng kêm in",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

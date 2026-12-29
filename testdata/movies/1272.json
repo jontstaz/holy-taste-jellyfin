@@ -1,0 +1,203 @@
+{
+ "tmdb_id": "1272",
+ "kind": "movie",
+ "name": "Sunshine",
+ "year": 2007,
+ "overview": "A stand-in for what Sunshine is about. Here it would mention space marine, saving the world, bomb, sun. There is more to say on space suit, sunlight, space travel, space mission. Then come earth, solar energy, expiration, introspective. Here it would mention grand, 2050s, suspenseful, ambiguous.",
+ "poster": "https://image.tmdb.org/t/p/w500/oKGGeJ8qvm0UmClz43VJ31fzPP7.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/5AIAnucJKZ3sHpm7r1ykFVIoUHK.jpg",
+ "genres": [
+  "Thriller",
+  "Science Fiction",
+  "Horror"
+ ],
+ "keywords": [
+  "space marine",
+  "saving the world",
+  "bomb",
+  "sun",
+  "space suit",
+  "sunlight",
+  "space travel",
+  "space mission",
+  "earth",
+  "solar energy",
+  "expiration",
+  "introspective",
+  "grand",
+  "2050s",
+  "suspenseful",
+  "ambiguous",
+  "audacious",
+  "awestruck",
+  "baffled",
+  "foreboding",
+  "frightened"
+ ],
+ "runtime_minutes": 108,
+ "status": "Released",
+ "score": 7,
+ "votes": 4632,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "348",
+   "kind": "movie",
+   "name": "Alien",
+   "year": 1979,
+   "poster": "https://image.tmdb.org/t/p/w342/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "296",
+   "kind": "movie",
+   "name": "Terminator 3: Rise of the Machines",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/voVkSwgFYv9GOpRNfUAwj6qYRTL.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "534",
+   "kind": "movie",
+   "name": "Terminator Salvation",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "605",
+   "kind": "movie",
+   "name": "The Matrix Revolutions",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "218",
+   "kind": "movie",
+   "name": "The Terminator",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "1196067",
+   "kind": "movie",
+   "name": "Worldbreaker",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/ahj1JU8r0uJv7QII5Uj7tKzbEsC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gMItMzDOyrfQGZsMWRM9tdxq5cV.jpg",
+   "genres": [
+    "Action",
+    "Horror",
+    "Science Fiction"
+   ]
+  },
+  {
+   "tmdb_id": "19898",
+   "kind": "movie",
+   "name": "Pandorum",
+   "year": 2009,
+   "poster": "https://image.tmdb.org/t/p/w342/mNMfa6r3pl0EzFIKEkVcxyr6Rc7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2M5V8VcK02o4R5cxe7Ew1ltaxKr.jpg",
+   "genres": [
+    "Action",
+    "Horror",
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "8413",
+   "kind": "movie",
+   "name": "Event Horizon",
+   "year": 1997,
+   "poster": "https://image.tmdb.org/t/p/w342/qfluaDXv0cIdLwgQWzNB2piHL2q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nByMcYBhChTs2TF9fEFcTSsjme5.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Mystery"
+   ]
+  },
+  {
+   "tmdb_id": "395",
+   "kind": "movie",
+   "name": "AVP: Alien vs. Predator",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/2DKoPom57PVtJWcJlq7bS7JpahU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xvq1RLaiwSdHwPHe7WUhqZa1rCA.jpg",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Action",
+    "Horror"
+   ]
+  },
+  {
+   "tmdb_id": "11683",
+   "kind": "movie",
+   "name": "Land of the Dead",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/xxp0qcZ3n2YA53SIzWilDSfIaA4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oOZtWMhJft0QvPcnJXFgGlt0Jn7.jpg",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "2787",
+   "kind": "movie",
+   "name": "Pitch Black",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/3AnlxZ5CZnhKKzjgFyY6EHxmOyl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bMJdVmo6QqoUHpUsjWyei6MN02x.jpg",
+   "genres": [
+    "Thriller",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "tmdb_id": "1241470",
+   "kind": "movie",
+   "name": "Osiris",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/3YtZHtXPNG5AleisgEatEfZOT2w.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ySHUoK4utUOiSfCinw81H1TsV0E.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Horror"
+   ]
+  }
+ ]
+}

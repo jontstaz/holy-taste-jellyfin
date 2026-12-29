@@ -1,0 +1,9 @@
+{
+  "imdb.votes": "IMDb {score} (głosy: {votes})",
+  "imdb.only.one": "IMDb {score}, na razie tylko {n} głos",
+  "imdb.only.few": "IMDb {score}, na razie tylko {n} głosy",
+  "imdb.only.many": "IMDb {score}, na razie tylko {n} głosów",
+  "imdb.score": "IMDb {score}",
+  "imdb.few": "IMDb {score}, mało głosów",
+  "imdb.courtesy": "Information courtesy of IMDb (https://www.imdb.com). Used with permission."
+}

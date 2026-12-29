@@ -1,0 +1,144 @@
+{
+ "tmdb_id": "85949",
+ "kind": "show",
+ "name": "Star Trek: Picard",
+ "year": 2020,
+ "overview": "A stand-in for what Star Trek: Picard is about. Here it would mention uss enterprise-a, space war, dystopia, space. There is more to say on conspiracy, space adventure, evil ruler, spaceship.",
+ "poster": "https://image.tmdb.org/t/p/w500/nIlAKIrLKxOeoEnc0Urb65yNCp.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/lodNd9ITHf32q8ybHArHqoWOcXf.jpg",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Action & Adventure",
+  "Drama"
+ ],
+ "keywords": [
+  "uss enterprise-a",
+  "space war",
+  "dystopia",
+  "space",
+  "conspiracy",
+  "space adventure",
+  "evil ruler",
+  "spaceship",
+  "starfleet"
+ ],
+ "votes": 2008,
+ "in_library": false,
+ "never_add": false,
+ "seasons": [
+  {
+   "number": 0,
+   "episode_count": 44
+  },
+  {
+   "number": 1,
+   "episode_count": 10
+  },
+  {
+   "number": 2,
+   "episode_count": 10
+  },
+  {
+   "number": 3,
+   "episode_count": 10
+  }
+ ],
+ "similar": [
+  {
+   "tmdb_id": "67198",
+   "kind": "show",
+   "name": "Star Trek: Discovery",
+   "year": 2017,
+   "poster": "https://image.tmdb.org/t/p/w342/xwpOHgym48Ftz7fbJq5te5xoiwu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ePr0k72sypMpZYubz6w34dcW68Y.jpg"
+  },
+  {
+   "tmdb_id": "63639",
+   "kind": "show",
+   "name": "The Expanse",
+   "year": 2015,
+   "poster": "https://image.tmdb.org/t/p/w342/8djpxDeWpINnGhjpFXQjnBe6zbx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7yKtaRij2giAj0s09F6gmB8XIje.jpg"
+  },
+  {
+   "tmdb_id": "1972",
+   "kind": "show",
+   "name": "Battlestar Galactica",
+   "year": 2004,
+   "poster": "https://image.tmdb.org/t/p/w342/99PJSbcO2LeM10uOGWeFihNp77j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sEjNaoENrqIZONKNn1iLFB0Us9k.jpg"
+  },
+  {
+   "tmdb_id": "34967",
+   "kind": "show",
+   "name": "Falling Skies",
+   "year": 2011,
+   "poster": "https://image.tmdb.org/t/p/w342/uP6p0aWcIpYwA0HjY4bYR4naz5g.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lUincM93AWXWQbq0Y3PIKu10HEL.jpg"
+  },
+  {
+   "tmdb_id": "52814",
+   "kind": "show",
+   "name": "Halo",
+   "year": 2022,
+   "poster": "https://image.tmdb.org/t/p/w342/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zW0v2YT74C6tRafzqqBkfSqLAN0.jpg"
+  },
+  {
+   "tmdb_id": "71340",
+   "kind": "show",
+   "name": "Krypton",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/kMMWb4zIZKBnO3lOpVBXCL1BeNI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yNSctb6v56i89nhkr8GR25yb0xW.jpg"
+  },
+  {
+   "tmdb_id": "51704",
+   "kind": "show",
+   "name": "Defiance",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/4Xo2D2MX8v4FoHi70Y9jEghJGUI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fOycBFJr9nyBrnC5vk9cfGqg2e2.jpg"
+  },
+  {
+   "tmdb_id": "4604",
+   "kind": "show",
+   "name": "Smallville",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4wVq9ICc4MI2XcssrumpCOhKLpI.jpg"
+  },
+  {
+   "tmdb_id": "1403",
+   "kind": "show",
+   "name": "Marvel's Agents of S.H.I.E.L.D.",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/cXiETfFK1BTLest5fhTLfDLRdL6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iWopHyAvuIDjGX10Yc3nn6UEebW.jpg"
+  },
+  {
+   "tmdb_id": "43020",
+   "kind": "show",
+   "name": "Continuum",
+   "year": 2012,
+   "poster": "https://image.tmdb.org/t/p/w342/ckeF0gNdw9mvjiNEebNbeoKZcwt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vNwCFyc5Y2Mrtu94L95KoZHKQ8y.jpg"
+  },
+  {
+   "tmdb_id": "79340",
+   "kind": "show",
+   "name": "The Outpost",
+   "year": 2018,
+   "poster": "https://image.tmdb.org/t/p/w342/pqHFkhlO4xRRNOzWEEl3yV9KXiu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fjrye2LYD8fu4tuaQdZCrkTbGVe.jpg"
+  },
+  {
+   "tmdb_id": "60741",
+   "kind": "show",
+   "name": "Ascension",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/lBfc0PXqQkRYTmIyN2fmbhy365e.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/j9LbgzMsVTnC817Pevpl3igRG5.jpg"
+  }
+ ]
+}

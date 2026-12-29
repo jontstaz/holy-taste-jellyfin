@@ -1,0 +1,245 @@
+{
+ "tmdb_id": "240",
+ "kind": "movie",
+ "name": "The Godfather Part II",
+ "year": 1974,
+ "overview": "A stand-in for what The Godfather Part II is about. Here it would mention new year's eve, new york city, based on novel or book, italian american. There is more to say on cuba, italy, gangster, praise. Then come blackmail, symbolism, senator, sequel.",
+ "poster": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+ "genres": [
+  "Drama",
+  "Crime"
+ ],
+ "keywords": [
+  "new year's eve",
+  "new york city",
+  "based on novel or book",
+  "italian american",
+  "cuba",
+  "italy",
+  "gangster",
+  "praise",
+  "blackmail",
+  "symbolism",
+  "senator",
+  "sequel",
+  "revenge",
+  "tragedy",
+  "murder",
+  "betrayal",
+  "organized crime",
+  "extortion",
+  "mafia",
+  "lawyer",
+  "suburb",
+  "sicilian mafia",
+  "corrupt politician",
+  "1950s",
+  "new year",
+  "violence",
+  "nye"
+ ],
+ "runtime_minutes": 202,
+ "status": "Released",
+ "score": 8.6,
+ "votes": 14825,
+ "in_library": false,
+ "never_add": false,
+ "collection": {
+  "id": "230",
+  "name": "The Godfather Collection",
+  "parts": [
+   {
+    "tmdb_id": "238",
+    "kind": "movie",
+    "name": "The Godfather",
+    "year": 1972,
+    "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "240",
+    "kind": "movie",
+    "name": "The Godfather Part II",
+    "year": 1974,
+    "poster": "https://image.tmdb.org/t/p/w342/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "tmdb_id": "242",
+    "kind": "movie",
+    "name": "The Godfather Part III",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w342/lm3pQ2QoQ16pextRsmnUbG2onES.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zNnjHLDtV8Ti3aworltaeaLMov4.jpg",
+    "genres": [
+     "Crime",
+     "Drama",
+     "Thriller"
+    ]
+   }
+  ]
+ },
+ "similar": [
+  {
+   "tmdb_id": "238",
+   "kind": "movie",
+   "name": "The Godfather",
+   "year": 1972,
+   "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "1013601",
+   "kind": "movie",
+   "name": "The Alto Knights",
+   "year": 2025,
+   "poster": "https://image.tmdb.org/t/p/w342/epGF8vv3caKLm6X8PKbD5xirFLa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iveeHEGtkq0dBJZtOcoK650sZ6x.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "311",
+   "kind": "movie",
+   "name": "Once Upon a Time in America",
+   "year": 1984,
+   "poster": "https://image.tmdb.org/t/p/w342/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wD9ljsq3TOnzpebPeupMKkuS5hJ.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "242",
+   "kind": "movie",
+   "name": "The Godfather Part III",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/lm3pQ2QoQ16pextRsmnUbG2onES.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zNnjHLDtV8Ti3aworltaeaLMov4.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "524369",
+   "kind": "movie",
+   "name": "The Many Saints of Newark",
+   "year": 2021,
+   "poster": "https://image.tmdb.org/t/p/w342/t9IQebh64kRqoH8ZoMQVJ27X8Ij.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eA55xGHQMWHzpK4cANUFCUwUaYF.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "479",
+   "kind": "movie",
+   "name": "Shaft",
+   "year": 2000,
+   "poster": "https://image.tmdb.org/t/p/w342/pn7AE658mAHDS5xOinIeIOF7zBE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sblTwYXpm6Nrl4qewg3526lBdlK.jpg",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "769",
+   "kind": "movie",
+   "name": "GoodFellas",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "169917",
+   "kind": "movie",
+   "name": "A Walk Among the Tombstones",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8MY12ad0UlY74Hj1OGmmhUsOA4w.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "31598",
+   "kind": "movie",
+   "name": "Q & A",
+   "year": 1990,
+   "poster": "https://image.tmdb.org/t/p/w342/q45dAIysDhTNiLrqAyhEhWwxxCj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qQWlRTI59a9wtj43pE9WToKdBoT.jpg",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Crime"
+   ]
+  },
+  {
+   "tmdb_id": "6075",
+   "kind": "movie",
+   "name": "Carlito's Way",
+   "year": 1993,
+   "poster": "https://image.tmdb.org/t/p/w342/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9s4ZDw0j6qByLgwJtUsRcepBXSw.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "tmdb_id": "524",
+   "kind": "movie",
+   "name": "Casino",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "tmdb_id": "10279",
+   "kind": "movie",
+   "name": "Summer of Sam",
+   "year": 1999,
+   "poster": "https://image.tmdb.org/t/p/w342/yvGGA2CbT6xyFVTZUA9f2ok0q5V.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pXXhErx4sn30BuOnhNeGJX8mQ7r.jpg",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ]
+  }
+ ]
+}

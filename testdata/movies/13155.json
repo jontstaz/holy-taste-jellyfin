@@ -1,0 +1,197 @@
+{
+ "tmdb_id": "13155",
+ "kind": "movie",
+ "name": "Return to Oz",
+ "year": 1985,
+ "overview": "A stand-in for what Return to Oz is about. Here it would mention princess, donkey, electric shock, sequel. There is more to say on pumpkin, imaginary land, mental institution, mechanical.",
+ "poster": "https://image.tmdb.org/t/p/w500/dyMwaXA9nVhPiA5wYHsvfUAnbaB.jpg",
+ "backdrop": "https://image.tmdb.org/t/p/w1280/p6zh3jTuuhNfsUhUCEajEizDC9K.jpg",
+ "genres": [
+  "Adventure",
+  "Family",
+  "Fantasy"
+ ],
+ "keywords": [
+  "princess",
+  "donkey",
+  "electric shock",
+  "sequel",
+  "pumpkin",
+  "imaginary land",
+  "mental institution",
+  "mechanical",
+  "somber",
+  "based on young adult novel",
+  "mirror",
+  "sinister",
+  "land of oz"
+ ],
+ "runtime_minutes": 109,
+ "status": "Released",
+ "score": 6.7,
+ "votes": 1115,
+ "in_library": false,
+ "never_add": false,
+ "similar": [
+  {
+   "tmdb_id": "19164",
+   "kind": "movie",
+   "name": "The Land Before Time IV: Journey Through the Mists",
+   "year": 1996,
+   "poster": "https://image.tmdb.org/t/p/w342/sqBhPAvSwPCZq4Kg79CvxGrU7nj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ctzWJ7TALj46muJXWELhdmtIxTE.jpg",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "59981",
+   "kind": "movie",
+   "name": "Legends of Oz: Dorothy's Return",
+   "year": 2014,
+   "poster": "https://image.tmdb.org/t/p/w342/5XiNCjFudNX0Wj5LanPuIb8E9pU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3UPdg8QO6CF5UqmOIJoLKhRM6e.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "tmdb_id": "24556",
+   "kind": "movie",
+   "name": "The Land Before Time XI: Invasion of the Tinysauruses",
+   "year": 2005,
+   "poster": "https://image.tmdb.org/t/p/w342/zREv4ST6lZUcxWIy2LPJKB011Gj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hpDimUxwxtBcU7zyYRoieCe8fVJ.jpg",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "tmdb_id": "791523",
+   "kind": "movie",
+   "name": "Wildwood",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "68728",
+   "kind": "movie",
+   "name": "Oz the Great and Powerful",
+   "year": 2013,
+   "poster": "https://image.tmdb.org/t/p/w342/nr0deOZ4h7HkCzfc09fIgK7cxTG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/f5bwgNLwNop0GfYg90FO3jmTzZG.jpg",
+   "genres": [
+    "Fantasy",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "19004",
+   "kind": "movie",
+   "name": "The Land Before Time III: The Time of the Great Giving",
+   "year": 1995,
+   "poster": "https://image.tmdb.org/t/p/w342/abcJUBDHi6hxibSgm2bxYK1wAZK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iH3w4JwrsslnDKkNi5kLtiNh7DN.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "24554",
+   "kind": "movie",
+   "name": "The Land Before Time X: The Great Longneck Migration",
+   "year": 2003,
+   "poster": "https://image.tmdb.org/t/p/w342/lSwUyNrm4KaFwrM5ilY2ZWY5bEL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rhA5xJ2zunWTUbWTJoxnthhp2IZ.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "51532",
+   "kind": "movie",
+   "name": "Prince Charming",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/sma7B0TJNGfXMzi5Ob9HZOsmsP8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/8GwGt5aXetp6xQTKTkzjuIax0tA.jpg",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "25556",
+   "kind": "movie",
+   "name": "The Land Before Time IX: Journey to Big Water",
+   "year": 2002,
+   "poster": "https://image.tmdb.org/t/p/w342/3QEVfflbBR20AuKp7FEnTeqiv78.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ycCuA7SlC8uYeZadwzucpucIWu.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "25587",
+   "kind": "movie",
+   "name": "The Land Before Time VIII: The Big Freeze",
+   "year": 2001,
+   "poster": "https://image.tmdb.org/t/p/w342/ztofs0LZY9Q6Ni3HEwibdZoewpd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yRTwTNGrFTlTRAhs5tn3njCTXyV.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "tmdb_id": "20235",
+   "kind": "movie",
+   "name": "Belle's Magical World",
+   "year": 1998,
+   "poster": "https://image.tmdb.org/t/p/w342/md6BrF3we17ZnPibam9jZDCl5iN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dAuE36QjmEXW3AkIzYlHyaBOmmF.jpg",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Family",
+    "Romance"
+   ]
+  },
+  {
+   "tmdb_id": "339526",
+   "kind": "movie",
+   "name": "The Land Before Time XIV: Journey of the Brave",
+   "year": 2016,
+   "poster": "https://image.tmdb.org/t/p/w342/eXffrLPK4dyDnc9IO8Qt9rNYz5p.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nhdciYQfr1txGTwTEJeuKjIhPwY.jpg",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  }
+ ]
+}

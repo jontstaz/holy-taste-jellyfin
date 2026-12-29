@@ -1,0 +1,9 @@
+{
+  "line.not_saved": "Mety tsy voatahiry ny tsindry farany nataonao. Tsindrio ny «Tohizo» dia jereo.",
+  "line.search_away": "Tsy namaly ny fikarohana. Andramo indray afaka kelikely.",
+  "line.search_off": "Najanona ao amin'ny HolyArrs ny andian-tantara.",
+  "line.search_off.movie": "Najanona ao amin'ny HolyArrs ny sarimihetsika.",
+  "line.undo_late": "Nisy zavatra hafa voatahiry taorian'izay, ka tsy azo foanana eto intsony ity.",
+  "line.no_name": "Andian-tantara {id} ao amin'ny TMDB",
+  "line.no_name.movie": "Sarimihetsika {id} ao amin'ny TMDB"
+}

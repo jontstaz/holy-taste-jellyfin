@@ -1,0 +1,20 @@
+{
+  "app.description": "了解你的喜好，帮你找到更多爱看的。",
+  "app.recovered": "你保存的回答损坏了，{app} 已改用上一份备份。最后一次回答可能丢失了。",
+  "app.lost": "你保存的回答损坏了，无法修复，{app} 只能从头开始。损坏的文件仍保留在它的数据文件夹中。",
+  "app.trouble": "操作没有成功，请重试。",
+  "app.carry_on": "继续",
+  "app.starting": "{app} 正在寻找你可能会爱看的剧集。",
+  "app.starting.movie": "{app} 正在寻找你可能会爱看的电影。",
+  "tab.you": "为你推荐",
+  "tab.want": "想看",
+  "tab.mine": "我的剧集",
+  "tab.mine.movie": "我的电影",
+  "side.label": "剧集或电影",
+  "side.show": "剧集",
+  "side.movie": "电影",
+  "kind.show": "剧集",
+  "kind.movie": "电影",
+  "say.undo": "撤销",
+  "say.close": "关闭"
+}

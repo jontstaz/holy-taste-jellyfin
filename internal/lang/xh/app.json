@@ -1,0 +1,20 @@
+{
+  "app.description": "Ifunda izinto ozithandayo, ize ikufumanele ezinye ezinjalo.",
+  "app.recovered": "Iimpendulo zakho ezigciniweyo bezonakele, ngoko {app} ibuyele kwikopi yangaphambili nje. Impendulo yokugqibela isenokungabikho.",
+  "app.lost": "Iimpendulo zakho ezigciniweyo zonakele kangangokuba azinakulungiswa, ngoko {app} iqala kabutsha. Iifayile ezonakeleyo zisekhona kwifolda yayo yedatha.",
+  "app.trouble": "Ayiphumelelanga. Zama kwakhona.",
+  "app.carry_on": "Qhubeka",
+  "app.starting": "I-{app} ikhangela iinkqubo onokuzithanda kakhulu.",
+  "app.starting.movie": "I-{app} ikhangela iimuvi onokuzithanda kakhulu.",
+  "tab.you": "Ezakho",
+  "tab.want": "Ndiza kuyibukela",
+  "tab.mine": "Iinkqubo zam",
+  "tab.mine.movie": "Iimuvi zam",
+  "side.label": "Iinkqubo okanye iimuvi",
+  "side.show": "Iinkqubo ze-TV",
+  "side.movie": "Iimuvi",
+  "kind.show": "Inkqubo",
+  "kind.movie": "Imuvi",
+  "say.undo": "Buyisa umva",
+  "say.close": "Vala"
+}

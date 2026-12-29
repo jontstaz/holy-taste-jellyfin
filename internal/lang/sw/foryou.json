@@ -1,0 +1,17 @@
+{
+  "you.fresh": "Mapendekezo mapya",
+  "you.answered": "{name}, umeshajibu",
+  "you.done": "Ni hayo tu kwa sasa",
+  "you.done_rows": "Kuna mifululizo mingine kila wakati kwenye safu za chini.",
+  "you.done_rows.movie": "Kuna filamu nyingine kila wakati kwenye safu za chini.",
+  "you.done_tomorrow": "Mapendekezo mapya yanakuja kesho.",
+  "you.building": "Subiri kidogo",
+  "you.empty": "Bado hakuna mapendekezo",
+  "you.empty_how": "Kadiria mifululizo michache zaidi uliyotazama, ili pawe na pa kuanzia.",
+  "you.empty_how.movie": "Kadiria filamu chache zaidi ulizotazama, ili pawe na pa kuanzia.",
+  "you.empty_away": "HolyArrs haiwezi kutafuta mifululizo kwa sasa. Mapendekezo yako yatakuja itakapoweza.",
+  "you.empty_away.movie": "HolyArrs haiwezi kutafuta filamu kwa sasa. Mapendekezo yako yatakuja itakapoweza.",
+  "you.empty_go": "Nenda kwa Mifululizo yangu",
+  "you.empty_go.movie": "Nenda kwa Filamu zangu",
+  "you.list": "Chagua kwenye orodha"
+}
