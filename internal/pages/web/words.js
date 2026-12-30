@@ -1,8 +1,8 @@
 'use strict';
 // Every text people see comes from here. English is in the page. Another language is one more file, words-<code>.js, which
 // holds the texts it has and calls taste.speak. The page begins in the browser's language, whose file is written into it
-// right after this script, so the browser has it before the next script runs. Once it is known who is looking, who.js
-// changes to that person's own language, before any view is drawn. From then on it stays.
+// right after this script, so the browser has it before the next script runs. When the person chose another one, main.js
+// changes to that, before any view is drawn. From then on it stays.
 (() => {
   /** The language HolyArrs is shown in. HolyArrs 1.4.16 doesn't tell its addons. When it does, return its code here, and it comes before the browser's. */
   const host = () => '';

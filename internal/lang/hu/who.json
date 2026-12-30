@@ -1,9 +1,0 @@
-{
-  "who.title": "Ki vagy?",
-  "who.about": "Itt mindenkinek saját oldala van. Koppints a nevedre, hogy megnyisd a sajátodat.",
-  "who.again": "Két ilyen oldal nyílt meg egyszerre, ezért {app} nem biztos benne, melyik a tiéd. Koppints még egyszer a nevedre.",
-  "who.not_you": "Nem te vagy?",
-  "who.missing": "Nem vagy a listán? Nyisd meg újra ezt az oldalt egy perc múlva.",
-  "who.unknown": "Kérdezd a szerver tulajdonosát",
-  "who.no_names": "A HolyArrs nem adta meg az itteniek nevét, ezért {app} nem tudja megállapítani, ki vagy. Próbáld újra egy perc múlva. Ha ez sem segít, a tulajdonos utánanézhet."
-}

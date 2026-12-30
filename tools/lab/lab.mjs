@@ -4,9 +4,10 @@
 //   node tools/lab/lab.mjs clean [n]         take the addon, its data, the requests and the extra people out of copy n, and stop it
 //   node tools/lab/lab.mjs down [n]          remove copy n and its data
 // Keep a copy and clean it. Each new one signs up with HolyArrs' metadata server, which takes only a few from one address and then none for a while.
+// LAB_IMAGE is another image of HolyArrs, for one that isn't out yet. A copy that is there already keeps the one it was made with.
 // LAB_HOSTS="fake-plex:32400" allows LAN hosts, LAB_SETTINGS='{"plex_url":"..."}' fills settings.
 import {execFileSync as run, spawnSync} from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import {fileURLToPath} from 'node:url';
-export const IMAGE = 'holyarrs/holyarrs:1.4.22';
+export const IMAGE = process.env.LAB_IMAGE || 'holyarrs/holyarrs:1.4.26';
 export const at = n => ({name: `taste-lab-${n}`, volume: `taste-lab-${n}`, port: 16300 + Number(n), base: `http://127.0.0.1:${16300 + Number(n)}`});
 const keep = n => path.join(process.env.TASTE_LAB_DIR || path.join(process.env.XDG_RUNTIME_DIR || '/tmp', 'taste-lab'), `${n}.json`);
 const docker = (...a) => run('docker', a, {encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}).trim();

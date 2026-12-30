@@ -1,9 +1,0 @@
-{
-  "who.title": "Kim izliyor?",
-  "who.about": "Burada herkesin kendi sayfası var. Sayfanı açmak için adına dokun.",
-  "who.again": "Bu sayfalardan ikisi aynı anda açıldı, bu yüzden {app} hangisinin senin olduğundan emin değil. Adına bir kez daha dokun.",
-  "who.not_you": "Sen değil misin?",
-  "who.missing": "Listede yok musun? Bir dakika sonra bu sayfayı yeniden aç.",
-  "who.unknown": "Bu sunucunun sahibine sor",
-  "who.no_names": "HolyArrs buradaki kişilerin adlarını vermedi, bu yüzden {app} kim olduğunu bilemiyor. Bir dakika sonra tekrar dene. İşe yaramazsa sunucunun sahibi duruma bakabilir."
-}

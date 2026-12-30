@@ -1,9 +1,0 @@
-{
-  "who.title": "Kas žiūri?",
-  "who.about": "Kiekvienas čia turi savo puslapį. Paspauskite savo vardą, kad atidarytumėte savąjį.",
-  "who.again": "Du tokie puslapiai atsidarė tuo pačiu metu, todėl {app} nežino, kuris iš jų jūsų. Dar kartą paspauskite savo vardą.",
-  "who.not_you": "Ne jūs?",
-  "who.missing": "Jūsų nėra sąraše? Po minutės atidarykite šį puslapį iš naujo.",
-  "who.unknown": "Paklauskite šio serverio savininko",
-  "who.no_names": "HolyArrs nepateikė čia esančių žmonių vardų, todėl {app} negali nustatyti, kas jūs. Po minutės bandykite dar kartą. Jei nepadės, tai gali patikrinti savininkas."
-}

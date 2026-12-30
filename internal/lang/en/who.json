@@ -1,9 +1,0 @@
-{
-  "who.title": "Who are you?",
-  "who.about": "Everyone here has their own page. Tap your name to open yours.",
-  "who.again": "Two of these pages opened at the same moment, so {app} isn't sure which one is yours. Tap your name once more.",
-  "who.not_you": "Not you?",
-  "who.missing": "Not in the list? Open this page again in a minute.",
-  "who.unknown": "Ask the owner of this server",
-  "who.no_names": "HolyArrs didn't give the names of the people here, so {app} can't tell who you are. Try again in a minute. If that doesn't help, the owner can look into it."
-}

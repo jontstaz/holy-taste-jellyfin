@@ -43,7 +43,7 @@ It looks for titles people tend to like with the ones you love. It compares them
 
 ## Set it up
 
-**Needs:** HolyArrs **1.4.21 or newer**, on Linux or in Docker.
+**Needs:** HolyArrs **1.4.26 or newer**, on Linux or in Docker.
 
 With **Plex**, it reads what was watched and rated from one or several servers, and keeps up. **It never changes anything in Plex.** Without Plex, tap a few titles you loved to start.
 
@@ -62,17 +62,10 @@ In HolyArrs, open **Add-ons**, **Plugins**, find this addon in the list and pres
 
 At first, only the owner can open the page. On **Can access**, under **Its pages**, change **Only me** to **Everyone signed in**. Everyone gets their own taste, and can connect their own Plex or start by tapping titles they loved.
 
-**How it knows who is looking.** HolyArrs doesn't tell addons who has their page open, so this one has to work it out:
-
-- **The owner** is always recognised.
-- **Anyone who has requested something in HolyArrs** is recognised by that: the page asks HolyArrs for "my requests" and sees whose they are.
-- **Everyone else** is asked "Who are you?" and taps their name. An addon's page can't remember that, so it asks on every visit until their first request.
-
-On a server with many people, that list of names gets long. Only HolyArrs can fix this properly, and asking them for it is on our list.
+HolyArrs tells the addon who opened the page, so everyone gets their own at once, and nobody can see or change what someone else answered. Only whoever runs the server can: see [Privacy and data](#privacy-and-data).
 
 ## What it can't do
 
-- **Tastes aren't locked away from each other,** because HolyArrs doesn't tell addons who is looking. Someone can tap another name, and someone who knows how could read or change another person's answers. Only let in people you trust with that. Two things stay safe: **Plex keys never reach the page**, and **requests always count for the person really signed in**.
 - **Not made for kids.** Picks don't follow HolyArrs' age limits. Under **Its pages**, HolyArrs also offers **Everyone, kids too**, which would open the page to kids' accounts as well. Choose **Everyone signed in** instead.
 - **Skip sign-in on my local network:** when on, everyone at home shares one taste.
 - **4K, for the owner only:** when requesting, everyone can choose from the qualities the owner allows them in HolyArrs, with nothing to set up here. But HolyArrs treats the owner's clicks on an addon's page as the addon's own, so the owner doesn't see its built-in **4K** there. **More options in HolyArrs**, in the same window, leads to it.
@@ -84,7 +77,7 @@ On a server with many people, that list of names gets long. Only HolyArrs can fi
 - **No AI, no statistics, no tracking.** What it learns stays on your server.
 - **Your notes** stay there too. Simple English ones, such as "too slow", already steer your picks. Others, such as "I can't stand this actor", are only kept for now. The idea is to let you connect your own AI agent one day, which could understand them. That isn't built yet, and it would be your choice.
 - **What it talks to:** your HolyArrs, your Plex, `plex.tv` for sign-in, `image.tmdb.org` for posters, and `datasets.imdbws.com` once a week for IMDb's ratings list. Titles are looked up at home, so IMDb never learns which they are.
-- **Account names:** read for "Who are you?", kids' accounts included. HolyArrs shows this under **Can see requests**.
+- **Accounts:** it asks HolyArrs which accounts there are, so that it stops reading Plex for one that is gone. That list has everyone's name, but no name is kept. HolyArrs shows this under **Can see requests**.
 - **Saved as plain files:** answers, notes and Plex sign-ins aren't encrypted, so whoever runs the server can read them. HolyArrs encrypts its own keys, but gives addons only an ordinary folder.
 - **Removing the addon deletes everything it saved, for everyone.** Stopping or updating keeps it.
 

@@ -63,6 +63,7 @@ type Pages struct {
 	waiting   *importer.Waiting // for the owner
 	names     map[string]string // from Plex and the earlier ratings, for titles without details
 	warmed    map[string]time.Time
+	left      map[string]bool // who has a profile, but no account in HolyArrs any more
 }
 
 // New joins the parts. Nothing runs until Work.
@@ -92,12 +93,12 @@ func wake(c chan struct{}) {
 
 // Serve answers one file of the page. Each costs two of the 600 calls HolyArrs allows an addon in a minute, so there
 // are few: the page itself, a click, and many pictures at once.
-func (s *Pages) Serve(ctx context.Context, file string) hook.File {
+func (s *Pages) Serve(ctx context.Context, file string, viewer hook.Viewer) hook.File {
 	switch {
 	case file == "index.html":
-		return hook.File{Status: 200, Type: "text/html; charset=utf-8", Body: s.chosen(ctx, page())}
+		return hook.File{Status: 200, Type: "text/html; charset=utf-8", Body: s.chosen(page(), whose(viewer))}
 	case strings.HasPrefix(file, "a/"):
-		return s.act(ctx, file)
+		return s.act(ctx, file, whose(viewer))
 	case strings.HasPrefix(file, "words-"):
 		return words(file)
 	case strings.HasPrefix(file, "pics/"):

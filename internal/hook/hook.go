@@ -40,6 +40,12 @@ type File struct {
 	Body   []byte `json:"body,omitempty"`
 }
 
+// Viewer is who has the page open. HolyArrs takes it from their sign-in, so the page can't make it up.
+type Viewer struct {
+	ID    int64 `json:"id"` // the number of their account, 0 when HolyArrs doesn't say
+	Owner bool  `json:"owner"`
+}
+
 // atOnce is how many slow files are made at the same time: each takes memory, and connections to the outside, of which
 // HolyArrs lets an addon have 64.
 const atOnce = 3
@@ -62,7 +68,7 @@ func soon() time.Duration { return time.Second + rand.N(time.Second) }
 
 // Run declares the pages and answers file requests with several loops until ctx ends. The files that slow names are made
 // beside the loops, so that nothing else ever waits for them.
-func Run(ctx context.Context, c Caller, pages []Page, loops int, slow func(path string) bool, serve func(ctx context.Context, path string) File) error {
+func Run(ctx context.Context, c Caller, pages []Page, loops int, slow func(path string) bool, serve func(ctx context.Context, path string, viewer Viewer) File) error {
 	var mu sync.Mutex
 	declared := false
 	declare := func() (ok bool, code int) {
@@ -124,7 +130,8 @@ func Run(ctx context.Context, c Caller, pages []Page, loops int, slow func(path 
 					ID      json.RawMessage `json:"id"`
 					Op      string          `json:"op"`
 					Payload struct {
-						Path string `json:"path"`
+						Path   string `json:"path"`
+						Viewer Viewer `json:"viewer"`
 					} `json:"payload"`
 				}
 				cx, stop := context.WithTimeout(ctx, 40*time.Second)
@@ -148,7 +155,7 @@ func Run(ctx context.Context, c Caller, pages []Page, loops int, slow func(path 
 				}
 				cx, stop = context.WithTimeout(ctx, 9*time.Second)
 				if !slow(job.Payload.Path) {
-					send(c.Do, job.ID, serve(cx, job.Payload.Path))
+					send(c.Do, job.ID, serve(cx, job.Payload.Path, job.Payload.Viewer))
 					stop()
 					continue
 				}
@@ -159,7 +166,7 @@ func Run(ctx context.Context, c Caller, pages []Page, loops int, slow func(path 
 						defer func() { <-hands }()
 					case <-cx.Done(): // it is too late, and the page asks again
 					}
-					send(c.Aside, job.ID, serve(cx, job.Payload.Path))
+					send(c.Aside, job.ID, serve(cx, job.Payload.Path, job.Payload.Viewer))
 				})
 			}
 		})

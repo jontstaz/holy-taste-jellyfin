@@ -433,7 +433,7 @@ func (s *Pages) followPlex(ctx context.Context) {
 		})
 	}
 	for {
-		s.others(ctx) // an account that is gone is left alone
+		s.whoLeft(ctx) // an account that is gone is left alone
 		for _, who := range s.active() {
 			read(who)
 		}

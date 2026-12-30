@@ -1,9 +1,0 @@
-{
-  "who.title": "Sino ang nanonood?",
-  "who.about": "May sariling page ang bawat isa rito. Pindutin ang pangalan mo para buksan ang sa iyo.",
-  "who.again": "Sabay na nabuksan ang dalawa sa mga page na ito, kaya hindi sigurado ang {app} kung alin ang sa iyo. Pindutin ulit ang pangalan mo.",
-  "who.not_you": "Hindi ikaw ito?",
-  "who.missing": "Wala sa listahan? Buksan ulit ang page na ito pagkalipas ng isang minuto.",
-  "who.unknown": "Tanungin ang owner ng server na ito",
-  "who.no_names": "Hindi ibinigay ng HolyArrs ang mga pangalan ng mga tao rito, kaya hindi malaman ng {app} kung sino ka. Subukan ulit pagkalipas ng isang minuto. Kung ganoon pa rin, matitingnan ito ng owner."
-}

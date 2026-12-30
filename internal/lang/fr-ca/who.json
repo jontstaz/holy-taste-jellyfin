@@ -1,9 +1,0 @@
-{
-  "who.title": "Qui êtes-vous?",
-  "who.about": "Chaque personne ici a sa propre page. Touchez votre nom pour ouvrir la vôtre.",
-  "who.again": "Deux de ces pages se sont ouvertes en même temps, alors {app} ne sait pas trop laquelle est la vôtre. Touchez votre nom encore une fois.",
-  "who.not_you": "Ce n'est pas vous?",
-  "who.missing": "Pas dans la liste? Rouvrez cette page dans une minute.",
-  "who.unknown": "Demandez au propriétaire du serveur",
-  "who.no_names": "HolyArrs n'a pas fourni les noms des gens d'ici, alors {app} ne peut pas savoir qui vous êtes. Réessayez dans une minute. Si ça ne règle rien, le propriétaire peut vérifier."
-}

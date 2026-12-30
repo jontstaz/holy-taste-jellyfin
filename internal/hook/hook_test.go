@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"maps"
 	"net/http"
 	"net/http/httptest"
 	"strings"
@@ -19,7 +20,8 @@ import (
 
 type fake struct {
 	mu       sync.Mutex
-	jobs     []string // file paths to hand out
+	jobs     []string          // file paths to hand out
+	viewers  map[string]string // what HolyArrs says about who asks for some of them
 	puts     int
 	fail     int            // answer the next GETs with 502
 	busy     map[string]int // answer the next calls of a method with 429
@@ -62,7 +64,11 @@ func (f *fake) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		p := f.jobs[0]
 		f.jobs = f.jobs[1:]
 		f.n++
-		fmt.Fprintf(w, `{"id":%q,"op":"file","payload":{"path":%q}}`, p, p)
+		viewer := ""
+		if v, ok := f.viewers[p]; ok {
+			viewer = `,"viewer":` + v
+		}
+		fmt.Fprintf(w, `{"id":%q,"op":"file","payload":{"path":%q%s}}`, p, p, viewer)
 	case "POST":
 		var a struct {
 			Job  string
@@ -74,7 +80,7 @@ func (f *fake) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
-func run(t *testing.T, f *fake, loops int, d time.Duration, serve func(context.Context, string) hook.File) time.Time {
+func run(t *testing.T, f *fake, loops int, d time.Duration, serve func(context.Context, string, hook.Viewer) hook.File) time.Time {
 	t.Helper()
 	f.answered, f.status = map[string]time.Time{}, map[string]int{}
 	s := httptest.NewServer(f)
@@ -90,15 +96,33 @@ func run(t *testing.T, f *fake, loops int, d time.Duration, serve func(context.C
 
 func TestRunAnswersEachJob(t *testing.T) {
 	f := &fake{jobs: []string{"a", "b"}}
-	run(t, f, 2, 300*time.Millisecond, func(_ context.Context, p string) hook.File { return hook.File{Status: 200, Body: []byte(p)} })
+	run(t, f, 2, 300*time.Millisecond, func(_ context.Context, p string, _ hook.Viewer) hook.File {
+		return hook.File{Status: 200, Body: []byte(p)}
+	})
 	if f.status["a"] != 200 || f.status["b"] != 200 {
 		t.Fatal(f.status)
 	}
 }
 
+// Older HolyArrs doesn't say who is looking. Then it is nobody.
+func TestWhoIsLooking(t *testing.T) {
+	f := &fake{jobs: []string{"owner", "member", "slow", "nobody", "odd"}, viewers: map[string]string{"owner": `{"id":1,"owner":true}`, "member": `{"id":7,"owner":false}`, "slow": `{"id":9}`, "odd": `null`}}
+	var mu sync.Mutex
+	got := map[string]hook.Viewer{}
+	run(t, f, 2, 300*time.Millisecond, func(_ context.Context, p string, v hook.Viewer) hook.File {
+		mu.Lock()
+		defer mu.Unlock()
+		got[p] = v
+		return hook.File{Status: 200}
+	})
+	if want := map[string]hook.Viewer{"owner": {ID: 1, Owner: true}, "member": {ID: 7}, "slow": {ID: 9}, "nobody": {}, "odd": {}}; !maps.Equal(got, want) {
+		t.Errorf("%+v", got)
+	}
+}
+
 func TestRunDeclaresPagesAgainAfterFailure(t *testing.T) {
 	f := &fake{fail: 1}
-	run(t, f, 1, 1500*time.Millisecond, func(context.Context, string) hook.File { return hook.File{} })
+	run(t, f, 1, 1500*time.Millisecond, func(context.Context, string, hook.Viewer) hook.File { return hook.File{} })
 	if f.puts != 2 {
 		t.Fatalf("declared %d times", f.puts)
 	}
@@ -110,7 +134,7 @@ func TestTooManyCallsIsAShortWait(t *testing.T) {
 		t.Run(method, func(t *testing.T) {
 			t.Parallel()
 			f := &fake{jobs: []string{"a"}, busy: map[string]int{method: 2}}
-			begin := run(t, f, 1, 4300*time.Millisecond, func(context.Context, string) hook.File { return hook.File{Status: 200} })
+			begin := run(t, f, 1, 4300*time.Millisecond, func(context.Context, string, hook.Viewer) hook.File { return hook.File{Status: 200} })
 			if at := f.answered["a"].Sub(begin); f.answered["a"].IsZero() || at < 1900*time.Millisecond || at > 4200*time.Millisecond {
 				t.Errorf("answered after %s, want two waits of 1 to 2 seconds", at)
 			}
@@ -124,7 +148,7 @@ func TestTooManyCallsIsAShortWait(t *testing.T) {
 // HolyArrs waits 10 seconds for an answer, so one failed call must not cost the page its file.
 func TestAnAnswerIsSentAgain(t *testing.T) {
 	f := &fake{jobs: []string{"a"}, broken: map[string]int{"POST": 2}}
-	begin := run(t, f, 1, 1500*time.Millisecond, func(context.Context, string) hook.File { return hook.File{Status: 200} })
+	begin := run(t, f, 1, 1500*time.Millisecond, func(context.Context, string, hook.Viewer) hook.File { return hook.File{Status: 200} })
 	if at := f.answered["a"].Sub(begin); f.answered["a"].IsZero() || at > time.Second {
 		t.Errorf("answered after %v", at)
 	}
@@ -170,7 +194,7 @@ func TestBackSoonAfterTrouble(t *testing.T) {
 func TestSlowFilesDontHoldUpTheOthers(t *testing.T) {
 	f := &fake{jobs: []string{"slow1", "slow2", "slow3", "slow4", "slow5", "1", "slow6", "slow7", "slow8", "slow9", "2", "3"}}
 	var now, most atomic.Int32
-	begin := run(t, f, 2, 1200*time.Millisecond, func(_ context.Context, p string) hook.File {
+	begin := run(t, f, 2, 1200*time.Millisecond, func(_ context.Context, p string, _ hook.Viewer) hook.File {
 		if strings.HasPrefix(p, "slow") {
 			most.Store(max(most.Load(), now.Add(1)))
 			defer now.Add(-1)
@@ -199,7 +223,7 @@ func TestASlowFileThatComesTooLate(t *testing.T) {
 		a := &line{jobs: []string{"slow1", "slow2", "slow3", "slow4", "click"}, at: map[string]time.Duration{}, begin: time.Now()}
 		ctx, stop := context.WithTimeout(t.Context(), time.Minute)
 		defer stop()
-		_ = hook.Run(ctx, a, nil, 1, func(p string) bool { return p != "click" }, func(ctx context.Context, p string) hook.File {
+		_ = hook.Run(ctx, a, nil, 1, func(p string) bool { return p != "click" }, func(ctx context.Context, p string, _ hook.Viewer) hook.File {
 			if p != "click" && p != "slow4" {
 				time.Sleep(20 * time.Second) // whatever its time says
 			}

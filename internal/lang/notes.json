@@ -142,11 +142,6 @@
   "plex.try": {"note": "A button.", "max": 24},
   "plex.again": {"note": "A button. The code is for signing in at plex.tv.", "max": 24},
 
-  "who.title": {"note": "The heading over a list of the names of everyone in the household. A streaming app would ask \"Who's watching?\"."},
-  "who.about": {"note": "Under the heading, over the names."},
-  "who.not_you": {"note": "A small button beside the name of the person this page is for. It leads back to the list of names.", "max": 24},
-  "who.unknown": {"note": "The heading in place of \"Who are you?\", while HolyArrs doesn't give the names. The next text says why."},
-
   "language.title": {"note": "The heading of the window in which the language is chosen."},
   "language.auto": {"note": "A choice beside the languages: the one the browser is set to.", "max": 20},
   "line.not_saved": {"note": "\"Carry on\" is the button below. Use the same words as there."},

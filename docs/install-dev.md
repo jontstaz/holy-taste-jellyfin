@@ -63,7 +63,7 @@ Then open the page. On a first visit the list is offered right away. Later it is
 | What you see | What to do |
 |---|---|
 | "This page didn't load" | The addon is starting or stopped. Look at its card and at the log |
-| "Ask the owner of this server", where someone else should see "Who are you?" | The addon couldn't get the names of the people on your server just then. Press **Try again** after a minute. If it stays that way, look at the log |
+| "That didn't work" each time you open it, and nothing else | HolyArrs doesn't say who is looking, so nobody's answers are shown. It does from 1.4.26 on: update it |
 | It can't reach Plex | Open **My shows** or **My movies**, press the button about Plex, then **What to do** beside the server. HolyArrs tells the addon the same thing whether a name isn't allowed, doesn't exist, or the server is off. Its own log knows: `docker logs holyarrs 2>&1 \| grep 'blocked taste'`. "not on its list" or "port not allowed": add the name and port under **Also allow your own server**. "name not found": HolyArrs must know that name, for example by being in the same Docker network. "could not connect": Plex isn't running there |
 | No picks at all | HolyArrs itself can't look up movies or shows. Try its own search |
 | No switch between **Shows** and **Movies** | One of them is switched off in HolyArrs |

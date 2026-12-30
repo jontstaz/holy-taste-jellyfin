@@ -19,9 +19,9 @@ const renew = p => p.ev('(taste.renew(),0)', F);
 /** Sets the page's clock forward, as if it had been left open for so long. */
 const later = (p, hours) => p.ev(`(d=>{Date.now=()=>d()+${hours * 3600000}})(Date.now.bind(Date))`, F);
 /** Every visit the program is told of from now on. */
-const visits = h => { const l = [], {file} = h; h.file = f => { const a = f.startsWith('a/') && JSON.parse(Buffer.from(f.split('/')[2].slice(0, -3), 'base64url')); if (a.do === 'state' && a.open) l.push(a); return file(f); }; return l; };
+const visits = h => { const l = [], {file} = h; h.file = (f, v) => { const a = f.startsWith('a/') && JSON.parse(Buffer.from(f.split('/')[2].slice(0, -3), 'base64url')); if (a.do === 'state' && a.open) l.push(a); return file(f, v); }; return l; };
 /** Until it is given back, no click gets through. */
-const deaf = h => { const {file} = h; h.file = async f => f.startsWith('a/') ? {status: 404, body: ''} : file(f); return () => { h.file = file; }; };
+const deaf = h => { const {file} = h; h.file = async (f, v) => f.startsWith('a/') ? {status: 404, body: ''} : file(f, v); return () => { h.file = file; }; };
 
 await Promise.all([
   test('left open for hours, the page stays as it is. Whoever comes back gets a visit, at the same place', async () => {
@@ -67,7 +67,7 @@ await Promise.all([
       const id = h.state.day.cards.at(-1).id, a = {do: 'answer', id, answer: 'want'}; const one = await h.send(a, 'twice'), two = await h.send(a, 'twice');
       assert.deepEqual([one.ok, two.ok], [true, true]); assert.equal(two.state.want.filter(i => i === id).length, 1); assert.equal((await h.send({do: 'undo'})).state.answers[id], undefined); });
     await test('nothing broken gets through', async () => {
-      const was = (await h.send({do: 'state'})).state; for (const a of [{do: 'nonsense'}, {do: 'answer', id: 'x', answer: 'loved'}, {do: 'answer', id: was.day.cards[0].id, answer: 'great'}, ...[{who: undefined}, {who: 'x'}, {side: 'both'}].map(o => ({do: 'answer', id: was.day.cards[0].id, answer: 'loved', ...o}))]) { const r = await h.send(a); assert.equal(r.ok, false, JSON.stringify(a)); assert.ok(r.say); }
+      const was = (await h.send({do: 'state'})).state; for (const a of [{do: 'nonsense'}, {do: 'answer', id: 'x', answer: 'loved'}, {do: 'answer', id: was.day.cards[0].id, answer: 'great'}, {do: 'answer', id: was.day.cards[0].id, answer: 'loved', side: 'both'}]) { const r = await h.send(a); assert.equal(r.ok, false, JSON.stringify(a)); assert.ok(r.say); }
       for (const f of ['a/x/%%%.js', 'i/w185/nope.svg', 'i/w9/a.jpg', 'profiles/owner.json']) assert.equal((await h.file(f)).status === 200 && !/"ok":false/.test((await h.file(f)).body), false, f);
       assert.deepEqual((await h.send({do: 'state'})).state.answers, was.answers); });
   })(),
@@ -91,16 +91,15 @@ await Promise.all([
     await p.click('#toast [data-i="0"]', F); await p.until(`!taste.state.answers['${id}']`, F); await p.goto(h.url); await nap(300); await ready(p); assert.equal(await p.ev(toast, F), '', 'an old message on a new visit'); }),
 
   test('a click that got lost is not called saved, nor lost for sure; a request that HolyArrs has is not mentioned', async () => {
-    const {h, p} = await start({}); await ready(p); const file = h.file; h.file = f => f.startsWith('a/') ? Promise.resolve({status: 404, body: ''}) : file(f); const id = await p.ev('taste.state.day.cards[0].id', F);
+    const {h, p} = await start({}); await ready(p); const file = h.file; h.file = (f, v) => f.startsWith('a/') ? Promise.resolve({status: 404, body: ''}) : file(f, v); const id = await p.ev('taste.state.day.cards[0].id', F);
     await p.ev(`taste.send({do:'requested',id:'${id}',what:'season 1'})`, F); await nap(100); assert.equal(await p.ev(`${carry}.length`, F), 0);
     await p.ev(`taste.send({do:'answer',id:'${id}',answer:'want'})`, F); await p.until(`${carry}.length===1`, F); assert.match(await p.ev('document.body.innerText', F), /may not have been saved/); h.file = file; }),
 
   test('HolyArrs is busy when the page opens: it asks again, and then offers another try', async () => {
-    const open = {status: 429, body: {error: 'this plugin has too many calls open; try again when one ends'}}, none = {status: 403, body: null}; let busy = 1; const said = {answer: open}, who = '/api/v1/plugin-hooks/pages', {h, p} = await start({bridge: (m, q) => busy > 0 && (q === who || busy > 9) && busy-- ? said.answer : undefined});
-    await ready(p); assert.equal(await p.ev(`${carry}.length`, F), 0); // once is no more than a hiccup
-    for (const [n, a] of [[4, open], [99, none]]) { // the second is what HolyArrs' frame says when none of its calls get through
-      busy = n; said.answer = a; await p.goto(h.url); await nap(300); await p.until(`${carry}.length===1`, F); const words = await p.ev('document.body.innerText', F); assert.match(words, /That didn't work/); assert.doesNotMatch(words, /owner/);
-      busy = 0; await p.key('Enter'); await nap(300); await ready(p); } }),
+    const {h, p} = await start({}), {file} = h; let busy = 0; h.file = async (f, v) => f.startsWith('a/') && busy > 0 && busy-- ? {status: 404, body: ''} : file(f, v); await ready(p);
+    busy = 1; await p.goto(h.url); await nap(300); await ready(p); assert.deepEqual([busy, await p.ev(`${carry}.length`, F)], [0, 0]); // once is no more than a hiccup
+    busy = 99; await p.goto(h.url); await nap(300); await p.until(`${carry}.length===1`, F); assert.match(await p.ev('document.body.innerText', F), /That didn't work/); assert.equal(await p.ev('taste.state', F), null);
+    busy = 0; await p.key('Enter'); await nap(300); await ready(p); }),
 
   test('the message about damaged answers stays, and can be closed', async () => {
     const h = await fake({state: {...example(), notice: 'app.recovered'}}), p = await br.page(h.url, {width: 390, height: 844}); await p.until(`!document.querySelector('#toast').hidden`, F); assert.match(await p.ev(`document.querySelector('#toast').textContent`, F), /damaged/);
@@ -108,12 +107,10 @@ await Promise.all([
 
   test('an answer that comes late never takes the page back', async () => {
     const {h, p} = await start({people: 'both'}); await ready(p); await nap(500); const {file} = h, now = () => p.ev('JSON.stringify([taste.state.day.cur,taste.state.day.skipped.length,Object.keys(taste.state.requested).length])', F); let hold = false;
-    h.file = async f => { const a = f.startsWith('a/') && JSON.parse(Buffer.from(f.split('/')[2].slice(0, -3), 'base64url')), r = await file(f); if (hold && a?.do === 'state') { hold = false; await nap(900); } return r; };
+    h.file = async (f, v) => { const a = f.startsWith('a/') && JSON.parse(Buffer.from(f.split('/')[2].slice(0, -3), 'base64url')), r = await file(f, v); if (hold && a?.do === 'state') { hold = false; await nap(900); } return r; };
     for (const act of [() => p.click('#you [data-a=skip]', F), () => p.click('#you [data-go="4"]', F), () => p.ev(`void taste.send({do:'requested',id:taste.state.day.cards[4].id,what:'all'})`, F)]) {
       const was = await now(); hold = true; await p.ev(`void taste.send({do:'state'}).then(r=>{window.late=[r.ok,r.state===taste.state]})`, F); await nap(120); await act(); await nap(450); const then = await now(); assert.notEqual(then, was); await p.until('window.late', F); assert.equal(await now(), then); assert.deepEqual(await p.ev('window.late', F), [true, true], 'who asked gets what counts now'); await p.ev('delete window.late', F);
     } }),
-  test("before it is known who is looking nothing of anyone is sent", async () => {
-    const {h, p} = await start({accounts: [{id: 1, name: 'Olga'}, {id: 2, name: 'Ada'}, {id: 3, name: 'Cy'}], who: 'member'}); await p.until(`taste.tab()==='gate'`, F); await nap(300); assert.equal(await p.ev('taste.state', F), null, 'the answers were sent all the same'); assert.deepEqual(h.actions, []); }),
 ]);
 await test('no page errors, and HolyArrs never had to refuse', async () => { for (const {h, p} of all) { assert.deepEqual(p.errors, []); assert.deepEqual(h.refused, []); } });
 await test('the log holds no names, ratings or keys', async () => { for (const {h} of all) assert.deepEqual(h.leaks(), []); });

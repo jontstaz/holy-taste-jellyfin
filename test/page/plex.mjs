@@ -74,7 +74,7 @@ await Promise.all([
     } finally { await h.close(); for (const x of [box, far, home, out]) x.close(); fs.rmSync(dir, {recursive: true}); } }),
 
   test("for someone who isn't the owner there is no setup step: it says whom to ask", async () => {
-    const setup = /Also allow|Choices|settings|HolyArrs/, people = [{id: 2, name: 'Ada'}], ask = o => open(o.plex, {who: 'p2', people, ...o});
+    const setup = /Also allow|Choices|settings|HolyArrs/, ask = o => open(o.plex, {who: 'p2', ...o});
     let v = await ask({plex: {configured: false}}); await v.press('[data-h=connect]'); await v.until(`${text}.includes('set up here yet')`); assert.match(await v.ev(text), /Ask the owner of this server/); assert.doesNotMatch(await v.ev(text), setup); assert.equal(await v.ev(shown('ol')), false); assert.equal(v.did('plex-start').length, 0); v.end();
     v = await ask({plex: {}, on: {'plex-start': (a, h) => { h.state.plex.servers = [srv('tv.home:32400', 'ask', {allow: ''}), srv('box:1', 'away', {allow: ''})]; return {}; }}}); await v.press('[data-h=connect]'); await v.until('document.querySelectorAll("#win .send").length===2'); let says = await v.ev(text);
     assert.match(says, /tv\.home:32400 can't be read yet\. Ask the owner/); assert.match(says, /box:1 can't be reached right now/); assert.doesNotMatch(says, setup); assert.equal(await v.ev(shown('[data-copy]')), false); v.end();

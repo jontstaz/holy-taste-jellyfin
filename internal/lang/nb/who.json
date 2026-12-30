@@ -1,9 +1,0 @@
-{
-  "who.title": "Hvem ser på?",
-  "who.about": "Alle her har sin egen side. Trykk på navnet ditt for å åpne din.",
-  "who.again": "To slike sider ble åpnet i samme øyeblikk, så {app} er ikke sikker på hvilken som er din. Trykk på navnet ditt en gang til.",
-  "who.not_you": "Ikke deg?",
-  "who.missing": "Står du ikke på listen? Åpne denne siden på nytt om et minutt.",
-  "who.unknown": "Spør eieren av denne serveren",
-  "who.no_names": "HolyArrs oppga ikke navnene på folkene her, så {app} vet ikke hvem du er. Prøv igjen om et minutt. Hvis det ikke hjelper, kan eieren se på det."
-}

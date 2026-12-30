@@ -1,7 +1,7 @@
 // The built addon in a pretend HolyArrs, for tests of the whole thing. Nothing here leaves this machine.
 //   import {real} from './real.mjs'; const h = await real({people: 'spies', slow: 300}); h.url, h.actions, h.bridged, h.state, h.close()
 //   node tools/devhost/real.mjs [person] [port]     to use the addon in a browser; the people are in testdata/people.json
-// It answers and refuses like HolyArrs 1.4.22 (app/backend/internal/plugins/hooks and internal/accounts there). test/page/hosts.mjs checks it.
+// It answers and refuses like HolyArrs 1.4.26 (app/backend/internal/plugins/hooks and internal/accounts there). test/page/hosts.mjs checks it.
 import http from 'node:http'; import fs from 'node:fs'; import os from 'node:os'; import zlib from 'node:zlib'; import path from 'node:path'; import crypto from 'node:crypto'; import {execFileSync, spawn} from 'node:child_process'; import {fileURLToPath} from 'node:url'; import {host, limits, request, requests as listed} from './fake.mjs';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..'), DATA = path.join(ROOT, 'testdata'), nap = ms => new Promise(r => setTimeout(r, ms));
 const GREY = Buffer.from('/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAALCAACAAIBAREA/8QAFAABAAAAAAAAAAAAAAAAAAAACf/EABQQAQAAAAAAAAAAAAAAAAAAAAD/2gAIAQEAAD8AVN//2Q==', 'base64');
@@ -47,7 +47,8 @@ export function leaks(log, names, secrets = []) {
  * people: whose answers in testdata/people.json to begin with, for the owner, or {owner: 'spies', p2: 'space'}. parts: what is switched on, ['show', 'movie']. requests: false switches requests off. permissions: those given, the manifest's when left out. fails: a path, such as '/plugin-hooks/users', where the program gets a 500; h.fails can be changed while it runs.
  * more: titles to add, see many(). env: more of the program's environment, such as {GOMAXPROCS: '1'}. library: ids that are there already. limit: calls a minute; raise it for a test that clicks a lot. minute: how long that is, in ms. Both can be changed while it runs, as h.limit and h.minute.
  * bridge(method, path, body, as) answers the page before the pretend HolyArrs does. plugin: another program to run.
- * Besides what fake() gives: send(action, {who, side}) and file(path) ask the program directly, call(method, path, body, language) asks HolyArrs as the program does, refused lists calls over HolyArrs' limits, calls lists all that count against them (looking up an IMDb id is "... lookup tmdb"), windows how many counted in each minute, base is its address, asked counts the lookups by title, ratings how often IMDb's file was fetched.
+ * Besides what fake() gives: send(action, {who, side}) and file(path, viewer) ask the program directly, for the owner unless they say more. viewer is what HolyArrs says about who is looking, see h.viewer(id); a test that puts its own function in place of h.file hands it on.
+ * call(method, path, body, language) asks HolyArrs as the program does, refused lists calls over HolyArrs' limits, calls lists all that count against them (looking up an IMDb id is "... lookup tmdb"), windows how many counted in each minute, base is its address, asked counts the lookups by title, ratings how often IMDb's file was fetched.
  */
 export async function real({theme, port, people, slow = 0, who = 'owner', accounts = [{id: 1, name: 'lab'}, ...who === 'owner' ? [] : [{id: 2, name: 'Member', role: who}]], parts = ['show', 'movie'], requests = true, permissions = PERMISSIONS, fails = '', more = [], env = {}, library = ['31631', '62425', '61457', '141', '1399', 'm862', 'm769', 'm348', 'm11'], limit = 600, minute = 60000, bridge, plugin = build()} = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'taste-real-')), token = 'hap_' + crypto.randomBytes(16).toString('hex'), owned = new Set(library), all = more.length ? new Map([...titles, ...more.map(t => [id(t), t])]) : titles;
@@ -125,11 +126,13 @@ export async function real({theme, port, people, slow = 0, who = 'owner', accoun
     const r = p === h.fails ? [500, {error: 'something went wrong'}] : accountsOf(q.method, u, body && JSON.parse(body)) ?? about(u, q.headers['x-holyarrs-language']); if (h.slow) await nap(h.slow); say(...(r ?? [403, {error: 'no such call'}]));
   });
   await new Promise(r => api.listen(0, '127.0.0.1', r)); const base = `http://127.0.0.1:${api.address().port}`;
+  /** What HolyArrs tells the program about who has the page open: only when it may know the people. */
+  h.viewer = id => permissions.some(p => covers(p, 'requests.users.read')) ? {id, owner: id === owner} : undefined;
   /** Asks the program for one file of the page, as HolyArrs does: 10 seconds, at most 64 waiting. */
-  h.file = p => new Promise(done => {
+  h.file = (p, viewer = h.viewer(owner)) => new Promise(done => {
     const none = {status: 404, body: ''}; if (path.posix.normalize(p) !== p || p.startsWith('/') || p.startsWith('..') || !pages || jobs.length >= 64) return done(none);
     const job = crypto.randomBytes(8).toString('hex'), end = d => { clearTimeout(t); waiting.delete(job); done({status: d.status, body: Buffer.from(d.body ?? '', 'base64')}); }, t = setTimeout(() => { h.refused.push(p.replace(/^a\/.*/, 'an action') + ': not answered in 10 seconds'); end(none); }, 10000);
-    waiting.set(job, end); const j = {id: job, op: 'file', payload: {path: p}}, a = idle.shift(); a ? give(a, j) : jobs.push(j);
+    waiting.set(job, end); const j = {id: job, op: 'file', payload: {path: p, ...(viewer && {viewer})}}, a = idle.shift(); a ? give(a, j) : jobs.push(j);
   });
   const read = (p, f) => { // keeps what the program said last, so tests can look at it
     const m = p.match(/^a\/([^/]+)\/([^/]+)\.js$/); if (!m || f.status !== 200) return null;
@@ -137,14 +140,16 @@ export async function real({theme, port, people, slow = 0, who = 'owner', accoun
     if (r.state) h.state = r.state; if (r.ok && a.do === 'place' && h.state) h.state.place = a.place; return {op: m[1], a, r};
   };
   /** Sends one action past the page, for the owner's shows unless it says who and side. The same op twice is the same action; an op alone may stand in place of the second argument. */
-  h.send = async (action, o = {}) => { const {who = 'owner', side = 'show', op = `test-${++n}`} = typeof o === 'string' ? {op: o} : o, p = `a/${op}/${Buffer.from(JSON.stringify({who, side, ...action})).toString('base64url')}.js`; return read(p, await h.file(p))?.r ?? {ok: false, lost: true}; };
-  const program = {file: async p => {
-    const f = await h.file(p), x = read(p, f); if (x && !seen.has(x.op)) { seen.add(x.op); if (x.a.do !== 'place' && x.a.do !== 'state') h.actions.push(x.a); }
+  h.send = async (action, o = {}) => { const {who = 'owner', side = 'show', op = `test-${++n}`} = typeof o === 'string' ? {op: o} : o, p = `a/${op}/${Buffer.from(JSON.stringify({side, ...action})).toString('base64url')}.js`; return read(p, await h.file(p, h.viewer(who === 'owner' ? owner : Number(who.slice(1)))))?.r ?? {ok: false, lost: true}; };
+  /** The account whose page is at an address of host(). */
+  const at = as => Number(as || (who === 'owner' ? owner : 2));
+  const program = {file: async (p, as) => {
+    const f = await h.file(p, h.viewer(at(as))), x = read(p, f); if (x && !seen.has(x.op)) { seen.add(x.op); if (x.a.do !== 'place' && x.a.do !== 'state') h.actions.push(x.a); }
     return f;
   }};
   /** A call from the page. Both must be allowed to make it, the addon and the person. If not, the frame says 403 without a word, and it doesn't count. */
   const page = async (m, where, b, as) => {
-    const u = new URL(where, base), p = u.pathname.slice('/api/v1'.length), a = h.accounts.find(x => x.id === Number(as || (who === 'owner' ? owner : 2))), {scope, least} = need(m, p), mine = () => bridge?.(m, where, b, as);
+    const u = new URL(where, base), p = u.pathname.slice('/api/v1'.length), a = h.accounts.find(x => x.id === at(as)), {scope, least} = need(m, p), mine = () => bridge?.(m, where, b, as);
     if (!a || !scope || least && role(a) !== 'owner' && role(a) !== least) return await mine() ?? {status: 403, body: null};
     const no = over('the page'); if (no) return {status: no[0], body: no[1]};
     calls++; try { const own = await mine(); if (own) return own; const [status, body] = p === '/plugin-hooks/pages' ? [404, {error: 'no such job waiting'}] : p === '/explore/row-stats' ? [200, {days: 30, rows: []}] : accountsOf(m, u, b, a) ?? about(u); return {status, body}; } finally { calls--; }

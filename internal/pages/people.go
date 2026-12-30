@@ -2,10 +2,13 @@ package pages
 
 import (
 	"cmp"
+	"context"
 	"log"
+	"maps"
 	"slices"
 	"time"
 
+	"taste/internal/hook"
 	"taste/internal/importer"
 	"taste/internal/model"
 	"taste/internal/plex"
@@ -26,13 +29,6 @@ type person struct {
 	stopReading func()            // ends the reading that is under way, if any
 	unread      bool              // their profile couldn't be read, and the log says so already
 	reading     bool              // their Plex is being read, or is next in line
-
-	told     []*told              // their pages that are about to open themselves anew
-	seenIn   map[string]time.Time // the browsers they said their name in, by what each looks like
-	language *string              // their own choice of one, once it was looked up
-
-	others   []account // only with the owner: everyone else on the server, see Pages.others
-	othersAt time.Time
 }
 
 // memory is what is kept about one side of one person.
@@ -49,7 +45,7 @@ type memory struct {
 func (s *Pages) at(who string) *person {
 	one := s.people[who]
 	if one == nil {
-		one = &person{sides: map[string]*memory{}, stopReading: func() {}, seenIn: map[string]time.Time{}}
+		one = &person{sides: map[string]*memory{}, stopReading: func() {}}
 		s.people[who] = one
 	}
 	return one
@@ -71,10 +67,21 @@ func (s *Pages) sides() []string {
 	return s.kinds
 }
 
-// seated says whether an action tells who sent it: without that nothing may happen, or it could land in anyone's answers.
-// An action that leaves the side open, as the first one of a page does, gets the one looked at last.
-func (s *Pages) seated(a *action) bool {
-	if !store.IsPerson(a.Who) {
+// whose gives the person HolyArrs says is looking, or "" when it doesn't say.
+func whose(v hook.Viewer) string {
+	switch {
+	case v.ID <= 0:
+		return ""
+	case v.Owner:
+		return store.Owner
+	}
+	return store.Person(v.ID)
+}
+
+// seated gives an action to who sent it, and says whether it may be done: not without a person, or it could land in anyone's
+// answers. An action that leaves the side open, as the first one of a page does, gets the one looked at last.
+func (s *Pages) seated(a *action, who string) bool {
+	if a.Who = who; who == "" {
 		return false
 	}
 	if a.Side == "" {
@@ -92,7 +99,10 @@ const lately = 14 * 24 * time.Hour
 // background, and not those whose account is gone. A profile from before visits were written down counts too. Before anyone
 // came it is the owner, so that the lists for the first visit are there early.
 func (s *Pages) active() []string {
-	people := slices.DeleteFunc(s.Store.People(), s.gone)
+	s.mu.Lock()
+	left := maps.Clone(s.left)
+	s.mu.Unlock()
+	people := slices.DeleteFunc(s.Store.People(), func(who string) bool { return left[who] })
 	if len(people) == 0 {
 		return []string{store.Owner}
 	}
@@ -116,6 +126,26 @@ func (s *Pages) active() []string {
 	people = slices.DeleteFunc(people, func(who string) bool { _, ok := opened[who]; return !ok })
 	slices.SortStableFunc(people, func(a, b string) int { return opened[b].Compare(opened[a]) })
 	return people
+}
+
+// whoLeft asks HolyArrs for the accounts there are, and notes who has a profile but no account any more. When it doesn't
+// answer, what it said before stays.
+func (s *Pages) whoLeft(ctx context.Context) {
+	cx, stop := context.WithTimeout(ctx, 10*time.Second)
+	defer stop()
+	there, err := s.Shows.Users(cx)
+	if err != nil {
+		return
+	}
+	left := map[string]bool{}
+	for _, who := range s.Store.People() {
+		if who != store.Owner && !slices.ContainsFunc(there, func(a model.Account) bool { return store.Person(a.ID) == who }) {
+			left[who] = true
+		}
+	}
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.left = left
 }
 
 // seats gives every side of everyone who is active.

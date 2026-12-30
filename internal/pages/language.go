@@ -2,7 +2,6 @@ package pages
 
 import (
 	"bytes"
-	"context"
 	"strings"
 
 	"taste/internal/hook"
@@ -10,28 +9,27 @@ import (
 	"taste/internal/model"
 )
 
-const nobody = `taste.people=[];` // the place in the page for what is known about who may be looking
+const unchosen = `taste.choice="";` // the place in the page for the language its person chose
 
-// textsOf gives the script with all English texts, the languages that can be chosen, and room for who may be looking.
+// textsOf gives the script with all English texts, the languages that can be chosen, and room for the one that was.
 func textsOf() []byte {
 	var there [][2]string
 	for _, l := range lang.There() {
 		there = append(there, [2]string{l.Code, l.Name})
 	}
-	return bytes.Join([][]byte{script("taste.languages=", there, ";").Body, []byte(nobody), script("taste.texts=", lang.All(), ";").Body}, nil)
+	return bytes.Join([][]byte{script("taste.languages=", there, ";").Body, []byte(unchosen), script("taste.texts=", lang.All(), ";").Body}, nil)
 }
 
-// chosen is the page with what it needs to find out who is looking, and which language each of them chose. ctx says how long it may take.
-func (s *Pages) chosen(ctx context.Context, page []byte) []byte {
-	people := s.others(ctx) // first, because the rest should be as new as can be
-	var all []byte
-	for _, x := range []struct {
-		name  string
-		value any
-	}{{"people", list(people)}, {"languageOf", s.speak()}, {"back", s.handOver()}, {"last", s.lastIn()}} {
-		all = append(all, script("taste."+x.name+"=", x.value, ";").Body...)
+// chosen is the page with the language who chose, where they chose one.
+func (s *Pages) chosen(page []byte, who string) []byte {
+	if who == "" {
+		return page
 	}
-	return bytes.Replace(page, []byte(nobody), all, 1)
+	p, err := s.Store.Read(who)
+	if err != nil || !lang.Has(p.Language) { // the page opens all the same, in the browser's language
+		return page
+	}
+	return bytes.Replace(page, []byte(unchosen), script("taste.choice=", p.Language, ";").Body, 1)
 }
 
 // words is the file of one language, such as words-pl.js. It holds only the texts that language has.
@@ -54,11 +52,5 @@ func (s *Pages) choose(op, who, code string) reply {
 	if code != "" && !lang.Has(code) {
 		return no("app.trouble")
 	}
-	r := s.save(who, op, func(p *model.Profile) { p.Language = code })
-	if r.ok {
-		s.mu.Lock()
-		s.at(who).language = &code
-		s.mu.Unlock()
-	}
-	return r
+	return s.save(who, op, func(p *model.Profile) { p.Language = code })
 }

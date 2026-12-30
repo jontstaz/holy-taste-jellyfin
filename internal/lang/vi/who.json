@@ -1,9 +1,0 @@
-{
-  "who.title": "Ai đang xem?",
-  "who.about": "Mỗi người ở đây có trang riêng. Nhấn vào tên bạn để mở trang của mình.",
-  "who.again": "Hai trang như thế này được mở cùng lúc, nên {app} không chắc trang nào là của bạn. Hãy nhấn vào tên bạn lần nữa.",
-  "who.not_you": "Không phải bạn?",
-  "who.missing": "Không có tên trong danh sách? Hãy mở lại trang này sau một phút.",
-  "who.unknown": "Hãy hỏi chủ sở hữu máy chủ",
-  "who.no_names": "HolyArrs không cung cấp tên những người ở đây, nên {app} không biết bạn là ai. Hãy thử lại sau một phút. Nếu vẫn không được, chủ sở hữu có thể kiểm tra."
-}

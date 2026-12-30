@@ -3,11 +3,10 @@ import {fake, example, plain, limits} from '../../tools/devhost/fake.mjs'; impor
 const F = 'plugin-page-files', br = await launch(), list = []; let bad = 0;
 const test = (name, f) => list.push([name, f]), copy = structuredClone;
 const LOOKS = [['en', 'dark', 1440], ['en', 'light', 390], ['pl', 'light', 1440], ['pl', 'dark', 390]];
-/** A page of its own on one side. show and movie edit the examples first. other: the program takes the page for someone else's than the owner's, whatever it says. Names and descriptions stand in «», so that they can be told from texts. */
-async function open({show, movie, theme = 'dark', width = 1440, tab, other, ...o} = {}) {
+/** A page of its own on one side. show and movie edit the examples first. who: whose page it is. Names and descriptions stand in «», so that they can be told from texts. */
+async function open({show, movie, theme = 'dark', width = 1440, tab, ...o} = {}) {
   const state = marked(example()), movies = marked(example('movie')); show?.(state); movie?.(movies);
   const h = await fake({state, movies, theme, side: 'movie', ...o}), p = await br.page(h.url, {width: 1440, height: width < 600 ? 844 : 950, dark: theme === 'dark'}), q = x => p.ev(x, F), until = (x, ms = 4000) => p.until(x, F, ms);
-  if (other) { await p.send('Page.addScriptToEvaluateOnNewDocument', {source: `{const b=btoa;window.btoa=s=>b(s.replace('"who":"owner"','"who":"p2"'))}`}); await p.goto(h.url); await nap(300); }
   await p.send('Emulation.setDeviceMetricsOverride', {width, height: width < 600 ? 844 : 950, deviceScaleFactor: 1, mobile: false}); if (width < 600) await p.send('Emulation.setScrollbarsHidden', {hidden: true});
   await p.until('!!taste.tab()&&!!taste.state', F, 15000); if (tab) await q(`taste.show('${tab}')`); await nap(400);
   return {h, p, q, until, click: (s, n) => p.click(s, F, n), text: s => q(`document.querySelector(${JSON.stringify(s)})?.innerText.trim().replace(/\\s+/g,' ')??null`), did: what => plain(h.actions.filter(a => a.do === what)), asks: () => h.bridged.filter(c => c.method === 'POST' && c.path === '/api/v1/asks').map(c => c.body), side: () => q('taste.state.side'),
@@ -144,10 +143,10 @@ test('without answers on this side HolyArrs is not called away, whatever the oth
 
 const OFF = {configured: false, connected: false, code: '', problem: '', unmatched: 0, checked: '', servers: []};
 test('someone else is offered Connect Plex only where the owner set it up', async () => {
-  const start = async (other, configured) => { const w = await open({other, side: 'show', show: s => { fresh()(s); s.popular.length = 24; s.plex = {...OFF, configured}; }}), l = await w.q(`[...document.querySelectorAll('#first .btn')].map(b=>b.textContent)`); return [w, l]; };
+  const start = async (other, configured) => { const w = await open({who: other ? 'p2' : 'owner', side: 'show', show: s => { fresh()(s); s.popular.length = 24; s.plex = {...OFF, configured}; }}), l = await w.q(`[...document.querySelectorAll('#first .btn')].map(b=>b.textContent)`); return [w, l]; };
   let [w, l] = await start(true, true); assert.deepEqual(l, ['Connect Plex', 'Not now']); w.end(); [w, l] = await start(false, false); assert.deepEqual(l, ['Connect Plex', 'Not now']); w.end();
   [w, l] = await start(true, false); assert.deepEqual(l, ['Go on']); assert.doesNotMatch(await w.text('#first'), /Plex|sign in/); await w.shot('first-other'); await w.click('#first [data-h=skip]'); assert.equal(await w.q(FIRST), 'Which of these shows did you love?'); w.end();
-  const mine = async other => { const v = await open({other, tab: 'mine', movie: s => { s.plex = OFF; }}), r = [await v.q(`document.querySelector('#mine .sync').checkVisibility({visibilityProperty:true})`), await v.q(`document.querySelector('#mine .speak').getBoundingClientRect().left`)]; v.end(); return r; }, [a, b] = [await mine(true), await mine(false)]; assert.deepEqual([a[0], b[0], a[1]], [false, true, b[1]]); });
+  const mine = async other => { const v = await open({who: other ? 'p2' : 'owner', tab: 'mine', movie: s => { s.plex = OFF; }}), r = [await v.q(`document.querySelector('#mine .sync').checkVisibility({visibilityProperty:true})`), await v.q(`document.querySelector('#mine .speak').getBoundingClientRect().left`)]; v.end(); return r; }, [a, b] = [await mine(true), await mine(false)]; assert.deepEqual([a[0], b[0], a[1]], [false, true, b[1]]); });
 test('a note only asks why', async () => { const w = await open({tab: 'mine'}); await w.q(`taste.mineWindow(taste.state.mine[0])`); assert.equal(await w.text('#win label[for=why]'), 'Why?'); await w.q('taste.closeWindow()'); await w.q(`taste.noteBox(taste.state.mine[0])`); assert.equal(await w.text('#win label[for=why]'), 'Why?'); w.end(); });
 
 await Promise.all(Array.from({length: 6}, async () => { for (let l; (l = list.shift());) try { await l[1](); console.log('ok  ', l[0]); } catch (e) { bad++; console.log('FAIL', l[0], '\n    ', e.message.slice(0, 900)); } }));

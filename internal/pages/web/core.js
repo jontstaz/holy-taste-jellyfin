@@ -4,14 +4,14 @@ const taste = (() => {
   const subs = [], waiting = new Map(), calls = new Map(), views = [];
   let n = 0;
   const run = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
-  const t = {state: null, who: '', side: '', texts: {}, languages: [], choice: '', here: {filter: 'all', words: '', open: ''}};
+  const t = {state: null, side: '', texts: {}, languages: [], choice: '', here: {filter: 'all', words: '', open: ''}};
   t.esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   /** The name of a TMDB picture for data-pic, or '' when there is none. size: w185, w342, w780 or w1280. */
   t.img = (size, url) => { const f = String(url ?? '').split('/').pop(); return /^[A-Za-z0-9_-]+\.(jpg|png)$/.test(f) ? `${size}/${f}` : ''; };
   /** What a title is, 'movie' or 'show', and the number HolyArrs knows it by. A movie's id is m and the number. */
   t.kind = id => String(id).startsWith('m') ? 'movie' : 'show';
   t.number = id => String(id).replace(/^m/, '');
-  /** The scripts of the views wait in here until it is known who is looking. main.js lets them begin, in the order of index.html. */
+  /** The scripts of the views wait in here until the first state is there. main.js lets them begin, in the order of index.html. */
   t.start = f => { views.push(f); };
   t.begin = () => { for (const f of views.splice(0)) f(); };
   t.on = f => { subs.push(f); if (t.state) f(t.state); };
@@ -29,10 +29,10 @@ const taste = (() => {
   };
   const pack = o => btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '');
   const load = src => new Promise(done => { const s = document.createElement('script'); s.src = src; s.onload = () => { s.remove(); done(true); }; s.onerror = () => { s.remove(); done(false); }; document.head.append(s); });
-  /** Sends one action to the program, with who it is from (taste.who) and for which side (taste.side). Always resolves: {ok, say?, state?, lost?}. lost: the program could not be reached. */
+  /** Sends one action to the program, with the side it is for (taste.side). Who it is from the program hears from HolyArrs. Always resolves: {ok, say?, state?, lost?}. lost: the program could not be reached. */
   t.send = async action => { t.busy++; try { return await send(action); } finally { t.busy--; } };
   const send = async action => {
-    const op = `${run}-${++n}`, have = had.nr, src = `a/${op}/${pack({who: t.who, side: t.side, ...(have && !action.quiet && {have}), ...action})}.js`;
+    const op = `${run}-${++n}`, have = had.nr, src = `a/${op}/${pack({side: t.side, ...(have && !action.quiet && {have}), ...action})}.js`;
     let got; waiting.set(op, r => { got = r; });
     for (let i = 0; i < 2 && !got; i++) { if (i) await new Promise(r => setTimeout(r, 400)); await load(src); }
     waiting.delete(op);

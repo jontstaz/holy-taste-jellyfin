@@ -8,12 +8,14 @@ import (
 	"fmt"
 	"maps"
 	"slices"
+	"strconv"
 	"strings"
 	"sync"
 	"sync/atomic"
 	"testing"
 	"time"
 
+	"taste/internal/hook"
 	"taste/internal/importer"
 	"taste/internal/model"
 	"taste/internal/plex"
@@ -210,9 +212,11 @@ func (f *fakeShows) Explore(ctx context.Context, kind string) ([]model.Show, err
 func (f *fakeShows) WellKnown(ctx context.Context, kind string) ([]model.Show, error) {
 	return f.list(ctx, only(kind, f.known))
 }
-func (f *fakeShows) Users(context.Context) ([]model.Account, error) { return nil, nil }
-func (f *fakeShows) Parts(context.Context) ([]string, error)        { return f.parts, nil }
-func (f *fakeShows) Attend()                                        {}
+func (f *fakeShows) Users(context.Context) ([]model.Account, error) {
+	return nil, errors.New("no names")
+}                                                            // see named
+func (f *fakeShows) Parts(context.Context) ([]string, error) { return f.parts, nil }
+func (f *fakeShows) Attend()                                 {}
 
 func (f *fakeShows) Search(ctx context.Context, kind, words string) ([]model.Show, error) {
 	var ids []string
@@ -467,7 +471,7 @@ func (b *bench) workUntil() (end func()) {
 	return func() { stop(); all.Wait() }
 }
 
-// as is an action of someone on one side.
+// as is an action of someone on one side. "who" is only for these tests, see viewer: the program never reads it.
 func as(who, side, action string) string {
 	return fmt.Sprintf(`{"who":%q,"side":%q,`, who, side) + strings.TrimPrefix(action, "{")
 }
@@ -482,6 +486,25 @@ func click(op, action string) string {
 
 func raw(op, action string) string {
 	return "a/" + op + "/" + base64.RawURLEncoding.EncodeToString([]byte(action)) + ".js"
+}
+
+// viewer is what HolyArrs says about who asks for a file: the owner, unless it is an action that names someone else.
+func viewer(file string) hook.Viewer {
+	var a struct{ Who string }
+	if part := actionFile.FindStringSubmatch(file); part != nil {
+		text, _ := base64.RawURLEncoding.DecodeString(part[2])
+		_ = json.Unmarshal(text, &a)
+	}
+	id, err := strconv.ParseInt(strings.TrimPrefix(a.Who, "p"), 10, 64)
+	if err != nil {
+		return hook.Viewer{ID: 1, Owner: true}
+	}
+	return hook.Viewer{ID: id}
+}
+
+// serve asks for one file of the page, as HolyArrs does.
+func (b *bench) serve(file string) hook.File {
+	return b.Serve(b.t.Context(), file, viewer(file))
 }
 
 type answered struct {
@@ -507,7 +530,7 @@ func (b *bench) read(op, raw string) answered {
 func (b *bench) do(action string) answered {
 	b.t.Helper()
 	op := fmt.Sprintf("op-%d", b.n.Add(1))
-	f := b.Serve(b.t.Context(), click(op, action))
+	f := b.serve(click(op, action))
 	if f.Status != 200 {
 		b.t.Fatalf("status %d for %s", f.Status, action)
 	}

@@ -21,7 +21,7 @@ fs.writeFileSync(path.join(dir, 'plugin'), `#!/bin/sh\ncp -r '${dir}/data/.' . &
 
 const h = await real({plugin: path.join(dir, 'plugin'), more: all, accounts: [1, 2, 3, 4, 5, 6].map(n => ({id: n, name: `Person ${n}`})), env: {GOMAXPROCS: '1', GOMEMLIMIT: '400MiB'}}), br = await launch();
 const sizes = [], memory = [], file = h.file; let way = f => f; // way: what happens to an answer on its way to the page
-h.file = async p => { const f = await file(p); if (!p.startsWith('a/')) return f; sizes.push(f.body.length / 1024); return way(f); };
+h.file = async (p, v) => { const f = await file(p, v); if (!p.startsWith('a/')) return f; sizes.push(f.body.length / 1024); return way(f); };
 const watching = setInterval(() => memory.push(h.memory()), 200);
 /** Opens the page and says how long it took until the movies were up. */
 const open = async () => { const t = Date.now(), p = await br.page(h.url); await p.until(`document.querySelectorAll('#mine [data-mine]').length>=${N - 1}`, F, 15000); return [p, Date.now() - t]; };

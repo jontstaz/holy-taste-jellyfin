@@ -1,9 +1,0 @@
-{
-  "who.title": "Kas tu esi?",
-  "who.about": "Šeit katram ir sava lapa. Pieskaries savam vārdam, lai atvērtu savējo.",
-  "who.again": "Vienā mirklī tika atvērtas divas šādas lapas, tāpēc {app} nevar droši zināt, kura ir tava. Pieskaries savam vārdam vēlreiz.",
-  "who.not_you": "Tas neesi tu?",
-  "who.missing": "Neesi sarakstā? Pēc minūtes atver šo lapu vēlreiz.",
-  "who.unknown": "Pajautā šī servera īpašniekam",
-  "who.no_names": "HolyArrs nenosauca šejienes cilvēku vārdus, tāpēc {app} nevar noteikt, kas tu esi. Pēc minūtes mēģini vēlreiz. Ja tas nepalīdz, īpašnieks var noskaidrot, kas par vainu."
-}

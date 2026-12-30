@@ -1,9 +1,0 @@
-{
-  "who.title": "Siapa yang menonton?",
-  "who.about": "Setiap orang di sini punya halaman sendiri. Ketuk namamu untuk membuka halamanmu.",
-  "who.again": "Dua halaman seperti ini dibuka bersamaan, jadi {app} tidak yakin mana yang milikmu. Ketuk namamu sekali lagi.",
-  "who.not_you": "Bukan kamu?",
-  "who.missing": "Namamu tidak ada di daftar? Buka lagi halaman ini sebentar lagi.",
-  "who.unknown": "Tanyakan pada pemilik server ini",
-  "who.no_names": "HolyArrs tidak memberikan nama orang-orang di sini, jadi {app} tidak tahu kamu siapa. Coba lagi sebentar lagi. Kalau masih tidak bisa, pemilik server bisa memeriksanya."
-}

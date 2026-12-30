@@ -1,9 +1,0 @@
-{
-  "who.title": "Kes sa oled?",
-  "who.about": "Igaühel siin on oma leht. Enda lehe avamiseks vajuta oma nimele.",
-  "who.again": "Kaks sellist lehte avati samal hetkel, seega {app} pole kindel, kumb on sinu oma. Vajuta veel kord oma nimele.",
-  "who.not_you": "Pole sina?",
-  "who.missing": "Sind pole nimekirjas? Ava see leht minuti pärast uuesti.",
-  "who.unknown": "Küsi selle serveri omanikult",
-  "who.no_names": "HolyArrs ei andnud siinsete inimeste nimesid, seega {app} ei tea, kes sa oled. Proovi minuti pärast uuesti. Kui sellest pole abi, saab omanik asja uurida."
-}

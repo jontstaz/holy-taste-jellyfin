@@ -1,9 +1,0 @@
-{
-  "who.title": "Cine se uită?",
-  "who.about": "Aici, fiecare are pagina lui. Atinge numele tău ca s-o deschizi pe a ta.",
-  "who.again": "Două dintre aceste pagini s-au deschis în același timp, așa că {app} nu știe sigur care e a ta. Atinge-ți numele încă o dată.",
-  "who.not_you": "Nu ești tu?",
-  "who.missing": "Nu ești în listă? Deschide din nou pagina peste un minut.",
-  "who.unknown": "Întreabă proprietarul serverului",
-  "who.no_names": "HolyArrs nu a dat numele persoanelor de aici, așa că {app} nu își poate da seama cine ești. Încearcă din nou peste un minut. Dacă tot nu merge, proprietarul poate verifica."
-}

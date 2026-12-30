@@ -1,9 +1,0 @@
-{
-  "who.title": "Vem är du?",
-  "who.about": "Alla här har sin egen sida. Tryck på ditt namn för att öppna din.",
-  "who.again": "Två sådana här sidor öppnades samtidigt, så {app} vet inte säkert vilken som är din. Tryck på ditt namn en gång till.",
-  "who.not_you": "Inte du?",
-  "who.missing": "Finns du inte i listan? Öppna sidan igen om en minut.",
-  "who.unknown": "Fråga ägaren till servern",
-  "who.no_names": "HolyArrs skickade inga namn på personerna här, så {app} vet inte vem du är. Försök igen om en minut. Om det inte hjälper kan ägaren undersöka saken."
-}

@@ -1,9 +1,0 @@
-{
-  "who.title": "Min int?",
-  "who.about": "Kulħadd hawn għandu l-paġna tiegħu. Agħfas ismek biex tiftaħ il-paġna tiegħek.",
-  "who.again": "Infetħu żewġ paġni bħal din fl-istess ħin, u {app} mhux ċert liema hi tiegħek. Erġa' agħfas ismek.",
-  "who.not_you": "Mhux int?",
-  "who.missing": "M'intix fil-lista? Erġa' iftaħ din il-paġna wara minuta.",
-  "who.unknown": "Staqsi lis-sid ta' dan is-server",
-  "who.no_names": "HolyArrs ma tax l-ismijiet tan-nies ta' hawn, għalhekk {app} ma jistax jagħraf min int. Erġa' pprova wara minuta. Jekk xorta ma jaħdimx, is-sid jista' jiċċekkja."
-}

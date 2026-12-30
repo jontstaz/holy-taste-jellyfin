@@ -15,11 +15,11 @@ import (
 	"taste/internal/model"
 )
 
-// The page knows which languages there are and what everyone chose, so it needs only one file more once it is known who is looking.
+// The page knows which languages there are and which one its person chose, so it needs only one file more.
 func TestThePageKnowsTheChoice(t *testing.T) {
 	b := setup(t)
 	chosen := func() string {
-		m := regexp.MustCompile(`taste\.languages=(\[.*?\]);taste\.people=`).FindStringSubmatch(string(b.Serve(t.Context(), "index.html").Body))
+		m := regexp.MustCompile(`taste\.languages=(\[.*?\]);taste\.choice="(.*?)";taste\.texts=`).FindStringSubmatch(string(b.serve("index.html").Body))
 		if m == nil {
 			t.Fatal("the page doesn't say which languages there are")
 		}
@@ -27,7 +27,7 @@ func TestThePageKnowsTheChoice(t *testing.T) {
 		if err := json.Unmarshal([]byte(m[1]), &l); err != nil || len(l) != len(lang.There()) || l[0] != [2]string{"en", "English"} {
 			t.Fatal(m[1], err)
 		}
-		return b.open().LanguageOf["owner"]
+		return m[2]
 	}
 	if got := chosen(); got != "" {
 		t.Fatalf("nothing was chosen, but %q", got)
@@ -56,7 +56,7 @@ func TestTheFileOfALanguage(t *testing.T) {
 		if l.Code == "en" { // is in the page
 			continue
 		}
-		f := b.Serve(t.Context(), "words-"+l.Code+".js")
+		f := b.serve("words-" + l.Code + ".js")
 		m := regexp.MustCompile(`\Ataste\.speak\("` + l.Code + `",(\{.*\}),(true|false)\);\z`).FindStringSubmatch(string(f.Body))
 		if f.Status != 200 || f.Type != "text/javascript; charset=utf-8" || m == nil {
 			t.Fatalf("%s: %d %.80s", l.Code, f.Status, f.Body)
@@ -67,7 +67,7 @@ func TestTheFileOfALanguage(t *testing.T) {
 		}
 	}
 	for _, name := range []string{"words-.js", "words-xx.js", "words-en.json", "words-en-xa.js", "words-../en.js", "words-pl", "languages.json", "notes.json"} {
-		if f := b.Serve(t.Context(), name); f.Status != 404 {
+		if f := b.serve(name); f.Status != 404 {
 			t.Errorf("%s: %d", name, f.Status)
 		}
 	}
@@ -77,7 +77,7 @@ func TestTheFileOfALanguage(t *testing.T) {
 func TestThePageOpensWithoutAProfile(t *testing.T) {
 	b := setup(t)
 	b.Store = noStore{b.Store}
-	if f := b.Serve(t.Context(), "index.html"); f.Status != 200 || !strings.Contains(string(f.Body), `taste.languageOf={};`) {
+	if f := b.serve("index.html"); f.Status != 200 || !strings.Contains(string(f.Body), `taste.choice="";`) {
 		t.Fatal(f.Status)
 	}
 }

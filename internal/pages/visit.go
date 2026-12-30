@@ -3,39 +3,18 @@ package pages
 import (
 	"context"
 	"slices"
-	"strings"
 	"time"
 
 	"taste/internal/lang"
 	"taste/internal/model"
 	"taste/internal/queue"
-	"taste/internal/store"
 )
 
 // hello answers a page that was opened, or that looks how things are. A new day starts only with a visit after the date
 // has moved on, and only on the side that is visited. It is a visit too when someone comes back to a page that
 // was left open. It is none when the page opened itself anew, such as for another language: that doesn't change the picks,
 // also not after midnight, and doesn't read Plex again.
-//
-// A page that opens as somebody because of a key says so, see goesOn. A quiet one, or one that doesn't open, only says what
-// some keys are to it, see hear. That is no visit.
 func (s *Pages) hello(ctx context.Context, at seat, p model.Profile, a action) reply {
-	if a.Taken != "" && (a.Quiet || !a.Open) {
-		s.hear(strings.Fields(a.Taken), a.Open)
-		return yes
-	}
-	if a.Taken != "" && !s.goesOn(ctx, at.who, a.Taken) {
-		return no("who.again")
-	}
-	if a.Open {
-		if s.gone(at.who) { // they joined after the names were asked for
-			s.mu.Lock()
-			s.at(store.Owner).othersAt = time.Time{}
-			s.mu.Unlock()
-			s.others(ctx)
-		}
-		s.remember(at.who, a.Looks)
-	}
 	zone, speaks, open := a.Zone, a.Speaks, a.Open
 	if _, err := time.LoadLocation(zone); err != nil || zone == "" || zone == "Local" {
 		zone = p.Zone
@@ -73,6 +52,7 @@ func (s *Pages) hello(ctx context.Context, at seat, p model.Profile, a action) r
 	}
 	s.mu.Lock()
 	s.opened = true
+	delete(s.left, at.who) // HolyArrs has just let them in
 	one, m := s.at(at.who), s.on(at)
 	again := m.built == m.asked && now.Sub(m.tried) > time.Minute // a try that found nothing isn't repeated at once
 	newDay := again && (visit && open || empty(p.On(at.side).Day))
@@ -150,9 +130,6 @@ func (s *Pages) place(at seat, a action) reply {
 	}
 	if a.Place.Tab != "" {
 		s.onScreen(at, a.Place.Tab)
-	}
-	if a.Again {
-		s.tell(at.who, a.Looks) // last, because the time begins now
 	}
 	return r
 }

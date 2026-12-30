@@ -48,7 +48,7 @@ func (s *tmdb) set(code int, body []byte) { s.mu.Lock(); s.code, s.body = code, 
 func (b *bench) pics(size string, names ...string) map[string]*string {
 	b.t.Helper()
 	key := "pics/" + size + "/" + strings.Join(names, "~")
-	f := b.Serve(b.t.Context(), key+".js")
+	f := b.serve(key + ".js")
 	body, ok := strings.CutPrefix(string(f.Body), `taste.reply("`+key+`",`)
 	got := map[string]*string{}
 	if err := json.Unmarshal([]byte(strings.TrimSuffix(body, ");")), &got); f.Status != 200 || !ok || err != nil {
@@ -76,7 +76,7 @@ func TestImageNames(t *testing.T) {
 	many := strings.TrimSuffix(strings.Repeat("a.jpg~", 25), "~")
 	for _, p := range []string{"pics/w500/abc.jpg.js", "pics/original/abc.jpg.js", "pics/w185/../abc.jpg.js", "pics/w185/..%2fabc.jpg.js", "pics/w185/a/b.jpg.js", "pics/w185/abc.svg.js", "pics/w185/.jpg.js", "pics/w185/http://x.jpg.js", "pics/w185/abc.jpg", "pics/w185/abc.jpg.js\n", "pics/w185/a@evil.jpg.js",
 		"pics/w185/a.jpg~.js", "pics/w185/~a.jpg.js", "pics/w185/a.jpg~../b.jpg.js", "pics/w185/.js", "pics/", "pics/w185/" + many + ".js", "i/w185/abc.jpg", `pics/w185/a.jpg");alert(1)//.js`} {
-		if f := b.Serve(t.Context(), p); f.Status != 404 {
+		if f := b.serve(p); f.Status != 404 {
 			t.Errorf("%q: %d", p, f.Status)
 		}
 	}

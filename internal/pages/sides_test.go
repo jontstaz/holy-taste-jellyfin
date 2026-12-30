@@ -13,6 +13,7 @@ import (
 	"time"
 
 	"taste/internal/holyarrs"
+	"taste/internal/hook"
 	"taste/internal/importer"
 	"taste/internal/lang"
 	"taste/internal/model"
@@ -243,7 +244,7 @@ func TestSameNumberTwoTitles(t *testing.T) {
 	}
 }
 
-// Clicks that don't say who sent them, or for which side.
+// HolyArrs doesn't say who is looking, or the click is for no side.
 func TestWithoutANameNothingHappens(t *testing.T) {
 	b := films(t)
 	files := func() map[string]string {
@@ -256,15 +257,20 @@ func TestWithoutANameNothingHappens(t *testing.T) {
 		return all
 	}
 	before := files()
-	for i, action := range []string{
-		`{"do":"answer","id":"21","answer":"loved"}`, `{"do":"skip","id":"21"}`, `{"do":"new-picks"}`, `{"do":"plex-disconnect"}`, hello, `{"do":"place","quiet":true,"place":{"tab":"want"}}`,
-		as("x", "show", `{"do":"answer","id":"21","answer":"loved"}`), as("", "show", hello), as("../owner", "show", hello), as("p0", "show", hello), as("owner.damaged-1", "show", hello), as("owner", "both", hello), as("owner", "both", `{"do":"answer","id":"21","answer":"loved"}`),
-	} {
-		op := "old-" + itoa(i)
-		a := b.read(op, string(b.Serve(t.Context(), raw(op, action)).Body))
+	n := 0
+	refused := func(viewer hook.Viewer, action string) {
+		n++
+		op := "old-" + itoa(n)
+		a := b.read(op, string(b.Serve(t.Context(), raw(op, action), viewer).Body))
 		if a.OK || a.Say != "app.trouble" || strings.Contains(a.raw, "state") {
-			t.Errorf("%s: %.200s", action, a.raw)
+			t.Errorf("%+v, %s: %.200s", viewer, action, a.raw)
 		}
+	}
+	for _, action := range []string{`{"do":"answer","id":"21","answer":"loved"}`, `{"do":"skip","id":"21"}`, `{"do":"new-picks"}`, `{"do":"plex-disconnect"}`, hello, `{"do":"place","quiet":true,"place":{"tab":"want"}}`} {
+		for _, viewer := range []hook.Viewer{{}, {Owner: true}, {ID: -2}} {
+			refused(viewer, as("owner", "show", action)) // whatever the page says itself
+		}
+		refused(hook.Viewer{ID: 1, Owner: true}, as("owner", "both", action))
 	}
 	if !reflect.DeepEqual(files(), before) {
 		t.Error("a file was changed or made")

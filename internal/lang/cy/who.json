@@ -1,9 +1,0 @@
-{
-  "who.title": "Pwy ydych chi?",
-  "who.about": "Mae gan bawb yma eu tudalen eu hunain. Tapiwch eich enw i agor eich un chi.",
-  "who.again": "Agorwyd dwy o'r tudalennau hyn ar yr un pryd, felly dyw {app} ddim yn siŵr pa un yw'ch un chi. Tapiwch eich enw unwaith eto.",
-  "who.not_you": "Nid chi yw hwn?",
-  "who.missing": "Ddim ar y rhestr? Agorwch y dudalen hon eto ymhen munud.",
-  "who.unknown": "Gofynnwch i berchennog y gweinydd hwn",
-  "who.no_names": "Wnaeth HolyArrs ddim rhoi enwau'r bobl yma, felly all {app} ddim dweud pwy ydych chi. Rhowch gynnig arall arni ymhen munud. Os nad yw hynny'n helpu, gall y perchennog edrych i mewn i'r peth."
-}

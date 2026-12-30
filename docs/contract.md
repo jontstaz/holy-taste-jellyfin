@@ -17,34 +17,20 @@ Read this before writing code. The Go signatures live in the package files, the 
 
 **A side** is `show` or `movie`, the two halves of the page (`model.Sides`). Each side of each person has its own day, place, search and wishes: `p.On(side)` in a profile, and `seat{who, side}` in `internal/pages`. Everything else in a profile is there once, for both kinds: whatever counts or lists answers, watched titles, rests or requests looks at the kind first.
 
-**The page says who is looking, and the program believes it.** There is no protection beyond that. But an action without a person, or with something else in that place, does nothing.
+**HolyArrs says who is looking, never the page.** An action without that does nothing.
 
 **One taste, two sides.** `engine.Read(p, shows, side)` gets the titles of both sides and gives the `Taste` of one. Its `Rated` counts the titles with a verdict, a yes or a no. `Other` is the same for the other side, nil when nothing was answered or watched there. The other side counts through its themes only, and less the fewer titles are rated there. It can give a card its reason, but only when the own side has none: loved titles that share at least three themes. So `because` holds ids of one side, not always the card's own, and `why` says `loved` then.
 
 ## Who is looking
 
-HolyArrs doesn't tell an addon who has its page open. `web/who.js` finds out, and `internal/pages/who.go` helps it. **Whenever it isn't clear, the page asks:** nobody may see or change someone else's page by mistake. The order is fixed: the owner; whoever is alone on all of their own requests in HolyArrs; the page before; the owner once more, because a refusal can be a hiccup, and with only one other account twice more; the only other account; "Who are you?".
+With each file of the page it asks for, HolyArrs says who opened that page, from their sign-in (`hook.Viewer`, from 1.4.26 on): `{"path":"index.html","viewer":{"id":7,"owner":false}}`. Everything a page sends is such a file, so every action has it too.
 
-`index.html` brings what is needed for that, made anew each time it is served:
-
-| | |
-|---|---|
-| `taste.people` | `[{id,name}]`, everyone but the owner. Asked for again after a minute, each time while there is only one, and when somebody opens the page who isn't among them. When HolyArrs doesn't answer, the names from before stay, each with `old: true`: somebody new may be missing. So a single old name is asked like several. Empty when there never were any: then the page says to ask the owner |
-| `taste.languageOf` | `{<who>:<code>}`, for those who chose a language |
-| `taste.back` | `[{key,who,looks}]`, pages that said at most 4.5 seconds ago that they are about to open themselves anew |
-| `taste.last` | `{<looks>:<who>}`, who tapped their name last in a browser that looks like this. That name comes first in the list. Forgotten when the program restarts |
-
-- **`looks`** says what a browser looks like, at most 200 letters (`taste.looks()`). With `place` and `again` the width of the window and `history.length` follow (`taste.told()`). Only people who tapped their name send it, here or on the page before: all others are recognised each time.
-- **A key** goes to every page that opens in time, and stays good for a minute. A page says about each one what it is to it, always with `state` and `taken`:
-  - with `open`: it is mine, and I go on as that person. One key.
-  - with `quiet`: not mine. The page it belongs to waits to hear that.
-  - with `open` and `quiet`: it was meant for me, but I know my person without it, or can't be sure any more. That spends it, so that nobody else gets that page.
-
-  The last two take several keys at once, with spaces between them, because each file costs two calls. The program waits up to 3 seconds for all pages that have the key. It counts once, and only when exactly one page claims it and no other stays silent. Else the answer is `who.again`, and the page asks.
-- **The name at the top,** with "Not you?", is there for whoever tapped it, and for the only other account. Who is recognised by a request meanwhile keeps it, so that nothing moves. "Not you?" opens the page anew without a word about who it was, and that begins with the question for the owner. A `place` with `again` and no `looks` also takes back every key of that person: one may be left from a try that HolyArrs refused.
-- `main.js` calls `taste.meet(open)`, which finds out who it is, sets `taste.who`, changes to their language and sends the first `state`. The views begin after that, with `taste.begin()`.
-- **The names need no permission of their own.** In HolyArrs a permission covers those below it with the same verb, so `requests.read` is enough for `requests.users.read`. The README tells the owner that the names are read, and HolyArrs shows it under Can access.
-- An account that is gone in HolyArrs isn't in `active()` any more. Its file stays. While HolyArrs doesn't answer, nobody counts as gone.
+- **`whose` in `people.go` makes a person of it, and nothing else does.** `Serve` hands it on, and `action.Who` can't be set from outside. Whatever a page says about whose it is, isn't read.
+- Without it `index.html` still opens, in the browser's language, and every action is refused with `app.trouble`. So nobody's answers are ever shown or changed for somebody unknown.
+- `index.html` holds nothing about anyone but the one it is for: only the language they chose, `taste.choice`.
+- `owner` is also true on HolyArrs' address for requests only, where the owner has no more rights than a member. What the addon keeps for the owner, setting up Plex and the earlier ratings, gives no rights in HolyArrs.
+- **It needs no permission of its own.** HolyArrs says it to addons with `requests.users.read`. A permission covers those below it with the same verb, so `requests.read` is enough. The README tells the owner that accounts are read, and HolyArrs shows it under Can access.
+- An account that is gone in HolyArrs isn't in `active()` any more. The addon asks for the accounts when it starts and every half hour (`whoLeft`), and whoever opens the page is there again at once. Their file stays. HolyArrs never gives an account's number to someone else.
 
 ## Saved data
 
@@ -90,8 +76,7 @@ A long list to choose from is one more thing to do. So with more than five title
 | `pages.go` | `Pages`, what it keeps for everybody together, `Work`, serving files |
 | `actions.go` | `action`, taking each action once, `do`, search, undo, notes |
 | `state.go` | puts the state together from what the others give: `s.first`, `s.offer`, `s.plexState`, `s.importFor` |
-| `who.go` | what helps the page find out who is looking: names, languages, keys |
-| `people.go` | `seat`; what is kept in memory about someone (`s.at(who)`, `s.on(seat)`, both with `mu` held); whose action it is (`seated`); `active()`, `seats()`, `sides()`; the owner's earlier ratings |
+| `people.go` | `seat`; what is kept in memory about someone (`s.at(who)`, `s.on(seat)`, both with `mu` held); who is looking (`whose`, `seated`); who has no account any more (`whoLeft`); `active()`, `seats()`, `sides()`; the owner's earlier ratings |
 | `visit.go` | opening the page (`hello`), saving the place, the message with Undo |
 | `first.go` | the first visit to a side: `first`, `offer`, `moveTo`, its list and its taps |
 | `days.go` | wishes for a day and making one; the person's own titles and the candidates of a side |
@@ -103,7 +88,7 @@ A long list to choose from is one more thing to do. So with more than five title
 
 `active()` gives those who opened the page in the last 14 days, the last one first. Every loop in `Work` goes through it, or through `seats()`, which is every switched-on side of each of them. What goes wrong with one person is logged without a name, and the loop goes on to the next. Never call the store while holding `mu`: a change in the store may take it.
 
-In `web`, the scripts of the views wait in `taste.start(() => {...})` until it is known who is looking and the first state is there. `main.js` calls `taste.begin()` then, which runs them in the order of `index.html`. `core.js`, `words.js`, `ui.js`, `reopen.js` and `who.js` run at once, because "Who are you?", "That didn't work" and "Carry on" may be needed before. `<div id="who">` above the tabs shows the name of someone who tapped it, with "Not you?".
+In `web`, the scripts of the views wait in `taste.start(() => {...})` until the first state is there. `main.js` calls `taste.begin()` then, which runs them in the order of `index.html`. `core.js`, `words.js`, `ui.js` and `reopen.js` run at once, because "That didn't work" and "Carry on" may be needed before.
 
 ## The page's line to the program
 
@@ -111,9 +96,9 @@ HolyArrs passes only a file path to the program, and the page can only load file
 
 `a/<op>/<base64url of the action's JSON>.js` answers `taste.reply("<op>",{"ok":true,"state":{...},"nr":123,...});`
 
-- Every action carries `who` and `side`. `taste.send` puts in `taste.who` and `taste.side`. Without a valid `who`, or with a `side` that isn't one, the answer is `app.trouble` and nothing happened. An empty `side` is the one looked at last: the first action of a page has it, and its state says which that was.
+- Every action carries `side`. `taste.send` puts in `taste.side`. With a `side` that isn't one, or when HolyArrs doesn't say who is looking, the answer is `app.trouble` and nothing happened. An empty `side` is the one looked at last: the first action of a page has it, and its state says which that was.
 - A state for another side than `taste.side` came too late, and `taste.apply` leaves it alone. So whoever changes the side sets `taste.side` first.
-- The same `op` twice does the action once and answers the same.
+- The same `op` twice from the same person does the action once and answers the same.
 - `{"ok":false,"say":"<text key>"}` when it could not be done. Nothing changed then. `with` holds the key's values, if it has any.
 - Every answer to an action carries a `state`, except when the action has `"quiet":true`.
 - `nr`, beside the state, is its number, made of its shows and answers. The next action that isn't quiet says with `have` which state the page has. The program remembers what it sent to the last 20 pages. When it knows that one, and it was for the same person and side, the new state is a part: it has `"part":true`, and its `shows` and `answers` hold only what is new or different, and `null` for what is gone. Everything else in it is whole. In any other case, such as after a lost answer or a restart, the whole state comes.
@@ -123,11 +108,11 @@ HolyArrs passes only a file path to the program, and the page can only load file
 
 **Every file of the page costs two of the 600 calls HolyArrs allows an addon in a minute.** So there are only three more:
 
-- `index.html`: the whole page. The program puts all scripts, styles and English texts (`taste.texts={...};`) into it, which languages there are (`taste.languages=[["en","English"],...];`), and who may be looking, see "Who is looking". On disk they stay separate files, and `tools/devhost/fake.mjs` serves them one by one.
-- `words-<code>.js`: the texts of one other language, such as `words-pl.js`. It answers `taste.speak("pl",{...},false);`, with `true` for a language from right to left. The one of the browser is asked for once, before anything is drawn, and the one the person chose, if it is another, as soon as it is known who is looking.
+- `index.html`: the whole page. The program puts all scripts, styles and English texts (`taste.texts={...};`) into it, which languages there are (`taste.languages=[["en","English"],...];`), and which one the person chose (`taste.choice="pl";`). On disk they stay separate files, and `tools/devhost/fake.mjs` serves them one by one.
+- `words-<code>.js`: the texts of one other language, such as `words-pl.js`. It answers `taste.speak("pl",{...},false);`, with `true` for a language from right to left. The one of the browser is asked for once, before anything is drawn, and the one the person chose, if it is another, right after that.
 - `pics/<w185|w342|w780|w1280>/<name>~<name>....js`: up to 24 pictures of one size, each name like `abc.jpg`. It answers `taste.reply("pics/<size>/<names>",{"abc.jpg":"data:image/jpeg;base64,...","none.jpg":null});`. `null`: there is no such picture. One that can't be had right now is left out, and the page asks again later.
 
-**The page can stay open for days.** HolyArrs keeps its address alive for as long as it is open (from 1.4.21 on; before, it ended after 10 minutes). Whoever comes back after an hour or more gets a visit before their first click: `reopen.js` sends `state` with `open` through `taste.go(taste.side, true)`, and the page stands where it was. Not while something is half done. Whatever looks again by itself waits while `taste.idle()`: nobody has touched the page for 10 minutes, or it is hidden. The page only opens itself anew for another language, for "Not you?", and with "Carry on" after a click that didn't get through.
+**The page can stay open for days.** HolyArrs keeps its address alive for as long as it is open (from 1.4.21 on; before, it ended after 10 minutes). Whoever comes back after an hour or more gets a visit before their first click: `reopen.js` sends `state` with `open` through `taste.go(taste.side, true)`, and the page stands where it was. Not while something is half done. Whatever looks again by itself waits while `taste.idle()`: nobody has touched the page for 10 minutes, or it is hidden. The page only opens itself anew for another language, and with "Carry on" after a click that didn't get through.
 
 Never load anything else from the page. `test/page/calls.mjs` counts: opening For you stays under 15 calls, and My shows with 300 shows, scrolled to the end, under 60.
 
@@ -137,14 +122,14 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 
 | `do` | also carries | what happens |
 |---|---|---|
-| `state` | `zone`, `lang`, `open` | nothing but the answer. `lang` is the language of the page: names of shows come in it from then on. With `open`, which only the page sends when it or one of its sides was opened, a new day starts on that side when the date changed, and the answer waits up to 2 seconds for it. `looks`, `taken`: see "Who is looking" |
+| `state` | `zone`, `lang`, `open` | nothing but the answer. `lang` is the language of the page: names of shows come in it from then on. With `open`, which only the page sends when it or one of its sides was opened, a new day starts on that side when the date changed, and the answer waits up to 2 seconds for it. |
 | `answer` | `id`, `answer`: `loved` `liked` `disliked` `dropped` `not_for_me` `want` `still` | saved; the queue moves on if it was the current card |
 | `skip` | `id` | passes the current card |
 | `undo` | `id` | takes back the last `answer`, `skip` or `clear`, on whichever side that was. Refused when that was about another show; without `id` it takes back whatever was last |
 | `go` | `n` | shows card `n` of today |
 | `note` | `id`, `text` (up to 1000 letters) | saved; the answer adds `understood`: list of words |
 | `clear` | `id` | removes the answer |
-| `place` | `place` | remembers where the page was on that side, and that this side was looked at last. `again`: the page is about to open itself anew, which is no visit: no new day, and Plex isn't read. `looks`: see "Who is looking" |
+| `place` | `place` | remembers where the page was on that side, and that this side was looked at last. `again`: the page is about to open itself anew, which is no visit: no new day, and Plex isn't read. |
 | `language` | `language` | the person's own choice of a language, such as `pl`; empty: the browser's. The page opens itself anew after it |
 | `new-picks` | | builds that side's today again; only after the person pressed the button |
 | `requested` | `id`, `what`: `all`, `future` or season numbers such as `1,2,4` | remembers that HolyArrs said yes |
@@ -163,7 +148,7 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 | Field | Meaning |
 |---|---|
 | `today`, `building`, `notice` | date; a new day is being made; a text key to show once |
-| `who`, `owner` | who the program takes the page for, and whether that is the owner |
+| `who`, `owner` | who is looking, as HolyArrs says, and whether that is the owner |
 | `side`, `sides` | the side this is about; the ones HolyArrs has switched on |
 | `first` | show the first visit to this side: no answers there yet. Stays true while someone is choosing, whatever Plex reports |
 | `offer` | too few picks and answers on this side: offer the list of the first visit again. Never while `building` |
@@ -196,7 +181,7 @@ In tests `TASTE_IMDB_BASE` leads to a pretend one. **Always set it where the add
 
 ## Page kit
 
-`taste.state`, `taste.who`, `taste.side`, `taste.kind(id)`, `taste.number(id)`, `taste.start(f)`, `taste.on(f)`, `taste.send(action)`, `taste.bridge(method, path, body)`, `taste.open(path)`, `taste.t(key, args)`, `taste.tn(base, n, args)`, `taste.ts(key, args)`, `taste.tsn(base, n, args)`, `taste.num(n)`, `taste.when(date)`, `taste.day(date)`, `taste.list(names)`, `taste.score(rating)`, `taste.about(n)`, `taste.compare(a, b)`, `taste.lang`, `taste.renew()`, `taste.name(show)`, `taste.held(card)`, `taste.requested(what)`, `taste.esc(s)`, `taste.img(size, url)`, `taste.view(name, {draw, restore})`, `taste.show(name)`, `taste.go(side)`, `taste.window(html, {label, onclick, onclose})`, `taste.closeWindow()`, `taste.say(text, buttons)`, `taste.moved()`, `taste.here`, `taste.inside(card, {ask, extra})`, `taste.answer(id, answer)`, `taste.showWindow(id, card)`, `taste.cardOf(id)`, `taste.picture(show, size, cls)`, `taste.noPicture(letter, cls)`, `taste.pics(size, files)`, `taste.rateButtons(now)`, `taste.saveNote(id, text)`, `taste.seasons(show)`, `taste.length(show)`, `taste.stateWord(id)`, `taste.icon`, `taste.busy`, `taste.imdb(id, short)`, `taste.rated()`, `taste.imdbWord(show, short)`, `taste.more(id)`, `taste.page(id)`, `taste.openShow(id)`, `taste.afterSkip(id)`, `taste.fits(id, buttons)`, `taste.spot()`, `taste.languageOf`, `taste.choice`, `taste.choose(code)`. The comments in the files say what each does.
+`taste.state`, `taste.side`, `taste.kind(id)`, `taste.number(id)`, `taste.start(f)`, `taste.on(f)`, `taste.send(action)`, `taste.bridge(method, path, body)`, `taste.open(path)`, `taste.t(key, args)`, `taste.tn(base, n, args)`, `taste.ts(key, args)`, `taste.tsn(base, n, args)`, `taste.num(n)`, `taste.when(date)`, `taste.day(date)`, `taste.list(names)`, `taste.score(rating)`, `taste.about(n)`, `taste.compare(a, b)`, `taste.lang`, `taste.renew()`, `taste.name(show)`, `taste.held(card)`, `taste.requested(what)`, `taste.esc(s)`, `taste.img(size, url)`, `taste.view(name, {draw, restore})`, `taste.show(name)`, `taste.go(side)`, `taste.window(html, {label, onclick, onclose})`, `taste.closeWindow()`, `taste.say(text, buttons)`, `taste.moved()`, `taste.here`, `taste.inside(card, {ask, extra})`, `taste.answer(id, answer)`, `taste.showWindow(id, card)`, `taste.cardOf(id)`, `taste.picture(show, size, cls)`, `taste.noPicture(letter, cls)`, `taste.pics(size, files)`, `taste.rateButtons(now)`, `taste.saveNote(id, text)`, `taste.seasons(show)`, `taste.length(show)`, `taste.stateWord(id)`, `taste.icon`, `taste.busy`, `taste.imdb(id, short)`, `taste.rated()`, `taste.imdbWord(show, short)`, `taste.more(id)`, `taste.page(id)`, `taste.openShow(id)`, `taste.afterSkip(id)`, `taste.fits(id, buttons)`, `taste.spot()`, `taste.choice`, `taste.choose(code)`. The comments in the files say what each does.
 
 Shows and movies: `taste.go(side)` opens the other side on the same tab. `taste.seasons(show)` is the year with the seasons, or for a movie with its length, `taste.length(show)`: "2 h 46 min", nothing when it isn't known. `taste.page(id)` is a title's address in HolyArrs, such as `/title/movie/603`. A message can outlive a change of side: give its buttons through `taste.fits(id, buttons)`, which keeps only the first one, Undo, when the title is on the other side.
 
@@ -212,7 +197,7 @@ A show's own page in HolyArrs: `taste.more(id)` is the link, and anything with `
 
 From the views: `taste.request(id)` in `request.js`, `taste.plexWindow()` in `plex.js`, `taste.mineWindow(id)` in `mine.js`.
 
-On a phone the card of For you takes the room that is left under the name, the switch and the tabs, 400 to 640 pixels, measured once for a width. HolyArrs' own bar takes 65 of the screen's height there, so the page has 779 pixels on 390x844 and 575 on 360x640.
+On a phone the card of For you takes the room that is left under the switch and the tabs, 400 to 640 pixels, measured once for a width. HolyArrs' own bar takes 65 of the screen's height there, so the page has 779 pixels on 390x844 and 575 on 360x640.
 
 `draw(state)` runs on every new state. **Nothing may move while the page is used:** change what is there instead of rebuilding rows and lists, keep focus and scroll, and never change the height of anything above other content. A list may only be rebuilt when the person changes tab, filter or search, on a new day, or after they pressed "Show new picks".
 
@@ -234,7 +219,7 @@ HolyArrs speaks 100 languages, and so can the page. `web/words.js` is the only p
 - **Notes for translators** are in `internal/lang/notes.json`, by key, by plural or by group (`act.*`), with the room there is (`max`, in letters). A short text needs one. `go run ./tools/words` checks every language.
 - **What the engine works with stays English:** genres, keywords, themes, and the names and descriptions in `details`. Else the picks would change with the language.
 - **Names and descriptions of shows** come from HolyArrs in the page's language, with one more call for each show on the page, kept for a month per language (`internal/holyarrs/words.go`). Only `state` puts them in, on their way to the page. Until they are there, and where HolyArrs has none, they are English. **A name never changes while it is up:** what is drawn once keeps it by itself, a card or window that is drawn again gets the names it was put up with (`taste.held`), and the rows of For you get new ones when the person comes back to the tab.
-- **Which language:** the page begins in the browser's, also "Who are you?", and changes once, before any view is drawn. It is the person's own choice (`taste.choice`, from `taste.languageOf`); else what HolyArrs is shown in, once it tells its addons (1.4.16 doesn't: `host` in `words.js` is the one line to change); else the browser's languages, matched as HolyArrs does it; else English.
+- **Which language:** the page begins in the browser's, and changes once, before any view is drawn. It is the person's own choice (`taste.choice`); else what HolyArrs is shown in, once it tells its addons (1.4.16 doesn't: `host` in `words.js` is the one line to change); else the browser's languages, matched as HolyArrs does it; else English.
 
 ## Rules for everyone
 
@@ -249,9 +234,9 @@ HolyArrs speaks 100 languages, and so can the page. `web/words.js` is the only p
 
 `test/page/hosts.mjs` tests the tools themselves. The comments in the files say more about each option.
 
-- **`fake({...})`** in `tools/devhost/fake.mjs`: the page's files with a pretend program, for how a view looks and what it sends. `state` is the side that opens, `movies` the other one. `example()` and `example('movie')` give a whole state of each. `who` is whose page it is: `owner`, `p2`, or empty for someone who has to say it. `people` are the names for "Who are you?", `side` is the one to open. `on`, `bridge`, `pics` and `slow` change the answers; `language`, `words` and `lost` are for languages. An action without `who` is refused; `strict: false` lets it through. `h.state` is the side that is open, `h.sides` holds both, `h.actions` what was sent. `plain(h.actions)` leaves out `who` and `side`, for comparing.
+- **`fake({...})`** in `tools/devhost/fake.mjs`: the page's files with a pretend program, for how a view looks and what it sends. `state` is the side that opens, `movies` the other one. `example()` and `example('movie')` give a whole state of each. `who` is whose page it is: `owner`, `p2`, or empty when HolyArrs doesn't say. Then every action is refused. `side` is the one to open. `on`, `bridge`, `pics` and `slow` change the answers; `language`, `words` and `lost` are for languages. `h.state` is the side that is open, `h.sides` holds both, `h.actions` what was sent. `plain(h.actions)` leaves out `side`, for comparing.
 - **`real({...})`** in `tools/devhost/real.mjs`: the built program in a pretend HolyArrs with its limits. `accounts: [{id, name, role, asks}]`: the lowest id is the owner, `asks` are the titles they requested. `h.url` is the owner's page, `h.as(id)` that account's. `people`: whose answers from `testdata/people.json` to begin with, `'spies'` for the owner or `{owner: 'spies', p3: 'space'}`. `parts: ['show']` switches Movies off, `requests: false` requests. `permissions` are the manifest's unless given, and one covers others as in HolyArrs. `fails: '/plugin-hooks/users'` lets the program's calls to that path fail, until `h.fails` is changed. `library`, `more` (titles to add, such as `many(1000)`), `env` (such as `{GOMAXPROCS: '1'}`), `slow`, `limit`, `minute`, `life`, `bridge` and `plugin` are there too. Calls are counted as HolyArrs does it: a fresh count each minute, which begins with the first call after the last one was over, and a refused call takes nothing from it. `h.windows` has the number for each minute.
-  After a click on the page, `h.state` may be a part. `h.send(action, {who, side})` always gets a whole state. It sends an action past the page, for the owner's shows unless it says otherwise. `h.call(method, path)` asks HolyArrs as the program does. `h.refused` lists calls over the limits, `h.leaks()` lines of the log that say too much: both have to be empty in the end.
+  After a click on the page, `h.state` may be a part. `h.send(action, {who, side})` always gets a whole state. It sends an action past the page, for the owner's shows unless it says otherwise. `h.file(path, viewer)` asks for one file, and `h.viewer(id)` is what HolyArrs says about that account. A test that puts its own function in place of `h.file` hands the viewer on, or everything comes from the owner. `h.call(method, path)` asks HolyArrs as the program does. `h.refused` lists calls over the limits, `h.leaks()` lines of the log that say too much: both have to be empty in the end.
 - **`plex({...})`** in `tools/devhost/plex.mjs`: plex.tv and a server at one address; pass it on with `env: {HOLYARRS_PLUGIN_SETTING_PLEX_URL: p.url, TASTE_PLEXTV_BASE: p.url}`. `library` and `movies` are what is there and was watched, `accounts: {ada: {movies: [...]}}` others who may use the server, with what they watched. `p.type('ada', code)` types the code as that account. `also: [other]` adds a second server, `typed`, `machine`, `token`, `near` and `ways` are for special cases.
 - **`testdata/movies/<number>.json`**: more than 100 movies as HolyArrs sends them, fetched with `tools/devhost/fetch-shows.mjs`. Without a date a film has no `year`. `99000001` is made up and isn't out yet, `13155` has the keyword `sequel` but no series, `1396` has the number of a show. `testdata/movie-groups.json` sorts them, by id: robots, space, crime and so on; `matrix` and `future` are whole series.
 - **`both`** in `testdata/people.json` has answers on both sides. `real({people: 'both'})` starts with them. The other people stay as they are: their picks are compared with those in `testdata/picks-shows-only.json`.

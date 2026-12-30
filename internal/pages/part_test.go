@@ -26,7 +26,7 @@ type browser struct {
 // send sends an action and takes the state that comes. It says which shows and answers were in it, and whether that was only a part.
 func (w *browser) send(op, action string) (shows, answers []string, part bool) {
 	w.t.Helper()
-	f := w.Serve(w.t.Context(), raw(op, as(w.at.who, w.at.side, fmt.Sprintf(`{"have":%d,%s`, w.have, action[1:]))))
+	f := w.serve(raw(op, as(w.at.who, w.at.side, fmt.Sprintf(`{"have":%d,%s`, w.have, action[1:]))))
 	return w.take(op, f.Body)
 }
 
@@ -189,7 +189,7 @@ func TestAPartAndTheRestMakeAWhole(t *testing.T) {
 		}
 		op := fmt.Sprint("random-", i)
 		if r.IntN(10) == 0 { // the answer gets lost, and the page asks again with the same file
-			b.Serve(t.Context(), raw(op, as(w.at.who, w.at.side, fmt.Sprintf(`{"have":%d,%s`, w.have, action[1:]))))
+			b.serve(raw(op, as(w.at.who, w.at.side, fmt.Sprintf(`{"have":%d,%s`, w.have, action[1:]))))
 		}
 		_, _, part := w.send(op, action)
 		if part {
@@ -209,8 +209,8 @@ func TestALostAnswerGivesAWholeState(t *testing.T) {
 	had := w.have
 	b.ok(`{"do":"answer","id":"22","answer":"loved"}`) // another page of the same person
 	lost := raw("lost", as(store.Owner, "show", fmt.Sprintf(`{"have":%d,"do":"answer","id":"21","answer":"loved"}`, had)))
-	b.Serve(t.Context(), lost)
-	if _, _, part := w.take("lost", b.Serve(t.Context(), lost).Body); part {
+	b.serve(lost)
+	if _, _, part := w.take("lost", b.serve(lost).Body); part {
 		t.Error("the same action a second time gave a part of a state that never arrived")
 	}
 	w.same("a lost answer")

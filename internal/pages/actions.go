@@ -38,13 +38,9 @@ type action struct {
 	Again  bool         `json:"again"` // with a place: the page is about to open itself anew
 	Open   bool         `json:"open"`  // with state: the page or this side of it was just opened, and doesn't only look how things are
 
-	Who  string `json:"who"`  // every action says who sent it
-	Side string `json:"side"` // and for which side; empty: the one looked at last
+	Who  string `json:"-"`    // who sent it: HolyArrs says so, never the page
+	Side string `json:"side"` // for which side; empty: the one looked at last
 	Have int64  `json:"have"` // the number of the state this page has, see sent
-
-	// Sent and understood by later versions of the page.
-	Looks string `json:"looks"` // with a place and again: what the browser looks like
-	Taken string `json:"taken"` // with the first state of a page that goes on as somebody: the key it was given
 }
 
 func (a action) at() seat { return seat{a.Who, a.Side} }
@@ -62,7 +58,7 @@ var yes = reply{ok: true}
 // no refuses, with the text key of the reason for people.
 func no(key string) reply { return reply{say: key} }
 
-// replies remembers what came of the last actions, so asking twice does nothing twice.
+// replies remembers what came of the last actions, by who sent them and their op, so asking twice does nothing twice.
 type replies struct {
 	mu   sync.Mutex
 	kept map[string]*kept
@@ -103,17 +99,17 @@ func (r *replies) once(ctx context.Context, op string, f func() reply) reply {
 
 var actionFile = regexp.MustCompile(`\Aa/([A-Za-z0-9_-]{1,64})/([^/]+)\.js\z`)
 
-// act does what a file name asks for and answers with a script.
-func (s *Pages) act(ctx context.Context, file string) hook.File {
+// act does what a file name asks for, as the person HolyArrs says is looking, and answers with a script.
+func (s *Pages) act(ctx context.Context, file, who string) hook.File {
 	part := actionFile.FindStringSubmatch(file)
 	if part == nil {
 		return hook.File{Status: 404}
 	}
 	op, r := part[1], no("app.trouble")
 	var a action
-	if raw, err := base64.RawURLEncoding.DecodeString(part[2]); err == nil && len(raw) <= 32<<10 && json.Unmarshal(raw, &a) == nil && s.seated(&a) {
+	if raw, err := base64.RawURLEncoding.DecodeString(part[2]); err == nil && len(raw) <= 32<<10 && json.Unmarshal(raw, &a) == nil && s.seated(&a, who) {
 		s.Shows.Attend()
-		r = s.replies.once(ctx, op, func() reply { return s.do(ctx, op, a) })
+		r = s.replies.once(ctx, who+" "+op, func() reply { return s.do(ctx, op, a) })
 	}
 	out := map[string]any{"ok": r.ok}
 	maps.Copy(out, r.more)

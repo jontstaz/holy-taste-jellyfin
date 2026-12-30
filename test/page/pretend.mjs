@@ -78,12 +78,6 @@ await Promise.all((real ? [real] : ['en-xa', 'ar-xb']).flatMap(code => [['wide',
     for (const [what, where, text] of await looks(p, F)) { if (real && ['plain', 'glued'].includes(what)) continue; const same = `${what}|${where}|${text}`; if (seen.has(same)) continue; seen.add(same); wrong.push(`${name}: ${what} at ${where}: ${text.slice(0, 110)}`); }
     await p.shot(`build/shots/pretend-${code}-${theme}-${size}-${String(i + 1).padStart(2, '0')}-${name}.jpg`);
   }
-  // "Who are you?" comes before anything else, so it has a page of its own. It speaks the browser's language, so it is told to change to this one and to ask again.
-  const g = await fake({who: '', people: ['Ada', 'Bartholomew Featherstonehaugh-Cholmondeley', 'Żółw'].map((name, i) => ({id: i + 2, name: `«${name}»`})), theme, ...(real ? {language: real} : pretend(code))}), w = await br.page(g.url, {...o, width: 1440, dark: theme === 'dark'});
-  if (o.width < 1440) await w.send('Emulation.setDeviceMetricsOverride', {...o, deviceScaleFactor: 1, mobile: false});
-  await w.until('taste.tab()==="gate"', F, 15000);
-  if (await w.ev('!!taste.meet', F)) { await w.ev(`document.querySelector('#gate h1').remove(),void taste.choose('${code}').then(()=>taste.meet(()=>new Promise(()=>{})))`, F); await w.until(`!!document.querySelector('#gate h1')`, F); for (const [what, where, text] of await looks(w, F)) if (!real || !['plain', 'glued'].includes(what)) wrong.push(`names: ${what} at ${where}: ${text.slice(0, 110)}`); }
-  await w.shot(`build/shots/pretend-${code}-${theme}-${size}-names.jpg`); wrong.push(...w.errors.map(e => 'error: ' + e)); w.close(); g.close();
   wrong.push(...p.errors.map(e => 'error: ' + e)); if (wrong.length) bad++;
   console.log(wrong.length ? `FAIL ${at}\n     ${wrong.join('\n     ')}` : `ok   ${at}: ${STEPS.length} views`);
   p.close(); h.close();

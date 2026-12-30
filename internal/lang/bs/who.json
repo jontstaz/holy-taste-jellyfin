@@ -1,9 +1,0 @@
-{
-  "who.title": "Ko gleda?",
-  "who.about": "Svako ovdje ima svoju stranicu. Dodirni svoje ime da otvoriš svoju.",
-  "who.again": "Dvije ovakve stranice otvorene su u istom trenutku, pa {app} ne zna sigurno koja je tvoja. Dodirni svoje ime još jednom.",
-  "who.not_you": "Nisi to ti?",
-  "who.missing": "Nema te na listi? Otvori ovu stranicu ponovo za minutu.",
-  "who.unknown": "Pitaj vlasnika ovog servera",
-  "who.no_names": "HolyArrs nije dao imena ljudi koji su ovdje, pa {app} ne zna ko si. Pokušaj ponovo za minutu. Ako to ne pomogne, vlasnik može provjeriti u čemu je problem."
-}

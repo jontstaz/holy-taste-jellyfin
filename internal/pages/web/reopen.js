@@ -1,5 +1,5 @@
 'use strict';
-// Opens the page anew where that is needed: for another language, for another person, and when a click didn't get through.
+// Opens the page anew where that is needed: for another language, and when a click didn't get through.
 // The new page comes back where the old one was. And it notices when somebody comes back to a page that was left open.
 (() => {
   const {esc, t} = taste, HOME = '/add-ons/taste/home', AWAY = 3600000, win = document.getElementById('win');
@@ -36,12 +36,11 @@
   taste.spot = spot;
   /** Puts the keyboard back there, or on the open tab when that is gone. */
   taste.refocus = where => { if (where) (document.querySelector(where) ?? document.querySelector('#tabs [aria-current]'))?.focus({preventScroll: true}); };
-  /** Saves the place, says who it is, and opens the page anew. HolyArrs only does it within a few seconds after a click. */
+  /** Saves the place and opens the page anew. HolyArrs only does it within a few seconds after a click. */
   const reopen = async () => {
     await quiet(); leaving = true; // from here on a click would get lost, so none is taken
     if (unsaved && (await taste.send({...unsaved, quiet: true})).lost) { leaving = false; return; } // still no way through: the page stays, and so does what was typed
-    const looks = taste.told(); // on a first visit the place is saved already, and only this makes it worth a call
-    if (TABS.includes(taste.tab()) || looks && taste.tab() === 'first') await send({do: 'place', place: {...taste.place(), focus: cover ? stood : spot(), said, about: said && about}, again: true, quiet: true, looks});
+    if (TABS.includes(taste.tab())) await send({do: 'place', place: {...taste.place(), focus: cover ? stood : spot(), said, about: said && about}, again: true, quiet: true});
     if ((await open(HOME)).status === 200) await nap(8000); // by then this page is gone
     leaving = false;
   };

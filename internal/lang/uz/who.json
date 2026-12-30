@@ -1,9 +1,0 @@
-{
-  "who.title": "Siz kimsiz?",
-  "who.about": "Bu yerda har kimning oʻz sahifasi bor. Oʻzingiznikini ochish uchun ismingizni bosing.",
-  "who.again": "Ikkita sahifa bir vaqtda ochildi, shuning uchun {app} qaysi biri sizniki ekanini aniqlay olmadi. Ismingizni yana bir marta bosing.",
-  "who.not_you": "Bu siz emasmi?",
-  "who.missing": "Roʻyxatda yoʻqmisiz? Bir daqiqadan soʻng bu sahifani qayta oching.",
-  "who.unknown": "Server egasidan soʻrang",
-  "who.no_names": "HolyArrs bu yerdagilarning ismlarini bermadi, shuning uchun {app} kimligingizni aniqlay olmaydi. Bir daqiqadan soʻng qayta urinib koʻring. Yordam bermasa, server egasi buni tekshirib koʻrishi mumkin."
-}

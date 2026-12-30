@@ -28,9 +28,9 @@ func TestActionIsDoneOnce(t *testing.T) {
 	b := setup(t)
 	b.loved("1")
 	file := click("x-1", `{"do":"answer","id":"21","answer":"want"}`)
-	first := string(b.Serve(t.Context(), file).Body)
+	first := string(b.serve(file).Body)
 	turn := regexp.MustCompile(`"turn":\d+`) // each state has a number of its own
-	if again := string(b.Serve(t.Context(), file).Body); turn.ReplaceAllString(again, "") != turn.ReplaceAllString(first, "") || !b.read("x-1", first).OK {
+	if again := string(b.serve(file).Body); turn.ReplaceAllString(again, "") != turn.ReplaceAllString(first, "") || !b.read("x-1", first).OK {
 		t.Errorf("two different answers:\n%s\n%s", first, again)
 	}
 	b.ok(`{"do":"undo"}`)
@@ -38,12 +38,12 @@ func TestActionIsDoneOnce(t *testing.T) {
 		t.Error("done more than once")
 	}
 	b.start() // the program was started again in between
-	if a := b.read("x-1", string(b.Serve(t.Context(), file).Body)); !a.OK || len(a.State.Answers) != 1 {
+	if a := b.read("x-1", string(b.serve(file).Body)); !a.OK || len(a.State.Answers) != 1 {
 		t.Errorf("done again after a restart: %v", a.State.Answers)
 	}
 	var all sync.WaitGroup
 	for range 8 {
-		all.Go(func() { b.Serve(t.Context(), click("x-2", `{"do":"answer","id":"22","answer":"want"}`)) })
+		all.Go(func() { b.serve(click("x-2", `{"do":"answer","id":"22","answer":"want"}`)) })
 	}
 	all.Wait()
 	b.ok(`{"do":"undo"}`)
@@ -68,12 +68,12 @@ func TestBadActionChangesNothing(t *testing.T) {
 		}
 	}
 	for _, file := range []string{"a/op-x/%%%.js", "a/op-x/" + strings.Repeat("A", 100<<10) + ".js"} {
-		if a := b.read("op-x", string(b.Serve(t.Context(), file).Body)); a.OK {
+		if a := b.read("op-x", string(b.serve(file).Body)); a.OK {
 			t.Errorf("%.20s was accepted", file)
 		}
 	}
 	for _, file := range []string{"a/", "a/x.js", `a/");alert(1)//` + `/e30.js`, "a/x/e30.txt", "a/x/y/e30.js"} {
-		if f := b.Serve(t.Context(), file); f.Status != 404 {
+		if f := b.serve(file); f.Status != 404 {
 			t.Errorf("%s: %d", file, f.Status)
 		}
 	}
@@ -109,7 +109,7 @@ func TestStateHoldsNoToken(t *testing.T) {
 		files = append(files, click("s-"+string(rune('a'+i)), a))
 	}
 	for _, f := range files {
-		if got := b.Serve(t.Context(), f); got.Status != 200 || strings.Contains(string(got.Body), "SECRET") {
+		if got := b.serve(f); got.Status != 200 || strings.Contains(string(got.Body), "SECRET") {
 			t.Errorf("%s: %d, holds a secret: %v", f, got.Status, strings.Contains(string(got.Body), "SECRET"))
 		}
 	}
@@ -118,7 +118,7 @@ func TestStateHoldsNoToken(t *testing.T) {
 // Every file of the page costs two of the 600 calls HolyArrs allows in a minute, so all of it comes in one.
 func TestThePageIsOneFile(t *testing.T) {
 	b := setup(t)
-	f := b.Serve(t.Context(), "index.html")
+	f := b.serve("index.html")
 	page := string(f.Body)
 	if f.Status != 200 || f.Type != "text/html; charset=utf-8" || regexp.MustCompile(`<(script|link)[^>]*(src|href)=`).MatchString(page) {
 		t.Fatalf("%d, or something is still loaded on its own", f.Status)
@@ -149,7 +149,7 @@ func TestThePageIsOneFile(t *testing.T) {
 		t.Error("the texts are missing")
 	}
 	for _, p := range []string{"", "web", "../pages.go", "web/index.html", "pages.go", "nothing.js", "./index.html", "core.js", "texts.js"} {
-		if f := b.Serve(t.Context(), p); f.Status != 404 {
+		if f := b.serve(p); f.Status != 404 {
 			t.Errorf("%q: %d", p, f.Status)
 		}
 	}
@@ -1433,7 +1433,7 @@ func TestRecoveredProfileIsMentioned(t *testing.T) {
 	b.start()
 	first := click("n-1", hello)
 	for range 2 { // the first answer may have been lost on the way
-		if a := b.read("n-1", string(b.Serve(t.Context(), first).Body)); a.State.Notice != "app.recovered" || len(a.State.Answers) != 1 {
+		if a := b.read("n-1", string(b.serve(first).Body)); a.State.Notice != "app.recovered" || len(a.State.Answers) != 1 {
 			t.Errorf("notice %q, %d answers", a.State.Notice, len(a.State.Answers))
 		}
 	}

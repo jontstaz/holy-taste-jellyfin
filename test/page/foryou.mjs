@@ -10,10 +10,10 @@ const open = async (o = {}, {width = 1440, height = 950, dark = true} = {}) => {
   p.wide = async w => { await p.send('Emulation.setDeviceMetricsOverride', {width: w, height, deviceScaleFactor: 1, mobile: false}); if (p.ready) { await p.until(`innerWidth===${w}`, F); await p.ev('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(r))))', F); } }; p.until = (x, where, ms = 3000) => until(x, where, ms);
   await p.wide(width); await p.send('Emulation.setFocusEmulationEnabled', {enabled: true}); await p.until('taste.tab()==="you"&&document.querySelector(".hero h1")', F, 15000); p.ready = true; await nap(LOCK); return [h, p]; };
 const BAR = 48; // what the pretend HolyArrs has above the page
-/** For you on a phone where the page is of just this size. Without who the person has to tap their name, and it stands at the top from then on. */
-const named = async ({language, who, width, height}) => {
-  height += BAR; const h = await fake({language, who, people: [{id: 2, name: 'Maximiliane'}, {id: 3, name: 'Ada'}]}), p = await br.page('about:blank', {width, height}); hosts.push(h); pages.push(p); await p.send('Emulation.setDeviceMetricsOverride', {width, height, deviceScaleFactor: 1, mobile: false}); await p.send('Emulation.setUserAgentOverride', {userAgent: 'test', acceptLanguage: language}); await p.goto(h.url);
-  if (!who) { await p.until('!!document.querySelector("#gate [data-who]")', F, 15000); await p.click('#gate [data-who=p2]', F); } await p.until('taste.tab()==="you"&&!!document.querySelector(".hero h1")', F, 15000); await nap(LOCK); return [h, p]; };
+/** For you on a phone where the page is of just this size. */
+const phone = async ({language, width, height}) => {
+  height += BAR; const h = await fake({language}), p = await br.page('about:blank', {width, height}); hosts.push(h); pages.push(p); await p.send('Emulation.setDeviceMetricsOverride', {width, height, deviceScaleFactor: 1, mobile: false}); await p.send('Emulation.setUserAgentOverride', {userAgent: 'test', acceptLanguage: language}); await p.goto(h.url);
+  await p.until('taste.tab()==="you"&&!!document.querySelector(".hero h1")', F, 15000); await nap(LOCK); return [h, p]; };
 const sent = (h, d) => h.actions.filter(a => a.do === d);
 const acts = p => p.ev('[...document.querySelectorAll(".hero .acts [data-a]")].map(e=>e.dataset.a).join(" ")', F);
 const go = (p, n) => p.ev(`taste.send({do:'go',n:${n}}).then(()=>new Promise(r=>setTimeout(r,${LOCK})))`, F);
@@ -134,12 +134,12 @@ groups.push(() => test('no picks although much is rated: HolyArrs is the reason,
   const state = example(), day = state.day; state.day = {...day, cards: [], rows: []}; const [h, p] = await open({state}); assert.match(await p.ev('document.querySelector(".hero").innerText', F), /HolyArrs can't look up shows right now/); assert.doesNotMatch(await p.ev('document.querySelector(".hero").innerText', F), /Rate a few/); await p.shot('build/shots/foryou-away.jpg');
   await p.ev(`(s=>{window.setTimeout=(f,ms,...a)=>s(f,ms>=9000?ms/60:ms,...a)})(window.setTimeout)`, F); await p.ev(`taste.send({do:'state'})`, F); h.state.day = day; await p.until('document.querySelectorAll("#you .row").length===3', F); }));
 
-// HolyArrs' bar at the bottom of a phone takes 65 pixels from the page (its app.css), so 844 and 640 leave this much. Someone who tapped their name has it above the tabs.
-groups.push(() => test('on a phone the whole card can be seen, also with a name above it', async () => {
-  for (const [width, height] of [[390, 779], [360, 575]]) for (const language of ['en', 'pl']) for (const who of ['', 'owner']) {
-    const [, p] = await named({language, who, width, height}), what = `${width}x${height}, ${language}, ${who || 'with a name'}`, high = 'document.querySelector(".hero").offsetHeight', was = await p.ev(high, F); assert.equal(await p.ev('!document.querySelector("#who").hidden', F), !who);
+// HolyArrs' bar at the bottom of a phone takes 65 pixels from the page (its app.css), so 844 and 640 leave this much.
+groups.push(() => test('on a phone the whole card can be seen', async () => {
+  for (const [width, height] of [[390, 779], [360, 575]]) for (const language of ['en', 'pl']) {
+    const [, p] = await phone({language, width, height}), what = `${width}x${height}, ${language}`, high = 'document.querySelector(".hero").offsetHeight', was = await p.ev(high, F);
     for (let n = 0; n < 5; n++) { await go(p, n); assert.deepEqual(await p.ev(`(()=>{const hero=document.querySelector('.hero').getBoundingClientRect(),out=[];if(hero.bottom>innerHeight)out.push('the card ends at '+hero.bottom+' of '+innerHeight);for(const e of document.querySelectorAll('.hero h1,.hero .acts button')){const r=e.getBoundingClientRect();if(r.bottom>innerHeight||r.top<hero.top||r.bottom>hero.bottom+1)out.push(e.textContent+' '+Math.round(r.top)+' to '+Math.round(r.bottom))}return out})()`, F), [], `${what}, card ${n + 1}`); assert.equal(await ugly(p), '', what); }
-    assert.equal(await p.ev(high, F), was, 'the card changed its height'); if (language === 'pl' || !who) await p.shot(`build/shots/foryou-fits-${width}-${language}-${who || 'name'}.jpg`);
+    assert.equal(await p.ev(high, F), was, 'the card changed its height'); await p.shot(`build/shots/foryou-fits-${width}-${language}.jpg`);
     await p.send('Emulation.setDeviceMetricsOverride', {width, height: height + BAR + 60, deviceScaleFactor: 1, mobile: false}); await nap(200); assert.equal(await p.ev(high, F), was, 'the bars of a browser come and go, and the card stays');
   } }));
 
