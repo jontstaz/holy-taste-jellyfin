@@ -152,7 +152,7 @@ taste.start(() => {
       const {filter, scroll, tab, words: had} = state.place; pick(Number(filter)); if (tab === 'first' && had) { at('input').value = had; typed(had); } scrollTo(0, scroll);
     }
     else if (!s.now() && again) { if (reading()) enter(s.begin()); else pick(); }
-    else if (!s.now()) { s.go('start'); if (P().code) connect(s.begin(), {resume: true}); }
+    else if (!s.now()) { s.go('start'); if (P().code) connect(s.begin(), {resume: true}); else if (visit.shut()) connect(s.begin()); }
     else if (s.now() === 'start') { const box = root.querySelector('#earlier'); if (!state.import !== !box.innerHTML) box.innerHTML = visit.earlierBox(); }
     else if (s.now() === 'pick') { if (state.first || state.offer || offer.length) refresh(); else finish(); } // answered in another tab meanwhile
     wait();

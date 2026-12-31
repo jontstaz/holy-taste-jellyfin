@@ -62,7 +62,8 @@ func TestThePageHoldsNothingOfOthers(t *testing.T) {
 	b.ok(`{"do":"language","language":"de"}`)
 	b.ok(theirs("p2", `{"do":"language","language":"pl"}`))
 	b.ok(theirs("p3", hello))
-	for viewer, want := range map[hook.Viewer]string{{ID: 1, Owner: true}: "de", {ID: 2}: "pl", {ID: 3}: "", {ID: 4}: "", {}: ""} {
+	for id, want := range map[int64]string{1: "de", 2: "pl", 3: "", 4: "", 0: ""} {
+		viewer := hook.Viewer{ID: id, Owner: id == 1}
 		page := string(b.Serve(t.Context(), "index.html", viewer).Body)
 		if !strings.Contains(page, `;taste.choice="`+want+`";`) {
 			t.Errorf("%+v: not %q", viewer, want)
@@ -142,6 +143,97 @@ func TestADeletedAccountsPlexIsntRead(t *testing.T) {
 	}
 }
 
+// Of an account that is gone the Plex sign-in goes too, from the copy as well. Their answers stay, for when it was only
+// switched off.
+func TestADeletedAccountsSignInGoes(t *testing.T) {
+	b := setup(t)
+	n := b.accounts(model.Account{ID: 1, Name: "Boss"}, model.Account{ID: 2, Name: "Ada"})
+	for _, who := range []string{"owner", "p2", "p3"} {
+		b.signed(who, map[string]string{home: ""})
+		b.editOf(who, func(p *model.Profile) {
+			p.Entries["1"] = model.Entry{Answer: model.Loved, At: noon, From: "page"}
+			p.Plex.Servers[home] = model.Server{Token: "SECRET", Shows: map[string]model.Rated{"1": {Rating: 10}}}
+		})
+	}
+	kept := func(who string) (n int) {
+		for _, end := range []string{".json", ".json.bak"} {
+			raw, err := os.ReadFile(filepath.Join(b.dir, "profiles", who+end))
+			if err != nil {
+				t.Fatal(err)
+			}
+			n += strings.Count(string(raw), "SECRET")
+		}
+		return n
+	}
+	was := n.l
+	n.l = nil // HolyArrs can't say who there is, so nobody is gone
+	b.whoLeft(t.Context())
+	if kept("p3") == 0 {
+		t.Fatal("signed out without a word from HolyArrs")
+	}
+	n.l = was
+	b.whoLeft(t.Context())
+	if kept("p3") != 0 || kept("p2") == 0 || kept("owner") == 0 {
+		t.Errorf("sign-ins left: %d, and %d and %d of those who are there", kept("p3"), kept("p2"), kept("owner"))
+	}
+	p := b.profileOf("p3")
+	if p.Entries["1"].Answer != model.Loved || p.Plex.Servers[home].Shows["1"].Rating != 10 {
+		t.Errorf("%+v", p)
+	}
+	b.whoLeft(t.Context()) // every half hour, and there is nothing left to do
+	if !reflect.DeepEqual(b.profileOf("p3"), p) {
+		t.Error("it was changed again")
+	}
+}
+
+// What HolyArrs hides from someone isn't here for them either: no side, no title, no picks made. Nothing they said is lost.
+func TestAHiddenSide(t *testing.T) {
+	b := films(t)
+	owners := b.profile()
+	b.editOf("p7", func(p *model.Profile) {
+		*p = owners
+		p.Side = "movie"
+		p.Shows.Day.Cards[0].Why, p.Shows.Day.Cards[0].Because = "loved", []string{"m1", "1"}
+	})
+	n := 0
+	as7 := func(side, action string, hidden ...string) answered {
+		n++
+		op := "seven-" + itoa(n)
+		return b.read(op, string(b.Serve(t.Context(), raw(op, as("p7", side, action)), hook.Viewer{ID: 7, Hidden: hidden}).Body))
+	}
+	a := as7("", hello, "movies", "music")
+	if !a.OK || a.State.Side != "show" || !slices.Equal(a.State.Sides, []string{"show"}) || strings.Contains(a.raw, `"id":"m`) || a.State.Shows["1"].Name == "" {
+		t.Errorf("side %q of %v: %.300s", a.State.Side, a.State.Sides, a.raw)
+	}
+	if _, there := a.State.Answers["m1"]; there {
+		t.Error("a hidden title is named as a reason")
+	}
+	was := b.profileOf("p7")
+	for _, action := range []string{look, hello, `{"do":"answer","id":"m21","answer":"loved"}`, `{"do":"search","words":"Movie"}`, `{"do":"new-picks"}`} {
+		if a := as7("movie", action, "movies"); a.OK || a.Say != "line.search_off.movie" || strings.Contains(a.raw, "state") {
+			t.Errorf("%s: %.200s", action, a.raw)
+		}
+	}
+	if !reflect.DeepEqual(b.profileOf("p7"), was) {
+		t.Error("something was done on a hidden side")
+	}
+	if l := b.seats(); slices.Contains(l, seat{"p7", "movie"}) || !slices.Contains(l, seat{"p7", "show"}) || !slices.Contains(l, seat{"owner", "movie"}) {
+		t.Errorf("%v", l)
+	}
+	if tried, _ := b.buildDay(t.Context(), seat{"p7", "movie"}, true, false); tried {
+		t.Error("picks were made for a hidden side")
+	}
+	if a := as7("", hello, "shows", "movies"); a.OK || a.Say != "line.search_off" {
+		t.Errorf("with both hidden: %.200s", a.raw)
+	}
+	if a := as7("movie", hello); !a.OK || !slices.Equal(a.State.Sides, model.Sides) || !slices.Contains(a.State.Mine, "m1") {
+		t.Errorf("shown again: %.300s", a.raw)
+	}
+	if a := b.ok(onMovies(hello)); len(a.State.Sides) != 2 {
+		t.Errorf("the owner has %v", a.State.Sides)
+	}
+}
+
 // signed gives someone a sign-in at two servers.
 func (b *bench) signed(who string, servers map[string]string) {
 	b.plex.addresses = []string{home, box}
@@ -207,10 +299,6 @@ func TestOnlyTheOwnerSeesSetup(t *testing.T) {
 	b.plex.look = func(context.Context, string) error { return plex.Blocked }
 	if a := b.ok(theirs("p2", `{"do":"plex-start"}`)); problems(a) != "plex:32400 ask, box.example.com:13400 ask" || a.State.Plex.Servers[0].Allow != "" {
 		t.Errorf("%+v", a.State.Plex)
-	}
-	b.Pages.Plex = nil
-	if a := b.ok(theirs("p2", look)); a.State.Plex.Configured || len(a.State.Plex.Servers) != 0 {
-		t.Errorf("without an address: %+v", a.State.Plex)
 	}
 }
 

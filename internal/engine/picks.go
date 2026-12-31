@@ -124,12 +124,6 @@ func explain(from []reason, c model.Show) (string, []string) {
 	return "", nil
 }
 
-// Reasons says why a title fits: "loved", "liked", "binged" or "", with at most three ids, best first. They are all of the
-// other side when nothing on its own side is a reason.
-func Reasons(t Taste, p model.Profile, c model.Show) (why string, because []string) {
-	return explain(reasons(t, p), c)
-}
-
 // Picks gives the candidates worth showing, best first, each with its reason. Kind is always "pick".
 // Of any five in a row at most two lead with the same show, as long as others are left to lead.
 // Children's shows and movies come only to someone who loved or liked one on that side. For movies see also upNext.

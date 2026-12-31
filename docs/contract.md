@@ -23,14 +23,15 @@ Read this before writing code. The Go signatures live in the package files, the 
 
 ## Who is looking
 
-With each file of the page it asks for, HolyArrs says who opened that page, from their sign-in (`hook.Viewer`, from 1.4.26 on): `{"path":"index.html","viewer":{"id":7,"owner":false}}`. Everything a page sends is such a file, so every action has it too.
+With each file of the page it asks for, HolyArrs says who opened that page, from their sign-in (`hook.Viewer`, from 1.4.26 on): `{"path":"index.html","viewer":{"id":7,"owner":false,"hidden":["movies"]}}`. Everything a page sends is such a file, so every action has it too.
 
 - **`whose` in `people.go` makes a person of it, and nothing else does.** `Serve` hands it on, and `action.Who` can't be set from outside. Whatever a page says about whose it is, isn't read.
 - Without it `index.html` still opens, in the browser's language, and every action is refused with `app.trouble`. So nobody's answers are ever shown or changed for somebody unknown.
 - `index.html` holds nothing about anyone but the one it is for: only the language they chose, `taste.choice`.
 - `owner` is also true on HolyArrs' address for requests only, where the owner has no more rights than a member. What the addon keeps for the owner, setting up Plex and the earlier ratings, gives no rights in HolyArrs.
 - **It needs no permission of its own.** HolyArrs says it to addons with `requests.users.read`. A permission covers those below it with the same verb, so `requests.read` is enough. The README tells the owner that accounts are read, and HolyArrs shows it under Can access.
-- An account that is gone in HolyArrs isn't in `active()` any more. The addon asks for the accounts when it starts and every half hour (`whoLeft`), and whoever opens the page is there again at once. Their file stays. HolyArrs never gives an account's number to someone else.
+- **`hidden`** names the parts this person may not see. HolyArrs up to 1.4.26 never says it. For them that side isn't there: `sidesOf(who)` leaves it out, no picks are made for it, an action for it is refused with `line.search_off`, and no title of it is in a state, also not as a reason. What they did there stays saved and still counts for their taste, so a pick may have no reason to show. It is kept in memory only: `looking` notes it with every file they ask for.
+- An account that is gone in HolyArrs isn't in `active()` any more. The addon asks for the accounts when it starts and every half hour (`whoLeft`), and whoever opens the page is there again at once. Their Plex sign-in is deleted. Their file stays, because an account that is only switched off isn't in HolyArrs' list either. HolyArrs never gives an account's number to someone else.
 
 ## Saved data
 
@@ -76,17 +77,18 @@ A long list to choose from is one more thing to do. So with more than five title
 | `pages.go` | `Pages`, what it keeps for everybody together, `Work`, serving files |
 | `actions.go` | `action`, taking each action once, `do`, search, undo, notes |
 | `state.go` | puts the state together from what the others give: `s.first`, `s.offer`, `s.plexState`, `s.importFor` |
-| `people.go` | `seat`; what is kept in memory about someone (`s.at(who)`, `s.on(seat)`, both with `mu` held); who is looking (`whose`, `seated`); who has no account any more (`whoLeft`); `active()`, `seats()`, `sides()`; the owner's earlier ratings |
+| `people.go` | `seat`; what is kept in memory about someone (`s.at(who)`, `s.on(seat)`, both with `mu` held); who is looking and what is hidden from them (`looking`, `whose`, `seated`); who has no account any more (`whoLeft`); `active()`, `seats()`, `sides()`, `sidesOf(who)`; the owner's earlier ratings |
 | `visit.go` | opening the page (`hello`), saving the place, the message with Undo |
 | `first.go` | the first visit to a side: `first`, `offer`, `moveTo`, its list and its taps |
 | `days.go` | wishes for a day and making one; the person's own titles and the candidates of a side |
 | `next.go` | the list to watch, and what to watch next |
 | `errands.go` | the lists HolyArrs is asked for, and fetching details ahead |
-| `plexing.go` | everything about Plex. It is read for up to 8 people side by side, and never twice at once for the same one |
+| `named.go` | the servers that Plex names when the setting is empty |
+| `plexing.go` | everything else about Plex. It is read for up to 8 people side by side, and never twice at once for the same one |
 | `ratings.go`, `names.go`, `language.go`, `images.go` | ratings from IMDb, names in the page's language, the page's language, pictures |
 | `parts.go` | the interfaces to the other packages |
 
-`active()` gives those who opened the page in the last 14 days, the last one first. Every loop in `Work` goes through it, or through `seats()`, which is every switched-on side of each of them. What goes wrong with one person is logged without a name, and the loop goes on to the next. Never call the store while holding `mu`: a change in the store may take it.
+`active()` gives those who opened the page in the last 14 days, the last one first. Every loop in `Work` goes through it, or through `seats()`, which is every switched-on side of each of them that isn't hidden from them. What goes wrong with one person is logged without a name, and the loop goes on to the next. Never call the store while holding `mu`: a change in the store may take it.
 
 In `web`, the scripts of the views wait in `taste.start(() => {...})` until the first state is there. `main.js` calls `taste.begin()` then, which runs them in the order of `index.html`. `core.js`, `words.js`, `ui.js` and `reopen.js` run at once, because "That didn't work" and "Carry on" may be needed before.
 
@@ -96,7 +98,7 @@ HolyArrs passes only a file path to the program, and the page can only load file
 
 `a/<op>/<base64url of the action's JSON>.js` answers `taste.reply("<op>",{"ok":true,"state":{...},"nr":123,...});`
 
-- Every action carries `side`. `taste.send` puts in `taste.side`. With a `side` that isn't one, or when HolyArrs doesn't say who is looking, the answer is `app.trouble` and nothing happened. An empty `side` is the one looked at last: the first action of a page has it, and its state says which that was.
+- Every action carries `side`. `taste.send` puts in `taste.side`. With a `side` that isn't one, or when HolyArrs doesn't say who is looking, the answer is `app.trouble` and nothing happened. On a side hidden from them it is `line.search_off`. An empty `side` is the one looked at last: the first action of a page has it, and its state says which that was.
 - A state for another side than `taste.side` came too late, and `taste.apply` leaves it alone. So whoever changes the side sets `taste.side` first.
 - The same `op` twice from the same person does the action once and answers the same.
 - `{"ok":false,"say":"<text key>"}` when it could not be done. Nothing changed then. `with` holds the key's values, if it has any.
@@ -136,7 +138,7 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 | `search` | `words` | looks for titles of that side; the answer adds `found`: ids, all present in `state.shows` |
 | `first` | `loved`: ids | the taps of that side's first visit |
 | `import-add` | | adds the waiting list of earlier ratings. Only for the owner |
-| `plex-start` | | asks every address in the setting whether Plex is there, then for a code; `state.plex.code`. Without a code, no server answered, and `state.plex.servers` says why |
+| `plex-start` | | asks for a code; `state.plex.code`. With addresses in the setting it asks at each of them first whether Plex is there. Without a code, no server answered, and `state.plex.servers` says why |
 | `plex-check` | | looks whether the code was typed; the page asks every 3 seconds |
 | `plex-now` | | reads Plex now, in the background |
 | `plex-disconnect` | | forgets the sign-in, every key and what is kept about each server, but for the titles this account had watched or rated there: the first reading of the next account takes back those it finds there unwatched. They never reach the page. Answers and watched titles stay |
@@ -149,7 +151,7 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 |---|---|
 | `today`, `building`, `notice` | date; a new day is being made; a text key to show once |
 | `who`, `owner` | who is looking, as HolyArrs says, and whether that is the owner |
-| `side`, `sides` | the side this is about; the ones HolyArrs has switched on |
+| `side`, `sides` | the side this is about; the ones HolyArrs has switched on and doesn't hide from this person |
 | `first` | show the first visit to this side: no answers there yet. Stays true while someone is choosing, whatever Plex reports |
 | `offer` | too few picks and answers on this side: offer the list of the first visit again. Never while `building` |
 | `day` | `cards`, `rows`, `cur` (equal to the number of cards when done), `skipped` (ids), `fresh` (offer "Show new picks"), `date` (the day the cards were made for: before `today` when nothing new was found) |
@@ -164,12 +166,14 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 | `turn` | the higher it is, the newer the state, see "The page's line to the program" |
 | `mine` | ids: unrated first, then loved, liked, didn't like (with dropped), then not for me; by name in each group |
 | `undo`, `place` | whether there is something to undo, on either side; where the page was: `tab filter words open scroll rails taps focus said about`. `tab` can also be `first`; there `taps` holds the tapped shows, `filter` how many well-known ones are on screen (on the tab `want` it is `whole` while the whole list is open, until the first visit of the next day) and `words` what is typed into the search. While someone taps it is saved only 4 seconds after the first change that isn't saved yet, or with a click that leads away. `focus`: where the keyboard was, as a selector. `said`, `about`: the message with Undo that was showing and its show, only right after the page opened itself anew |
-| `plex` | `configured connected code problem unmatched checked servers`. `problem` is a text key that says in one line what is wrong, without names. `checked`: when any server was read last. Never a token |
-| one of `plex.servers` | `name` (name and port, from the setting, in its order), `problem` (nothing, or a `plex.Problem`: the page has `plex.is.<problem>` and `plex.fix.<problem>` for it), `allow` (the name and port HolyArrs has to allow for that), `checked`. Not connected: `problem` is what the last `plex-start` found |
+| `plex` | `configured connected code problem unmatched checked servers allow`. `allow`: only when Plex named the servers, and only for the owner: the names of all of them, as one line for HolyArrs. `configured` is always true for the owner. `problem` is a text key that says in one line what is wrong, without names. `checked`: when any server was read last. Never a token |
+| one of `plex.servers` | `name` (name and port, from the setting, in its order; or what its owner calls it, by name), `problem` (nothing, or a `plex.Problem`: the page has `plex.is.<problem>` and `plex.fix.<problem>` for it), `allow` (the name and port HolyArrs has to allow for that; empty when Plex named it), `checked`. Not connected: `problem` is what the last `plex-start` found |
 | `popular` | only while `first` or `offer`: watched shows first (at most 24), then up to 144 well-known ones |
 | `import` | nothing, also for everyone but the owner, or `rated`, `skipped`, `items` (`id name answer`), `left` (names that could not be found) |
 
 **Plex, for everyone but the owner:** servers their account can't use are left out, `allow` is always empty, and whatever only the owner can repair is the problem `ask` (`plex.is.ask`, `plex.fix.ask`). The one line for all of them can be `plex.problem.ask` then, or `plex.problem.no_access` when no server is left. Nothing on their page says how to set Plex up, only to ask the owner.
+
+**Where the servers come from** (`named.go`): the setting, and if it is empty Plex itself, after the code. An address in the setting wins, and then Plex isn't asked for others. Of the servers plex.tv names, the owner gets their own, or if they have none those shared with them. Everyone else gets those the owner uses, as far as their account may; before the owner has any, `configured` is false for them. Such a server is kept under `plex:<machine id>`, so it loses nothing when its address changes or when it was in the setting before. One that plex.tv leaves out is `gone`: nobody sees it, its key goes, and its titles count on as if it were away. So a title that was watched there and is unmarked elsewhere stays watched, until the person disconnects. The same goes for one Plex named before there was an address in the setting. Any of its https addresses that answers as this very server will do. `blocked`: one of them isn't allowed yet. `lost`: all are, and it never answered at any. Once it did, it is `away`. The page has its own step for both, `last()` in `plex.js`, shown right after the code and whenever the Plex window or the first visit opens until it is done. HolyArrs starts the program anew when the owner saves the line, and then it reads Plex by itself.
 
 ## Ratings from IMDb
 
@@ -219,7 +223,7 @@ HolyArrs speaks 100 languages, and so can the page. `web/words.js` is the only p
 - **Notes for translators** are in `internal/lang/notes.json`, by key, by plural or by group (`act.*`), with the room there is (`max`, in letters). A short text needs one. `go run ./tools/words` checks every language.
 - **What the engine works with stays English:** genres, keywords, themes, and the names and descriptions in `details`. Else the picks would change with the language.
 - **Names and descriptions of shows** come from HolyArrs in the page's language, with one more call for each show on the page, kept for a month per language (`internal/holyarrs/words.go`). Only `state` puts them in, on their way to the page. Until they are there, and where HolyArrs has none, they are English. **A name never changes while it is up:** what is drawn once keeps it by itself, a card or window that is drawn again gets the names it was put up with (`taste.held`), and the rows of For you get new ones when the person comes back to the tab.
-- **Which language:** the page begins in the browser's, and changes once, before any view is drawn. It is the person's own choice (`taste.choice`); else what HolyArrs is shown in, once it tells its addons (1.4.16 doesn't: `host` in `words.js` is the one line to change); else the browser's languages, matched as HolyArrs does it; else English.
+- **Which language:** the person's own choice (`taste.choice`); else the one picked in HolyArrs, which says it in the page's address, `?lang=pl`, unless it follows the browser itself (up to 1.4.26 it never does); else the browser's languages, matched as HolyArrs does it; else English.
 
 ## Rules for everyone
 
@@ -234,9 +238,9 @@ HolyArrs speaks 100 languages, and so can the page. `web/words.js` is the only p
 
 `test/page/hosts.mjs` tests the tools themselves. The comments in the files say more about each option.
 
-- **`fake({...})`** in `tools/devhost/fake.mjs`: the page's files with a pretend program, for how a view looks and what it sends. `state` is the side that opens, `movies` the other one. `example()` and `example('movie')` give a whole state of each. `who` is whose page it is: `owner`, `p2`, or empty when HolyArrs doesn't say. Then every action is refused. `side` is the one to open. `on`, `bridge`, `pics` and `slow` change the answers; `language`, `words` and `lost` are for languages. `h.state` is the side that is open, `h.sides` holds both, `h.actions` what was sent. `plain(h.actions)` leaves out `side`, for comparing.
-- **`real({...})`** in `tools/devhost/real.mjs`: the built program in a pretend HolyArrs with its limits. `accounts: [{id, name, role, asks}]`: the lowest id is the owner, `asks` are the titles they requested. `h.url` is the owner's page, `h.as(id)` that account's. `people`: whose answers from `testdata/people.json` to begin with, `'spies'` for the owner or `{owner: 'spies', p3: 'space'}`. `parts: ['show']` switches Movies off, `requests: false` requests. `permissions` are the manifest's unless given, and one covers others as in HolyArrs. `fails: '/plugin-hooks/users'` lets the program's calls to that path fail, until `h.fails` is changed. `library`, `more` (titles to add, such as `many(1000)`), `env` (such as `{GOMAXPROCS: '1'}`), `slow`, `limit`, `minute`, `life`, `bridge` and `plugin` are there too. Calls are counted as HolyArrs does it: a fresh count each minute, which begins with the first call after the last one was over, and a refused call takes nothing from it. `h.windows` has the number for each minute.
+- **`fake({...})`** in `tools/devhost/fake.mjs`: the page's files with a pretend program, for how a view looks and what it sends. `state` is the side that opens, `movies` the other one. `example()` and `example('movie')` give a whole state of each. `who` is whose page it is: `owner`, `p2`, or empty when HolyArrs doesn't say. Then every action is refused. `side` is the one to open. `on`, `bridge`, `pics` and `slow` change the answers; `language`, `words` and `lost` are for languages, and `lang` is the one picked in HolyArrs. `h.state` is the side that is open, `h.sides` holds both, `h.actions` what was sent. `plain(h.actions)` leaves out `side`, for comparing.
+- **`real({...})`** in `tools/devhost/real.mjs`: the built program in a pretend HolyArrs with its limits. `accounts: [{id, name, role, asks, hidden}]`: the lowest id is the owner, `asks` are the titles they requested, `hidden: ['movies']` what HolyArrs hides from them. `h.url` is the owner's page, `h.as(id)` that account's. `people`: whose answers from `testdata/people.json` to begin with, `'spies'` for the owner or `{owner: 'spies', p3: 'space'}`. `parts: ['show']` switches Movies off, `requests: false` requests. `permissions` are the manifest's unless given, and one covers others as in HolyArrs. `fails: '/plugin-hooks/users'` lets the program's calls to that path fail, until `h.fails` is changed. `library`, `more` (titles to add, such as `many(1000)`), `env` (such as `{GOMAXPROCS: '1'}`), `slow`, `limit`, `minute`, `life`, `bridge` and `plugin` are there too. Calls are counted as HolyArrs does it: a fresh count each minute, which begins with the first call after the last one was over, and a refused call takes nothing from it. `h.windows` has the number for each minute.
   After a click on the page, `h.state` may be a part. `h.send(action, {who, side})` always gets a whole state. It sends an action past the page, for the owner's shows unless it says otherwise. `h.file(path, viewer)` asks for one file, and `h.viewer(id)` is what HolyArrs says about that account. A test that puts its own function in place of `h.file` hands the viewer on, or everything comes from the owner. `h.call(method, path)` asks HolyArrs as the program does. `h.refused` lists calls over the limits, `h.leaks()` lines of the log that say too much: both have to be empty in the end.
-- **`plex({...})`** in `tools/devhost/plex.mjs`: plex.tv and a server at one address; pass it on with `env: {HOLYARRS_PLUGIN_SETTING_PLEX_URL: p.url, TASTE_PLEXTV_BASE: p.url}`. `library` and `movies` are what is there and was watched, `accounts: {ada: {movies: [...]}}` others who may use the server, with what they watched. `p.type('ada', code)` types the code as that account. `also: [other]` adds a second server, `typed`, `machine`, `token`, `near` and `ways` are for special cases.
+- **`plex({...})`** in `tools/devhost/plex.mjs`: plex.tv and a server at one address; pass it on with `env: {HOLYARRS_PLUGIN_SETTING_PLEX_URL: p.url, TASTE_PLEXTV_BASE: p.url}`. `library` and `movies` are what is there and was watched, `accounts: {ada: {movies: [...]}}` others who may use the server, with what they watched. `p.type('ada', code)` types the code as that account. `also: [other]` adds a second server, `typed`, `machine`, `token`, `near`, `name` and `ways` are for special cases. For servers that Plex names: `tls: certificate(dir, names)` for https (needs `openssl`), and `box: false` for a plex.tv without a server of its own.
 - **`testdata/movies/<number>.json`**: more than 100 movies as HolyArrs sends them, fetched with `tools/devhost/fetch-shows.mjs`. Without a date a film has no `year`. `99000001` is made up and isn't out yet, `13155` has the keyword `sequel` but no series, `1396` has the number of a show. `testdata/movie-groups.json` sorts them, by id: robots, space, crime and so on; `matrix` and `future` are whole series.
 - **`both`** in `testdata/people.json` has answers on both sides. `real({people: 'both'})` starts with them. The other people stay as they are: their picks are compared with those in `testdata/picks-shows-only.json`.

@@ -5,6 +5,7 @@ import (
 	"crypto/tls"
 	"encoding/json"
 	"errors"
+	"fmt"
 	"io"
 	"log"
 	"net/http"
@@ -29,12 +30,17 @@ var client = &http.Client{Transport: transport(), CheckRedirect: func(*http.Requ
 
 var errBlocked = errors.New("HolyArrs let nothing through")
 
+// errNever is for an address HolyArrs lets no addon go to, whatever is allowed: its own computer's.
+var errNever = fmt.Errorf("%w, and never will", errBlocked)
+
 // transport goes out through HolyArrs, which tells an addon the way in HTTP_PROXY and HTTPS_PROXY. When it refuses, the
 // answer to an http call is its 403, and for https the way isn't opened at all.
 func transport() *http.Transport {
 	t := http.DefaultTransport.(*http.Transport).Clone()
 	t.OnProxyConnectResponse = func(_ context.Context, _ *url.URL, _ *http.Request, res *http.Response) error {
-		if res.StatusCode == 403 {
+		if res.StatusCode == 403 && res.Header.Get("X-HolyArrs-Refused") == "name points to a private or local address" {
+			return errNever
+		} else if res.StatusCode == 403 {
 			return errBlocked
 		}
 		return nil
@@ -55,6 +61,7 @@ type failed struct {
 	problem Problem
 	status  int // 0 when no answer came
 	why     string
+	never   bool // allowing it in HolyArrs would change nothing
 }
 
 func (f failed) Error() string { return f.why }
@@ -115,7 +122,9 @@ func (l line) send(ctx context.Context, method, path string, page int, into any)
 		case errors.Is(ctx.Err(), context.Canceled):
 			return ctx.Err()
 		case l.server && errors.Is(err, errBlocked):
-			return fail(l.blocked(r.URL.Hostname()), 0, errBlocked.Error())
+			f := fail(l.blocked(r.URL.Hostname()), 0, errBlocked.Error())
+			f.never = errors.Is(err, errNever)
+			return f
 		case l.server && (errors.As(err, &cert) || errors.Is(err, http.ErrSchemeMismatch)):
 			return fail(HTTPS, 0, "https does not work there")
 		}

@@ -126,8 +126,8 @@ export async function real({theme, port, people, slow = 0, who = 'owner', accoun
     const r = p === h.fails ? [500, {error: 'something went wrong'}] : accountsOf(q.method, u, body && JSON.parse(body)) ?? about(u, q.headers['x-holyarrs-language']); if (h.slow) await nap(h.slow); say(...(r ?? [403, {error: 'no such call'}]));
   });
   await new Promise(r => api.listen(0, '127.0.0.1', r)); const base = `http://127.0.0.1:${api.address().port}`;
-  /** What HolyArrs tells the program about who has the page open: only when it may know the people. */
-  h.viewer = id => permissions.some(p => covers(p, 'requests.users.read')) ? {id, owner: id === owner} : undefined;
+  /** What HolyArrs tells the program about who has the page open: only when it may know the people. An account's hidden, such as ['movies'], are the parts it may not see. */
+  h.viewer = id => permissions.some(p => covers(p, 'requests.users.read')) ? {id, owner: id === owner, ...(h.accounts.find(a => a.id === id)?.hidden && {hidden: h.accounts.find(a => a.id === id).hidden})} : undefined;
   /** Asks the program for one file of the page, as HolyArrs does: 10 seconds, at most 64 waiting. */
   h.file = (p, viewer = h.viewer(owner)) => new Promise(done => {
     const none = {status: 404, body: ''}; if (path.posix.normalize(p) !== p || p.startsWith('/') || p.startsWith('..') || !pages || jobs.length >= 64) return done(none);

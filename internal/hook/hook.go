@@ -44,6 +44,8 @@ type File struct {
 type Viewer struct {
 	ID    int64 `json:"id"` // the number of their account, 0 when HolyArrs doesn't say
 	Owner bool  `json:"owner"`
+	// Hidden names the parts of HolyArrs this person may not see: shows, movies, music. Up to 1.4.26 it never says so.
+	Hidden []string `json:"hidden"`
 }
 
 // atOnce is how many slow files are made at the same time: each takes memory, and connections to the outside, of which

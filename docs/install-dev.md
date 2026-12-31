@@ -64,7 +64,7 @@ Then open the page. On a first visit the list is offered right away. Later it is
 |---|---|
 | "This page didn't load" | The addon is starting or stopped. Look at its card and at the log |
 | "That didn't work" each time you open it, and nothing else | HolyArrs doesn't say who is looking, so nobody's answers are shown. It does from 1.4.26 on: update it |
-| It can't reach Plex | Open **My shows** or **My movies**, press the button about Plex, then **What to do** beside the server. HolyArrs tells the addon the same thing whether a name isn't allowed, doesn't exist, or the server is off. Its own log knows: `docker logs holyarrs 2>&1 \| grep 'blocked taste'`. "not on its list" or "port not allowed": add the name and port under **Also allow your own server**. "name not found": HolyArrs must know that name, for example by being in the same Docker network. "could not connect": Plex isn't running there |
+| It can't reach Plex | Open **My shows** or **My movies**, press the button about Plex, then **What to do** beside the server. HolyArrs' own log knows the reason: `docker logs holyarrs 2>&1 \| grep 'blocked taste'`. "not on its list" or "port not allowed": add the name and port under **Also allow your own server**. "name not found": HolyArrs must know that name, for example by being in the same Docker network. "could not connect": Plex isn't running there |
 | No picks at all | HolyArrs itself can't look up movies or shows. Try its own search |
 | No switch between **Shows** and **Movies** | One of them is switched off in HolyArrs |
 | No ratings from IMDb | HolyArrs must let the addon reach `datasets.imdbws.com`. HolyArrs needs about 2 seconds to find the IMDb id of each movie or show, so they come in bit by bit, the cards first. If none come, look in the log for `could not get the IMDb ratings`; it tries again every hour |
@@ -93,6 +93,7 @@ Clean a copy instead of making a new one each time. A new HolyArrs signs up with
 | `test/all.sh line want` | only these tests from `test/page/` | |
 | `go test ./...` | the program | |
 | `node test/page/line.mjs` | one page test | |
+| `node test/lab/named.mjs` | connecting Plex without an address in a real HolyArrs: sign in, copy the line, paste it in HolyArrs' own window, in half a minute. A pretend Plex runs beside it, under a real `plex.direct` name | Docker, the internet, openssl |
 | `node test/lab.mjs` | an update in a real HolyArrs, then the owner and five others on both sides, each with a browser of their own, in English and Polish, in about 6 minutes. A pretend Plex runs beside it | Docker, the internet |
 | `node test/lab.mjs pl` | the same with the languages the other way round | the same |
 | `node test/lab.mjs --long` | the same, and four more people who leave the page open for longer than 10 minutes, in about 16 minutes | the same |

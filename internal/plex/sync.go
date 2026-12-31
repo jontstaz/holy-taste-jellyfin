@@ -69,6 +69,13 @@ func Apply(p *model.Profile, read []Reading, now time.Time) {
 		}
 		p.Plex.Servers[r.Address] = s
 	}
+	for _, s := range p.Plex.Servers {
+		if s.Gone {
+			for id, had := range s.Shows {
+				all = append(all, gone(id, had))
+			}
+		}
+	}
 	for _, f := range merge(all) {
 		if !there[f.TMDB] {
 			continue
@@ -115,6 +122,12 @@ func gone(id string, had model.Rated) *found {
 // problems says in one text key what is wrong. The page has the details for each server.
 func problems(servers map[string]model.Server, read []Reading) string {
 	var wrong []Problem
+	n := 0
+	for _, s := range servers {
+		if !s.Gone {
+			n++
+		}
+	}
 	for _, r := range read {
 		if s := servers[r.Address]; s.Problem != "" {
 			wrong = append(wrong, Problem(s.Problem))
@@ -123,10 +136,12 @@ func problems(servers map[string]model.Server, read []Reading) string {
 	switch {
 	case len(wrong) == 0:
 		return ""
-	case len(wrong) < len(servers):
+	case len(wrong) < n:
 		return "plex.problem.some"
 	case slices.Contains(wrong, SignIn):
 		return "plex.problem.signin"
+	case wrong[0] == Lost:
+		return "plex.problem.away"
 	case slices.Contains([]Problem{Away, Service, Blocked, Secure}, wrong[0]):
 		return "plex.problem." + string(wrong[0])
 	}

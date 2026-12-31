@@ -1,5 +1,5 @@
 // The page's words: which language it speaks, how its file gets here, plurals, numbers, names in both directions, and the choice in My shows.
-import {real} from '../../tools/devhost/real.mjs'; import {fake, example, texts, plain} from '../../tools/devhost/fake.mjs'; import {launch, nap} from './browser.mjs'; import assert from 'node:assert/strict';
+import {real} from '../../tools/devhost/real.mjs'; import {fake, example, texts, plain} from '../../tools/devhost/fake.mjs'; import {launch, nap} from './browser.mjs'; import assert from 'node:assert/strict'; import fs from 'node:fs';
 const F = 'plugin-page-files', br = await launch(), hosts = [], pages = []; let bad = 0;
 const test = async (name, f) => { try { await f(); console.log('ok  ', name); } catch (e) { bad++; console.log('FAIL', name, '\n    ', e.message); } };
 /** Opens the page. o.browser: the browser's own languages, such as 'pl,en'. */
@@ -36,6 +36,12 @@ await Promise.all([
     const words = {pl: PL, de: {'tab.mine': 'Meine Serien'}}, lang = async o => { const [, p] = await open({words, ...o}); return p.ev('taste.lang', F); };
     assert.equal(await lang({browser: 'pl-PL,en'}), 'pl'); assert.equal(await lang({browser: 'pl-PL,en', language: 'de'}), 'de');
     assert.equal(await lang({browser: 'pl-PL,en', language: 'en'}), 'en', 'English can be chosen too'); assert.equal(await lang({browser: 'pl-PL', language: 'gone'}), 'pl', 'a language that is no longer there');
+  }),
+  test('the language picked in HolyArrs comes before the browser\'s, and after the own choice', async () => {
+    const words = {pl: PL, de: {'tab.mine': 'Meine Serien'}, 'pt-br': {'tab.mine': 'Minhas séries'}}, lang = async o => { const [h, p] = await open({words, ...o}); return [await p.ev('taste.lang', F), ...files(h)]; };
+    assert.deepEqual(await lang({browser: 'en', lang: 'pl'}), ['pl', 'words-pl.js']); assert.deepEqual(await lang({browser: 'pl', lang: 'en'}), ['en'], 'the browser\'s isn\'t even fetched'); assert.deepEqual(await lang({browser: 'pl', lang: 'pt-br'}), ['pt-br', 'words-pt-br.js']);
+    assert.equal((await lang({browser: 'en', lang: 'pl', language: 'de'}))[0], 'de'); assert.deepEqual(await lang({browser: 'pl', lang: 'xx'}), ['pl', 'words-pl.js'], 'one there are no texts for');
+    const codes = JSON.parse(fs.readFileSync(new URL('../../internal/lang/languages.json', import.meta.url), 'utf8')).map(l => l.code), [, p] = await open(); assert.equal(codes.length, 100); assert.deepEqual(await p.ev(`${JSON.stringify(codes)}.filter(c=>taste.languageFor([c],${JSON.stringify(codes)})!==c)`, F), [], 'HolyArrs\' codes are ours');
   }),
   test('a file that doesn\'t come is asked for once more, then the page is wholly English', async () => {
     const [h, p] = await open({language: 'he', words: {he: {'tab.mine': 'שלי'}}, lost: 1}); assert.equal(files(h).length, 2); assert.equal(await p.ev('taste.lang+document.documentElement.dir', F), 'hertl');

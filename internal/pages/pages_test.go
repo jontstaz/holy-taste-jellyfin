@@ -438,22 +438,6 @@ func TestPlexFromCodeToPicks(t *testing.T) {
 	}
 }
 
-func TestPlexNeedsAnAddress(t *testing.T) {
-	b := setup(t)
-	b.Pages.Plex = nil
-	b.edit(func(p *model.Profile) { p.Plex = model.Plex{Token: "SECRET", Checked: noon} }) // from when there was one
-	b.work()
-	if a := b.ok(hello); a.State.Plex.Configured || a.State.Plex.Connected {
-		t.Errorf("without an address: %+v", a.State.Plex)
-	}
-	if b.profile().Plex.Token == "" {
-		t.Error("the sign-in is gone; it is needed when the address comes back")
-	}
-	if a := b.do(`{"do":"plex-start"}`); a.OK || a.Say == "" {
-		t.Error("a code without an address")
-	}
-}
-
 func (f *fakePlex) count() int { f.mu.Lock(); defer f.mu.Unlock(); return f.reads }
 
 // signedIn gives a person who connected Plex, with what was kept about each server.

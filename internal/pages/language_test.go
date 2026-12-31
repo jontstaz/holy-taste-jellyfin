@@ -13,6 +13,7 @@ import (
 
 	"taste/internal/lang"
 	"taste/internal/model"
+	"taste/internal/plex"
 )
 
 // The page knows which languages there are and which one its person chose, so it needs only one file more.
@@ -210,7 +211,7 @@ func TestOnlyWhatIsOnThePage(t *testing.T) {
 func TestARefusalIsAKey(t *testing.T) {
 	b := setup(t)
 	b.loved("1")
-	b.Pages.Plex = nil
+	b.plex.noCode = plex.Service
 	b.do(`{"do":"answer","id":"1","answer":"liked"}`)
 	for _, bad := range []string{`{"do":"nonsense"}`, `{"do":"answer","id":"x","answer":"loved"}`, `{"do":"undo","id":"21"}`, `{"do":"plex-start"}`, `{"do":"language","language":"xx"}`} {
 		if a := b.do(bad); a.OK || lang.All()[a.Say] == "" {

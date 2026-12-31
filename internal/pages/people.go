@@ -20,7 +20,8 @@ type seat struct{ who, side string }
 
 // person is what is kept in memory about someone. What has to last is in their profile.
 type person struct {
-	sides map[string]*memory
+	sides  map[string]*memory
+	hidden []string // the sides HolyArrs hides from them, by its last word; never changed in place
 
 	pin         *plex.Pin
 	looked      map[string]string // what was wrong with each Plex address when a code was asked for; never changed in place
@@ -67,6 +68,35 @@ func (s *Pages) sides() []string {
 	return s.kinds
 }
 
+// sidesOf gives the sides someone may see, and there may be none. After a start nobody has any hidden until they come: all
+// that can happen before is that picks are made which they don't get to see.
+func (s *Pages) sidesOf(who string) []string {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	hidden := s.at(who).hidden
+	return slices.DeleteFunc(slices.Clone(s.kinds), func(side string) bool { return slices.Contains(hidden, side) })
+}
+
+// hidden gives the sides HolyArrs hides from someone.
+func (s *Pages) hidden(who string) []string {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return s.at(who).hidden
+}
+
+// looking gives the person HolyArrs says is looking, see whose, and notes what it hides from them.
+func (s *Pages) looking(v hook.Viewer) string {
+	who := whose(v)
+	if who == "" {
+		return ""
+	}
+	hidden := slices.DeleteFunc(slices.Clone(model.Sides), func(side string) bool { return !slices.Contains(v.Hidden, side+"s") }) // it says shows and movies here
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.at(who).hidden = hidden
+	return who
+}
+
 // whose gives the person HolyArrs says is looking, or "" when it doesn't say.
 func whose(v hook.Viewer) string {
 	switch {
@@ -78,19 +108,30 @@ func whose(v hook.Viewer) string {
 	return store.Person(v.ID)
 }
 
-// seated gives an action to who sent it, and says whether it may be done: not without a person, or it could land in anyone's
-// answers. An action that leaves the side open, as the first one of a page does, gets the one looked at last.
-func (s *Pages) seated(a *action, who string) bool {
+// off says that a side is switched off in HolyArrs. For someone it is hidden from it is the same.
+var off = map[string]string{"show": "line.search_off", "movie": "line.search_off.movie"}
+
+// seated gives an action to who sent it, and says why it can't be done, if it can't: not without a person, or it could land
+// in anyone's answers, and not on a side that is hidden from them. An action that leaves the side open, as the first one of
+// a page does, gets the one looked at last.
+func (s *Pages) seated(a *action, who string) (say string) {
 	if a.Who = who; who == "" {
-		return false
+		return "app.trouble"
 	}
 	if a.Side == "" {
 		p, _ := s.Store.Read(a.Who) // when it can't be read, nothing is done anyway
-		if a.Side = cmp.Or(p.Side, "show"); !slices.Contains(s.sides(), a.Side) {
-			a.Side = s.sides()[0]
+		sides := s.sidesOf(who)
+		if a.Side = cmp.Or(p.Side, "show"); !slices.Contains(sides, a.Side) && len(sides) > 0 {
+			a.Side = sides[0]
 		}
 	}
-	return slices.Contains(model.Sides, a.Side)
+	if !slices.Contains(model.Sides, a.Side) {
+		return "app.trouble"
+	}
+	if slices.Contains(s.hidden(who), a.Side) {
+		return off[a.Side]
+	}
+	return ""
 }
 
 const lately = 14 * 24 * time.Hour
@@ -128,8 +169,9 @@ func (s *Pages) active() []string {
 	return people
 }
 
-// whoLeft asks HolyArrs for the accounts there are, and notes who has a profile but no account any more. When it doesn't
-// answer, what it said before stays.
+// whoLeft asks HolyArrs for the accounts there are, and notes who has a profile but no account any more. Their Plex sign-in
+// goes then. Their answers stay: an account that is only switched off isn't named either, and may come back. When HolyArrs
+// doesn't answer, what it said before stays.
 func (s *Pages) whoLeft(ctx context.Context) {
 	cx, stop := context.WithTimeout(ctx, 10*time.Second)
 	defer stop()
@@ -144,15 +186,19 @@ func (s *Pages) whoLeft(ctx context.Context) {
 		}
 	}
 	s.mu.Lock()
-	defer s.mu.Unlock()
 	s.left = left
+	s.mu.Unlock()
+	for who := range maps.Clone(left) { // whoever opens the page meanwhile is taken out of it
+		if p, err := s.Store.Read(who); err == nil && p.Plex.Token != "" {
+			s.disconnect("", who)
+		}
+	}
 }
 
-// seats gives every side of everyone who is active.
+// seats gives every side of everyone who is active, without those hidden from them.
 func (s *Pages) seats() (out []seat) {
-	sides := s.sides()
 	for _, who := range s.active() {
-		for _, side := range sides {
+		for _, side := range s.sidesOf(who) {
 			out = append(out, seat{who, side})
 		}
 	}

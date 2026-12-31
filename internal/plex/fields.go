@@ -48,6 +48,10 @@ type pinAnswer struct {
 
 // resource is one device or server of the account.
 type resource struct {
+	Name    text         `json:"name"`             // the one its owner gave it
+	Kind    text         `json:"provides"`         // what it is, with commas between: "server" for a server
+	Mine    bool         `json:"owned"`            // it belongs to this account, and isn't only shared with it
+	On      *bool        `json:"presence"`         // it is connected to plex.tv right now
 	Machine text         `json:"clientIdentifier"` // for a server the same as its machineIdentifier
 	Token   text         `json:"accessToken"`
 	Near    bool         `json:"publicAddressMatches"` // plex.tv sees the server and us come from the same place

@@ -54,6 +54,7 @@ const (
 	NoAccess Problem = "access"   // the account can't use the server there
 	Secure   Problem = "secure"   // the server isn't at home, and its secure address can't be reached: most likely it isn't allowed yet
 	Unsafe   Problem = "unsafe"   // the server isn't at home and has no secure address
+	Lost     Problem = "lost"     // Plex named the server, HolyArrs lets us go there, and nothing answers at any of its addresses
 )
 
 func (p Problem) Error() string { return string(p) }

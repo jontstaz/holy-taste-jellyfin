@@ -143,13 +143,13 @@ func TestShowReadsTheAnswer(t *testing.T) {
 
 func TestShowIsCached(t *testing.T) {
 	s, dir := serve(t, nil), t.TempDir()
-	c, k := client(s, dir)
+	c, _ := client(s, dir)
 	first, err := c.Show(t.Context(), "1396")
 	if err != nil {
 		t.Fatal(err)
 	}
 	again, _ := c.Show(t.Context(), "1396")
-	c, k = client(s, dir) // a restart
+	c, k := client(s, dir) // a restart
 	k.pass(29 * 24 * time.Hour)
 	kept, _ := c.Show(t.Context(), "1396")
 	if !reflect.DeepEqual(first, again) || !reflect.DeepEqual(first, kept) {

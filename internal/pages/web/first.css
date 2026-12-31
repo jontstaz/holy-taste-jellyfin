@@ -2,9 +2,9 @@
 #first h1:focus,#win .set h1:focus{outline:0}
 .hello{max-width:980px;margin:clamp(10px,6vh,70px) auto 0;display:grid;gap:16px}
 .hello h1{font-size:clamp(30px,4.4vw,50px);line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
-.hello .q,.set .q,.set dd,.two li{color:color-mix(in srgb,var(--text) 84%,transparent)}
+.hello .q,.set .q,.set dd{color:color-mix(in srgb,var(--text) 84%,transparent)}
 #first .code,#win .code{font:600 clamp(40px,7vw,64px)/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.18em}
-.two{margin:0;padding-inline-start:1.3em;display:grid;gap:12px;max-width:34em;font-size:17px;overflow-wrap:anywhere}.two li{padding-inline-start:6px}.two li::marker{font-weight:600}
+.paste{display:flex;gap:10px;align-items:center}.paste b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:all;-webkit-user-select:all;font:500 13px/1.3 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line2);border-radius:10px;padding:13px 12px}
 #first .saved,#win .set .saved{min-height:22px;font-size:14px}
 .pickable{position:relative}
 .pickable[aria-pressed=true]>img,.pickable[aria-pressed=true]>.nopic{outline:3px solid var(--text);outline-offset:-3px}

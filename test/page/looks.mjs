@@ -16,7 +16,7 @@ const look = () => {
     }
     if (plain.length > 1) out.push(['plain', place(e), text]); if (glued) out.push(['glued', place(e), text]);
   };
-  const free = '[data-lang],[data-h=speak],.code,.nopic,script,style';
+  const free = '[data-lang],[data-h=speak],.code,.paste b,.nopic,script,style';
   for (const e of document.querySelectorAll('#page *,dialog[open] *')) {
     if (!e.checkVisibility({visibilityProperty: true}) || e.closest(free) || (document.querySelector('dialog[open]') && !e.closest('dialog'))) continue;
     for (const a of ['aria-label', 'title', 'placeholder']) if (e.getAttribute(a)) words(e.getAttribute(a), e);

@@ -40,11 +40,13 @@ type Shows interface {
 
 // Plex signs in and reads: a PlexAt.
 type Plex interface {
-	Servers() []string // the addresses in the setting
+	Servers() []string // the addresses in the setting. Without any, Plex says which servers there are
 	Check(ctx context.Context, id plex.Identity, address string) error
 	StartLink(ctx context.Context, id plex.Identity) (plex.Pin, error)
 	CheckLink(ctx context.Context, id plex.Identity, pin plex.Pin) (string, error)
 	ServerToken(ctx context.Context, id plex.Identity, address, token string) (plex.Access, error)
+	Named(ctx context.Context, id plex.Identity, token string) ([]plex.Server, error)
+	Open(ctx context.Context, id plex.Identity, s plex.Server) (way string, err error)
 	Read(ctx context.Context, id plex.Identity, keys []plex.Key) []plex.Reading
 	Apply(p *model.Profile, read []plex.Reading, now time.Time)
 }
@@ -62,13 +64,8 @@ type PlexAt struct {
 	Addresses []string
 }
 
-// NewPlex takes the setting as the owner typed it, with one address or more. Nil without any.
-func NewPlex(base, setting string) Plex {
-	if l := plex.Addresses(setting); len(l) > 0 {
-		return PlexAt{base, l}
-	}
-	return nil
-}
+// NewPlex takes the setting as the owner typed it: empty, or with one address or more.
+func NewPlex(base, setting string) Plex { return PlexAt{base, plex.Addresses(setting)} }
 
 func (a PlexAt) Servers() []string { return a.Addresses }
 func (a PlexAt) Check(ctx context.Context, id plex.Identity, address string) error {
@@ -82,6 +79,12 @@ func (a PlexAt) CheckLink(ctx context.Context, id plex.Identity, pin plex.Pin) (
 }
 func (a PlexAt) ServerToken(ctx context.Context, id plex.Identity, address, token string) (plex.Access, error) {
 	return plex.ServerToken(ctx, a.Base, address, id, token)
+}
+func (a PlexAt) Named(ctx context.Context, id plex.Identity, token string) ([]plex.Server, error) {
+	return plex.Servers(ctx, a.Base, id, token)
+}
+func (a PlexAt) Open(ctx context.Context, id plex.Identity, s plex.Server) (string, error) {
+	return plex.Open(ctx, id, s)
 }
 func (a PlexAt) Read(ctx context.Context, id plex.Identity, keys []plex.Key) []plex.Reading {
 	return plex.Read(ctx, id, keys)

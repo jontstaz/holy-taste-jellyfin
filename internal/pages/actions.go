@@ -107,9 +107,11 @@ func (s *Pages) act(ctx context.Context, file, who string) hook.File {
 	}
 	op, r := part[1], no("app.trouble")
 	var a action
-	if raw, err := base64.RawURLEncoding.DecodeString(part[2]); err == nil && len(raw) <= 32<<10 && json.Unmarshal(raw, &a) == nil && s.seated(&a, who) {
-		s.Shows.Attend()
-		r = s.replies.once(ctx, who+" "+op, func() reply { return s.do(ctx, op, a) })
+	if raw, err := base64.RawURLEncoding.DecodeString(part[2]); err == nil && len(raw) <= 32<<10 && json.Unmarshal(raw, &a) == nil {
+		if r = no(s.seated(&a, who)); r.say == "" {
+			s.Shows.Attend()
+			r = s.replies.once(ctx, who+" "+op, func() reply { return s.do(ctx, op, a) })
+		}
 	}
 	out := map[string]any{"ok": r.ok}
 	maps.Copy(out, r.more)
@@ -304,7 +306,7 @@ func (s *Pages) search(ctx context.Context, at seat, p model.Profile, words stri
 		defer stop()
 		found, err := s.Shows.Search(cx, at.side, words)
 		if errors.Is(err, holyarrs.ErrOff) {
-			return no(map[string]string{"show": "line.search_off", "movie": "line.search_off.movie"}[at.side])
+			return no(off[at.side])
 		}
 		if err != nil {
 			return no("line.search_away")

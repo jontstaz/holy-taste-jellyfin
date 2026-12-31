@@ -1,5 +1,5 @@
 // The Plex window: what the owner has to do first, the code, several servers, checking, disconnecting, trouble, earlier ratings.
-import {fake, example} from '../../tools/devhost/fake.mjs'; import {build, real as addon} from '../../tools/devhost/real.mjs'; import {plex as server, wayOut} from '../../tools/devhost/plex.mjs'; import {launch, nap, wait} from './browser.mjs'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import {fake, example} from '../../tools/devhost/fake.mjs'; import {build, real as addon} from '../../tools/devhost/real.mjs'; import {plex as server, wayOut, certificate} from '../../tools/devhost/plex.mjs'; import {launch, nap, wait} from './browser.mjs'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 const F = 'plugin-page-files', br = await launch(), old = example(), ids = Object.keys(old.shows); let bad = 0;
 /** The pretend HolyArrs page has no viewport tag and no colour scheme, so without this a "phone" is 980 pixels wide and dark pages get a grey ground. */
 const real = async (p, {width = 1440, height = 950, light} = {}) => { await p.send('Emulation.setDeviceMetricsOverride', {width, height, deviceScaleFactor: 1, mobile: false}); await p.until('!!document.querySelector("iframe")'); await p.ev(`document.documentElement.style.colorScheme='${light ? 'light' : 'dark'}'`); };
@@ -14,7 +14,7 @@ const open = async (plex = {}, o = {}, size = {}) => {
 const text = 'document.querySelector("#win").innerText', shown = q => `!!document.querySelector('#win ${q}')`, buttons = '[...document.querySelectorAll("#win .btn")].map(b=>b.textContent)', code = 'document.querySelector("#win .code")?.textContent';
 
 /** One server as the state lists it. */
-const srv = (name, problem = '', o = {}) => ({name, allow: name, problem, checked: problem ? '' : '2026-12-27T20:00:00Z', ...o}), SECURE = '203-0-113-4.00112233445566778899aabbccddeeff.plex.direct:13400';
+const srv = (name, problem = '', o = {}) => ({name, allow: name, problem, checked: problem ? '' : '2026-12-27T20:00:00Z', ...o}), SECURE = '203-0-113-4.00112233445566778899aabbccddeeff.plex.direct:13400', LINE = [SECURE, ...[5, 9].map(n => `192-168-1-${n}.fedcba9876543210fedcba9876543210.plex.direct:32400`)].join(', ');
 const rows = '[...document.querySelectorAll("#win .list li")].map(l=>l.innerText.split(/\\s*\\n\\s*/))', what = '[...document.querySelectorAll("#win [data-h=help]")].filter(b=>getComputedStyle(b).visibility==="visible").map(b=>+b.dataset.n)';
 /** Presses a Copy button and gives [what was copied, what the button says, whether it and all others stayed where they were]. */
 const copy = async (v, q) => {
@@ -42,8 +42,8 @@ await Promise.all([
   test('on the first visit the same buttons copy too, and the same is said about a server in the way', async () => {
     let fixed = false; const state = {...example(), first: true, popular: ids.slice(0, 6), answers: {}, mine: [], want: []}; Object.assign(state.plex, {connected: false, checked: '', servers: []});
     const h = await fake({state, on: {'plex-check': () => ({}), 'plex-start': (a, x) => { x.state.plex.servers = [srv('tv.home:32400', fixed ? '' : 'blocked')]; if (fixed) x.state.plex.code = 'K7QF'; return {}; }}}), p = await br.page(h.url), last = "window.copied", press = async q => { await p.click('#first ' + q, F); await nap(400); }; await real(p); await p.until('!!document.querySelector("#first [data-h=connect]")', F); await nap(400);
-    await p.ev("document.addEventListener('copy',()=>{const e=document.activeElement;window.copied=e.value.slice(e.selectionStart,e.selectionEnd)},true)", F); await press('[data-h=connect]'); await press('[data-copy]'); assert.equal(await p.ev(last, F), 'tv.home:32400'); assert.match(await p.ev('document.querySelector("#first").innerText', F), /Also allow your own server/);
-    fixed = true; await press('[data-h=connect]'); await p.until('!!document.querySelector("#first .code")', F); await press('[data-copy^=https]'); assert.equal(await p.ev(last, F), 'https://plex.tv/link'); await press('[data-copy=K7QF]'); assert.equal(await p.ev(last, F), 'K7QF'); const e = p.errors; p.close(); h.close(); assert.deepEqual(e, []); }),
+    await p.ev("document.addEventListener('copy',()=>{const e=document.activeElement;window.copied=e.value.slice(e.selectionStart,e.selectionEnd)},true)", F); await press('[data-h=connect]'); await p.until('!!document.querySelector("#first [data-copy]")', F); await nap(380); await press('[data-copy]'); assert.equal(await p.ev(last, F), 'tv.home:32400'); assert.match(await p.ev('document.querySelector("#first").innerText', F), /Also allow your own server/);
+    fixed = true; await press('[data-h=connect]'); await p.until('!!document.querySelector("#first .code")', F); await nap(380); await press('[data-copy^=https]'); assert.equal(await p.ev(last, F), 'https://plex.tv/link'); await press('[data-copy=K7QF]'); assert.equal(await p.ev(last, F), 'K7QF'); const e = p.errors; p.close(); h.close(); assert.deepEqual(e, []); }),
 
   test('a browser that copies nothing: the button claims nothing', async () => {
     const v = await open({}, {on: {'plex-check': () => ({})}}); await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); await v.ev('document.execCommand=()=>false'); const c = await copy(v, '[data-copy=K7QF]'); assert.equal(c.says, 'Copy code'); assert.match(await v.ev(text), /didn't copy it/); v.end(); }),
@@ -56,6 +56,44 @@ await Promise.all([
     await v.press('[data-h=now]'); await v.until(`${text}.includes('Up to date')&&!!document.querySelector('#win .list')`); assert.deepEqual(await v.ev(what), []); v.end(); }),
 
   test('one server lost its sign-in: connect again is there', async () => { const v = await open({connected: true, problem: 'plex.problem.some', servers: [srv('plex:32400'), srv('box:1', 'signin')]}); assert.deepEqual((await v.ev(buttons)).slice(-2), ['Connect again', 'Disconnect']); await v.press('[data-h=help][data-n="1"]'); await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); v.end(); }),
+
+  // Nobody types an address: Plex names the servers, and HolyArrs has to let the program through.
+  test('Plex names the servers: one line to copy, and the page goes on by itself', async () => {
+    const done = h => { Object.assign(h.state.plex, {checked: '2026-12-27T21:00:00Z', problem: ''}); h.state.plex.servers = h.state.plex.servers.map(s => srv(s.name, '', {allow: ''})); };
+    const v = await open({servers: []}, {on: {'plex-check': (a, h) => { Object.assign(h.state.plex, {code: '', connected: true, problem: 'plex.problem.blocked', allow: LINE, servers: [srv('Attic', 'blocked', {allow: ''}), srv('Living room', 'blocked', {allow: ''})]}); return {}; }}});
+    await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); await v.until(shown('.paste'), 6000); const says = await v.ev(text);
+    assert.match(says, /^One last step in HolyArrs\n[^]*Attic\s+Living room\s+In HolyArrs, open[^]*Choices[^]*Also allow your own server[^]*After that, Plex comes in by itself\./); assert.doesNotMatch(says, /http:|settings|Blocked|tv\.home/); assert.deepEqual(await v.ev(buttons + `.map(b=>b.replace('Copied',''))`), ['Copy', 'Try again', 'Back']);
+    assert.ok(await v.ev(`(e=>e.scrollWidth>e.clientWidth&&e.offsetHeight<60)(document.querySelector('#win .paste b'))`), 'the line is one line, however long'); await v.ev(`getSelection().removeAllRanges()`); await v.p.click('#win .paste b', F); assert.equal(await v.ev('String(getSelection()).trim()'), LINE);
+    const c = await copy(v, '[data-copy]'); assert.deepEqual([c.text, c.says, c.still], [' ' + LINE, 'Copied', true]);
+    await v.press('[data-h=connect]'); await v.until(`${text}.includes('still')`, 16000); assert.deepEqual([v.did('plex-now').length, v.did('plex-start').length], [1, 1]);
+    done(v.h); await v.until(`${text}.includes('Plex is connected')`, 6000); assert.deepEqual(await v.ev(rows), [['Attic', 'Up to date'], ['Living room', 'Up to date']]); v.end(); }),
+
+  test('whoever left for HolyArrs before it was done finds the same step again, and can leave it', async () => {
+    const v = await open({connected: true, problem: 'plex.problem.some', allow: LINE, servers: [srv('Attic', '', {allow: ''}), srv('Living room', 'blocked', {allow: ''}), srv('Shed', 'lost', {allow: ''})]});
+    assert.ok(await v.ev(shown('.paste'))); assert.match(await v.ev(text), /can't find Shed at the addresses[^]*In this addon's settings, enter your Plex address[^]*On its Choices tab/); assert.equal(v.did('plex-start').length, 0);
+    await v.press('[data-h=back]'); assert.deepEqual(await v.ev(what), [1, 2]); assert.ok(!await v.ev(shown('.paste'))); await v.press('[data-h=help][data-n="1"]'); assert.ok(await v.ev(shown('.paste'))); await nap(3500); assert.ok(await v.ev(shown('.paste')));
+    v.h.state.plex.servers = [srv('Attic', '', {allow: ''}), srv('Living room', '', {allow: ''}), srv('Shed', 'lost', {allow: ''})]; v.h.state.plex.allow = ''; await v.until('!'+shown('.paste'), 6000); assert.match(await v.ev(text), /^Plex can't be read yet[^]*can't find Shed/); v.end(); }),
+
+  test('the first visit goes on there too, also after a new start of the page', async () => {
+    const state = {...example(), first: true, popular: ids.slice(0, 6), answers: {}, mine: [], want: []}; Object.assign(state.plex, {connected: true, checked: '', problem: 'plex.problem.blocked', allow: LINE, servers: [srv('Attic', 'blocked', {allow: ''})]});
+    const h = await fake({state}), p = await br.page(h.url); await real(p); await p.until('!!document.querySelector("#first .paste")', F); assert.match(await p.ev('document.querySelector("#first").innerText', F), /One last step/);
+    Object.assign(h.state.plex, {checked: '2026-12-27T21:00:00Z', problem: '', servers: [srv('Attic', '', {allow: ''})]}); await p.until('document.querySelectorAll("#first [data-p]").length===6', F, 8000); const e = p.errors; p.close(); h.close(); assert.deepEqual(e, []); }),
+
+  test('an account without a server is told so', async () => { const v = await open({connected: true, problem: 'plex.problem.none', allow: '', servers: []}); assert.match(await v.ev(text), /This Plex account has no server\./); v.end(); }),
+
+  test('the whole of it without an address: from the code to what was watched', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'taste-named-')), HASH = '.00112233445566778899aabbccddeeff.plex.direct', tls = certificate(dir, ['*' + HASH]), way = (n, local) => ({protocol: 'https', uri: `https://${n + HASH}:32400`, local, relay: false, IPv6: false}), names = ['192-168-1-5', '203-0-113-9', '203-0-113-4', '10-0-0-2'].map(n => `${n + HASH}:32400`);
+    const home = await server({tls, name: 'Living room', ways: [way('203-0-113-9'), way('192-168-1-5', true)], accounts: {ada: {movies: [{id: 603, ago: 2, rating: 10}]}}}), box = await server({tls, name: 'Attic', machine: 'machine-box', token: 'server-box', near: false, ways: [way('203-0-113-4'), {...way('198-51-100-9'), relay: true}, way('10-0-0-2', true)], library: [{id: 61511, seen: 2, ago: 5, perDay: 2}]}), tv = await server({box: false, also: [home, box], accounts: {ada: {}}});
+    const out = await wayOut({to: {[names[0]]: home.url, [names[2]]: box.url}}), run = path.join(dir, 'run'); fs.writeFileSync(run, `#!/bin/sh\nHTTP_PROXY='${out.url}' HTTPS_PROXY='${out.url}' NO_PROXY=127.0.0.1 SSL_CERT_FILE='${tls.file}' TASTE_PLEXTV_BASE='${tv.url}' exec '${build()}'\n`, {mode: 0o755});
+    const h = await addon({plugin: run, limit: 1e6, accounts: [{id: 1, name: 'lab'}, {id: 2, name: 'Ada', role: 'member'}]}), wait = async (f, who) => { for (const end = Date.now() + 9000; ; await nap(50)) { const {state: s} = await h.send({do: 'state'}, {who}); if (f(s)) return s; if (Date.now() > end) throw new Error('never happened: ' + JSON.stringify(s.plex)); } }, words = s => s.plex.servers.map(x => `${x.name} ${x.problem}`.trim());
+    try {
+      assert.equal((await h.send({do: 'state'}, {who: 'p2'})).state.plex.configured, false); let {state: s} = await h.send({do: 'plex-start'}); assert.equal(s.plex.code, 'K7QF'); assert.deepEqual(out.asked, []); tv.type();
+      ({state: s} = await h.send({do: 'plex-check'})); assert.deepEqual(words(s), ['Attic blocked', 'Living room blocked']); assert.deepEqual(s.plex.allow.split(', '), [names[2], names[3], names[0], names[1]]);
+      out.allowed = s.plex.allow.split(', '); await h.send({do: 'plex-now'}); s = await wait(x => x.plex.servers.every(y => y.checked && !y.problem)); assert.deepEqual(words(s), ['Attic', 'Living room']); assert.deepEqual([s.shows[1404].seen, s.shows[61511].seen], [13, 2]);
+      const at2 = {who: 'p2'}; ({state: s} = await h.send({do: 'plex-start'}, at2)); assert.equal(s.plex.configured, true); tv.type('ada', s.plex.code); await h.send({do: 'plex-check'}, at2); s = await wait(x => x.plex.checked, 'p2'); assert.deepEqual([words(s), s.plex.allow, s.plex.problem], [['Living room'], '', '']); assert.equal((await h.send({do: 'state', side: 'movie'}, at2)).state.answers.m603?.answer, 'loved');
+      box.close(); await h.send({do: 'plex-now'}); s = await wait(x => x.plex.servers[0].problem); assert.deepEqual(words(s), ['Attic away', 'Living room']); assert.equal(s.shows[61511].seen, 2);
+      assert.deepEqual([home, box].flatMap(x => x.requests.filter(r => r.path === '/identity' && r.key)), []); assert.deepEqual(h.log().split('\n').filter(l => /plex\.direct|server-|account-|Attic|Living|K7QF/.test(l)), []); assert.deepEqual(h.leaks(), []);
+    } finally { await h.close(); for (const x of [home, tv, out]) x.close(); fs.rmSync(dir, {recursive: true}); } }),
 
   // The built addon, a pretend plex.tv with two servers, and a pretend way out through HolyArrs that lets through only what is allowed.
   test('the whole of it: allow, sign in, and two servers become one list', async () => {
@@ -79,10 +117,6 @@ await Promise.all([
     v = await ask({plex: {}, on: {'plex-start': (a, h) => { h.state.plex.servers = [srv('tv.home:32400', 'ask', {allow: ''}), srv('box:1', 'away', {allow: ''})]; return {}; }}}); await v.press('[data-h=connect]'); await v.until('document.querySelectorAll("#win .send").length===2'); let says = await v.ev(text);
     assert.match(says, /tv\.home:32400 can't be read yet\. Ask the owner/); assert.match(says, /box:1 can't be reached right now/); assert.doesNotMatch(says, setup); assert.equal(await v.ev(shown('[data-copy]')), false); v.end();
     v = await ask({plex: {connected: true, problem: 'plex.problem.no_access', servers: []}}); says = await v.ev(text); assert.match(says, /no access to Plex here\. Ask the owner/); assert.doesNotMatch(says, setup); assert.deepEqual((await v.ev(buttons)).slice(-2), ['Check now', 'Disconnect']); v.end(); }),
-
-  test('without an address: the two steps, then a code', async () => {
-    const v = await open({configured: false}); assert.match(await v.ev(text), /only reads from Plex/); await v.press('[data-h=connect]'); await v.until('document.querySelectorAll("#win li").length===2');
-    assert.match(await v.ev(text), /Plex address[^]*Also allow your own server[^]*name and port, such as plex:32400/); assert.equal(v.did('plex-start').length, 0); v.h.state.plex.configured = true; await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); v.end(); }),
 
   test('connects without a reload, asks every 3 seconds, and leaves the picks alone', async () => {
     let n = 0; const times = [], v = await open({}, {on: {'plex-check': (a, h) => { times.push(Date.now()); if (++n === 2) { Object.assign(h.state.plex, {code: '', connected: true, checked: ''}); h.state.day.fresh = true; } return {}; }}});
@@ -134,7 +168,7 @@ await Promise.all([
     const v = await open({connected: true, checked: '2026-12-27T20:00:00Z', servers: [srv('plex:32400'), srv('box.example.com:13400', 'secure', {allow: SECURE})]}, {state: {import: {rated: 30, skipped: 10, items, left: ['A lost one']}}, on: {'plex-check': () => ({}), 'plex-start': (a, h) => { if (!h.stuck) h.state.plex.code = 'K7QF'; return {}; }}}, {width, height, light, dark: !light});
     const at = async n => { assert.equal(await v.ev('innerWidth'), width); assert.deepEqual(await v.ev(`[...document.querySelectorAll('#win .btn')].filter(b=>b.scrollWidth>b.clientWidth+1).map(b=>b.textContent).concat(document.querySelector('#win').scrollWidth>document.querySelector('#win').clientWidth?['sideways']:[])`), [], n); assert.doesNotMatch(await v.ev(text), /\b(first|plex|import|act|state|app)\.(?!tv|direct)[a-z_]+/, n); await v.p.shot(`build/shots/plex-${n}-${width}${light ? '-light' : ''}.jpg`); };
     await at('on'); await v.press('[data-h=help][data-n="1"]'); await at('help'); await v.press('[data-h=back]'); await v.press('[data-h=look]'); await at('earlier'); await v.press('[data-h=later]'); await v.press('[data-h=disconnect]'); await v.until(shown('[data-h=connect]')); await at('off'); await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); await at('code');
-    v.h.state.plex.configured = false; v.h.state.plex.code = ''; await v.ev('taste.send({do:"state"})'); await v.press('[data-h=back]'); await v.press('[data-h=connect]'); await v.until('document.querySelectorAll("#win li").length===2'); await at('setup');
-    v.h.state.plex.configured = true; await v.press('[data-h=back]'); v.h.state.plex.servers = [srv('plex:32400', 'blocked'), srv('box.example.com:13400', 'unusable')]; v.h.stuck = true; await v.press('[data-h=connect]'); await v.until('document.querySelectorAll("#win .send").length===2'); await at('blocked'); v.end(); })),
+    const set = {connected: true, code: '', problem: 'plex.problem.some', allow: LINE, servers: [srv('Living room', 'blocked', {allow: ''}), srv('Attic', 'lost', {allow: ''})]}, off = {connected: false, problem: '', allow: ''}; await v.press('[data-h=back]'); Object.assign(v.h.state.plex, set); await v.ev('taste.send({do:"state"})'); await v.again(); await v.until(shown('.paste')); await at('setup');
+    Object.assign(v.h.state.plex, off); await v.ev('taste.send({do:"state"})'); await v.press('[data-h=back]'); v.h.state.plex.servers = [srv('plex:32400', 'blocked'), srv('box.example.com:13400', 'unusable')]; v.h.stuck = true; await v.press('[data-h=connect]'); await v.until('document.querySelectorAll("#win .send").length===2'); await at('blocked'); v.end(); })),
 ]);
 await br.close(); process.exit(bad ? 1 : 0);

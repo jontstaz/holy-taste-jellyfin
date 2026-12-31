@@ -4,9 +4,9 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"maps"
 	"net/http"
 	"net/http/httptest"
+	"reflect"
 	"strings"
 	"sync"
 	"sync/atomic"
@@ -106,7 +106,7 @@ func TestRunAnswersEachJob(t *testing.T) {
 
 // Older HolyArrs doesn't say who is looking. Then it is nobody.
 func TestWhoIsLooking(t *testing.T) {
-	f := &fake{jobs: []string{"owner", "member", "slow", "nobody", "odd"}, viewers: map[string]string{"owner": `{"id":1,"owner":true}`, "member": `{"id":7,"owner":false}`, "slow": `{"id":9}`, "odd": `null`}}
+	f := &fake{jobs: []string{"owner", "member", "slow", "nobody", "odd"}, viewers: map[string]string{"owner": `{"id":1,"owner":true}`, "member": `{"id":7,"owner":false}`, "slow": `{"id":9,"owner":false,"hidden":["movies","music"]}`, "odd": `null`}}
 	var mu sync.Mutex
 	got := map[string]hook.Viewer{}
 	run(t, f, 2, 300*time.Millisecond, func(_ context.Context, p string, v hook.Viewer) hook.File {
@@ -115,7 +115,7 @@ func TestWhoIsLooking(t *testing.T) {
 		got[p] = v
 		return hook.File{Status: 200}
 	})
-	if want := map[string]hook.Viewer{"owner": {ID: 1, Owner: true}, "member": {ID: 7}, "slow": {ID: 9}, "nobody": {}, "odd": {}}; !maps.Equal(got, want) {
+	if want := map[string]hook.Viewer{"owner": {ID: 1, Owner: true}, "member": {ID: 7}, "slow": {ID: 9, Hidden: []string{"movies", "music"}}, "nobody": {}, "odd": {}}; !reflect.DeepEqual(got, want) {
 		t.Errorf("%+v", got)
 	}
 }

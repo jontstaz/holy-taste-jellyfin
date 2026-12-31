@@ -24,7 +24,7 @@ type state struct {
 	Who       string            `json:"who"`
 	Owner     bool              `json:"owner"`
 	Side      string            `json:"side"`
-	Sides     []string          `json:"sides"` // the parts HolyArrs has switched on
+	Sides     []string          `json:"sides"` // the parts HolyArrs has switched on, without those hidden from this person
 	First     bool              `json:"first"`
 	Offer     bool              `json:"offer"` // too few picks and answers: the page offers the list of the first visit again
 	Day       day               `json:"day"`
@@ -86,6 +86,7 @@ type plexState struct {
 	Unmatched  int          `json:"unmatched"`
 	Checked    string       `json:"checked"` // empty before the first time
 	Servers    []plexServer `json:"servers"`
+	Allow      string       `json:"allow"` // the line for HolyArrs with the names of all servers, when Plex named them; for the owner
 }
 
 func empty(d model.Day) bool { return len(d.Cards)+len(d.Rows) == 0 }
@@ -111,11 +112,11 @@ func (s *Pages) state(p model.Profile, at seat, building bool) state {
 		p = now // read after the number was taken: so nothing in a state is older than in one with a lower number
 	}
 	s.mu.Lock()
-	owned, popular, sides := s.owned, s.popular[at.side], s.kinds
+	owned, popular := s.owned, s.popular[at.side]
 	also := slices.Concat(s.on(at).found, s.on(at).touched)
 	tried, reading := !s.on(at).tried.IsZero(), s.at(at.who).plexWanted || s.at(at.who).reading
 	s.mu.Unlock()
-	here := func(id string) bool { return model.Kind(id) == at.side }
+	here, sides, hidden := func(id string) bool { return model.Kind(id) == at.side }, s.sidesOf(at.who), s.hidden(at.who)
 
 	d, waiting := p.On(at.side).Day, s.importFor(at.who)
 	out := state{Today: queue.Today(s.now(), p.Zone), Building: building, Who: at.who, Owner: at.who == store.Owner, Side: at.side, Sides: sides, First: s.first(p, at.side), Offer: !building && s.offer(p, at.side, tried),
@@ -131,7 +132,7 @@ func (s *Pages) state(p model.Profile, at seat, building bool) state {
 
 	use := func(ids ...string) {
 		for _, id := range ids {
-			if _, there := out.Shows[id]; there || id == "" {
+			if _, there := out.Shows[id]; there || id == "" || slices.Contains(hidden, model.Kind(id)) { // a reason can be on a hidden side
 				continue
 			}
 			d, w := s.details(id), p.Watched[id]

@@ -49,20 +49,25 @@ With **Plex**, it reads what was watched and rated from one or several servers, 
 
 In HolyArrs, open **Add-ons**, **Plugins**, find this addon in the list and press **Install**. Then on its card:
 
-1. **Settings:** enter your **Plex address** by name, as HolyArrs reaches it: `http://plex:32400`. Bare numbers (`192.168.1.5`) don't work in HolyArrs' addons.
-2. **Choices** tab: under **Also allow your own server**, add the same name and port: `plex:32400`. Until then, HolyArrs blocks the connection.
-3. **Can access** tab: under **Its pages**, switch on **In the sidebar**.
-4. Open the page from the menu, press **Connect Plex**, and type the short code at [plex.tv/link](https://plex.tv/link).
+1. **Can access** tab: under **Its pages**, switch on **In the sidebar**.
+2. Open the page from the menu, press **Connect Plex**, and type the short code at [plex.tv/link](https://plex.tv/link).
+3. The page now shows the servers it found and one line to copy. Paste that on the addon's **Choices** tab, under **Also allow your own server**, and press **Save**. HolyArrs lets addons reach your own servers only when you say so.
 
-**No Plex?** Step 3 only. Connect later via **Plex is not connected** in **My shows** or **My movies**.
+That's all. Only you do step 3, and only again if a server gets a new address: the page then shows the new line.
 
-**Several servers?** Separate addresses with commas in step 1, allow each in step 2, and sign in once. A remote server (such as a seedbox) also needs its secure name allowed (`1-2-3-4.abc123.plex.direct:32400`, shown in the Plex window after sign-in). Your Plex key is never sent over the internet in the clear.
+**No Plex?** Skip steps 2 and 3. Connect later via **Plex is not connected** in **My shows** or **My movies**.
+
+**Several servers?** All servers of your Plex account are in that one line, a seedbox too. Servers that others share with you are left out, unless you have none yourself. Your Plex key is never sent over the internet in the clear.
+
+**"Not found"?** Then nothing answers at the addresses Plex gives for a server. Some routers hide Plex's own names for servers at home, and Plex in Docker may give an address that only works inside its container. Enter the address in the addon's **Settings** yourself, by name, as HolyArrs reaches it: `http://plex:32400`, with commas between several. Bare numbers (`192.168.1.5`) don't work in HolyArrs' addons. Allow the same name and port on the **Choices** tab: `plex:32400`. What you enter there replaces what Plex says, so enter all your servers.
 
 ## Let others in
 
-At first, only the owner can open the page. On **Can access**, under **Its pages**, change **Only me** to **Everyone signed in**. Everyone gets their own taste, and can connect their own Plex or start by tapping titles they loved.
+At first, only the owner can open the page. On **Can access**, under **Its pages**, change **Only me** to **Everyone signed in**. Everyone gets their own taste, and can start by tapping titles they loved or connect their own Plex account. For that they only type the code, and get the servers you use, as far as they're shared with them.
 
 HolyArrs tells the addon who opened the page, so everyone gets their own at once, and nobody can see or change what someone else answered. Only whoever runs the server can: see [Privacy and data](#privacy-and-data).
+
+Movies or Shows hidden from someone in HolyArrs are hidden here too. That needs HolyArrs 1.5.0, the first to tell addons about it.
 
 ## What it can't do
 
@@ -76,8 +81,8 @@ HolyArrs tells the addon who opened the page, so everyone gets their own at once
 
 - **No AI, no statistics, no tracking.** What it learns stays on your server.
 - **Your notes** stay there too. Simple English ones, such as "too slow", already steer your picks. Others, such as "I can't stand this actor", are only kept for now. The idea is to let you connect your own AI agent one day, which could understand them. That isn't built yet, and it would be your choice.
-- **What it talks to:** your HolyArrs, your Plex, `plex.tv` for sign-in, `image.tmdb.org` for posters, and `datasets.imdbws.com` once a week for IMDb's ratings list. Titles are looked up at home, so IMDb never learns which they are.
-- **Accounts:** it asks HolyArrs which accounts there are, so that it stops reading Plex for one that is gone. That list has everyone's name, but no name is kept. HolyArrs shows this under **Can see requests**.
+- **What it talks to:** your HolyArrs, your Plex, `plex.tv` for sign-in and to find your servers, `image.tmdb.org` for posters, and `datasets.imdbws.com` once a week for IMDb's ratings list. Titles are looked up at home, so IMDb never learns which they are.
+- **Accounts:** it asks HolyArrs which accounts there are. When one was removed or switched off, its Plex sign-in is deleted here, and its answers stay. That list has everyone's name, but no name is kept. HolyArrs shows this under **Can see requests**.
 - **Saved as plain files:** answers, notes and Plex sign-ins aren't encrypted, so whoever runs the server can read them. HolyArrs encrypts its own keys, but gives addons only an ordinary folder.
 - **Removing the addon deletes everything it saved, for everyone.** Stopping or updating keeps it.
 

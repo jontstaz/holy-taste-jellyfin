@@ -40,16 +40,16 @@ const LIGHT = '--ha-bg:#fff;--ha-surface:#fff;--ha-surface-2:#f2f2f4;--ha-surfac
 const KIT = (m => `@layer holyarrs{${['pressed', 'selected', 'checked'].map(a => `:where(button,a,[role=tab],[role=radio],[role=button])[aria-${a}=true]`)}{border-color:${m(35)}!important;outline-color:${m(35)}!important;background-color:${m(10)}!important;color:var(--ha-text,CanvasText)!important}}`)(n => `color-mix(in srgb,var(--ha-text,CanvasText) ${n}%,transparent)`);
 const type = f => ({'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png'}[path.extname(f)] ?? 'application/octet-stream');
 /** The page's outer frame, like HolyArrs' own: a fresh address on each open, calls by message. */
-export const shell = (theme, bar = 48) => `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>html,body{color-scheme:${theme};margin:0;height:100%;background:${theme === 'light' ? '#fff' : '#0b0b0c'}}#bar{height:${bar}px}iframe{border:0;width:100%;height:calc(100% - ${bar}px);display:block}</style></head><body><div id="bar"></div><iframe id="f" sandbox="allow-scripts allow-forms"></iframe><script>
+export const shell = (theme, bar = 48, lang = '') => `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>html,body{color-scheme:${theme};margin:0;height:100%;background:${theme === 'light' ? '#fff' : '#0b0b0c'}}#bar{height:${bar}px}iframe{border:0;width:100%;height:calc(100% - ${bar}px);display:block}</style></head><body><div id="bar"></div><iframe id="f" sandbox="allow-scripts allow-forms"></iframe><script>
 const f=document.getElementById('f'),as=location.pathname.match(/^\\/as\\/\\d+/)?.[0]??'';let at='';window.opened=[];
-async function open_(p){at=p;const r=await(await fetch(as+'/open?page='+encodeURIComponent(p),{method:'POST'})).json();f.src=r.url+'?theme=${theme}'}
+async function open_(p){at=p;const r=await(await fetch(as+'/open?page='+encodeURIComponent(p),{method:'POST'})).json();f.src=r.url+'?theme=${theme}${lang && '&lang=' + lang}'}
 addEventListener('message',async e=>{const d=e.data;if(e.source!==f.contentWindow||e.origin!=='null'||!d||d.id===undefined)return;const say=m=>f.contentWindow.postMessage({id:d.id,...m},'*');
 if(typeof d.open==='string'){const ok=/^\\/(?:(?:library|downloads|requests|calendar|explore|popular|search)(?:\\/[A-Za-z0-9_-]+)*|(?:title|music|people|plugins|add-ons)(?:\\/[A-Za-z0-9_-]+)+)$/.test(d.open)&&navigator.userActivation?.isActive!==false;say({status:ok?200:400,body:null});if(!ok)return;opened.push(d.open);const m=d.open.match(/^\\/add-ons\\/taste\\/([a-z0-9-]+)$/);if(m){if(m[1]!==at)history.pushState({p:m[1]},'',as+d.open);open_(m[1])}else{history.pushState({x:1},'',as+d.open);f.src='about:blank';at=''}return}
 const r=await(await fetch(as+'/call',{method:'POST',body:JSON.stringify({method:d.method,path:d.path,body:d.body})})).json();if(r)say(r)});
 addEventListener('popstate',e=>{if(!e.state?.x)open_(e.state?.p||'home')});open_('home')</script></body></html>`;
 /** program: {file(path, as) -> {status, body}}. bridge(method, path, body, as) -> {status, body} or null for no answer. The page at /as/<n>/ is
  *  the one account n has open: as is that number then, and '' for the page at /. */
-export async function host({program, bridge, theme = 'dark', port = 0}) {
+export async function host({program, bridge, theme = 'dark', lang = '', port = 0}) {
   const open = new Map(), h = {bridged: []}; // the addresses that were given out, and to whom. HolyArrs keeps each one alive for as long as its page is open
   const srv = http.createServer(async (q, a) => {
     const u = new URL(q.url, 'http://x'), [, as = '', at] = u.pathname.match(/^(?:\/as\/(\d+))?(\/.*)$/), read = async () => { let b = ''; for await (const c of q) b += c; return b; };
@@ -64,7 +64,7 @@ export async function host({program, bridge, theme = 'dark', port = 0}) {
         if (p.endsWith('.html')) { const md = u.searchParams.get('theme') === 'light' ? 'light' : 'dark'; body = String(body).replace(/<head>/, `<head><style>${KIT}:root{${md === 'light' ? LIGHT : DARK}}html,body{background:transparent}</style><script>document.documentElement.dataset.haMode='${md}'</script>`); }
         return send(200, body, {'Content-Security-Policy': CSP, 'Content-Type': type(p), 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'cross-origin', 'Access-Control-Allow-Origin': '*', 'Referrer-Policy': 'no-referrer'});
       }
-      send(200, shell(u.searchParams.get('theme') || theme), {'Content-Type': 'text/html; charset=utf-8'});
+      send(200, shell(u.searchParams.get('theme') || theme, undefined, lang), {'Content-Type': 'text/html; charset=utf-8'});
     } catch (e) { send(500, String(e)); }
   });
   await new Promise(r => srv.listen(port, '127.0.0.1', r));
@@ -76,8 +76,9 @@ const GREY = Buffer.from('/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDB
  *  language: the person's own choice. words: {code: texts} are languages only this test has, or other texts for one that is there. lost: how many times the file of a language doesn't come. files lists the files that were asked for.
  *  who: whose page it is, as HolyArrs tells the program: 'owner', 'p2' and so on, or '' when it doesn't say. Then every action is refused, as the real program does.
  *  state is the side of shows and movies the other one, or either alone; the page opens on side. h.state is the side that is open, h.sides has both.
+ *  lang is the language picked in HolyArrs, as its page addresses say it; language the person's own choice here.
  *  pics('w342/a.jpg') gives a picture, null when there is none, or undefined when it can't be had now. pictures lists what each file of pictures asked for. */
-export async function fake({state, movies = state?.side === 'movie' ? state : example('movie'), who = 'owner', side = state?.side || 'show', theme, port, slow = 0, on = {}, bridge, pics = () => GREY, language = '', words = {}, lost = 0} = {}) {
+export async function fake({state, movies = state?.side === 'movie' ? state : example('movie'), who = 'owner', side = state?.side || 'show', theme, lang, port, slow = 0, on = {}, bridge, pics = () => GREY, language = '', words = {}, lost = 0} = {}) {
   const sides = {show: !state || state.side === 'movie' ? example() : state, movie: movies}, h = {get state() { return sides[side]; }, set state(s) { sides[side] = s; }, sides, language, actions: [], pictures: [], files: [], seen: new Map()}, S = () => h.state;
   const next = () => { const d = S().day; for (let k = 1; k <= d.cards.length; k++) { const i = (d.cur + k) % (d.cards.length || 1); if (!S().answers[d.cards[i]?.id] && !d.skipped.includes(d.cards[i]?.id)) { d.cur = i; return; } } d.cur = d.cards.length; };
   let before = null; const undo = on => { for (const s of Object.values(sides)) s.undo = on; }, keep = () => { before = {side, was: structuredClone({answers: S().answers, want: S().want, day: S().day})}; undo(true); };
@@ -114,7 +115,7 @@ export async function fake({state, movies = state?.side === 'movie' ? state : ex
     }
     const f = path.join(WEB, p); return f.startsWith(WEB) && fs.existsSync(f) ? {status: 200, body: fs.readFileSync(f)} : {status: 404};
   }};
-  const answers = bridge ?? (() => null), me = {id: Number(who.slice(1)) || 1, name: 'lab'}, h2 = await host({program, theme, port, bridge: async (m, p, b) => await answers(m, p, b) ?? (p === '/api/v1/asks/limit' ? {status: 200, body: limits(true)} : m === 'POST' && p === '/api/v1/asks' ? {status: 201, body: {ask: request({...b, id: 1, tmdb: b.id.slice(5), future: b.future_only, people: [me]}), joined: false, already: false}}
+  const answers = bridge ?? (() => null), me = {id: Number(who.slice(1)) || 1, name: 'lab'}, h2 = await host({program, theme, lang, port, bridge: async (m, p, b) => await answers(m, p, b) ?? (p === '/api/v1/asks/limit' ? {status: 200, body: limits(true)} : m === 'POST' && p === '/api/v1/asks' ? {status: 201, body: {ask: request({...b, id: 1, tmdb: b.id.slice(5), future: b.future_only, people: [me]}), joined: false, already: false}}
     : {status: 404, body: null})});
   return Object.assign(h, {url: h2.url, bridged: h2.bridged, close: h2.close});
 }

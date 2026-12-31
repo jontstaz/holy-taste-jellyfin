@@ -1,14 +1,14 @@
 {
   "id": "taste",
   "name": "Holy Taste",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "Holy Taste",
   "description": "Learns what you love, and finds you more of it.",
-  "long_description": "Suggests movies and shows you're likely to love, from what you watched and rated. Nothing is requested until you press Request.\n \nSET IT UP\n1.  Settings: enter your Plex address by name, like http://plex:32400. Numbers like 192.168.1.5 don't work. No Plex? Go to step 3.\n2.  Choices tab: under Also allow your own server, add the same name and port, like plex:32400.\n3.  Can access tab: under Its pages, switch on In the sidebar. To let others in, change Only me to Everyone signed in.\n4.  Open the page from the menu and press Connect Plex. Without Plex, tap a few titles you loved.\n \nGOOD TO KNOW\n•  Not for kids: picks don't follow age limits.\n•  Removing the addon deletes everyone's answers. Updating keeps them.\n \nFull guide: the GitHub link at the bottom.",
+  "long_description": "Suggests movies and shows you're likely to love, from what you watched and rated. Nothing is requested until you press Request.\n \nSET IT UP\n1.  Can access tab: under Its pages, switch on In the sidebar. To let others in, change Only me to Everyone signed in.\n2.  Open the page from the menu and press Connect Plex. It finds your servers and gives you one line to paste on the Choices tab here. Without Plex, tap a few titles you loved.\n \nGOOD TO KNOW\n•  Not for kids: picks don't follow age limits.\n•  Removing the addon deletes everyone's answers. Updating keeps them.\n \nFull guide: the GitHub link at the bottom.",
   "how_it_works": [
     "How it picks: titles people tend to like together with the ones you love. Your answers teach it what matters to you."
   ],
-  "whats_new": "First public release (1.0.1). Personal movie and show picks for everyone on your server, with or without Plex. Every pick says why it is there, Want to watch suggests up to four titles to watch next, and the page speaks HolyArrs' 100 languages.",
+  "whats_new": "Plex is easy to set up now: connect with the code, then paste one line in HolyArrs. No address to look up. Movies or Shows hidden from someone in HolyArrs are hidden here too (needs HolyArrs 1.5.0). A removed or switched-off account loses its Plex sign-in, not its answers.",
   "category": "Library",
   "licence": "MIT",
   "repo": "https://github.com/grandfso/holy-taste",
@@ -22,6 +22,6 @@
     "actions": ["pages.add", "library.read", "library.metadata.read", "discover.explore.read", "requests.read", "requests.change"]
   },
   "settings": [
-    {"key": "plex_url", "label": "Plex address", "type": "text", "help": "By name, such as http://plex:32400, not a number. For several, put commas between. Also add plex:32400 on the Choices tab, under Also allow your own server."}
+    {"key": "plex_url", "label": "Plex address", "type": "text", "help": "Leave this empty: your Plex is found once you connect. Only if that fails, enter its address by name, such as http://plex:32400. For several, commas between."}
   ]
 }

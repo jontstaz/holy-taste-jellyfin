@@ -242,7 +242,8 @@ type fakePlex struct {
 	shows     []plex.Show
 	err       error
 	reads     int
-	starts    int // codes asked for
+	starts    int   // codes asked for
+	noCode    error // why there is none
 
 	look   func(ctx context.Context, address string) error // what Check gives, else all is well
 	server func(address string) (plex.Access, error)       // what ServerToken gives, else a good answer
@@ -250,6 +251,8 @@ type fakePlex struct {
 	read   func(ctx context.Context)                       // runs while the server is being read
 	each   func(address string) ([]plex.Show, error)       // what a server says, else shows and err
 	keys   []plex.Key                                      // what the servers were read with
+	named  func() ([]plex.Server, error)                   // what plex.tv says there is, for an empty list of addresses
+	open   func(s plex.Server) (string, error)             // what Open gives, else the first way
 	apply  func(p *model.Profile)                          // what a reading changes besides
 }
 
@@ -271,7 +274,7 @@ func (f *fakePlex) StartLink(context.Context, plex.Identity) (plex.Pin, error) {
 	f.mu.Lock()
 	defer f.mu.Unlock()
 	f.starts++
-	return plex.Pin{ID: 7, Code: "K7QF", Until: noon.Add(15 * time.Minute)}, nil
+	return plex.Pin{ID: 7, Code: "K7QF", Until: noon.Add(15 * time.Minute)}, f.noCode
 }
 
 func (f *fakePlex) CheckLink(context.Context, plex.Identity, plex.Pin) (string, error) {
@@ -288,6 +291,20 @@ func (f *fakePlex) ServerToken(_ context.Context, _ plex.Identity, address, _ st
 		return f.server(address)
 	}
 	return plex.Access{Token: "SECRET-server", ID: "machine", Way: address}, nil
+}
+
+func (f *fakePlex) Named(context.Context, plex.Identity, string) ([]plex.Server, error) {
+	if f.named != nil {
+		return f.named()
+	}
+	return nil, nil
+}
+
+func (f *fakePlex) Open(_ context.Context, _ plex.Identity, s plex.Server) (string, error) {
+	if f.open != nil {
+		return f.open(s)
+	}
+	return s.Ways[0], nil
 }
 
 func (f *fakePlex) Read(ctx context.Context, _ plex.Identity, keys []plex.Key) (out []plex.Reading) {

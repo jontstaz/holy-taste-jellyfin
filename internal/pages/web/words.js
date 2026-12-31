@@ -1,11 +1,11 @@
 'use strict';
 // Every text people see comes from here. English is in the page. Another language is one more file, words-<code>.js, which
-// holds the texts it has and calls taste.speak. The page begins in the browser's language, whose file is written into it
+// holds the texts it has and calls taste.speak. The page begins in HolyArrs' language or the browser's, whose file is written into it
 // right after this script, so the browser has it before the next script runs. When the person chose another one, main.js
 // changes to that, before any view is drawn. From then on it stays.
 (() => {
-  /** The language HolyArrs is shown in. HolyArrs 1.4.16 doesn't tell its addons. When it does, return its code here, and it comes before the browser's. */
-  const host = () => '';
+  /** The language picked in HolyArrs, by its own code such as pt-br, from this page's address. It comes before the browser's. '' while HolyArrs follows the browser too, and up to 1.4.26, which says nothing. */
+  const host = () => new URLSearchParams(location.search).get('lang') ?? '';
   // Old names, and names that only browsers use. A language that isn't there may have one close by, which beats English.
   const OTHER = {no: 'nb', kmr: 'ku', iw: 'he', in: 'id', jw: 'jv', tl: 'fil', sh: 'sr'}, NEAR = {'es-419': 'es', es: 'es-419', 'pt-br': 'pt-pt', 'pt-pt': 'pt-br', 'fr-ca': 'fr', nn: 'nb'};
   /** HolyArrs' code for a browser's language, such as pt-br for pt-BR. By HolyArrs' own rules, so both speak the same. */
@@ -69,7 +69,7 @@
   /** Asks once more for a file that didn't come. Without it the page is English. */
   taste.again = () => { if (taste.lang !== first) document.write(file); };
   if (first !== 'en') document.write(file + element('', 'taste.again()'));
-  /** Changes to the language a person chose, or back to the browser's when they chose none. Without its file the page goes on as it is. */
+  /** Changes to the language a person chose, or back to the first one when they chose none. Without its file the page goes on as it is. */
   taste.choose = async (choice = '') => {
     taste.choice = there.includes(choice) ? choice : ''; const code = taste.choice || first;
     for (let i = 0; i < 2 && !had[code] && code !== first; i++) await new Promise(done => { const s = document.createElement('script'); s.src = `words-${code}.js`; s.onload = s.onerror = () => { s.remove(); done(); }; document.head.append(s); });

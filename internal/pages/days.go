@@ -381,7 +381,7 @@ func (s *Pages) buildDay(ctx context.Context, at seat, force, fetch bool) (tried
 		log.Printf("no new picks: %v", err)
 		return false, false
 	}
-	if !slices.Contains(s.sides(), at.side) || s.first(p, at.side) || !force && !s.due(p, at.side) {
+	if !slices.Contains(s.sidesOf(at.who), at.side) || s.first(p, at.side) || !force && !s.due(p, at.side) {
 		return false, false
 	}
 	cx, stop := context.WithTimeout(ctx, budget)

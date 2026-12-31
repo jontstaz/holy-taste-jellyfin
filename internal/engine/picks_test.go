@@ -17,6 +17,12 @@ func show(id string, keywords []string, links ...string) model.Show {
 	return model.Show{TMDB: id, Kind: "show", Name: "Show " + id, Genres: []string{"Crime", "Drama"}, Keywords: keywords, Similar: append([]string{}, links...), Votes: 1000, Rating: 8.4, Raters: 5000}
 }
 
+// Reasons says why a title fits: "loved", "liked", "binged" or "", with at most three ids, best first. They are all of the
+// other side when nothing on its own side is a reason.
+func Reasons(t Taste, p model.Profile, c model.Show) (why string, because []string) {
+	return explain(reasons(t, p), c)
+}
+
 func TestGenresAreNoReason(t *testing.T) {
 	p := answered(map[string]model.Answer{"1": model.Loved})
 	for _, c := range []struct {

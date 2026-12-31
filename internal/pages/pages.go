@@ -96,9 +96,9 @@ func wake(c chan struct{}) {
 func (s *Pages) Serve(ctx context.Context, file string, viewer hook.Viewer) hook.File {
 	switch {
 	case file == "index.html":
-		return hook.File{Status: 200, Type: "text/html; charset=utf-8", Body: s.chosen(page(), whose(viewer))}
+		return hook.File{Status: 200, Type: "text/html; charset=utf-8", Body: s.chosen(page(), s.looking(viewer))}
 	case strings.HasPrefix(file, "a/"):
-		return s.act(ctx, file, whose(viewer))
+		return s.act(ctx, file, s.looking(viewer))
 	case strings.HasPrefix(file, "words-"):
 		return words(file)
 	case strings.HasPrefix(file, "pics/"):

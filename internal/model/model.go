@@ -184,7 +184,7 @@ type Place struct {
 type Plex struct {
 	ClientID  string            `json:"client_id"`
 	Token     string            `json:"token"`
-	Servers   map[string]Server `json:"servers,omitempty"` // by the address in the setting
+	Servers   map[string]Server `json:"servers,omitempty"` // by the address in the setting, or plex:<machine id> for one that Plex named
 	Checked   time.Time         `json:"checked"`           // when any of them was read last
 	Unmatched int               `json:"unmatched"`         // on all of them
 	Problem   string            `json:"problem"`           // a text key, empty when all is well
@@ -197,8 +197,11 @@ type Plex struct {
 // Server is one Plex server, as far as this person's sign-in goes.
 type Server struct {
 	Token     string    `json:"token"`
-	ID        string    `json:"id"`  // empty until it answered once
-	Way       string    `json:"way"` // the address the token may go to: the one in the setting, or the server's own secure one
+	ID        string    `json:"id"`             // empty until it answered once
+	Way       string    `json:"way"`            // the address the token may go to: the one in the setting, or the server's own secure one
+	Name      string    `json:"name,omitempty"` // only of one that Plex named, as is Ways: all of its own addresses
+	Ways      []string  `json:"ways,omitempty"`
+	Gone      bool      `json:"gone,omitempty"` // Plex doesn't name it any more. Only its Shows still count, as if it were away
 	Checked   time.Time `json:"checked"`
 	Unmatched int       `json:"unmatched"`
 	Problem   string    `json:"problem"` // a plex.Problem

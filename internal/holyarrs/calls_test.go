@@ -53,9 +53,6 @@ func held(t *testing.T, s *server) (*Client, *still) {
 	return c, k
 }
 
-// quiet gives everything that could happen now the time to happen.
-func quiet() { time.Sleep(20 * time.Millisecond) }
-
 const (
 	pageCall = "/api/v1/plugin-hooks/pages"
 	ownCall  = "/spent"

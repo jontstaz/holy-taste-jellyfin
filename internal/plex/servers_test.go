@@ -3,6 +3,7 @@ package plex_test
 import (
 	"bufio"
 	"bytes"
+	"cmp"
 	"context"
 	"crypto/ecdsa"
 	"crypto/elliptic"
@@ -44,6 +45,7 @@ type wayOut struct {
 	mu      sync.Mutex
 	allowed []string          // name:port
 	to      map[string]string // name:port to where it really is
+	refuse  string            // its answer then, if not that one
 }
 
 func (o *wayOut) ServeHTTP(w http.ResponseWriter, r *http.Request) {
@@ -53,7 +55,7 @@ func (o *wayOut) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	}
 	o.mu.Lock()
 	to, there := o.to[host]
-	ok := there && slices.Contains(o.allowed, host)
+	ok, no := there && slices.Contains(o.allowed, host), cmp.Or(o.refuse, "HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nConnection: close\r\n\r\n")
 	o.mu.Unlock()
 	c, buf, err := w.(http.Hijacker).Hijack()
 	if err != nil {
@@ -65,7 +67,7 @@ func (o *wayOut) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		out, err = net.Dial("tcp", to)
 	}
 	if !ok || err != nil {
-		io.WriteString(c, "HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nConnection: close\r\n\r\n")
+		io.WriteString(c, no)
 		return
 	}
 	defer out.Close()

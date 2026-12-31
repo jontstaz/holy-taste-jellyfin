@@ -6,8 +6,9 @@
 // Everyone sees what they watched and rated themselves. A list that isn't given is the owner's, with nothing watched. {typed: 'ada'} is possible too.
 // A second server: const b = await plex({machine: 'machine-box', token: 'server-box', library: [{id: 1404, seen: 3, ago: 1, perDay: 3}]}), and plex({also: [b]}) for the first one, so that plex.tv knows both.
 // Only its owner and the accounts named there may use a server, so one of two can be out of reach for somebody.
-// near: false for one that isn't at home; ways: its connections, as plex.tv lists them.
-import http from 'node:http'; import net from 'node:net'; import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+// near: false for one that isn't at home; ways: its connections, as plex.tv lists them; name: what its owner calls it.
+// tls: {key, cert} for a server that speaks https, see certificate(). box: false for plex.tv alone, which has no server itself.
+import http from 'node:http'; import https from 'node:https'; import {execFileSync} from 'node:child_process'; import net from 'node:net'; import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
 const details = (kind, id) => { const f = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../testdata', kind, id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; };
 const ACCOUNT = 'account-example', SERVER = 'server-example', MACHINE = 'machine-home', CODES = ['K7QF', 'M3XW', 'T9RB'];
 const DAY = 86400, HOUR = 3600;
@@ -58,12 +59,12 @@ const films = (now, library, first) => library.map((x, n) => {
   return {ratingKey: key, key: `/library/metadata/${key}`, guid: x.id ? `plex://movie/example${key}` : `local://${key}`, type: 'movie', title: x.name ?? m.name, year: x.year ?? m?.year ?? 2020, duration, ...at, ...(x.half ? {viewOffset: duration / 2} : x.undated || at.lastViewedAt ? {viewCount: 1} : {}),
     ...(x.rating ? {userRating: x.rating, lastRatedAt: now - (x.ago ?? 30) * DAY} : {}), ...(x.id && {Guid: [{id: `imdb://tt1${String(x.id).padStart(7, '0')}`}, {id: `tmdb://${x.id}`}]})};
 });
-export async function plex({typed = false, machine = MACHINE, token: key = SERVER, near = true, ways = [], library = LIBRARY, movies = MOVIES, accounts = {}, also = []} = {}) {
+export async function plex({typed = false, machine = MACHINE, token: key = SERVER, near = true, ways = [], library = LIBRARY, movies = MOVIES, accounts = {}, also = [], name = 'Home', tls, box: here = true} = {}) {
   const now = Math.floor(Date.now() / 1000), fresh = l => l.map(({id, name, year, have}) => ({id, name, year, have})), part = who => who === 'home' ? '' : '-' + who;
   /** What each account finds on this server, by the key it opens it with. */
   const boxes = new Map(['home', ...Object.keys(accounts)].map(who => { const own = who === 'home' ? {library, movies} : {library: fresh(library), movies: fresh(movies), ...accounts[who]}; return [key + part(who), {...build(now, own.library), movies: films(now, own.movies, 500000), videos: films(now, who === 'home' ? VIDEOS : fresh(VIDEOS), 900000)}]; }));
-  const me = {machine, near, ways, keyOf: who => boxes.has(key + part(who)) ? key + part(who) : null}, requests = [], pins = new Map(); let pin = null;
-  const srv = http.createServer((q, a) => {
+  const me = {machine, near, ways, name, keyOf: who => boxes.has(key + part(who)) ? key + part(who) : null}, requests = [], pins = new Map(); let pin = null;
+  const srv = (tls ? https : http).createServer(tls ?? {}, (q, a) => {
     const u = new URL(q.url, 'http://x'), p = u.pathname, token = q.headers['x-plex-token'], client = q.headers['x-plex-client-identifier'];
     requests.push({method: q.method, path: p, key: token ?? ''}); q.resume();
     const send = (code, body) => { a.writeHead(code, {'Content-Type': 'application/json'}); a.end(JSON.stringify(body)); };
@@ -79,7 +80,7 @@ export async function plex({typed = false, machine = MACHINE, token: key = SERVE
     const one = p.match(/^\/api\/v2\/pins\/(\d+)$/); if (one) { const x = pins.get(one[1]); return x?.client === client ? send(200, say(x)) : no(404, 'Code not found or expired'); }
     const who = ['home', ...Object.keys(accounts)].find(w => token === ACCOUNT + part(w)); if (p === '/api/v2/resources') return !who ? no(401, 'Unauthorized') : send(200, [
       {name: "A friend's server", product: 'Plex Media Server', provides: 'server', clientIdentifier: 'machine-friend', owned: false, accessToken: 'server-friend', publicAddressMatches: false, connections: []},
-      ...[me, ...also.map(x => x.me)].filter(x => x.keyOf(who)).map(x => ({name: 'Home', product: 'Plex Media Server', provides: 'server', clientIdentifier: x.machine, owned: who === 'home', accessToken: x.keyOf(who), publicAddressMatches: x.near, connections: x.ways}))]);
+      ...[...here ? [me] : [], ...also.map(x => x.me)].filter(x => x.keyOf(who)).map(x => ({name: x.name, presence: true, product: 'Plex Media Server', provides: 'server', clientIdentifier: x.machine, owned: who === 'home', accessToken: x.keyOf(who), publicAddressMatches: x.near, connections: x.ways}))]);
     // the server
     if (p === '/identity') return box({claimed: true, machineIdentifier: machine, version: '1.42.0.0-example'});
     const mine = boxes.get(token); if (!mine) return html(401, 'Unauthorized'); const {shows, episodes, seasons} = mine, guids = u.searchParams.get('includeGuids') === '1', films = {1: mine.movies, 3: mine.videos}[p.match(/^\/library\/sections\/(\d)\/all$/)?.[1]];
@@ -91,18 +92,23 @@ export async function plex({typed = false, machine = MACHINE, token: key = SERVE
     html(404, 'Not Found');
   });
   await new Promise(r => srv.listen(0, '127.0.0.1', r));
-  return {url: `http://127.0.0.1:${srv.address().port}`, type: (who = 'home', code) => { const x = code ? [...pins.values()].findLast(p => p.code === code) : pin; if (x) x.typed = who; }, requests, me, close: () => { srv.closeAllConnections(); srv.close(); }};
+  return {url: `http${tls ? 's' : ''}://127.0.0.1:${srv.address().port}`, type: (who = 'home', code) => { const x = code ? [...pins.values()].findLast(p => p.code === code) : pin; if (x) x.typed = who; }, requests, me, close: () => { srv.closeAllConnections(); srv.close(); }};
 }
-/** The only way out for an addon, as in HolyArrs 1.4.22. to: {'plex:32400': 'http://127.0.0.1:1234'}, where each name really leads. allowed: the names under "Also allow your own server"; change it at any time.
- *  Its 403 with nothing in it is the same whether a name isn't allowed, leads nowhere, or nothing answers there. */
+/** A certificate that is good for these names, made with openssl in this folder: {key, cert, file}. The addon trusts it with SSL_CERT_FILE=file. */
+export const certificate = (dir, names) => {
+  const [key, file] = ['key.pem', 'cert.pem'].map(f => path.join(dir, f)); execFileSync('openssl', ['req', '-x509', '-newkey', 'ec', '-pkeyopt', 'ec_paramgen_curve:prime256v1', '-nodes', '-days', '2', '-subj', '/CN=Plex', '-addext', 'subjectAltName=' + names.map(n => 'DNS:' + n).join(), '-keyout', key, '-out', file], {stdio: 'ignore'});
+  return {key: fs.readFileSync(key), cert: fs.readFileSync(file), file};
+};
+/** The only way out for an addon, as in HolyArrs 1.4.26. to: {'plex:32400': 'http://127.0.0.1:1234'}, where each name really leads. allowed: the names under "Also allow your own server"; change it at any time.
+ *  It answers 403 with nothing in it when a name isn't allowed, and 502 when nothing is there. */
 export async function wayOut({to, allowed = []}) {
-  const h = {allowed, asked: []}, no = 'HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nConnection: close\r\n\r\n';
+  const h = {allowed, asked: []}, no = ok => `HTTP/1.1 ${ok ? '502 Bad Gateway' : '403 Forbidden'}\r\nX-HolyArrs-Refused: ${ok ? 'could not connect' : 'not on its list'}\r\nContent-Length: 0\r\nConnection: close\r\n\r\n`;
   const at = name => { const host = name.includes(':') ? name : name + ':80'; h.asked.push(host); return h.allowed.includes(host) && to[host] ? new URL(to[host]) : null; };
   const srv = http.createServer((q, a) => {
-    const u = at(q.headers.host), refuse = () => { a.socket.end(no); }; if (!u) return refuse();
+    const u = at(q.headers.host), refuse = () => { a.socket.end(no(h.allowed.includes(h.asked.at(-1)))); }; if (!u) return refuse();
     const {pathname, search} = new URL(q.url); http.request({host: u.hostname, port: u.port, path: pathname + search, method: q.method, headers: q.headers}, r => { a.writeHead(r.statusCode, r.headers); r.pipe(a); }).on('error', refuse).end();
   });
-  srv.on('connect', (q, s) => { const u = at(q.url); if (!u) return s.end(no); const o = net.connect(u.port, u.hostname, () => { s.write('HTTP/1.1 200 Connection established\r\n\r\n'); o.pipe(s); s.pipe(o); }); let open = false; o.on('connect', () => { open = true; }); o.on('error', () => s.end(open ? undefined : no)); s.on('error', () => o.destroy()); });
+  srv.on('connect', (q, s) => { const u = at(q.url); if (!u) return s.end(no(h.allowed.includes(q.url))); const o = net.connect(u.port, u.hostname, () => { s.write('HTTP/1.1 200 Connection established\r\n\r\n'); o.pipe(s); s.pipe(o); }); let open = false; o.on('connect', () => { open = true; }); o.on('error', () => s.end(open ? undefined : no(true))); s.on('error', () => o.destroy()); });
   await new Promise(r => srv.listen(0, '127.0.0.1', r));
   return Object.assign(h, {url: `http://127.0.0.1:${srv.address().port}`, close: () => { srv.closeAllConnections(); srv.close(); }});
 }
