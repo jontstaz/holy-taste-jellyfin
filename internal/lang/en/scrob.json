@@ -1,6 +1,6 @@
 {
   "scrob.title": "Scrob",
-  "scrob.reads": "This version only reads from Scrob. It never changes anything there.",
+  "scrob.reads": "Scrob is only read here: what you watched and rated comes in, and nothing is ever changed in Scrob.",
   "scrob.seen": "Watched movies and episodes", "scrob.seen_is": "Come in from Scrob.",
   "scrob.ratings": "Ratings", "scrob.ratings_is": "Come in from Scrob. 9 and 10 count as loved, 6 to 8 as liked, and less as didn't like. An answer you gave here stays.",
   "scrob.notes": "Answers and notes", "scrob.notes_is": "Stay in {app}.",

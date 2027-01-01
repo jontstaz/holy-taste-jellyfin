@@ -14,5 +14,6 @@
   "side.movie": "Movies",
   "kind.show": "Show",
   "kind.movie": "Movie",
-  "say.undo": "Undo", "say.close": "Close"
+  "say.undo": "Undo", "say.close": "Close",
+  "media.also": "Also connected: {names}. What you watched there counts too."
 }
