@@ -37,13 +37,14 @@ func main() {
 	}
 	h := holyarrs.New(target, token, filepath.Join(data, "shows"))
 	p := pages.New(pages.Parts{
-		Store:   people,
-		Shows:   h,
-		Plex:    pages.NewPlex(cmp.Or(os.Getenv("TASTE_PLEXTV_BASE"), "https://plex.tv"), os.Getenv("HOLYARRS_PLUGIN_SETTING_PLEX_URL")),
-		Earlier: pages.EarlierIn{Dir: data, Finder: h},
-		Ratings: imdb.New(data, cmp.Or(os.Getenv("TASTE_IMDB_BASE"), "https://datasets.imdbws.com")),
-		Data:    data,
-		Images:  cmp.Or(os.Getenv("TASTE_IMAGE_BASE"), "https://image.tmdb.org/t/p"),
+		Store:    people,
+		Shows:    h,
+		Plex:     pages.NewPlex(cmp.Or(os.Getenv("TASTE_PLEXTV_BASE"), "https://plex.tv"), os.Getenv("HOLYARRS_PLUGIN_SETTING_PLEX_URL")),
+		Jellyfin: pages.NewJellyfin(os.Getenv("HOLYARRS_PLUGIN_SETTING_JELLYFIN_URL")),
+		Earlier:  pages.EarlierIn{Dir: data, Finder: h},
+		Ratings:  imdb.New(data, cmp.Or(os.Getenv("TASTE_IMDB_BASE"), "https://datasets.imdbws.com")),
+		Data:     data,
+		Images:   cmp.Or(os.Getenv("TASTE_IMAGE_BASE"), "https://image.tmdb.org/t/p"),
 	})
 	page := hook.Page{ID: "home", Title: lang.T("app.name", nil), File: "index.html", Sidebar: &hook.Place{Section: "top", Weight: 50}}
 

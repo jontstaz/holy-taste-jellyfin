@@ -24,13 +24,14 @@ var web embed.FS
 
 // Parts is what the page is joined to.
 type Parts struct {
-	Store   Store
-	Shows   Shows
-	Plex    Plex // nil until the owner entered an address
-	Earlier Earlier
-	Ratings Ratings
-	Data    string // the addon's folder; pictures go into <Data>/pictures
-	Images  string // where pictures come from, such as https://image.tmdb.org/t/p
+	Store    Store
+	Shows    Shows
+	Plex     Plex     // nil until the owner entered an address
+	Jellyfin Jellyfin // the addresses in the setting; without any, Jellyfin is off
+	Earlier  Earlier
+	Ratings  Ratings
+	Data     string // the addon's folder; pictures go into <Data>/pictures
+	Images   string // where pictures come from, such as https://image.tmdb.org/t/p
 }
 
 // Pages answers the page. Serve is quick; everything slow happens in Work.
@@ -46,8 +47,8 @@ type Pages struct {
 	patience time.Duration // for a call the page is waiting for
 
 	// A wish waits in here until its loop in Work has time.
-	build, errand, warm, plexNow, scores, naming chan struct{}
-	listed                                       chan struct{} // closed once the library and the extra candidates were asked for
+	build, errand, warm, plexNow, jellyfinNow, scores, naming chan struct{}
+	listed                                                    chan struct{} // closed once the library and the extra candidates were asked for
 
 	mu        sync.Mutex         // guards everything below
 	people    map[string]*person // see at
@@ -71,14 +72,14 @@ func New(parts Parts) *Pages {
 	c := func() chan struct{} { return make(chan struct{}, 1) }
 	return &Pages{Parts: parts, images: newImages(path.Join(parts.Data, "pictures"), parts.Images, 300<<20),
 		pick: pick, note: engine.ReadNote, now: time.Now, tick: 5 * time.Second, patience: 7 * time.Second,
-		build: c(), errand: c(), warm: c(), plexNow: c(), scores: c(), naming: c(), listed: make(chan struct{}), made: make(chan struct{}),
+		build: c(), errand: c(), warm: c(), plexNow: c(), jellyfinNow: c(), scores: c(), naming: c(), listed: make(chan struct{}), made: make(chan struct{}),
 		people: map[string]*person{}, kinds: model.Sides, explore: map[string][]string{}, exploreAt: map[string]time.Time{}, popular: map[string][]string{}, names: map[string]string{}, warmed: map[string]time.Time{}}
 }
 
 // Work does everything heavy until ctx ends.
 func (s *Pages) Work(ctx context.Context) {
 	var all sync.WaitGroup
-	for _, f := range []func(context.Context){s.buildDays, s.runErrands, s.warmUp, s.followPlex, s.followRatings, s.followNames, s.Ratings.Work} {
+	for _, f := range []func(context.Context){s.buildDays, s.runErrands, s.warmUp, s.followPlex, s.followJellyfin, s.followRatings, s.followNames, s.Ratings.Work} {
 		all.Go(func() { f(ctx) })
 	}
 	all.Wait()

@@ -19,11 +19,16 @@ func (s *Pages) first(p model.Profile, side string) bool {
 		return choosing && !slices.ContainsFunc(here.Place.Taps, func(id string) bool { return p.Entries[id].From == "first_visit" })
 	}
 	for id, e := range p.Entries {
-		if model.Kind(id) == side && e.Answer != "" && !(choosing && (e.From == "plex" || e.From == "plex_episodes")) {
+		if model.Kind(id) == side && e.Answer != "" && !(choosing && fromServer(e.From)) {
 			return false
 		}
 	}
 	return true
+}
+
+// fromServer says whether an answer came in from a media server, Plex or Jellyfin.
+func fromServer(from string) bool {
+	return slices.Contains([]string{"plex", "plex_episodes", "jellyfin", "jellyfin_episodes"}, from)
 }
 
 // offer says whether the page offers the list of the first visit again, because a side has too little to go on. With fewer

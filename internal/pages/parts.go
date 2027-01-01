@@ -7,6 +7,8 @@ import (
 
 	"taste/internal/engine"
 	"taste/internal/importer"
+	"taste/internal/jellyfin"
+	"taste/internal/media"
 	"taste/internal/model"
 	"taste/internal/plex"
 )
@@ -51,6 +53,16 @@ type Plex interface {
 	Apply(p *model.Profile, read []plex.Reading, now time.Time)
 }
 
+// Jellyfin signs in and reads: a JellyfinAt.
+type Jellyfin interface {
+	Servers() []string // the addresses in the setting
+	Check(ctx context.Context, id jellyfin.Identity, address string) (jellyfin.Info, error)
+	StartLink(ctx context.Context, id jellyfin.Identity, address string) (jellyfin.Code, error)
+	CheckLink(ctx context.Context, id jellyfin.Identity, address string, code jellyfin.Code) (jellyfin.Session, error)
+	Read(ctx context.Context, id jellyfin.Identity, keys []jellyfin.Key) []media.Reading
+	Apply(p *model.Profile, read []media.Reading, now time.Time)
+}
+
 // Earlier brings in earlier ratings: an EarlierIn.
 type Earlier interface {
 	Find(ctx context.Context) (*importer.Waiting, error)
@@ -90,6 +102,31 @@ func (a PlexAt) Read(ctx context.Context, id plex.Identity, keys []plex.Key) []p
 	return plex.Read(ctx, id, keys)
 }
 func (a PlexAt) Apply(p *model.Profile, read []plex.Reading, now time.Time) { plex.Apply(p, read, now) }
+
+// JellyfinAt is the real Jellyfin: the person's servers at Addresses.
+type JellyfinAt struct {
+	Addresses []string
+}
+
+// NewJellyfin takes the setting as the owner typed it: empty, or with one address or more.
+func NewJellyfin(setting string) Jellyfin { return JellyfinAt{media.Addresses(setting)} }
+
+func (a JellyfinAt) Servers() []string { return a.Addresses }
+func (a JellyfinAt) Check(ctx context.Context, id jellyfin.Identity, address string) (jellyfin.Info, error) {
+	return jellyfin.Check(ctx, address, id)
+}
+func (a JellyfinAt) StartLink(ctx context.Context, id jellyfin.Identity, address string) (jellyfin.Code, error) {
+	return jellyfin.StartLink(ctx, address, id)
+}
+func (a JellyfinAt) CheckLink(ctx context.Context, id jellyfin.Identity, address string, code jellyfin.Code) (jellyfin.Session, error) {
+	return jellyfin.CheckLink(ctx, address, id, code)
+}
+func (a JellyfinAt) Read(ctx context.Context, id jellyfin.Identity, keys []jellyfin.Key) []media.Reading {
+	return jellyfin.Read(ctx, id, keys)
+}
+func (a JellyfinAt) Apply(p *model.Profile, read []media.Reading, now time.Time) {
+	jellyfin.Apply(p, read, now)
+}
 
 // EarlierIn is the real importer, looking in Dir.
 type EarlierIn struct {

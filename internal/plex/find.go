@@ -7,6 +7,8 @@ import (
 	"net/url"
 	"slices"
 	"strings"
+
+	"taste/internal/media"
 )
 
 // Server is one server of an account, as plex.tv names it.
@@ -41,7 +43,7 @@ func (r resource) own() []string {
 	for _, local := range []bool{r.Near, !r.Near} {
 		for _, c := range r.Ways {
 			u, err := url.Parse(string(c.URI))
-			if err != nil || u.Scheme != "https" || c.Relay || c.Local != local || (line{}).blocked(u.Hostname()) == Unusable {
+			if err != nil || u.Scheme != "https" || c.Relay || c.Local != local || media.BlockedHost(u.Hostname()) == Unusable {
 				continue
 			}
 			into := &ways
@@ -73,7 +75,7 @@ func Open(ctx context.Context, id Identity, s Server) (way string, err error) {
 		go func() {
 			machine, err := whose(cx, w, id)
 			if err == nil && string(machine) != s.ID {
-				err = failed{problem: Lost, why: "another server is at an address Plex gave"}
+				err = media.Failed{Problem: Lost, Why: "another server is at an address Plex gave"}
 			}
 			answers <- said{w, err}
 		}()
@@ -84,8 +86,8 @@ func Open(ctx context.Context, id Identity, s Server) (way string, err error) {
 		if a.err == nil {
 			return a.way, nil
 		}
-		var f failed
-		blocked = tell(a.err) == Blocked && !(errors.As(a.err, &f) && f.never) || blocked
+		var f media.Failed
+		blocked = tell(a.err) == Blocked && !(errors.As(a.err, &f) && f.Never) || blocked
 	}
 	switch {
 	case ctx.Err() != nil:

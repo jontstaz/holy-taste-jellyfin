@@ -272,11 +272,17 @@ func (s *Pages) checkPlex(ctx context.Context, who string, p model.Profile) repl
 			x.Token, x.Way, x.Problem = "", "", ""
 			now.Plex.Servers[a] = x
 		}
+		now.Jellyfin = signedOutJellyfin(now.Jellyfin) // one media server at a time
 	})
 	if !r.ok || !given {
 		return r
 	}
 	s.setLooked(who, nil)
+	s.setCodes(who, nil)
+	s.mu.Lock()
+	stopJellyfin := s.at(who).stopJellyfin
+	s.mu.Unlock()
+	stopJellyfin()
 	if p, err = s.Store.Read(who); err == nil {
 		// What is wrong is good to know right away. Who only didn't answer in this short time is asked again below.
 		servers, why := s.openServers(cx, who, p)
@@ -304,13 +310,7 @@ func (s *Pages) disconnect(op, who string) reply {
 	s.setPin(who, nil)
 	s.setLooked(who, nil)
 	_, err := s.Store.Forget(who, op, func(p *model.Profile) error {
-		had := p.Plex.Servers
-		p.Plex = model.Plex{ClientID: p.Plex.ClientID, Servers: map[string]model.Server{}}
-		for a, x := range had {
-			if !x.Gone {
-				p.Plex.Servers[a] = model.Server{Shows: x.Shows}
-			}
-		}
+		p.Plex = signedOutPlex(p.Plex)
 		return nil
 	})
 	s.mu.Lock()
@@ -318,6 +318,18 @@ func (s *Pages) disconnect(op, who string) reply {
 	s.mu.Unlock()
 	stop()
 	return saved(err)
+}
+
+// signedOutPlex keeps of a Plex sign-in only what the next account's first reading needs: the titles this one had
+// watched or rated there. Never its keys.
+func signedOutPlex(p model.Plex) model.Plex {
+	keep := model.Plex{ClientID: p.ClientID, Servers: map[string]model.Server{}}
+	for a, x := range p.Servers {
+		if !x.Gone {
+			keep.Servers[a] = model.Server{Shows: x.Shows}
+		}
+	}
+	return keep
 }
 
 // opened is one server, with the key for it or what is wrong.

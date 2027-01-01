@@ -1,14 +1,14 @@
 {
   "id": "taste",
   "name": "Holy Taste",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "author": "Holy Taste",
   "description": "Learns what you love, and finds you more of it.",
-  "long_description": "Suggests movies and shows you're likely to love, from what you watched and rated. Nothing is requested until you press Request.\n \nSET IT UP\n1.  Can access tab: under Its pages, switch on In the sidebar. To let others in, change Only me to Everyone signed in.\n2.  Open the page from the menu and press Connect Plex. It finds your servers and gives you one line to paste on the Choices tab here. Without Plex, tap a few titles you loved.\n \nGOOD TO KNOW\n•  Not for kids: picks don't follow age limits.\n•  Removing the addon deletes everyone's answers. Updating keeps them.\n \nFull guide: the GitHub link at the bottom.",
+  "long_description": "Suggests movies and shows you're likely to love, from what you watched and rated. Works with Plex and Jellyfin. Nothing is requested until you press Request.\n \nSET IT UP\n1.  Can access tab: under Its pages, switch on In the sidebar. To let others in, change Only me to Everyone signed in.\n2.  Open the page from the menu and press Connect Plex (type the code at plex.tv/link, then paste the one line it shows here on the Choices tab under Also allow your own server), or Connect Jellyfin (enter your Jellyfin address in this addon's settings and allow its name the same way, then type the code in Jellyfin under Quick Connect). Without either, tap a few titles you loved.\n \nGOOD TO KNOW\n•  One media server at a time: Plex or Jellyfin.\n•  Not for kids: picks don't follow age limits.\n•  Removing the addon deletes everyone's answers. Updating keeps them.\n \nFull guide: the GitHub link at the bottom.",
   "how_it_works": [
     "How it picks: titles people tend to like together with the ones you love. Your answers teach it what matters to you."
   ],
-  "whats_new": "Plex is easy to set up now: connect with the code, then paste one line in HolyArrs. No address to look up. Movies or Shows hidden from someone in HolyArrs are hidden here too (needs HolyArrs 1.5.0). A removed or switched-off account loses its Plex sign-in, not its answers.",
+  "whats_new": "Jellyfin is here: enter your Jellyfin address in this addon's settings, then connect with a Quick Connect code, the way Plex works with plex.tv. What you watched and what you favorited come in. One media server at a time, Plex or Jellyfin.",
   "category": "Library",
   "licence": "MIT",
   "repo": "https://github.com/grandfso/holy-taste",
@@ -17,11 +17,33 @@
   "icon_file": "icon.svg",
   "min_app_version": "1.4.26",
   "access": {
-    "hosts": ["plex.tv", "image.tmdb.org", "datasets.imdbws.com"],
+    "hosts": [
+      "plex.tv",
+      "image.tmdb.org",
+      "datasets.imdbws.com"
+    ],
     "folders": [],
-    "actions": ["pages.add", "library.read", "library.metadata.read", "discover.explore.read", "requests.read", "requests.change"]
+    "actions": [
+      "pages.add",
+      "library.read",
+      "library.metadata.read",
+      "discover.explore.read",
+      "requests.read",
+      "requests.change"
+    ]
   },
   "settings": [
-    {"key": "plex_url", "label": "Plex address", "type": "text", "help": "Leave this empty: your Plex is found once you connect. Only if that fails, enter its address by name, such as http://plex:32400. For several, commas between."}
+    {
+      "key": "plex_url",
+      "label": "Plex address",
+      "type": "text",
+      "help": "Leave this empty: your Plex is found once you connect. Only if that fails, enter its address by name, such as http://plex:32400. For several, commas between."
+    },
+    {
+      "key": "jellyfin_url",
+      "label": "Jellyfin address",
+      "type": "text",
+      "help": "Leave this empty if you don't use Jellyfin. Otherwise enter its address by name, such as http://jellyfin:8096. For several, commas between."
+    }
   ]
 }

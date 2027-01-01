@@ -1,16 +1,15 @@
 package plex
 
 import (
-	"cmp"
 	"context"
 	"errors"
-	"net"
 	"net/url"
 	"slices"
 	"strconv"
 	"strings"
 	"time"
-	"unicode"
+
+	"taste/internal/media"
 )
 
 // StartLink asks for a code. base is https://plex.tv, or a pretend one in tests.
@@ -18,7 +17,7 @@ func StartLink(ctx context.Context, base string, id Identity) (Pin, error) {
 	var a pinAnswer
 	err := account(base, id, "").send(ctx, "POST", pathPins, -1, &a)
 	if err == nil && (a.ID < 1 || a.Code == "") {
-		err = failed{problem: Service, why: "POST " + pathPins + ": no code in the answer"}
+		err = media.Failed{Problem: Service, Why: "POST " + pathPins + ": no code in the answer"}
 	}
 	if err != nil {
 		return Pin{}, tell(err)
@@ -34,8 +33,8 @@ func StartLink(ctx context.Context, base string, id Identity) (Pin, error) {
 func CheckLink(ctx context.Context, base string, id Identity, pin Pin) (string, error) {
 	var a pinAnswer
 	err := account(base, id, "").get(ctx, pathPins+"/"+strconv.Itoa(pin.ID), -1, &a)
-	var f failed
-	if errors.As(err, &f) && f.status == 404 || err == nil && a.AuthToken == "" && !pin.Until.IsZero() && time.Now().After(pin.Until) {
+	var f media.Failed
+	if errors.As(err, &f) && f.Status == 404 || err == nil && a.AuthToken == "" && !pin.Until.IsZero() && time.Now().After(pin.Until) {
 		return "", SignIn
 	}
 	if err != nil {
@@ -67,15 +66,15 @@ func whose(ctx context.Context, address string, id Identity) (text, error) {
 	}
 	var a answer
 	if err := home.get(ctx, pathIdentity, -1, &a); err != nil {
-		var f failed
-		if errors.As(err, &f) && f.problem == SignIn { // Plex never asks for one here
-			f.problem = Other
+		var f media.Failed
+		if errors.As(err, &f) && f.Problem == SignIn { // Plex never asks for one here
+			f.Problem = Other
 			return "", f
 		}
 		return "", err
 	}
 	if a.Container.Machine == "" {
-		return "", failed{problem: Other, why: "GET " + pathIdentity + ": no machine id in the answer"}
+		return "", media.Failed{Problem: Other, Why: "GET " + pathIdentity + ": no machine id in the answer"}
 	}
 	return a.Container.Machine, nil
 }
@@ -98,19 +97,19 @@ func ServerToken(ctx context.Context, base, address string, id Identity, token s
 	}
 	i := slices.IndexFunc(mine, func(r resource) bool { return r.Machine == machine && r.Token != "" })
 	if i < 0 {
-		return Access{}, tell(failed{problem: NoAccess, why: "this account has no access to the server at the address"})
+		return Access{}, tell(media.Failed{Problem: NoAccess, Why: "this account has no access to the server at the address"})
 	}
 	got := Access{Token: string(mine[i].Token), ID: string(machine), Way: address}
 	if strings.HasPrefix(address, "https://") || mine[i].atHome(address) {
 		return got, nil
 	}
 	if got.Way = mine[i].secure(); got.Way == "" {
-		return Access{ID: got.ID}, tell(failed{problem: Unsafe, why: "this server is not at home and has no secure address"})
+		return Access{ID: got.ID}, tell(media.Failed{Problem: Unsafe, Why: "this server is not at home and has no secure address"})
 	}
 	if there, err := whose(ctx, got.Way, id); err != nil {
-		return got, tell(failed{problem: Secure, why: "at the secure address, " + err.Error()})
+		return got, tell(media.Failed{Problem: Secure, Why: "at the secure address, " + err.Error()})
 	} else if there != machine {
-		return got, tell(failed{problem: Secure, why: "another server is at the secure address"})
+		return got, tell(media.Failed{Problem: Secure, Why: "another server is at the secure address"})
 	}
 	return got, nil
 }
@@ -150,34 +149,7 @@ func account(base string, id Identity, token string) line {
 
 func server(address string, id Identity, token string) (line, error) {
 	if u, err := url.Parse(address); err != nil || u.Hostname() == "" || u.Scheme != "http" && u.Scheme != "https" {
-		return line{}, failed{problem: Unusable, why: "the address in the settings is not usable"}
+		return line{}, media.Failed{Problem: Unusable, Why: "the address in the settings is not usable"}
 	}
 	return line{base: address, id: id, token: token, server: true}, nil
-}
-
-// Addresses takes the setting apart: one or more addresses with commas or spaces between them. "plex:32400" is fine too.
-// One that can't work stays in the list as it was typed, so that the page can say so.
-func Addresses(setting string) (list []string) {
-	for _, a := range strings.FieldsFunc(setting, func(r rune) bool { return r == ',' || unicode.IsSpace(r) }) {
-		whole := strings.TrimRight(a, "/")
-		if !strings.Contains(whole, "://") {
-			whole = "http://" + whole
-		}
-		if u, err := url.Parse(whole); err == nil && u.Hostname() != "" && (u.Scheme == "http" || u.Scheme == "https") {
-			a = u.Scheme + "://" + strings.ToLower(u.Host) + u.Path
-		}
-		if !slices.Contains(list, a) {
-			list = append(list, a)
-		}
-	}
-	return list
-}
-
-// Name is the name and port of an address, the way HolyArrs wants to have them under "Also allow your own server".
-func Name(address string) string {
-	u, err := url.Parse(address)
-	if err != nil || u.Hostname() == "" || u.Scheme != "http" && u.Scheme != "https" {
-		return address
-	}
-	return net.JoinHostPort(u.Hostname(), cmp.Or(u.Port(), map[string]string{"http": "80", "https": "443"}[u.Scheme]))
 }

@@ -1,10 +1,7 @@
 package plex
 
 import (
-	"encoding/json"
-	"math"
-	"strconv"
-	"strings"
+	"taste/internal/media"
 )
 
 // Everything this package believes about Plex's paths, headers and field names is in this file.
@@ -104,28 +101,7 @@ type guid struct {
 }
 
 // number accepts 5, 5.0 and "5". Anything else, or nothing, is 0.
-type number float64
-
-func (n *number) UnmarshalJSON(raw []byte) error {
-	v, err := strconv.ParseFloat(strings.Trim(string(raw), `"`), 64)
-	if err != nil || math.IsNaN(v) || math.IsInf(v, 0) {
-		v = 0
-	}
-	*n = number(v)
-	return nil
-}
+type number = media.Number
 
 // text accepts "5" and 5. Anything else, or nothing, is empty.
-type text string
-
-func (t *text) UnmarshalJSON(raw []byte) error {
-	var s string
-	if json.Unmarshal(raw, &s) != nil {
-		var n json.Number
-		if json.Unmarshal(raw, &n) == nil {
-			s = n.String()
-		}
-	}
-	*t = text(s)
-	return nil
-}
+type text = media.Text
