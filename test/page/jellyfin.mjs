@@ -25,7 +25,7 @@ const srv = (name, problem = '', o = {}) => ({name, allow: name, problem, checke
 
   test('no address in the setting: the owner is told where it goes, and others whom to ask', async () => {
     const v = await open({configured: false, servers: [], allow: ''}); const says = await v.ev(text);
-    assert.match(says, /In this addon's settings, enter your Jellyfin address[^]*jellyfin:8096[^]*Also allow your own server/); assert.deepEqual(await v.ev(buttons), ['Use Plex instead', 'Use Scrob instead']); v.end();
+    assert.match(says, /In this addon's settings, enter your Jellyfin address[^]*jellyfin:8096[^]*Also allow your own server/); assert.deepEqual(await v.ev(buttons), ['Open Plex', 'Open Scrob']); v.end();
     const w = await open({configured: false, servers: [], allow: ''}, {who: 'p2'}); const told = await w.ev(text);
     assert.match(told, /Jellyfin isn't set up here yet\. Ask the owner of this server\./); assert.doesNotMatch(told, /settings|Choices|Also allow/); w.end(); }),
 

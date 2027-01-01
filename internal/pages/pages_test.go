@@ -680,7 +680,7 @@ func TestAProfileFromTheVersionBefore(t *testing.T) {
 func TestANewServerOffersNewPicks(t *testing.T) {
 	b := setup(t)
 	b.plex.addresses = []string{home, box}
-	b.signedIn(map[string]model.Server{home: {ID: "machine", Checked: noon}})
+	b.signedIn(map[string]model.Server{home: {ID: "machine", Checked: noon, Shows: map[string]model.Rated{"3": {}}}}) // it was read before, and had this
 	b.day("2026-12-27", "21")
 	b.plex.shows = []plex.Show{{TMDB: "3", Total: 8}}
 	b.plex.server = func(a string) (plex.Access, error) { return plex.Access{Token: "x", ID: "machine", Way: a}, nil }

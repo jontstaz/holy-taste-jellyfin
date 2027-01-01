@@ -23,6 +23,7 @@ import (
 	"taste/internal/plex"
 	"taste/internal/scrob"
 	"taste/internal/store"
+	"taste/internal/watch"
 )
 
 // Small stand-ins for the other parts, so these tests only look at this one.
@@ -328,18 +329,28 @@ func (f *fakePlex) Read(ctx context.Context, _ plex.Identity, keys []plex.Key) (
 	return out
 }
 
-// Apply is the real one, but a show's Total alone says that all of it was watched.
+// Apply is the real one. A title with no episodes at all (nil, not none) and a Total says that all of it was watched.
 func (f *fakePlex) Apply(p *model.Profile, read []plex.Reading, now time.Time) {
-	if plex.Apply(p, read, now); f.apply != nil {
-		f.apply(p)
-	}
-	for _, r := range read {
-		for _, s := range r.Shows {
-			if s.Total > 0 {
-				p.Watched[s.TMDB] = model.Watched{Total: s.Total, Seen: s.Total, Last: now}
+	for i := range read {
+		for j := range read[i].Shows {
+			if s := &read[i].Shows[j]; s.Total > 0 && s.Seen == nil {
+				s.Seen = watchedAll(s.Total, now)
 			}
 		}
 	}
+	if plex.Apply(p, read, now); f.apply != nil {
+		f.apply(p)
+	}
+}
+
+// watchedAll is n episodes watched at one moment: none of them follows another closely enough to have been ticked off by
+// hand, so none counts as played for "what to watch next".
+func watchedAll(n int, at time.Time) []watch.Episode {
+	out := make([]watch.Episode, n)
+	for i := range out {
+		out[i] = watch.Episode{Season: 1, Number: i + 1, At: at}
+	}
+	return out
 }
 
 const jfHome = "http://jellyfin:8096"
@@ -415,17 +426,17 @@ func (f *fakeJellyfin) Read(ctx context.Context, _ jellyfin.Identity, keys []jel
 	return out
 }
 
-// Apply is the real one, but a show's Total alone says that all of it was watched.
+// Apply is the real one. A title with no episodes at all (nil, not none) and a Total says that all of it was watched.
 func (f *fakeJellyfin) Apply(p *model.Profile, read []media.Reading, now time.Time) {
-	if jellyfin.Apply(p, read, now); f.apply != nil {
-		f.apply(p)
-	}
-	for _, r := range read {
-		for _, s := range r.Shows {
-			if s.Total > 0 {
-				p.Watched[s.TMDB] = model.Watched{Total: s.Total, Seen: s.Total, Last: now}
+	for i := range read {
+		for j := range read[i].Shows {
+			if s := &read[i].Shows[j]; s.Total > 0 && s.Seen == nil {
+				s.Seen = watchedAll(s.Total, now)
 			}
 		}
+	}
+	if jellyfin.Apply(p, read, now); f.apply != nil {
+		f.apply(p)
 	}
 }
 
@@ -515,17 +526,17 @@ func (f *fakeScrob) Read(ctx context.Context, _ scrob.Identity, keys []scrob.Key
 	return out
 }
 
-// Apply is the real one, but a show's Total alone says that all of it was watched.
+// Apply is the real one. A title with no episodes at all (nil, not none) and a Total says that all of it was watched.
 func (f *fakeScrob) Apply(p *model.Profile, read []media.Reading, now time.Time) {
-	if scrob.Apply(p, read, now); f.apply != nil {
-		f.apply(p)
-	}
-	for _, r := range read {
-		for _, s := range r.Shows {
-			if s.Total > 0 {
-				p.Watched[s.TMDB] = model.Watched{Total: s.Total, Seen: s.Total, Last: now}
+	for i := range read {
+		for j := range read[i].Shows {
+			if s := &read[i].Shows[j]; s.Total > 0 && s.Seen == nil {
+				s.Seen = watchedAll(s.Total, now)
 			}
 		}
+	}
+	if scrob.Apply(p, read, now); f.apply != nil {
+		f.apply(p)
 	}
 }
 

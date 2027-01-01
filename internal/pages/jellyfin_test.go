@@ -7,11 +7,14 @@ import (
 	"slices"
 	"strings"
 	"testing"
+	"time"
 
 	"taste/internal/jellyfin"
 	"taste/internal/lang"
 	"taste/internal/media"
 	"taste/internal/model"
+	"taste/internal/scrob"
+	"taste/internal/watch"
 )
 
 // From a code typed in Jellyfin to picks, and what happens when the server goes away or is let go.
@@ -84,8 +87,9 @@ func (b *bench) serveFile(where string) string {
 	return string(raw)
 }
 
-// One media server at a time: signing in to one lets go of the other, and its answers stay.
-func TestOneMediaServerAtATime(t *testing.T) {
+// Jellyfin and Scrob are read beside each other: what one watched joins what the other watched, and what only one of
+// them knows still counts.
+func TestJellyfinAndScrobTogether(t *testing.T) {
 	b := setup(t)
 	b.loved("1")
 	b.edit(func(p *model.Profile) {
@@ -93,34 +97,71 @@ func TestOneMediaServerAtATime(t *testing.T) {
 	})
 	b.jellyfin.mu.Lock()
 	b.jellyfin.session = jellyfin.Session{Token: "SECRET-jf", User: "USER-1"}
-	b.jellyfin.shows = []media.Show{{TMDB: "4", Name: "Show 04", Total: 2}}
+	b.jellyfin.shows = []media.Show{
+		{TMDB: "3", Name: "Show 03", Total: 8, Seen: episodes(1, 1, 5)}, // five episodes, watched here
+		{TMDB: "4", Name: "Show 04", Total: 2, Seen: []watch.Episode{}}, // in the library here, not watched
+	}
 	b.jellyfin.mu.Unlock()
+	b.scrob.mu.Lock()
+	b.scrob.session = scrob.Session{Access: "SECRET-scrob", Refresh: "SECRET-refresh", Until: noon.Add(24 * time.Hour)}
+	b.scrob.shows = []media.Show{
+		{TMDB: "3", Name: "Show 03", Total: 8, Seen: episodes(1, 1, 7)},                     // the same show, watched further elsewhere
+		{TMDB: "4", Name: "Show 04", Total: 2, Seen: episodes(1, 1, 1), Rating: called(10)}, // watched elsewhere, and loved
+		{TMDB: "777", Name: "Rare", Total: 1, Seen: episodes(1, 1, 1)},                      // only Scrob knows it
+	}
+	b.scrob.mu.Unlock()
 	b.work()
 	b.ok(`{"do":"jellyfin-start"}`)
-	a := b.ok(`{"do":"jellyfin-check"}`)
-	if !a.State.Jellyfin.Connected || a.State.Plex.Connected {
-		t.Errorf("Jellyfin %+v, Plex %+v", a.State.Jellyfin, a.State.Plex)
+	if a := b.ok(`{"do":"jellyfin-check"}`); !a.State.Jellyfin.Connected {
+		t.Fatalf("Jellyfin: %+v", a.State.Jellyfin)
 	}
-	p := b.profile()
-	if p.Plex.Token != "" || p.Plex.Servers[home].Token != "" || p.Plex.ClientID != "client" {
-		t.Errorf("Plex after Jellyfin: %+v", p.Plex)
+	b.ok(`{"do":"scrob-start"}`)
+	if a := b.ok(`{"do":"scrob-check"}`); !a.State.Jellyfin.Connected || !a.State.Scrob.Connected {
+		t.Fatalf("Jellyfin %+v, Scrob %+v", a.State.Jellyfin, a.State.Scrob)
 	}
-	b.until("the reading", func(a answered) bool { return a.State.Jellyfin.Checked != "" })
-	if len(b.profile().Entries) != 1 {
-		t.Errorf("answers: %+v", b.profile().Entries)
+	a := b.until("both read", func(a answered) bool { return a.State.Jellyfin.Checked != "" && a.State.Scrob.Checked != "" })
+	// Watched on one is watched: the show joins, with as many episodes as the most of them saw.
+	if got := a.State.Shows["3"].Seen; got != 7 {
+		t.Errorf("show 3: seen %d, want 7", got)
+	}
+	// Jellyfin has it in its library unwatched; Scrob says it was watched elsewhere. Watch it stays, and loved.
+	if s := a.State.Shows["4"]; s.Seen != 1 || a.State.Answers["4"].Answer != model.Loved {
+		t.Errorf("show 4: %+v, %+v", s, a.State.Answers["4"])
+	}
+	if a.State.Shows["777"].Seen != 1 {
+		t.Errorf("show 777, which only Scrob knows: %+v", a.State.Shows["777"])
 	}
 
-	// And back again: Plex, which lets go of Jellyfin.
-	b.plex.token = "SECRET-account-2"
-	b.ok(`{"do":"plex-start"}`)
-	a = b.ok(`{"do":"plex-check"}`)
-	if a.State.Jellyfin.Connected || !a.State.Plex.Connected {
-		t.Errorf("Jellyfin %+v, Plex %+v", a.State.Jellyfin, a.State.Plex)
+	// Scrob takes its word back on show 3: what Jellyfin says stands.
+	b.scrob.mu.Lock()
+	b.scrob.shows = []media.Show{{TMDB: "3", Name: "Show 03", Total: 8, Seen: []watch.Episode{}}} // still in its list, not watched there anymore
+	b.scrob.mu.Unlock()
+	b.ok(`{"do":"scrob-now"}`)
+	a = b.until("Scrob read again", func(a answered) bool { return a.State.Shows["3"].Seen == 5 })
+	// Reading Jellyfin again, which still has show 4 unwatched, takes nothing back from Scrob.
+	b.ok(`{"do":"jellyfin-now"}`)
+	b.until("Jellyfin read again", func(a answered) bool { return a.State.Jellyfin.Checked != "" })
+	if s := b.ok(hello).State.Shows; s["4"].Seen != 1 || s["777"].Seen != 1 || s["3"].Seen != 5 {
+		t.Errorf("after Jellyfin read again: %+v", s)
 	}
-	if p := b.profile().Jellyfin; p.Servers[jfHome].Token != "" || p.ClientID == "" {
-		t.Errorf("Jellyfin after Plex: %+v", p)
+
+	// Letting go of Scrob leaves Jellyfin signed in.
+	a = b.ok(`{"do":"scrob-disconnect"}`)
+	if a.State.Scrob.Connected || !a.State.Jellyfin.Connected || !a.State.Plex.Connected {
+		t.Errorf("after disconnect: Scrob %+v, Jellyfin %+v, Plex %+v", a.State.Scrob, a.State.Jellyfin, a.State.Plex)
 	}
 }
+
+// episodes are n episodes of one season, watched a day apart, so that they don't look ticked off by hand.
+func episodes(season, from, to int) (out []watch.Episode) {
+	for n := from; n <= to; n++ {
+		out = append(out, watch.Episode{Season: season, Number: n, At: noon.Add(-time.Duration(to-n) * 24 * time.Hour)})
+	}
+	return out
+}
+
+// called is a rating, for a show's own.
+func called(r float64) *float64 { return &r }
 
 // Without an address in the setting there is nothing to connect to, and nobody is told to look for one.
 func TestJellyfinWithNoAddress(t *testing.T) {

@@ -45,7 +45,7 @@ It looks for titles people tend to like with the ones you love. It compares them
 
 **Needs:** HolyArrs **1.4.26 or newer**, on Linux or in Docker.
 
-With **Plex**, **Jellyfin** or **Scrob**, it reads what was watched and rated from one or several servers, and keeps up. **It never changes anything there.** Without any of them, tap a few titles you loved to start. One at a time: signing in to one lets go of the others, and your answers stay.
+With **Plex**, **Jellyfin** or **Scrob** — any of them, alone or together — it reads what was watched and rated from one or several servers, and keeps up. **It never changes anything there.** What you watched on any of them counts, so nothing you have already seen is suggested again. Without any of them, tap a few titles you loved to start.
 
 In HolyArrs, open **Add-ons**, **Plugins**, find this addon in the list and press **Install**. Then on its card:
 
@@ -57,7 +57,7 @@ That's all. Only you do step 3, and only again if a server gets a new address: t
 
 **With Jellyfin instead?** Enter its address in the addon's **Settings**, by name, as HolyArrs reaches it: `http://jellyfin:8096`. A bare number such as `192.168.1.5` doesn't work in HolyArrs' addons; with several servers, commas between. Allow the same name and port on the **Choices** tab, under **Also allow your own server**: `jellyfin:8096`. Then press **Connect Jellyfin** and type the code it shows in Jellyfin: in its app or at its sign-in screen, choose **Quick Connect**. Quick Connect has to be on in Jellyfin, under **Dashboard**, **General**. A favorite in Jellyfin counts as loved.
 
-**With Scrob instead?** Scrob is a self-hosted watch-history tracker that gathers what you watched from Plex, Jellyfin, Trakt, Simkl and more. Enter its address in the addon's **Settings**, by name: `http://scrob:7330`, and allow the same name and port on the **Choices** tab, under **Also allow your own server**: `scrob:7330`. Then press **Connect Scrob**: the page shows a code and a link. Open the link (your Scrob's `/link` page, the code already in it), sign in, and approve the device. What you watched and how you rated it come in, so nothing you have already seen is suggested again.
+**With Scrob too?** Scrob is a self-hosted watch-history tracker that gathers what you watched from Plex, Jellyfin, Trakt, Simkl and more. It can be connected beside Plex or Jellyfin, or on its own. Enter its address in the addon's **Settings**, by name: `http://scrob:7330`, and allow the same name and port on the **Choices** tab, under **Also allow your own server**: `scrob:7330`. Then press **Connect Scrob**: the page shows a code and a link. Open the link (your Scrob's `/link` page, the code already in it), sign in, and approve the device. What you watched and how you rated it come in, so nothing you have already seen is suggested again.
 
 **No Plex, Jellyfin or Scrob?** Skip steps 2 and 3. Connect later through the button about your media server in **My shows** or **My movies**.
 

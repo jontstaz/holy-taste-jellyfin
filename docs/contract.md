@@ -40,6 +40,7 @@ With each file of the page it asks for, HolyArrs says who opened that page, from
 - `format` is 2. A version that writes profiles in another way takes the next number, converts what it finds, and keeps the old file first.
 - `Forget` is for taking a media server key out: it goes from the copy before too. Never take a key out with `Change`.
 - `shows`, `movies`: `day`, `next` (what to watch next), `place`, `met` (the first visit to that side is over, see "The first visit"). `side`: looked at last, empty counts as `show`. `opened`: the last visit, written at most once a day.
+- `watched_by`: what each kind of source last said of a title, by kind and id (`total seen last played binged`). Only `media.Apply` writes it; `watched` is all of them joined, for the page and the engine. A kind that was signed out keeps its part: watched titles stay.
 - `undo` is one for both sides. Its title says on which it was.
 - **A new field needs no new format** when its zero value means "not yet". Never give an old name a new meaning.
 - `testdata/profile.json` is a whole one, with made-up answers and keys. `test/lab.mjs` updates the addon with it.
@@ -92,7 +93,7 @@ A long list to choose from is one more thing to do. So with more than five title
 
 `active()` gives those who opened the page in the last 14 days, the last one first. Every loop in `Work` goes through it, or through `seats()`, which is every switched-on side of each of them that isn't hidden from them. What goes wrong with one person is logged without a name, and the loop goes on to the next. Never call the store while holding `mu`: a change in the store may take it.
 
-The three sources share what a reading is and how it changes a profile: `internal/media` has `Show`, `Reading`, `Problem`, `Apply`, and `Title`, which joins a title on two servers. `internal/plex`, `internal/jellyfin` and `internal/scrob` each sign in and read their own.
+The three sources share what a reading is and how it changes a profile: `internal/media` has `Show`, `Reading`, `Problem`, `Apply`, and `Title`, which joins a title on two servers — or two sources, when `Apply` joins what each kind of source said into `watched`. `internal/plex`, `internal/jellyfin` and `internal/scrob` each sign in and read their own.
 
 In `web`, the scripts of the views wait in `taste.start(() => {...})` until the first state is there. `main.js` calls `taste.begin()` then, which runs them in the order of `index.html`. `core.js`, `words.js`, `ui.js` and `reopen.js` run at once, because "That didn't work" and "Carry on" may be needed before.
 
@@ -149,11 +150,11 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 | `jellyfin-start` | | asks for a code at each address in the setting that answers as Jellyfin; `state.jellyfin.servers[i].code`. Without a code, no server answered, and `state.jellyfin.servers` says why |
 | `jellyfin-check` | | looks whether the code was typed in Jellyfin; the page asks every 3 seconds |
 | `jellyfin-now` | | reads Jellyfin now, in the background |
-| `jellyfin-disconnect` | | as `plex-disconnect`, for Jellyfin: forgets the sign-in and every token, and keeps the titles each server had, for the next account's first reading. Answers and watched titles stay. Signing in to one source also lets go of the others the same way |
+| `jellyfin-disconnect` | | as `plex-disconnect`, for Jellyfin: forgets the sign-in and every token, and keeps the titles each server had, for the next account's first reading. Answers and watched titles stay. The other sources are left alone |
 | `scrob-start` | | asks for a code at each address in the setting that answers as Scrob; `state.scrob.servers[i].code`, and `.link` where to approve it |
 | `scrob-check` | | looks whether the code was approved in Scrob; the page asks every 5 seconds |
 | `scrob-now` | | reads Scrob now, in the background |
-| `scrob-disconnect` | | as `plex-disconnect`, for Scrob. Signing in to one of Plex, Jellyfin or Scrob also lets go of the other two the same way |
+| `scrob-disconnect` | | as `plex-disconnect`, for Scrob. The other sources are left alone |
 
 ## State
 
@@ -191,7 +192,7 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 
 **Scrob, for everyone but the owner:** the same, with the problems Plex and Jellyfin have too.
 
-**One source at a time.** A person is signed in to Plex, to Jellyfin or to Scrob. Signing in to another lets go of the one before the way `disconnect` does: its keys go, and only what each server had watched or rated stays, for the next account's first reading. Answers stay. Reading is only ever of the kind they are signed in to. Scrob is a tracker that already gathers its history from the servers and services someone connects to it, so one of the three is enough.
+**Any of them, together or alone.** A person may be signed in to Plex, Jellyfin and Scrob at the same time; each is read beside the others, and none signs out another. What one kind of source says is kept in `p.WatchedBy` under its kind ("plex", "jellyfin", "scrob"), and `p.Watched` is all of them joined: a title watched on any of them is watched, with as many episodes as the most of them saw and the latest day any of them watched. So a title in the Jellyfin library that was not watched there stays watched when Scrob says it was watched elsewhere, and one kind's reading never takes back what another kind said. Ratings work the same way as between Plex servers: an answer from one source stays, and an answer from the page always stays.
 
 **Where the servers come from** (`named.go`): the setting, and if it is empty Plex itself, after the code. An address in the setting wins, and then Plex isn't asked for others. Of the servers plex.tv names, the owner gets their own, or if they have none those shared with them. Everyone else gets those the owner uses, as far as their account may; before the owner has any, `configured` is false for them. Such a server is kept under `plex:<machine id>`, so it loses nothing when its address changes or when it was in the setting before. One that plex.tv leaves out is `gone`: nobody sees it, its key goes, and its titles count on as if it were away. So a title that was watched there and is unmarked elsewhere stays watched, until the person disconnects. The same goes for one Plex named before there was an address in the setting. Any of its https addresses that answers as this very server will do. `blocked`: one of them isn't allowed yet. `lost`: all are, and it never answered at any. Once it did, it is `away`. The page has its own step for both, `last()` in `plex.js`, shown right after the code and whenever the Plex window or the first visit opens until it is done. HolyArrs starts the program anew when the owner saves the line, and then it reads Plex by itself.
 

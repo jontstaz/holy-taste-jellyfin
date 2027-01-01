@@ -258,19 +258,10 @@ func (s *Pages) checkScrob(ctx context.Context, who string, p model.Profile) rep
 					now.Scrob.Servers[a] = model.Server{Token: g.session.Access, Refresh: g.session.Refresh, Until: g.session.Until, Way: a}
 				}
 			}
-			now.Plex = signedOutPlex(now.Plex) // one media server at a time
-			now.Jellyfin = signedOutJellyfin(now.Jellyfin)
 		})
 		if !r.ok || !given {
 			return r
 		}
-		s.setPin(who, nil)
-		s.setCodes(who, nil)
-		s.mu.Lock()
-		stopPlex, stopJellyfin := s.at(who).stopReading, s.at(who).stopJellyfin
-		s.mu.Unlock()
-		stopPlex()
-		stopJellyfin()
 		s.setLookedScrob(who, nil)
 		s.wantScrob(who)
 	}

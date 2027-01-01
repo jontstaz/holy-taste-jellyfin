@@ -56,10 +56,10 @@ taste.start(() => {
     const start = () => {
       const p = S(), n = p.unmatched, again = p.problem === SIGNIN || servers().some(s => s.problem === 'signin'), about = [checked(p.checked), n ? taste.tn('scrob.unknown', n) : ''].filter(Boolean).join(' ');
       // Without an address in the setting there is nothing to connect to: the owner is told where it goes, others whom to ask.
-      if (!p.configured) return `<h1 tabindex="-1">${esc(t('scrob.title'))}</h1><p class="q">${esc(t(taste.state.owner ? 'scrob.setup_address' : 'scrob.not_set_up'))}</p>${taste.state.owner ? `<p class="q">${esc(t('scrob.setup_host'))}</p>` : ''}<p class="meta">${button('plex', 'scrob.switch_plex', 'quiet')} ${button('jellyfin', 'scrob.switch_jellyfin', 'quiet')}</p>${status}`;
+      if (!p.configured) return `<h1 tabindex="-1">${esc(t('scrob.title'))}</h1><p class="q">${esc(t(taste.state.owner ? 'scrob.setup_address' : 'scrob.not_set_up'))}</p>${taste.state.owner ? `<p class="q">${esc(t('scrob.setup_host'))}</p>` : ''}<p class="meta">${button('plex', 'scrob.open_plex', 'quiet')} ${button('jellyfin', 'scrob.open_jellyfin', 'quiet')}</p>${status}`;
       return `<h1 tabindex="-1">${esc(t('scrob.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('scrob.reads'))}</p>${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
         <div class="acts${p.connected ? '' : ' one'}">${p.connected && !again ? button('now', 'scrob.check') : button('connect', again ? 'scrob.reconnect' : 'scrob.connect', 'main')}${p.connected ? button('disconnect', 'scrob.disconnect', 'quiet') : ''}</div>
-        <p class="meta">${button('plex', 'scrob.switch_plex', 'quiet')} ${button('jellyfin', 'scrob.switch_jellyfin', 'quiet')}</p>${status}`;
+        <p class="meta">${button('plex', 'scrob.open_plex', 'quiet')} ${button('jellyfin', 'scrob.open_jellyfin', 'quiet')}</p>${status}`;
     };
     const s = steps({root: document.getElementById('win'), fail: 'scrob.copy_failed', html: {start, help, earlier: taste.visit.earlierStep, ...linkSteps()},
       put: html => taste.window(`<div class="set">${html}</div>`, {label: t('scrob.title'), onclick: e => s.press(e), onclose: () => s.end()}),

@@ -266,19 +266,10 @@ func (s *Pages) checkJellyfin(ctx context.Context, who string, p model.Profile) 
 				info := codes.at[a].info
 				now.Jellyfin.Servers[a] = model.Server{Token: got[i].session.Token, User: got[i].session.User, ID: info.ID, Name: info.Name, Way: a}
 			}
-			now.Plex = signedOutPlex(now.Plex) // one media server at a time
-			now.Scrob = signedOutScrob(now.Scrob)
 		})
 		if !r.ok || !given {
 			return r
 		}
-		s.setPin(who, nil)
-		s.mu.Lock()
-		stop, stopScrob := s.at(who).stopReading, s.at(who).stopScrob
-		s.mu.Unlock()
-		stop()
-		stopScrob()
-		s.setScrobCodes(who, nil)
 		s.setLookedJellyfin(who, nil)
 		s.wantJellyfin(who)
 	}

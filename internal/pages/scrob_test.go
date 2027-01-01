@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"taste/internal/jellyfin"
 	"taste/internal/lang"
 	"taste/internal/media"
 	"taste/internal/model"
+	"taste/internal/plex"
 	"taste/internal/scrob"
 )
 
@@ -157,48 +157,43 @@ func TestScrobSignInRanOut(t *testing.T) {
 	}
 }
 
-// Three ways to know what someone watched, one at a time: signing in to one lets go of the others, and answers stay.
-func TestOneSourceAtATime(t *testing.T) {
+// Plex, Jellyfin and Scrob are all read beside each other: each one's watched and rated count, and p.Watched is what
+// they say joined.
+func TestAllThreeSourcesTogether(t *testing.T) {
 	b := setup(t)
 	b.loved("1")
+	b.plex.token = "SECRET-account"
 	b.edit(func(p *model.Profile) {
 		p.Plex = model.Plex{ClientID: "client", Token: "SECRET-account", Servers: map[string]model.Server{home: {Token: "SECRET-server", ID: "machine", Checked: noon}}}
 		p.Jellyfin = model.Jellyfin{ClientID: "device", Servers: map[string]model.Server{jfHome: {Token: "SECRET-jf", User: "USER-1", Checked: noon}}}
 	})
+	b.plex.shows = []plex.Show{{TMDB: "4", Name: "Show 04", Total: 10, Seen: episodes(1, 1, 6)}} // six episodes, and ten in all
+	b.jellyfin.mu.Lock()
+	b.jellyfin.shows = []media.Show{{TMDB: "4", Name: "Show 04", Total: 10, Seen: episodes(1, 1, 2)}} // fewer: it was watched elsewhere before
+	b.jellyfin.mu.Unlock()
 	b.scrob.mu.Lock()
 	b.scrob.session = scrob.Session{Access: "SECRET-scrob", Refresh: "SECRET-refresh", Until: noon.Add(24 * time.Hour)}
-	b.scrob.shows = []media.Show{{TMDB: "4", Name: "Show 04", Total: 2}}
+	b.scrob.shows = []media.Show{{TMDB: "777", Name: "Rare", Total: 1, Seen: episodes(1, 1, 1), Rating: called(10)}} // only Scrob knows it
 	b.scrob.mu.Unlock()
 	b.work()
 	b.ok(`{"do":"scrob-start"}`)
 	a := b.ok(`{"do":"scrob-check"}`)
-	if !a.State.Scrob.Connected || a.State.Plex.Connected || a.State.Jellyfin.Connected {
-		t.Errorf("Scrob %+v, Plex %+v, Jellyfin %+v", a.State.Scrob, a.State.Plex, a.State.Jellyfin)
+	if !a.State.Scrob.Connected || !a.State.Jellyfin.Connected || !a.State.Plex.Connected {
+		t.Fatalf("Scrob %+v, Jellyfin %+v, Plex %+v", a.State.Scrob, a.State.Jellyfin, a.State.Plex)
 	}
-	p := b.profile()
-	if p.Plex.Token != "" || p.Plex.Servers[home].Token != "" || p.Plex.ClientID != "client" {
-		t.Errorf("Plex after Scrob: %+v", p.Plex)
+	a = b.until("all three read", func(a answered) bool {
+		return a.State.Scrob.Checked != "" && a.State.Jellyfin.Checked != "" && a.State.Plex.Checked != ""
+	})
+	if s := a.State.Shows["4"]; s.Seen != 6 || s.Total != 10 {
+		t.Errorf("show 4: %+v", s)
 	}
-	if p.Jellyfin.Servers[jfHome].Token != "" || p.Jellyfin.ClientID != "device" {
-		t.Errorf("Jellyfin after Scrob: %+v", p.Jellyfin)
+	if s := a.State.Shows["777"]; s.Seen != 1 || a.State.Answers["777"].Answer != model.Loved {
+		t.Errorf("show 777: %+v, %+v", s, a.State.Answers["777"])
 	}
-	b.until("the reading", func(a answered) bool { return a.State.Scrob.Checked != "" })
-	if len(b.profile().Entries) != 1 {
-		t.Errorf("answers: %+v", b.profile().Entries)
-	}
-
-	// And Jellyfin again, which lets go of Scrob.
-	b.jellyfin.mu.Lock()
-	b.jellyfin.session = jellyfin.Session{Token: "SECRET-jf-2", User: "USER-1"}
-	b.jellyfin.shows = []media.Show{{TMDB: "4", Name: "Show 04", Total: 2}}
-	b.jellyfin.mu.Unlock()
-	b.ok(`{"do":"jellyfin-start"}`)
-	a = b.ok(`{"do":"jellyfin-check"}`)
-	if a.State.Scrob.Connected || !a.State.Jellyfin.Connected {
-		t.Errorf("Scrob %+v, Jellyfin %+v", a.State.Scrob, a.State.Jellyfin)
-	}
-	if p := b.profile().Scrob; p.Servers[scrobHome].Token != "" || p.Servers[scrobHome].Refresh != "" || p.Servers[scrobHome].Shows == nil {
-		t.Errorf("Scrob after Jellyfin: %+v", p)
+	// Letting go of one leaves the others.
+	a = b.ok(`{"do":"plex-disconnect"}`)
+	if a.State.Plex.Connected || !a.State.Jellyfin.Connected || !a.State.Scrob.Connected {
+		t.Errorf("after Plex disconnected: Plex %+v, Jellyfin %+v, Scrob %+v", a.State.Plex, a.State.Jellyfin, a.State.Scrob)
 	}
 }
 

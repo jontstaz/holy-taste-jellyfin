@@ -45,5 +45,5 @@
   "jellyfin.unread": "Jellyfin couldn't be read, so what you watched is missing here.",
   "jellyfin.unseen": "There is nothing here that you watched in Jellyfin.",
   "jellyfin.rated": "What you liked in Jellyfin counts already.",
-  "jellyfin.switch": "Use Plex instead", "jellyfin.switch_scrob": "Use Scrob instead"
+  "jellyfin.open_plex": "Open Plex", "jellyfin.open_scrob": "Open Scrob"
 }

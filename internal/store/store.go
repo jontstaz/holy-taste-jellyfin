@@ -263,6 +263,14 @@ func decode(raw []byte) (model.Profile, error) {
 	ready(&p.PlexSaid)
 	ready(&p.JellyfinSaid)
 	ready(&p.ScrobSaid)
+	for kind, m := range p.WatchedBy {
+		ready(&m)
+		if len(m) == 0 {
+			delete(p.WatchedBy, kind)
+		} else {
+			p.WatchedBy[kind] = m
+		}
+	}
 	for _, side := range model.Sides {
 		d := &p.On(side).Day
 		ready(&d.Skipped)

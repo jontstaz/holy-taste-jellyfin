@@ -91,8 +91,11 @@ type Keep struct {
 // Movies are kept more carefully, because one server may still have a film that was watched on another and deleted there.
 // What that one said last goes on counting, and nothing is taken back before a server that was read had something to say
 // about it.
+// What one kind of source says is kept in its own part of p.WatchedBy, and p.Watched is all of them joined: a title
+// watched on any of them is watched, with as many episodes as the most of them saw. So Plex, Jellyfin and Scrob can be
+// read beside each other, in any order.
 // said remembers the last rating these servers gave for a title, whether or not it became the answer. Only a rating that
-// differs from it is news. A title that the other kind of server answered is left alone.
+// differs from it is news. A title that another kind of source answered is left alone.
 func Apply(p *model.Profile, k Keep, said map[string]float64, src Source, read []Reading, now time.Time) {
 	zone, err := time.LoadLocation(p.Zone)
 	if err != nil {
@@ -150,25 +153,43 @@ func Apply(p *model.Profile, k Keep, said map[string]float64, src Source, read [
 			}
 		}
 	}
+	// mine is what this kind of source said last of each title, so that it can be joined with what the others said.
+	mine := p.WatchedBy[src.Prefix]
+	if mine == nil {
+		mine = map[string]model.Watched{}
+		if p.WatchedBy == nil {
+			p.WatchedBy = map[string]map[string]model.Watched{}
+		}
+		p.WatchedBy[src.Prefix] = mine
+	}
 	for _, f := range Merge(all) {
 		if !there[f.TMDB] {
 			continue
 		}
 		s := f.Finish()
 		s.Left = s.Left || blank || model.Kind(s.TMDB) == "movie" && !known[s.TMDB]
-		if w := watch.Sum(s.Total, s.Seen, zone); len(s.Seen) > 0 {
-			if old := p.Watched[s.TMDB]; s.Left { // nobody can tell which episodes were seen on the other one
-				w.Total, w.Seen, w.Binged = max(w.Total, old.Total), max(w.Seen, old.Seen), w.Binged || old.Binged
-				if old.Last.After(w.Last) {
-					w.Last = old.Last
+		w, seen := watch.Sum(s.Total, s.Seen, zone), len(s.Seen) > 0
+		switch {
+		case seen:
+			if s.Left { // nobody can tell which episodes were seen on the other one, or this profile was kept before kinds were
+				old, had := mine[s.TMDB]
+				if !had && len(p.WatchedBy) == 1 { // kept apart: what was watched stays
+					old = p.Watched[s.TMDB]
 				}
-				if old.Played.After(w.Played) {
-					w.Played = old.Played
-				}
+				w = joined(w, old)
 			}
-			p.Watched[s.TMDB] = w
-		} else if !s.Left {
-			delete(p.Watched, s.TMDB)
+			mine[s.TMDB] = w
+		case s.Left:
+			// Nobody can tell what it had: what this kind of source said last stands, and p.Watched with it.
+		default:
+			delete(mine, s.TMDB)
+		}
+		if seen || !s.Left {
+			if all, any := everyWatched(p.WatchedBy, s.TMDB); any {
+				p.Watched[s.TMDB] = all
+			} else {
+				delete(p.Watched, s.TMDB)
+			}
 		}
 		if s.Left && s.Rating == nil { // episodes may be rated there
 			continue
@@ -182,6 +203,31 @@ func Apply(p *model.Profile, k Keep, said map[string]float64, src Source, read [
 	for _, s := range servers {
 		*k.Unmatched += s.Unmatched
 	}
+}
+
+// joined is two records of one title put together: as many episodes as the most of them saw, and the latest day any of
+// them watched.
+func joined(a, b model.Watched) model.Watched {
+	a.Total, a.Seen, a.Binged = max(a.Total, b.Total), max(a.Seen, b.Seen), a.Binged || b.Binged
+	if b.Last.After(a.Last) {
+		a.Last = b.Last
+	}
+	if b.Played.After(a.Played) {
+		a.Played = b.Played
+	}
+	return a
+}
+
+// everyWatched puts together what each kind of source said last of one title. It says whether any of them has it.
+func everyWatched(by map[string]map[string]model.Watched, id string) (w model.Watched, any bool) {
+	for _, mine := range by {
+		other, ok := mine[id]
+		if !ok {
+			continue
+		}
+		w, any = joined(w, other), true
+	}
+	return w, any
 }
 
 // gone is a title that a server had and says nothing about now.
