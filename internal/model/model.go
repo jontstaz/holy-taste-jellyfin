@@ -92,7 +92,8 @@ type Account struct {
 // the English details, or they would change with the language.
 type Words struct{ Name, Overview string }
 
-// Entry is one person's answer to one show. From: "page", "plex", "plex_episodes", "import" or "first_visit".
+// Entry is one person's answer to one show. From: "page", "plex", "plex_episodes", "jellyfin", "jellyfin_episodes",
+// "import" or "first_visit".
 type Entry struct {
 	Answer Answer    `json:"answer"`
 	At     time.Time `json:"at"`
@@ -194,9 +195,10 @@ type Plex struct {
 	ServerID    string `json:"server_id,omitempty"`
 }
 
-// Server is one Plex server, as far as this person's sign-in goes.
+// Server is one media server, Plex or Jellyfin, as far as this person's sign-in goes.
 type Server struct {
 	Token     string    `json:"token"`
+	User      string    `json:"user,omitempty"` // Jellyfin: the id of this person's user there
 	ID        string    `json:"id"`             // empty until it answered once
 	Way       string    `json:"way"`            // the address the token may go to: the one in the setting, or the server's own secure one
 	Name      string    `json:"name,omitempty"` // only of one that Plex named, as is Ways: all of its own addresses
@@ -207,6 +209,15 @@ type Server struct {
 	Problem   string    `json:"problem"` // a plex.Problem
 	// Shows is what this person watched or rated there, by id. It counts on while the server is away. Nil when it was never written down.
 	Shows map[string]Rated `json:"shows"`
+}
+
+// Jellyfin is one person's own sign-in to their Jellyfin servers. Tokens never leave the program.
+type Jellyfin struct {
+	ClientID  string            `json:"client_id"`         // a device id, made once for a person
+	Servers   map[string]Server `json:"servers,omitempty"` // by the address in the setting
+	Checked   time.Time         `json:"checked"`           // when any of them was read last
+	Unmatched int               `json:"unmatched"`         // on all of them
+	Problem   string            `json:"problem"`           // a text key, empty when all is well
 }
 
 // Rated is the rating a show itself has on a server. 0 when it has none.
@@ -244,10 +255,13 @@ type Profile struct {
 	// PlexSaid is the last rating (0 to 10) Plex gave for a show, whether or not it became the answer.
 	// Only a rating that differs from it is news, so an answer cleared on the page stays cleared.
 	PlexSaid map[string]float64 `json:"plex_said"`
-	Plex     Plex               `json:"plex"`
-	Done     []string           `json:"done"` // the last 500 action ids
-	Undo     *Undo              `json:"undo"`
-	Notice   string             `json:"notice"` // a text key shown once
+	// JellyfinSaid is the same for Jellyfin.
+	JellyfinSaid map[string]float64 `json:"jellyfin_said"`
+	Plex         Plex               `json:"plex"`
+	Jellyfin     Jellyfin           `json:"jellyfin"`
+	Done         []string           `json:"done"` // the last 500 action ids
+	Undo         *Undo              `json:"undo"`
+	Notice       string             `json:"notice"` // a text key shown once
 }
 
 // On is what this person has on one side, "show" or "movie".
@@ -261,5 +275,5 @@ func (p *Profile) On(kind string) *Side {
 // New is an empty profile with every map ready.
 func New() Profile {
 	side := func() Side { return Side{Day: Day{Skipped: map[string]bool{}}} }
-	return Profile{Format: Format, Shows: side(), Movies: side(), Entries: map[string]Entry{}, Watched: map[string]Watched{}, Rests: map[string]Rest{}, Requested: map[string]string{}, PlexSaid: map[string]float64{}}
+	return Profile{Format: Format, Shows: side(), Movies: side(), Entries: map[string]Entry{}, Watched: map[string]Watched{}, Rests: map[string]Rest{}, Requested: map[string]string{}, PlexSaid: map[string]float64{}, JellyfinSaid: map[string]float64{}}
 }

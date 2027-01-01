@@ -5,15 +5,13 @@ import (
 	"crypto/tls"
 	"encoding/json"
 	"errors"
-	"fmt"
 	"io"
-	"log"
 	"net/http"
-	"net/url"
 	"strconv"
-	"strings"
 	"sync"
 	"time"
+
+	"taste/internal/media"
 )
 
 const (
@@ -25,29 +23,6 @@ const (
 // slots keeps it to 3 calls to one server at once, also when two readings overlap. By address.
 var slots sync.Map
 
-// client never follows a redirect, because that would carry the token to another address.
-var client = &http.Client{Transport: transport(), CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse }}
-
-var errBlocked = errors.New("HolyArrs let nothing through")
-
-// errNever is for an address HolyArrs lets no addon go to, whatever is allowed: its own computer's.
-var errNever = fmt.Errorf("%w, and never will", errBlocked)
-
-// transport goes out through HolyArrs, which tells an addon the way in HTTP_PROXY and HTTPS_PROXY. When it refuses, the
-// answer to an http call is its 403, and for https the way isn't opened at all.
-func transport() *http.Transport {
-	t := http.DefaultTransport.(*http.Transport).Clone()
-	t.OnProxyConnectResponse = func(_ context.Context, _ *url.URL, _ *http.Request, res *http.Response) error {
-		if res.StatusCode == 403 && res.Header.Get("X-HolyArrs-Refused") == "name points to a private or local address" {
-			return errNever
-		} else if res.StatusCode == 403 {
-			return errBlocked
-		}
-		return nil
-	}
-	return t
-}
-
 // line is one side of the conversation: plex.tv or the person's own server.
 type line struct {
 	base   string
@@ -56,25 +31,8 @@ type line struct {
 	server bool
 }
 
-// failed is one call that went wrong. why is for the log and holds no address, name or token.
-type failed struct {
-	problem Problem
-	status  int // 0 when no answer came
-	why     string
-	never   bool // allowing it in HolyArrs would change nothing
-}
-
-func (f failed) Error() string { return f.why }
-
 // tell writes down what went wrong and gives the caller the problem.
-func tell(err error) error {
-	var f failed
-	if !errors.As(err, &f) { // the caller stopped
-		return Away
-	}
-	log.Printf("plex: %s", f.why)
-	return f.problem
-}
+func tell(err error) error { return media.Tell("plex", err) }
 
 // get asks for one thing. page is the first item wanted, or -1 for an answer without pages.
 func (l line) get(ctx context.Context, path string, page int, into any) error {
@@ -93,11 +51,11 @@ func (l line) send(ctx context.Context, method, path string, page int, into any)
 			return ctx.Err()
 		}
 	}
-	fail := func(p Problem, status int, why string) failed {
+	fail := func(p media.Problem, status int, why string) media.Failed {
 		if p == Away && !l.server {
 			p = Service
 		}
-		return failed{problem: p, status: status, why: method + " " + path + ": " + why}
+		return media.Failed{Problem: p, Status: status, Why: method + " " + path + ": " + why}
 	}
 	cx, stop := context.WithTimeout(ctx, callTime)
 	defer stop()
@@ -115,15 +73,15 @@ func (l line) send(ctx context.Context, method, path string, page int, into any)
 		r.Header.Set(headerStart, strconv.Itoa(page))
 		r.Header.Set(headerSize, strconv.Itoa(pageSize))
 	}
-	res, err := client.Do(r)
+	res, err := media.Client.Do(r)
 	if err != nil {
 		var cert *tls.CertificateVerificationError
 		switch {
 		case errors.Is(ctx.Err(), context.Canceled):
 			return ctx.Err()
-		case l.server && errors.Is(err, errBlocked):
-			f := fail(l.blocked(r.URL.Hostname()), 0, errBlocked.Error())
-			f.never = errors.Is(err, errNever)
+		case l.server && errors.Is(err, media.ErrBlocked):
+			f := fail(media.BlockedHost(r.URL.Hostname()), 0, media.ErrBlocked.Error())
+			f.Never = errors.Is(err, media.ErrNever)
 			return f
 		case l.server && (errors.As(err, &cert) || errors.Is(err, http.ErrSchemeMismatch)):
 			return fail(HTTPS, 0, "https does not work there")
@@ -133,7 +91,7 @@ func (l line) send(ctx context.Context, method, path string, page int, into any)
 	defer res.Body.Close()
 	if res.StatusCode == 403 && l.server { // with nothing in it, it is HolyArrs' own answer
 		if some, _ := io.ReadAll(io.LimitReader(res.Body, 1)); len(some) == 0 {
-			return fail(l.blocked(r.URL.Hostname()), 0, errBlocked.Error())
+			return fail(media.BlockedHost(r.URL.Hostname()), 0, media.ErrBlocked.Error())
 		}
 	}
 	if res.StatusCode >= 300 {
@@ -172,15 +130,6 @@ func (l line) meaning(status int) Problem {
 		return SignIn
 	}
 	return Away
-}
-
-// blocked tells apart what the owner can allow in HolyArrs and what it never lets an addon reach: numbers and this computer.
-func (l line) blocked(host string) Problem {
-	last := host[strings.LastIndexByte(host, '.')+1:]
-	if _, err := strconv.ParseUint(last, 0, 64); err == nil || strings.Contains(host, ":") || last == "localhost" {
-		return Unusable
-	}
-	return Blocked
 }
 
 // all goes through every page of a list.

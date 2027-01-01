@@ -106,7 +106,7 @@ export async function wayOut({to, allowed = []}) {
   const at = name => { const host = name.includes(':') ? name : name + ':80'; h.asked.push(host); return h.allowed.includes(host) && to[host] ? new URL(to[host]) : null; };
   const srv = http.createServer((q, a) => {
     const u = at(q.headers.host), refuse = () => { a.socket.end(no(h.allowed.includes(h.asked.at(-1)))); }; if (!u) return refuse();
-    const {pathname, search} = new URL(q.url); http.request({host: u.hostname, port: u.port, path: pathname + search, method: q.method, headers: q.headers}, r => { a.writeHead(r.statusCode, r.headers); r.pipe(a); }).on('error', refuse).end();
+    const {pathname, search} = new URL(q.url); q.pipe(http.request({host: u.hostname, port: u.port, path: pathname + search, method: q.method, headers: q.headers}, r => { a.writeHead(r.statusCode, r.headers); r.pipe(a); }).on('error', refuse));
   });
   srv.on('connect', (q, s) => { const u = at(q.url); if (!u) return s.end(no(h.allowed.includes(q.url))); const o = net.connect(u.port, u.hostname, () => { s.write('HTTP/1.1 200 Connection established\r\n\r\n'); o.pipe(s); s.pipe(o); }); let open = false; o.on('connect', () => { open = true; }); o.on('error', () => s.end(open ? undefined : no(true))); s.on('error', () => o.destroy()); });
   await new Promise(r => srv.listen(0, '127.0.0.1', r));

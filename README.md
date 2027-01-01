@@ -45,17 +45,19 @@ It looks for titles people tend to like with the ones you love. It compares them
 
 **Needs:** HolyArrs **1.4.26 or newer**, on Linux or in Docker.
 
-With **Plex**, it reads what was watched and rated from one or several servers, and keeps up. **It never changes anything in Plex.** Without Plex, tap a few titles you loved to start.
+With **Plex** or **Jellyfin**, it reads what was watched and rated from one or several servers, and keeps up. **It never changes anything in Plex or Jellyfin.** Without either, tap a few titles you loved to start. One media server at a time: signing in to one lets go of the other, and your answers stay.
 
 In HolyArrs, open **Add-ons**, **Plugins**, find this addon in the list and press **Install**. Then on its card:
 
 1. **Can access** tab: under **Its pages**, switch on **In the sidebar**.
-2. Open the page from the menu, press **Connect Plex**, and type the short code at [plex.tv/link](https://plex.tv/link).
+2. Open the page from the menu and press **Connect Plex**, and type the short code at [plex.tv/link](https://plex.tv/link). With Jellyfin instead, see below.
 3. The page now shows the servers it found and one line to copy. Paste that on the addon's **Choices** tab, under **Also allow your own server**, and press **Save**. HolyArrs lets addons reach your own servers only when you say so.
 
 That's all. Only you do step 3, and only again if a server gets a new address: the page then shows the new line.
 
-**No Plex?** Skip steps 2 and 3. Connect later via **Plex is not connected** in **My shows** or **My movies**.
+**With Jellyfin instead?** Enter its address in the addon's **Settings**, by name, as HolyArrs reaches it: `http://jellyfin:8096`. A bare number such as `192.168.1.5` doesn't work in HolyArrs' addons; with several servers, commas between. Allow the same name and port on the **Choices** tab, under **Also allow your own server**: `jellyfin:8096`. Then press **Connect Jellyfin** and type the code it shows in Jellyfin: in its app or at its sign-in screen, choose **Quick Connect**. Quick Connect has to be on in Jellyfin, under **Dashboard**, **General**. A favorite in Jellyfin counts as loved.
+
+**No Plex or Jellyfin?** Skip steps 2 and 3. Connect later through the button about your media server in **My shows** or **My movies**.
 
 **Several servers?** All servers of your Plex account are in that one line, a seedbox too. Servers that others share with you are left out, unless you have none yourself. Your Plex key is never sent over the internet in the clear.
 
@@ -63,7 +65,7 @@ That's all. Only you do step 3, and only again if a server gets a new address: t
 
 ## Let others in
 
-At first, only the owner can open the page. On **Can access**, under **Its pages**, change **Only me** to **Everyone signed in**. Everyone gets their own taste, and can start by tapping titles they loved or connect their own Plex account. For that they only type the code, and get the servers you use, as far as they're shared with them.
+At first, only the owner can open the page. On **Can access**, under **Its pages**, change **Only me** to **Everyone signed in**. Everyone gets their own taste, and can start by tapping titles they loved or connect their own Plex account or Jellyfin user. For Plex they only type the code, and get the servers you use, as far as they're shared with them. For Jellyfin they use the address you entered in the settings.
 
 HolyArrs tells the addon who opened the page, so everyone gets their own at once, and nobody can see or change what someone else answered. Only whoever runs the server can: see [Privacy and data](#privacy-and-data).
 
@@ -75,15 +77,15 @@ Movies or Shows hidden from someone in HolyArrs are hidden here too. That needs 
 - **Skip sign-in on my local network:** when on, everyone at home shares one taste.
 - **4K, for the owner only:** when requesting, everyone can choose from the qualities the owner allows them in HolyArrs, with nothing to set up here. But HolyArrs treats the owner's clicks on an addon's page as the addon's own, so the owner doesn't see its built-in **4K** there. **More options in HolyArrs**, in the same window, leads to it.
 - **Shared Plex accounts:** Plex for non-owners was only tried with a pretend Plex so far, not a real shared account.
-- **Jellyfin and Emby:** not yet.
+- **Emby:** not yet.
 
 ## Privacy and data
 
 - **No AI, no statistics, no tracking.** What it learns stays on your server.
 - **Your notes** stay there too. Simple English ones, such as "too slow", already steer your picks. Others, such as "I can't stand this actor", are only kept for now. The idea is to let you connect your own AI agent one day, which could understand them. That isn't built yet, and it would be your choice.
-- **What it talks to:** your HolyArrs, your Plex, `plex.tv` for sign-in and to find your servers, `image.tmdb.org` for posters, and `datasets.imdbws.com` once a week for IMDb's ratings list. Titles are looked up at home, so IMDb never learns which they are.
-- **Accounts:** it asks HolyArrs which accounts there are. When one was removed or switched off, its Plex sign-in is deleted here, and its answers stay. That list has everyone's name, but no name is kept. HolyArrs shows this under **Can see requests**.
-- **Saved as plain files:** answers, notes and Plex sign-ins aren't encrypted, so whoever runs the server can read them. HolyArrs encrypts its own keys, but gives addons only an ordinary folder.
+- **What it talks to:** your HolyArrs, your Plex and `plex.tv` for sign-in and to find your servers, your Jellyfin, `image.tmdb.org` for posters, and `datasets.imdbws.com` once a week for IMDb's ratings list. Titles are looked up at home, so IMDb never learns which they are.
+- **Accounts:** it asks HolyArrs which accounts there are. When one was removed or switched off, its Plex and Jellyfin sign-ins are deleted here, and its answers stay. That list has everyone's name, but no name is kept. HolyArrs shows this under **Can see requests**.
+- **Saved as plain files:** answers, notes and media server sign-ins aren't encrypted, so whoever runs the server can read them. HolyArrs encrypts its own keys, but gives addons only an ordinary folder.
 - **Removing the addon deletes everything it saved, for everyone.** Stopping or updating keeps it.
 
 ## Languages
@@ -92,7 +94,7 @@ Available in **HolyArrs' 100 languages**. English and Polish were checked by som
 
 ## Questions and bugs
 
-Open an [issue](https://github.com/grandfso/holy-taste/issues). Leave out Plex tokens and anything private, issues are public.
+Open an [issue](https://github.com/grandfso/holy-taste/issues). Leave out Plex and Jellyfin tokens and anything private, issues are public.
 
 ## For developers
 

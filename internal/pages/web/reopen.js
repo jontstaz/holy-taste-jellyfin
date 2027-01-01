@@ -5,7 +5,7 @@
   const {esc, t} = taste, HOME = '/add-ons/taste/home', AWAY = 3600000, win = document.getElementById('win');
   const nap = ms => new Promise(r => setTimeout(r, ms));
   // Actions that change nothing the person did: when one gets lost, no click is lost with it. "requested" only notes what HolyArrs has already.
-  const LOOKS = ['state', 'place', 'search', 'plex-check', 'requested'];
+  const LOOKS = ['state', 'place', 'search', 'plex-check', 'jellyfin-check', 'requested'];
   const TABS = ['you', 'want', 'mine'];
   let leaving = false, unsaved = null, cover = null, stood = '', about = '', said = ''; // the message with Undo that is showing, and its show. unsaved: a note that got lost
 

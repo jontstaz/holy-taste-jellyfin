@@ -6,5 +6,6 @@
   "mine.watched.one": "You watched {seen} of {n} episode", "mine.watched.other": "You watched {seen} of {n} episodes", "mine.watched_it": "You watched it", "mine.binged": "You binged this", "mine.from_episodes": "From your episode ratings",
   "mine.never": "You said this isn't for you, so it's never suggested.", "mine.again": "Suggest it again", "mine.back": "This can be suggested again.",
   "mine.saved": "Saved", "mine.cleared": "Rating removed", "mine.retry": "Try again",
-  "mine.plex_ok": "Plex is up to date", "mine.plex_new": "Plex is not checked yet", "mine.plex_off": "Plex is not connected"
+  "mine.plex_ok": "Plex is up to date", "mine.plex_new": "Plex is not checked yet", "mine.plex_off": "Plex is not connected",
+  "mine.jellyfin_ok": "Jellyfin is up to date", "mine.jellyfin_new": "Jellyfin is not checked yet", "mine.jellyfin_off": "Jellyfin is not connected"
 }

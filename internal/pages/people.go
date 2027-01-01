@@ -23,13 +23,19 @@ type person struct {
 	sides  map[string]*memory
 	hidden []string // the sides HolyArrs hides from them, by its last word; never changed in place
 
-	pin         *plex.Pin
-	looked      map[string]string // what was wrong with each Plex address when a code was asked for; never changed in place
-	plexWanted  bool              // Plex is to be read as soon as possible
-	plexTried   time.Time         // when Plex was read last, or should have been
-	stopReading func()            // ends the reading that is under way, if any
-	unread      bool              // their profile couldn't be read, and the log says so already
-	reading     bool              // their Plex is being read, or is next in line
+	pin          *plex.Pin
+	codes        *codeSet          // Quick Connect codes that wait in Jellyfin servers, while someone types them there
+	lookedJ      map[string]string // what was wrong with each Jellyfin address when a code was asked for; never changed in place
+	jfWanted     bool              // Jellyfin is to be read as soon as possible
+	jfTried      time.Time         // when Jellyfin was read last, or should have been
+	stopJellyfin func()            // ends the reading of Jellyfin that is under way, if any
+	jfReading    bool              // their Jellyfin is being read, or is next in line
+	looked       map[string]string // what was wrong with each Plex address when a code was asked for; never changed in place
+	plexWanted   bool              // Plex is to be read as soon as possible
+	plexTried    time.Time         // when Plex was read last, or should have been
+	stopReading  func()            // ends the reading that is under way, if any
+	unread       bool              // their profile couldn't be read, and the log says so already
+	reading      bool              // their Plex is being read, or is next in line
 }
 
 // memory is what is kept about one side of one person.
@@ -46,7 +52,7 @@ type memory struct {
 func (s *Pages) at(who string) *person {
 	one := s.people[who]
 	if one == nil {
-		one = &person{sides: map[string]*memory{}, stopReading: func() {}}
+		one = &person{sides: map[string]*memory{}, stopReading: func() {}, stopJellyfin: func() {}}
 		s.people[who] = one
 	}
 	return one
@@ -169,8 +175,8 @@ func (s *Pages) active() []string {
 	return people
 }
 
-// whoLeft asks HolyArrs for the accounts there are, and notes who has a profile but no account any more. Their Plex sign-in
-// goes then. Their answers stay: an account that is only switched off isn't named either, and may come back. When HolyArrs
+// whoLeft asks HolyArrs for the accounts there are, and notes who has a profile but no account any more. Their Plex and
+// Jellyfin sign-ins go then. Their answers stay: an account that is only switched off isn't named either, and may come back. When HolyArrs
 // doesn't answer, what it said before stays.
 func (s *Pages) whoLeft(ctx context.Context) {
 	cx, stop := context.WithTimeout(ctx, 10*time.Second)
@@ -189,8 +195,9 @@ func (s *Pages) whoLeft(ctx context.Context) {
 	s.left = left
 	s.mu.Unlock()
 	for who := range maps.Clone(left) { // whoever opens the page meanwhile is taken out of it
-		if p, err := s.Store.Read(who); err == nil && p.Plex.Token != "" {
+		if p, err := s.Store.Read(who); err == nil && (p.Plex.Token != "" || jellyfinConnected(p.Jellyfin)) {
 			s.disconnect("", who)
+			s.disconnectJellyfin("", who)
 		}
 	}
 }

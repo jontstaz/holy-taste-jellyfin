@@ -17,6 +17,8 @@ import (
 
 	"taste/internal/hook"
 	"taste/internal/importer"
+	"taste/internal/jellyfin"
+	"taste/internal/media"
 	"taste/internal/model"
 	"taste/internal/plex"
 	"taste/internal/store"
@@ -339,6 +341,93 @@ func (f *fakePlex) Apply(p *model.Profile, read []plex.Reading, now time.Time) {
 	}
 }
 
+const jfHome = "http://jellyfin:8096"
+
+// fakeJellyfin is a Jellyfin server: one address unless it says more, a code that works, and what it read.
+type fakeJellyfin struct {
+	mu        sync.Mutex
+	addresses []string
+	session   jellyfin.Session // given once the code was typed
+	shows     []media.Show
+	err       error
+	reads     int
+	starts    int   // codes asked for
+	noCode    error // why there is none
+
+	look  func(ctx context.Context, address string) (jellyfin.Info, error) // what Check gives, else a good answer
+	check func()                                                           // runs while a code is being checked
+	read  func(ctx context.Context)                                        // runs while the server is being read
+	each  func(address string) ([]media.Show, error)                       // what a server says, else shows and err
+	eachK func(key jellyfin.Key) ([]media.Show, error)                     // the same, by the key it was read with
+	keys  []jellyfin.Key                                                   // what the servers were read with
+	apply func(p *model.Profile)                                           // what a reading changes besides
+}
+
+func (f *fakeJellyfin) Servers() []string {
+	if f.addresses == nil {
+		return []string{jfHome}
+	}
+	return f.addresses
+}
+
+func (f *fakeJellyfin) Check(ctx context.Context, _ jellyfin.Identity, address string) (jellyfin.Info, error) {
+	if f.look != nil {
+		return f.look(ctx, address)
+	}
+	return jellyfin.Info{ID: "server-id", Name: "Home"}, nil
+}
+
+func (f *fakeJellyfin) StartLink(context.Context, jellyfin.Identity, string) (jellyfin.Code, error) {
+	f.mu.Lock()
+	defer f.mu.Unlock()
+	f.starts++
+	return jellyfin.Code{Code: "QK7QF", Secret: "SECRET-secret", Until: noon.Add(10 * time.Minute)}, f.noCode
+}
+
+func (f *fakeJellyfin) CheckLink(context.Context, jellyfin.Identity, string, jellyfin.Code) (jellyfin.Session, error) {
+	if f.check != nil {
+		f.check()
+	}
+	f.mu.Lock()
+	defer f.mu.Unlock()
+	return f.session, nil
+}
+
+func (f *fakeJellyfin) Read(ctx context.Context, _ jellyfin.Identity, keys []jellyfin.Key) (out []media.Reading) {
+	if f.read != nil {
+		f.read(ctx)
+	}
+	f.mu.Lock()
+	defer f.mu.Unlock()
+	f.reads++
+	f.keys = append(f.keys, keys...)
+	for _, k := range keys {
+		r := media.Reading{Address: k.Address, Shows: f.shows, Err: f.err}
+		if f.each != nil {
+			r.Shows, r.Err = f.each(k.Address)
+		}
+		if f.eachK != nil {
+			r.Shows, r.Err = f.eachK(k)
+		}
+		out = append(out, r)
+	}
+	return out
+}
+
+// Apply is the real one, but a show's Total alone says that all of it was watched.
+func (f *fakeJellyfin) Apply(p *model.Profile, read []media.Reading, now time.Time) {
+	if jellyfin.Apply(p, read, now); f.apply != nil {
+		f.apply(p)
+	}
+	for _, r := range read {
+		for _, s := range r.Shows {
+			if s.Total > 0 {
+				p.Watched[s.TMDB] = model.Watched{Total: s.Total, Seen: s.Total, Last: now}
+			}
+		}
+	}
+}
+
 type fakeEarlier struct {
 	w    *importer.Waiting
 	done int
@@ -382,15 +471,16 @@ var ownersShows = seat{store.Owner, "show"}
 
 type bench struct {
 	*Pages
-	t     *testing.T
-	dir   string
-	shows *fakeShows
-	plex  *fakePlex
-	early *fakeEarlier
-	rates *fakeRatings
-	mu    sync.Mutex
-	at    time.Time
-	n     atomic.Int32
+	t        *testing.T
+	dir      string
+	shows    *fakeShows
+	plex     *fakePlex
+	jellyfin *fakeJellyfin
+	early    *fakeEarlier
+	rates    *fakeRatings
+	mu       sync.Mutex
+	at       time.Time
+	n        atomic.Int32
 
 	gate   sync.Mutex // while a test holds it, a day stays under construction
 	builds atomic.Int32
@@ -398,7 +488,7 @@ type bench struct {
 
 // setup makes shows 1 to 60 and movies m1 to m60. Number n has n+20 and n+21 as similar ones.
 func setup(t *testing.T) *bench {
-	b := &bench{t: t, at: noon, plex: &fakePlex{}, early: &fakeEarlier{}, rates: &fakeRatings{all: map[string]float64{}, known: map[string]float64{}},
+	b := &bench{t: t, at: noon, plex: &fakePlex{}, jellyfin: &fakeJellyfin{}, early: &fakeEarlier{}, rates: &fakeRatings{all: map[string]float64{}, known: map[string]float64{}},
 		dir:   t.TempDir(),
 		shows: &fakeShows{full: map[string]model.Show{}, kept: map[string]model.Show{}, owned: map[string]bool{}, parts: model.Sides}}
 	for _, kind := range model.Sides {
@@ -420,7 +510,7 @@ func (b *bench) start() {
 	if err != nil {
 		b.t.Fatal(err)
 	}
-	b.Pages = New(Parts{Store: st, Shows: b.shows, Plex: b.plex, Earlier: b.early, Ratings: b.rates, Data: b.dir, Images: "http://127.0.0.1:1"})
+	b.Pages = New(Parts{Store: st, Shows: b.shows, Plex: b.plex, Jellyfin: b.jellyfin, Earlier: b.early, Ratings: b.rates, Data: b.dir, Images: "http://127.0.0.1:1"})
 	b.Pages.note, b.Pages.now, b.tick = simpleNote, b.clock, 5*time.Millisecond
 	b.Pages.pick = func(p model.Profile, side string, known map[string]model.Show, candidates []model.Show) ([]model.Card, []model.Row) {
 		b.gate.Lock()

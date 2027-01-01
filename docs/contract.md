@@ -8,7 +8,7 @@ Read this before writing code. The Go signatures live in the package files, the 
 
 | Go (`internal/model`) | Page | |
 |---|---|---|
-| `model.ID(kind, number)` | | `ID("movie", "603")` is `m603`. Only `internal/holyarrs`, `internal/plex` and `internal/importer` make ids |
+| `model.ID(kind, number)` | | `ID("movie", "603")` is `m603`. Only `internal/holyarrs`, `internal/plex`, `internal/jellyfin` and `internal/importer` make ids |
 | `model.Kind(id)` | `taste.kind(id)` | `movie` or `show`, HolyArrs' own words |
 | `model.Number(id)` | `taste.number(id)` | what HolyArrs and TMDB call it: for every call to HolyArrs and every link into it |
 | `model.IsID(id)` | | whether it is one at all. Check it before an id from outside is saved or gets into an address |
@@ -31,14 +31,14 @@ With each file of the page it asks for, HolyArrs says who opened that page, from
 - `owner` is also true on HolyArrs' address for requests only, where the owner has no more rights than a member. What the addon keeps for the owner, setting up Plex and the earlier ratings, gives no rights in HolyArrs.
 - **It needs no permission of its own.** HolyArrs says it to addons with `requests.users.read`. A permission covers those below it with the same verb, so `requests.read` is enough. The README tells the owner that accounts are read, and HolyArrs shows it under Can access.
 - **`hidden`** names the parts this person may not see. HolyArrs up to 1.4.26 never says it. For them that side isn't there: `sidesOf(who)` leaves it out, no picks are made for it, an action for it is refused with `line.search_off`, and no title of it is in a state, also not as a reason. What they did there stays saved and still counts for their taste, so a pick may have no reason to show. It is kept in memory only: `looking` notes it with every file they ask for.
-- An account that is gone in HolyArrs isn't in `active()` any more. The addon asks for the accounts when it starts and every half hour (`whoLeft`), and whoever opens the page is there again at once. Their Plex sign-in is deleted. Their file stays, because an account that is only switched off isn't in HolyArrs' list either. HolyArrs never gives an account's number to someone else.
+- An account that is gone in HolyArrs isn't in `active()` any more. The addon asks for the accounts when it starts and every half hour (`whoLeft`), and whoever opens the page is there again at once. Their Plex and Jellyfin sign-ins are deleted. Their file stays, because an account that is only switched off isn't in HolyArrs' list either. HolyArrs never gives an account's number to someone else.
 
 ## Saved data
 
 `profiles/<who>.json` in the data folder is one `model.Profile`, `<who>.json.bak` the one before the last change. Only `internal/store` touches them.
 
 - `format` is 2. A version that writes profiles in another way takes the next number, converts what it finds, and keeps the old file first.
-- `Forget` is for taking a Plex key out: it goes from the copy before too. Never take a key out with `Change`.
+- `Forget` is for taking a media server key out: it goes from the copy before too. Never take a key out with `Change`.
 - `shows`, `movies`: `day`, `next` (what to watch next), `place`, `met` (the first visit to that side is over, see "The first visit"). `side`: looked at last, empty counts as `show`. `opened`: the last visit, written at most once a day.
 - `undo` is one for both sides. Its title says on which it was.
 - **A new field needs no new format** when its zero value means "not yet". Never give an old name a new meaning.
@@ -48,7 +48,7 @@ With each file of the page it asks for, HolyArrs says who opened that page, from
 
 Each side has its own (`internal/pages/first.go`, `web/first.js`).
 
-- **`first`** in the state: show it. It is true until something on that side was answered or `met` is set. What was only watched doesn't end it. While its posters are up, the place says `first` as its tab, and then ratings that come in from Plex don't end it either.
+- **`first`** in the state: show it. It is true until something on that side was answered or `met` is set. What was only watched doesn't end it. While its posters are up, the place says `first` as its tab, and then ratings that come in from a media server don't end it either.
 - **`met`** in the profile: it is over. Set by the taps (`first`), by leaving the posters without a tap, and when a day was made on that side. After that `first` is only true for someone who has opened the list again.
 - **`offer`** in the state: offer that list again (`taste.pickAgain()`). True when the side has fewer than three answers and its day has no picks, as soon as nearly all details of the best candidates are there, so that none are to be expected, or making one was tried for a minute. With one to four picks it is true once the cards are through, because tomorrow would bring the same ones: then the page promises nothing for tomorrow. Leaving the list again without a tap keeps the day there is.
 - With fewer than three answers the well-known titles of that list are candidates too, after all others (`candidates` in `days.go`).
@@ -85,10 +85,13 @@ A long list to choose from is one more thing to do. So with more than five title
 | `errands.go` | the lists HolyArrs is asked for, and fetching details ahead |
 | `named.go` | the servers that Plex names when the setting is empty |
 | `plexing.go` | everything else about Plex. It is read for up to 8 people side by side, and never twice at once for the same one |
+| `jellyfining.go` | everything else about Jellyfin: its codes, its reading, its state. Read the same way `plexing.go` reads Plex |
 | `ratings.go`, `names.go`, `language.go`, `images.go` | ratings from IMDb, names in the page's language, the page's language, pictures |
 | `parts.go` | the interfaces to the other packages |
 
 `active()` gives those who opened the page in the last 14 days, the last one first. Every loop in `Work` goes through it, or through `seats()`, which is every switched-on side of each of them that isn't hidden from them. What goes wrong with one person is logged without a name, and the loop goes on to the next. Never call the store while holding `mu`: a change in the store may take it.
+
+Plex and Jellyfin share what a media server reading is and how it changes a profile: `internal/media` has `Show`, `Reading`, `Problem`, `Apply`, and `Title`, which joins a title on two servers. `internal/plex` and `internal/jellyfin` each sign in and read their own.
 
 In `web`, the scripts of the views wait in `taste.start(() => {...})` until the first state is there. `main.js` calls `taste.begin()` then, which runs them in the order of `index.html`. `core.js`, `words.js`, `ui.js` and `reopen.js` run at once, because "That didn't work" and "Carry on" may be needed before.
 
@@ -142,6 +145,10 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 | `plex-check` | | looks whether the code was typed; the page asks every 3 seconds |
 | `plex-now` | | reads Plex now, in the background |
 | `plex-disconnect` | | forgets the sign-in, every key and what is kept about each server, but for the titles this account had watched or rated there: the first reading of the next account takes back those it finds there unwatched. They never reach the page. Answers and watched titles stay |
+| `jellyfin-start` | | asks for a code at each address in the setting that answers as Jellyfin; `state.jellyfin.servers[i].code`. Without a code, no server answered, and `state.jellyfin.servers` says why |
+| `jellyfin-check` | | looks whether the code was typed in Jellyfin; the page asks every 3 seconds |
+| `jellyfin-now` | | reads Jellyfin now, in the background |
+| `jellyfin-disconnect` | | as `plex-disconnect`, for Jellyfin: forgets the sign-in and every token, and keeps the titles each server had, for the next account's first reading. Answers and watched titles stay. Signing in to one media server also lets go of the other the same way |
 
 ## State
 
@@ -158,7 +165,7 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 | a card | `id`, `kind`: `pick` `how` `what`, `why`: `loved` `liked` `binged`, `because`: ids. A question about something that Plex took back keeps its place, comes as a `pick` without a reason, and the queue passes over it |
 | a row | `items`: cards, `key`: the text with its name, `show`: the show that name speaks of, if any. `title` only in a day saved before there were languages: the finished name |
 | `shows` | by id: `id kind name year seasons minutes overview poster backdrop library seen total binged imdb raters`. `imdb`: the rating there from 1 to 10, `raters`: how many people gave one. `minutes`: a movie's length, 0 when it isn't known. Both ratings are 0 until they are known, and they can come at any time. Every id used anywhere in the state is in here |
-| `answers` | by id: `answer from note understood`. `from`: `page` `plex` `plex_episodes` `import` `first_visit`. `understood`: themes as they stand in the note, and text keys such as `note.less.slow` |
+| `answers` | by id: `answer from note understood`. `from`: `page` `plex` `plex_episodes` `jellyfin` `jellyfin_episodes` `import` `first_visit`. `understood`: themes as they stand in the note, and text keys such as `note.less.slow` |
 | `want` | ids in the order to show: in the library first, then the best match first |
 | `next` | what to watch next, up to four cards in the order to show, see "What to watch next". None with five titles or fewer on the list. A card here has the `kind` `best`, `same`, `change` or `waiting`, and `since`: when its title came on the list |
 | `requested` | by id: `all`, `future` or season numbers such as `1,2,4`. Up to version 0.2.0 English words, such as `seasons 1 and 2`; `taste.requested` reads both |
@@ -168,12 +175,19 @@ Never load anything else from the page. `test/page/calls.mjs` counts: opening Fo
 | `undo`, `place` | whether there is something to undo, on either side; where the page was: `tab filter words open scroll rails taps focus said about`. `tab` can also be `first`; there `taps` holds the tapped shows, `filter` how many well-known ones are on screen (on the tab `want` it is `whole` while the whole list is open, until the first visit of the next day) and `words` what is typed into the search. While someone taps it is saved only 4 seconds after the first change that isn't saved yet, or with a click that leads away. `focus`: where the keyboard was, as a selector. `said`, `about`: the message with Undo that was showing and its show, only right after the page opened itself anew |
 | `plex` | `configured connected code problem unmatched checked servers allow`. `allow`: only when Plex named the servers, and only for the owner: the names of all of them, as one line for HolyArrs. `configured` is always true for the owner. `problem` is a text key that says in one line what is wrong, without names. `checked`: when any server was read last. Never a token |
 | one of `plex.servers` | `name` (name and port, from the setting, in its order; or what its owner calls it, by name), `problem` (nothing, or a `plex.Problem`: the page has `plex.is.<problem>` and `plex.fix.<problem>` for it), `allow` (the name and port HolyArrs has to allow for that; empty when Plex named it), `checked`. Not connected: `problem` is what the last `plex-start` found |
+| `jellyfin` | `configured connected problem unmatched checked servers allow`. For Jellyfin what `plex` is for Plex: `configured` is whether an address is in the setting. One of `jellyfin.servers`: `name` and `allow` (name and port, from the setting), `problem` (nothing, or a `jellyfin.Problem`: the page has `jellyfin.is.<problem>` and `jellyfin.fix.<problem>` for it), `checked`, and `code` while a Quick Connect code waits in that server to be typed. Never a token |
 | `popular` | only while `first` or `offer`: watched shows first (at most 24), then up to 144 well-known ones |
 | `import` | nothing, also for everyone but the owner, or `rated`, `skipped`, `items` (`id name answer`), `left` (names that could not be found) |
 
 **Plex, for everyone but the owner:** servers their account can't use are left out, `allow` is always empty, and whatever only the owner can repair is the problem `ask` (`plex.is.ask`, `plex.fix.ask`). The one line for all of them can be `plex.problem.ask` then, or `plex.problem.no_access` when no server is left. Nothing on their page says how to set Plex up, only to ask the owner.
 
+**Jellyfin, for everyone but the owner:** `allow` is always empty, and what only the owner can repair (`blocked`, `quick`, `unusable`, `other`, `https`) is the problem `ask`. `signin` and `away` are theirs to see as they are: signing in again is theirs. When an address is in the setting but none answers, their page only says to ask the owner. Only the owner is told where to enter the address.
+
+**One media server at a time.** A person is signed in to Plex or to Jellyfin. Signing in to the other lets go of the first the way `disconnect` does: its keys go, and only what each server had watched or rated stays, for the next account's first reading. Answers stay. Reading is only ever of the kind they are signed in to.
+
 **Where the servers come from** (`named.go`): the setting, and if it is empty Plex itself, after the code. An address in the setting wins, and then Plex isn't asked for others. Of the servers plex.tv names, the owner gets their own, or if they have none those shared with them. Everyone else gets those the owner uses, as far as their account may; before the owner has any, `configured` is false for them. Such a server is kept under `plex:<machine id>`, so it loses nothing when its address changes or when it was in the setting before. One that plex.tv leaves out is `gone`: nobody sees it, its key goes, and its titles count on as if it were away. So a title that was watched there and is unmarked elsewhere stays watched, until the person disconnects. The same goes for one Plex named before there was an address in the setting. Any of its https addresses that answers as this very server will do. `blocked`: one of them isn't allowed yet. `lost`: all are, and it never answered at any. Once it did, it is `away`. The page has its own step for both, `last()` in `plex.js`, shown right after the code and whenever the Plex window or the first visit opens until it is done. HolyArrs starts the program anew when the owner saves the line, and then it reads Plex by itself.
+
+**Jellyfin** (`jellyfining.go`) has no service that names its servers: they are the addresses in its setting and nothing else, one entry per address, kept under the address, each with the person's own token and Jellyfin user (`user`). A server keeps up to 3 calls at once, as for Plex. Its reading (one kind of item a page, with `ProviderIds`) holds every movie, series and episode the person may see: a show's Total is its episodes without the specials, watched episodes come with their date and length, and what Jellyfin says the person thought of a title becomes its rating the way Plex's stars do. Jellyfin has no stars: a favorite counts as 10 (loved), a like as 8 (liked), a dislike as 4 (didn't like), and a rating of its own when there is one. Quick Connect has to be on in Jellyfin (`Dashboard`, `General`): a server that answers 401 to a code says `quick`, and `jellyfin.fix.quick` tells the owner where to turn it on. The code is typed in Jellyfin's app or at its sign-in screen, so nothing secret ever travels through the page: the page only shows the code the program asked for, as with `plex.tv`.
 
 ## Ratings from IMDb
 

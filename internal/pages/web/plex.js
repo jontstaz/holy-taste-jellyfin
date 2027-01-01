@@ -22,7 +22,7 @@ taste.start(() => {
    * act: what each button does. It gets alive(), which turns false as soon as another button is pressed or end() is called, and the button.
    * Every step has an h1, and one element with data-say for messages. bad: the message is about trouble.
    */
-  const steps = ({root, html, act, put}) => {
+  const steps = ({root, html, act, put, fail = 'plex.copy_failed'}) => {
     let now = '', turn = 0, rest = 0, busy = false;
     const calm = () => { rest = Date.now() + 350; }; // so a double click can't press something on the next step
     const begin = () => { const mine = ++turn; return () => mine === turn; };
@@ -32,7 +32,7 @@ taste.start(() => {
       if (!start) ((h && root.querySelector(`[data-h="${h}"]`)) || root.querySelector('h1')).focus({preventScroll: true});
     };
     const press = async e => {
-      const c = e.target.closest('[data-copy]'); if (c) { say(''); return copy(c) || say(t('plex.copy_failed'), true); }
+      const c = e.target.closest('[data-copy]'); if (c) { say(''); return copy(c) || say(t(fail), true); }
       const b = e.target.closest('[data-h]'), h = b?.dataset.h; if (!h || busy || Date.now() < rest) return;
       if (h === 'connect') say(t('plex.looking')); // it can take some seconds until a server has answered, or hasn't
       calm(); busy = true; try { await act[h](begin(), b); } finally { busy = false; }
@@ -98,7 +98,7 @@ taste.start(() => {
       out: () => `${h1('plex.out')}<p class="q">${esc(t('plex.out_about'))}</p><div class="acts">${button('connect', 'plex.again', 'main')}${back}</div>${status}`,
     };
   };
-  taste.visit = {look, nap, button, status, steps, link, linkSteps, shut};
+  taste.visit = {look, nap, button, status, steps, link, linkSteps, shut, copier, copy};
 
   const checked = when => { const d = new Date(when || 0); return d.getFullYear() < 2000 ? t('plex.never') : t('plex.checked', {when: taste.when(d)}); };
   const facts = () => `<dl>${['seen', 'ratings', 'notes'].map(k => `<div><dt>${esc(t('plex.' + k))}</dt><dd>${esc(t(`plex.${k}_is`))}</dd></div>`).join('')}</dl>`;
@@ -110,7 +110,8 @@ taste.start(() => {
     const start = () => {
       const p = P(), n = p.unmatched, again = p.problem === SIGNIN || servers().some(s => s.problem === 'signin'), about = [checked(p.checked), n ? taste.tn('plex.unknown', n) : ''].filter(Boolean).join(' ');
       return `<h1 tabindex="-1">${esc(t('plex.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('plex.reads'))}</p>${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
-        <div class="acts${p.connected ? '' : ' one'}">${p.connected && !again ? button('now', 'plex.check') : button('connect', again ? 'plex.reconnect' : 'plex.connect', 'main')}${p.connected ? button('disconnect', 'plex.disconnect', 'quiet') : ''}</div>${status}`;
+        <div class="acts${p.connected ? '' : ' one'}">${p.connected && !again ? button('now', 'plex.check') : button('connect', again ? 'plex.reconnect' : 'plex.connect', 'main')}${p.connected ? button('disconnect', 'plex.disconnect', 'quiet') : ''}</div>
+        <p class="meta">${button('jellyfin', 'plex.switch', 'quiet')}</p>${status}`;
     };
     const s = steps({root: document.getElementById('win'), html: {start, help, earlier: taste.visit.earlierStep, ...linkSteps()},
       put: html => taste.window(`<div class="set">${html}</div>`, {label: t('plex.title'), onclick: e => s.press(e), onclose: () => s.end()}),
@@ -121,6 +122,7 @@ taste.start(() => {
         help: (alive, b) => { which = +b.dataset.n; if (shut() && ['blocked', 'lost'].includes(servers()[which].problem)) connect(alive); else s.go('help'); },
         now: alive => { check(alive); },
         disconnect: async alive => { const r = await taste.send({do: 'plex-disconnect'}); if (!alive()) return; if (r.ok) home(t('plex.disconnected')); else s.say(r.say, true); },
+        jellyfin: () => { s.end(); taste.jellyfinWindow(); },
       }});
     /** The first step again, with an answer to what was pressed, or else what is wrong with Plex. */
     const home = (text = '') => { const p = !text && P().problem; s.go('start', p ? t(p) : text, !!p); };

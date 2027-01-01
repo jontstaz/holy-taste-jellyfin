@@ -252,6 +252,15 @@ func (s *Pages) do(ctx context.Context, op string, a action) reply {
 		return yes
 	case "plex-disconnect":
 		return s.disconnect(op, a.Who)
+	case "jellyfin-start":
+		return s.startJellyfin(ctx, a.Who, p)
+	case "jellyfin-check":
+		return s.checkJellyfin(ctx, a.Who, p)
+	case "jellyfin-now":
+		s.wantJellyfin(a.Who)
+		return yes
+	case "jellyfin-disconnect":
+		return s.disconnectJellyfin(op, a.Who)
 	}
 	return bad
 }

@@ -57,9 +57,13 @@ func (s *Pages) hello(ctx context.Context, at seat, p model.Profile, a action) r
 	again := m.built == m.asked && now.Sub(m.tried) > time.Minute // a try that found nothing isn't repeated at once
 	newDay := again && (visit && open || empty(p.On(at.side).Day))
 	plexToo := visit && now.Sub(one.plexTried) > 5*time.Minute && p.Plex.Token != "" && p.Plex.Problem != "plex.problem.signin"
+	jellyfinToo := visit && now.Sub(one.jfTried) > 5*time.Minute && jellyfinConnected(p.Jellyfin) && p.Jellyfin.Problem != "jellyfin.problem.signin"
 	s.mu.Unlock()
 	if plexToo {
 		s.wantPlex(at.who)
+	}
+	if jellyfinToo {
+		s.wantJellyfin(at.who)
 	}
 	wake(s.errand)
 	cx, stop := context.WithTimeout(ctx, min(s.patience, 2*time.Second)) // what the page may wait for in all

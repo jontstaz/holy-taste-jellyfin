@@ -50,12 +50,12 @@ await Promise.all([
 
   test('several servers: each with its name and state, and what to do about one', async () => {
     const v = await open({connected: true, checked: '2026-12-27T20:00:00Z', problem: 'plex.problem.some', servers: [srv('plex:32400'), srv('box.example.com:13400', 'secure', {allow: SECURE}), srv('new:1', '', {checked: ''}), srv('off:1', 'away', {checked: '2026-12-26T20:00:00Z'})]}, {on: {'plex-now': (a, h) => { setTimeout(() => { Object.assign(h.state.plex, {checked: '2026-12-27T21:00:00Z', problem: ''}); h.state.plex.servers = h.state.plex.servers.map(s => srv(s.name)); }, 300); return {}; }}});
-    assert.deepEqual((await v.ev(rows)).map(r => r.slice(0, 2)), [['plex:32400', 'Up to date'], ['box.example.com:13400', 'Needs one more name'], ['new:1', 'Not checked yet'], ['off:1', "Can't be reached"]]); assert.deepEqual(await v.ev(what), [1, 3]); assert.deepEqual((await v.ev(buttons)).slice(-2), ['Check now', 'Disconnect']);
+    assert.deepEqual((await v.ev(rows)).map(r => r.slice(0, 2)), [['plex:32400', 'Up to date'], ['box.example.com:13400', 'Needs one more name'], ['new:1', 'Not checked yet'], ['off:1', "Can't be reached"]]); assert.deepEqual(await v.ev(what), [1, 3]); assert.deepEqual((await v.ev(buttons)).slice(-3, -1), ['Check now', 'Disconnect']);
     await v.press('[data-h=help][data-n="3"]'); await v.until(`${text}.includes('off:1 can')`); assert.match(await v.ev(text), /Last checked/); await v.press('[data-h=back]');
     await v.press('[data-h=help][data-n="1"]'); await v.until(`${text}.includes("isn't sent in the clear")`); assert.match(await v.ev(text), /box\.example\.com:13400 is on the internet/); assert.ok((await v.ev(text)).includes(SECURE)); assert.equal((await copy(v, '[data-copy]')).text, SECURE);
     await v.press('[data-h=now]'); await v.until(`${text}.includes('Up to date')&&!!document.querySelector('#win .list')`); assert.deepEqual(await v.ev(what), []); v.end(); }),
 
-  test('one server lost its sign-in: connect again is there', async () => { const v = await open({connected: true, problem: 'plex.problem.some', servers: [srv('plex:32400'), srv('box:1', 'signin')]}); assert.deepEqual((await v.ev(buttons)).slice(-2), ['Connect again', 'Disconnect']); await v.press('[data-h=help][data-n="1"]'); await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); v.end(); }),
+  test('one server lost its sign-in: connect again is there', async () => { const v = await open({connected: true, problem: 'plex.problem.some', servers: [srv('plex:32400'), srv('box:1', 'signin')]}); assert.deepEqual((await v.ev(buttons)).slice(-3, -1), ['Connect again', 'Disconnect']); await v.press('[data-h=help][data-n="1"]'); await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); v.end(); }),
 
   // Nobody types an address: Plex names the servers, and HolyArrs has to let the program through.
   test('Plex names the servers: one line to copy, and the page goes on by itself', async () => {
@@ -116,7 +116,7 @@ await Promise.all([
     let v = await ask({plex: {configured: false}}); await v.press('[data-h=connect]'); await v.until(`${text}.includes('set up here yet')`); assert.match(await v.ev(text), /Ask the owner of this server/); assert.doesNotMatch(await v.ev(text), setup); assert.equal(await v.ev(shown('ol')), false); assert.equal(v.did('plex-start').length, 0); v.end();
     v = await ask({plex: {}, on: {'plex-start': (a, h) => { h.state.plex.servers = [srv('tv.home:32400', 'ask', {allow: ''}), srv('box:1', 'away', {allow: ''})]; return {}; }}}); await v.press('[data-h=connect]'); await v.until('document.querySelectorAll("#win .send").length===2'); let says = await v.ev(text);
     assert.match(says, /tv\.home:32400 can't be read yet\. Ask the owner/); assert.match(says, /box:1 can't be reached right now/); assert.doesNotMatch(says, setup); assert.equal(await v.ev(shown('[data-copy]')), false); v.end();
-    v = await ask({plex: {connected: true, problem: 'plex.problem.no_access', servers: []}}); says = await v.ev(text); assert.match(says, /no access to Plex here\. Ask the owner/); assert.doesNotMatch(says, setup); assert.deepEqual((await v.ev(buttons)).slice(-2), ['Check now', 'Disconnect']); v.end(); }),
+    v = await ask({plex: {connected: true, problem: 'plex.problem.no_access', servers: []}}); says = await v.ev(text); assert.match(says, /no access to Plex here\. Ask the owner/); assert.doesNotMatch(says, setup); assert.deepEqual((await v.ev(buttons)).slice(-3, -1), ['Check now', 'Disconnect']); v.end(); }),
 
   test('connects without a reload, asks every 3 seconds, and leaves the picks alone', async () => {
     let n = 0; const times = [], v = await open({}, {on: {'plex-check': (a, h) => { times.push(Date.now()); if (++n === 2) { Object.assign(h.state.plex, {code: '', connected: true, checked: ''}); h.state.day.fresh = true; } return {}; }}});
@@ -135,7 +135,7 @@ await Promise.all([
     const v = await open({}, {on: {'plex-check': (a, h) => { h.state.plex.code = ''; return {}; }}}); await v.press('[data-h=connect]'); await v.until(`${text}.includes('ran out')`); await nap(3400); assert.equal(v.did('plex-check').length, 1); await v.press('[data-h=connect]'); await v.until(`${code}==='K7QF'`); assert.equal(v.did('plex-start').length, 2); v.end(); }),
 
   test('an expired sign-in: connect again, and the old connection is not taken for the new one', async () => {
-    const v = await open({connected: true, problem: 'plex.problem.signin'}, {on: {'plex-check': (a, h) => { h.state.plex.code = ''; return {}; }}}); assert.match(await v.ev(text), /no longer accepts/); assert.deepEqual((await v.ev(buttons)).slice(-2), ['Connect again', 'Disconnect']);
+    const v = await open({connected: true, problem: 'plex.problem.signin'}, {on: {'plex-check': (a, h) => { h.state.plex.code = ''; return {}; }}}); assert.match(await v.ev(text), /no longer accepts/); assert.deepEqual((await v.ev(buttons)).slice(-3, -1), ['Connect again', 'Disconnect']);
     await v.press('[data-h=connect]'); await v.until(`${text}.includes('ran out')`); v.end(); }),
 
   // The program keeps the sign-in as soon as the code was typed, and then finds out that the account can't use the server.
@@ -157,7 +157,7 @@ await Promise.all([
     const v = await open({connected: true, checked: '2026-12-27T20:00:00Z', servers: [srv('plex:32400')]}, {on: {'plex-now': (a, h) => { setTimeout(() => { h.state.plex.problem = 'plex.problem.away'; h.state.plex.servers = [srv('plex:32400', 'away')]; }, 300); return {}; }}}), where = 'JSON.stringify([...document.querySelectorAll("#win h1,#win dl,#win li,#win li b,#win .btn")].map(e=>{const r=e.getBoundingClientRect();return [r.x,r.y,r.width,r.height]}))', before = await v.ev(where);
     await v.press('[data-h=now]'); await v.until(`${text}.includes("can't be reached")`); assert.equal(await v.ev(where), before); assert.deepEqual(await v.ev(what), [0]); v.end(); }),
 
-  test('Plex is away: says so and keeps working', async () => { const v = await open({connected: true, problem: 'plex.problem.away'}); assert.match(await v.ev(text), /can't be reached/); assert.deepEqual((await v.ev(buttons)).slice(-2), ['Check now', 'Disconnect']); await v.press('[data-h=disconnect]'); await v.until(`${text}.includes('Disconnected. Your answers stay.')`); v.end(); }),
+  test('Plex is away: says so and keeps working', async () => { const v = await open({connected: true, problem: 'plex.problem.away'}); assert.match(await v.ev(text), /can't be reached/); assert.deepEqual((await v.ev(buttons)).slice(-3, -1), ['Check now', 'Disconnect']); await v.press('[data-h=disconnect]'); await v.until(`${text}.includes('Disconnected. Your answers stay.')`); v.end(); }),
 
   test('earlier ratings from the window', async () => {
     const id = ids.find(i => !old.answers[i]), v = await open({connected: true}, {state: {import: {rated: 1, skipped: 0, items: [{id, name: '<i>Odd</i>', answer: 'loved'}], left: []}}}); await v.press('[data-h=look]'); assert.deepEqual(await v.ev('[...document.querySelectorAll("#win li")].map(l=>l.innerText.split(/\\s*\\n\\s*/))'), [['<i>Odd</i>', 'You loved it']]);

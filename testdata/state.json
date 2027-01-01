@@ -1333,6 +1333,15 @@
   ],
   "allow": ""
  },
+ "jellyfin": {
+  "configured": false,
+  "connected": false,
+  "problem": "",
+  "unmatched": 0,
+  "checked": "",
+  "servers": [],
+  "allow": ""
+ },
  "import": null,
  "turn": 1766865600000000
 }

@@ -93,6 +93,7 @@ export async function fake({state, movies = state?.side === 'movie' ? state : ex
     search: a => ({found: Object.values(S().shows).filter(s => (s.kind ?? 'show') === side && s.name.toLowerCase().includes(a.words.toLowerCase())).map(s => s.id)}),
     first: a => { for (const i of a.loved) act.answer({id: i, answer: 'loved'}); S().first = false; return {}; }, 'import-add': () => { for (const i of S().import.items) S().answers[i.id] = {answer: i.answer, from: 'import', note: '', understood: []}; S().import = null; return {}; },
     'plex-start': () => { S().plex.code = 'K7QF'; return {}; }, 'plex-check': () => { Object.assign(S().plex, {code: '', connected: true}); S().day.fresh = true; return {}; }, 'plex-now': () => ({}), 'plex-disconnect': () => { S().plex.connected = false; return {}; },
+    'jellyfin-start': () => { for (const s of S().jellyfin.servers) s.code = 'QK7QF'; return {}; }, 'jellyfin-check': () => { for (const s of S().jellyfin.servers) delete s.code; Object.assign(S().jellyfin, {connected: true, checked: '2026-12-27T20:00:00Z'}); S().day.fresh = true; return {}; }, 'jellyfin-now': () => ({}), 'jellyfin-disconnect': () => { Object.assign(S().jellyfin, {connected: false, checked: ''}); return {}; },
   };
   const program = {async file(p) {
     if (!p.startsWith('a/')) h.files.push(p);

@@ -216,17 +216,23 @@ var token = regexp.MustCompile(`"((?:server_)?token)"\s*:\s*"(?:[^"\\]|\\.)*"?`)
 
 // withoutTokens empties the Plex tokens in a damaged file, which nobody could sign out of. The rest is kept for a repair.
 func withoutTokens(raw []byte) []byte {
-	var all, plex map[string]json.RawMessage
-	if json.Unmarshal(raw, &all) != nil || json.Unmarshal(all["plex"], &plex) != nil {
+	var all map[string]json.RawMessage
+	if json.Unmarshal(raw, &all) != nil {
 		return token.ReplaceAll(raw, []byte(`"$1":""`))
 	}
-	for _, k := range []string{"token", "server_token"} {
-		if _, ok := plex[k]; ok {
-			plex[k] = json.RawMessage(`""`)
+	for _, kind := range []string{"plex", "jellyfin"} {
+		var one map[string]json.RawMessage
+		if json.Unmarshal(all[kind], &one) != nil {
+			continue
 		}
+		for _, k := range []string{"token", "server_token"} {
+			if _, ok := one[k]; ok {
+				one[k] = json.RawMessage(`""`)
+			}
+		}
+		delete(one, "servers")           // each holds a token, and the server tells the rest again
+		all[kind], _ = json.Marshal(one) // it was just read, so it can be written
 	}
-	delete(plex, "servers")             // each holds a token, and Plex tells the rest again
-	all["plex"], _ = json.Marshal(plex) // it was just read, so it can be written
 	raw, _ = json.Marshal(all)
 	return raw
 }
@@ -255,6 +261,7 @@ func decode(raw []byte) (model.Profile, error) {
 	ready(&p.Rests)
 	ready(&p.Requested)
 	ready(&p.PlexSaid)
+	ready(&p.JellyfinSaid)
 	for _, side := range model.Sides {
 		d := &p.On(side).Day
 		ready(&d.Skipped)
