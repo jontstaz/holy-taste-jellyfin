@@ -62,6 +62,9 @@
     "plex.fix.away": ["plugins.ownerHosts"],
     "jellyfin.allow": ["frame.nav.plugins", "plugins.tabPlugins", "plugins.info.choices", "plugins.ownerHosts", "plugins.accessSave"],
     "jellyfin.setup_host": ["plugins.info.choices", "plugins.ownerHosts"],
-    "jellyfin.fix.away": ["plugins.ownerHosts"]
+    "jellyfin.fix.away": ["plugins.ownerHosts"],
+    "scrob.allow": ["frame.nav.plugins", "plugins.tabPlugins", "plugins.info.choices", "plugins.ownerHosts", "plugins.accessSave"],
+    "scrob.setup_host": ["plugins.info.choices", "plugins.ownerHosts"],
+    "scrob.fix.away": ["plugins.ownerHosts"]
   }
 }

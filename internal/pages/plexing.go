@@ -273,6 +273,7 @@ func (s *Pages) checkPlex(ctx context.Context, who string, p model.Profile) repl
 			now.Plex.Servers[a] = x
 		}
 		now.Jellyfin = signedOutJellyfin(now.Jellyfin) // one media server at a time
+		now.Scrob = signedOutScrob(now.Scrob)
 	})
 	if !r.ok || !given {
 		return r
@@ -280,9 +281,11 @@ func (s *Pages) checkPlex(ctx context.Context, who string, p model.Profile) repl
 	s.setLooked(who, nil)
 	s.setCodes(who, nil)
 	s.mu.Lock()
-	stopJellyfin := s.at(who).stopJellyfin
+	stopJellyfin, stopScrob := s.at(who).stopJellyfin, s.at(who).stopScrob
 	s.mu.Unlock()
 	stopJellyfin()
+	stopScrob()
+	s.setScrobCodes(who, nil)
 	if p, err = s.Store.Read(who); err == nil {
 		// What is wrong is good to know right away. Who only didn't answer in this short time is asked again below.
 		servers, why := s.openServers(cx, who, p)

@@ -30,6 +30,12 @@ type person struct {
 	jfTried      time.Time         // when Jellyfin was read last, or should have been
 	stopJellyfin func()            // ends the reading of Jellyfin that is under way, if any
 	jfReading    bool              // their Jellyfin is being read, or is next in line
+	scrobCodes   *scrobCodeSet     // codes that wait in Scrob instances, while someone approves them
+	lookedS      map[string]string // what was wrong with each Scrob address when a code was asked for; never changed in place
+	scrobWanted  bool              // Scrob is to be read as soon as possible
+	scrobTried   time.Time         // when Scrob was read last, or should have been
+	stopScrob    func()            // ends the reading of Scrob that is under way, if any
+	scrobReading bool              // their Scrob is being read, or is next in line
 	looked       map[string]string // what was wrong with each Plex address when a code was asked for; never changed in place
 	plexWanted   bool              // Plex is to be read as soon as possible
 	plexTried    time.Time         // when Plex was read last, or should have been
@@ -52,7 +58,7 @@ type memory struct {
 func (s *Pages) at(who string) *person {
 	one := s.people[who]
 	if one == nil {
-		one = &person{sides: map[string]*memory{}, stopReading: func() {}, stopJellyfin: func() {}}
+		one = &person{sides: map[string]*memory{}, stopReading: func() {}, stopJellyfin: func() {}, stopScrob: func() {}}
 		s.people[who] = one
 	}
 	return one
@@ -195,9 +201,10 @@ func (s *Pages) whoLeft(ctx context.Context) {
 	s.left = left
 	s.mu.Unlock()
 	for who := range maps.Clone(left) { // whoever opens the page meanwhile is taken out of it
-		if p, err := s.Store.Read(who); err == nil && (p.Plex.Token != "" || jellyfinConnected(p.Jellyfin)) {
+		if p, err := s.Store.Read(who); err == nil && (p.Plex.Token != "" || jellyfinConnected(p.Jellyfin) || scrobConnected(p.Scrob)) {
 			s.disconnect("", who)
 			s.disconnectJellyfin("", who)
+			s.disconnectScrob("", who)
 		}
 	}
 }

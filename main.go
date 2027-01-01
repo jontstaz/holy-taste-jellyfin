@@ -41,6 +41,7 @@ func main() {
 		Shows:    h,
 		Plex:     pages.NewPlex(cmp.Or(os.Getenv("TASTE_PLEXTV_BASE"), "https://plex.tv"), os.Getenv("HOLYARRS_PLUGIN_SETTING_PLEX_URL")),
 		Jellyfin: pages.NewJellyfin(os.Getenv("HOLYARRS_PLUGIN_SETTING_JELLYFIN_URL")),
+		Scrob:    pages.NewScrob(os.Getenv("HOLYARRS_PLUGIN_SETTING_SCROB_URL")),
 		Earlier:  pages.EarlierIn{Dir: data, Finder: h},
 		Ratings:  imdb.New(data, cmp.Or(os.Getenv("TASTE_IMDB_BASE"), "https://datasets.imdbws.com")),
 		Data:     data,

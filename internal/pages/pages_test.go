@@ -1374,7 +1374,7 @@ func TestStateLooksLikeTheExample(t *testing.T) {
 		return nil
 	}
 	same("state", want, got)
-	for _, k := range []string{"day", "place", "plex", "jellyfin"} {
+	for _, k := range []string{"day", "place", "plex", "jellyfin", "scrob"} {
 		same(k, want[k], got[k])
 	}
 	for _, k := range []string{"shows", "answers"} {

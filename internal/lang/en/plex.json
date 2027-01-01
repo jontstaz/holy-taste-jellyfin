@@ -47,5 +47,5 @@
   "plex.setup_host": "On its Choices tab, under \"Also allow your own server\", add the same name and port, such as plex:32400.",
   "plex.code_title": "Type this code at plex.tv/link", "plex.code_about": "This page can't open plex.tv for you. It moves on by itself once Plex says yes.",
   "plex.out": "That code ran out", "plex.out_about": "A code only works for a short time.", "plex.again": "Get a new code",
-  "plex.switch": "Use Jellyfin instead"
+  "plex.switch": "Use Jellyfin instead", "plex.switch_scrob": "Use Scrob instead"
 }

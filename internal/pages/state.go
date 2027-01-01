@@ -39,6 +39,7 @@ type state struct {
 	Place     model.Place       `json:"place"`
 	Plex      plexState         `json:"plex"`
 	Jellyfin  jellyfinState     `json:"jellyfin"`
+	Scrob     scrobState        `json:"scrob"`
 	Popular   any               `json:"popular,omitempty"` // a list while First or Offer, else nothing
 	Import    *importer.Waiting `json:"import"`
 	Turn      int64             `json:"turn"` // grows with each state, so that the page can tell when one arrives too late
@@ -115,7 +116,7 @@ func (s *Pages) state(p model.Profile, at seat, building bool) state {
 	s.mu.Lock()
 	owned, popular := s.owned, s.popular[at.side]
 	also := slices.Concat(s.on(at).found, s.on(at).touched)
-	tried, reading := !s.on(at).tried.IsZero(), s.at(at.who).plexWanted || s.at(at.who).reading || s.at(at.who).jfWanted || s.at(at.who).jfReading
+	tried, reading := !s.on(at).tried.IsZero(), s.at(at.who).plexWanted || s.at(at.who).reading || s.at(at.who).jfWanted || s.at(at.who).jfReading || s.at(at.who).scrobWanted || s.at(at.who).scrobReading
 	s.mu.Unlock()
 	here, sides, hidden := func(id string) bool { return model.Kind(id) == at.side }, s.sidesOf(at.who), s.hidden(at.who)
 
@@ -123,7 +124,7 @@ func (s *Pages) state(p model.Profile, at seat, building bool) state {
 	out := state{Today: queue.Today(s.now(), p.Zone), Building: building, Who: at.who, Owner: at.who == store.Owner, Side: at.side, Sides: sides, First: s.first(p, at.side), Offer: !building && s.offer(p, at.side, tried),
 		Shows: map[string]show{}, Answers: map[string]answer{}, Requested: map[string]string{}, Undo: p.Undo != nil, Place: p.On(at.side).Place, Import: waiting, Turn: turn,
 		Day:  day{Cards: list(slices.Clone(d.Cards)), Rows: []model.Row{}, Cur: min(max(d.Cur, 0), len(d.Cards)), Skipped: list(slices.Sorted(maps.Keys(d.Skipped))), Fresh: d.Fresh && !building, Date: d.Date},
-		Plex: s.plexState(p, at.who), Jellyfin: s.jellyfinState(p, at.who)}
+		Plex: s.plexState(p, at.who), Jellyfin: s.jellyfinState(p, at.who), Scrob: s.scrobState(p, at.who)}
 	out.Place.Rails = list(out.Place.Rails)
 	out.Place.Taps = list(out.Place.Taps)
 	out.Later = !out.First && len(s.nameless(p, s.onPage(p, at))) > 0 // the posters of a first visit keep the names they came up with

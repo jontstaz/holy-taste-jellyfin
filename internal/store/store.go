@@ -220,7 +220,7 @@ func withoutTokens(raw []byte) []byte {
 	if json.Unmarshal(raw, &all) != nil {
 		return token.ReplaceAll(raw, []byte(`"$1":""`))
 	}
-	for _, kind := range []string{"plex", "jellyfin"} {
+	for _, kind := range []string{"plex", "jellyfin", "scrob"} {
 		var one map[string]json.RawMessage
 		if json.Unmarshal(all[kind], &one) != nil {
 			continue
@@ -262,6 +262,7 @@ func decode(raw []byte) (model.Profile, error) {
 	ready(&p.Requested)
 	ready(&p.PlexSaid)
 	ready(&p.JellyfinSaid)
+	ready(&p.ScrobSaid)
 	for _, side := range model.Sides {
 		d := &p.On(side).Day
 		ready(&d.Skipped)

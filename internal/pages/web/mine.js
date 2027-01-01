@@ -52,11 +52,12 @@ taste.start(() => {
       const id = e.dataset.mine, r = rating(id), mine = own.contains(e) && s.mine.includes(id), small = e.querySelector('small');
       put(small, mine ? t('mine.is.' + (r || 'unrated')) : taste.stateWord(id)); small.classList.toggle('new', mine && !r);
     }
-    // What waits for the person comes first, then what is wrong, then how things are. The media server is Jellyfin when
-    // they are signed in there, else Plex.
-    const p = s.plex, j = s.jellyfin, on = j.connected ? j : p.connected ? p : j.configured ? j : p, kind = on === j ? 'jellyfin' : 'plex', look = s.import ? 'import.waiting' : on.problem;
+    // What waits for the person comes first, then what is wrong, then how things are. The media server is the one they
+    // are signed in to, else the first one set up, else Plex.
+    const p = s.plex, j = s.jellyfin, c = s.scrob, of = {plex: p, jellyfin: j, scrob: c},
+      kind = c.connected ? 'scrob' : j.connected ? 'jellyfin' : p.connected ? 'plex' : c.configured ? 'scrob' : j.configured ? 'jellyfin' : 'plex', on = of[kind], look = s.import ? 'import.waiting' : on.problem;
     put(sync, t(look || (!on.connected ? `mine.${kind}_off` : on.checked ? `mine.${kind}_ok` : `mine.${kind}_new`))); sync.title = look ? sync.textContent : '';
-    sync.style.visibility = s.owner || p.configured || j.configured ? '' : 'hidden'; // only the owner can set a media server up
+    sync.style.visibility = s.owner || p.configured || j.configured || c.configured ? '' : 'hidden'; // only the owner can set a media server up
     sync.classList.toggle('look', !!look); sync.classList.toggle('off', !look && !(on.connected && on.checked));
   };
   const choose = (filter, words) => { here.filter = Object.hasOwn(GROUPS, filter) ? filter : 'all'; here.words = find.value = words; };
@@ -76,7 +77,8 @@ taste.start(() => {
   for (const e of ['pointerdown', 'keydown', 'wheel']) addEventListener(e, () => { back = null; }, {passive: true, capture: true});
   find.addEventListener('input', () => { const w = find.value.trim(); if (w === here.words) return; here.words = w; build(); taste.moved(); });
   find.addEventListener('keydown', e => { if (e.key === 'Enter' && here.words && asked !== here.words) search(); });
-  sync.addEventListener('click', () => { const s = taste.state; if (s.jellyfin.connected || !s.plex.connected && s.jellyfin.configured) taste.jellyfinWindow(); else taste.plexWindow(); });
+  sync.addEventListener('click', () => { const s = taste.state, c = s.scrob, j = s.jellyfin, p = s.plex;
+    if (c.connected || !j.connected && !p.connected && c.configured) taste.scrobWindow(); else if (j.connected || !p.connected && j.configured) taste.jellyfinWindow(); else taste.plexWindow(); });
   box.addEventListener('click', e => {
     const f = e.target.closest('[data-f]')?.dataset.f, id = e.target.closest('[data-mine]')?.dataset.mine;
     if (f && (here.words || f !== here.filter)) { choose(f, ''); build(); taste.moved(); }
@@ -89,7 +91,7 @@ taste.start(() => {
     const s = taste.state.shows[id], entry = () => taste.state.answers[id], note = () => entry()?.note ?? '', said = {rate: '', note: ''};
     // now: the rating as shown. text: the note as typed. kept: the note as last sent. busy: saves on their way.
     let now = rating(id), text = note(), kept = text, busy = 0, last = Promise.resolve();
-    const never = now === 'not_for_me', fromEpisodes = f => f === 'plex_episodes' || f === 'jellyfin_episodes', episodes = now && fromEpisodes(entry().from);
+    const never = now === 'not_for_me', fromEpisodes = f => f === 'plex_episodes' || f === 'jellyfin_episodes' || f === 'scrob_episodes', episodes = now && fromEpisodes(entry().from);
     const facts = [taste.seasons(s), s.seen ? taste.kind(id) === 'movie' ? t('mine.watched_it') : tn('mine.watched', s.total, {seen: s.seen}) : '', s.binged ? t('mine.binged') : ''].filter(Boolean).join(' · ');
     const why = never && !text ? '' : `<div class="note"><label for="why">${esc(t('note.why'))}</label><textarea id="why" maxlength="1000" placeholder="${esc(t('note.example'))}">${esc(text)}</textarea></div>`;
     taste.window(`${taste.picture(s, 'w1280', 'bg')}<div class="body mine"><h1>${taste.name(s)}</h1><p class="meta">${esc(facts)} ${taste.imdb(id)}</p>${taste.more(id)}${never ? '<p class="q"></p><div class="acts one"><button type="button" class="btn" data-never></button></div>'

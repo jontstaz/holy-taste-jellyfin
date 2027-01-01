@@ -58,12 +58,13 @@ func (p Problem) Error() string { return string(p) }
 // the text keys for what went wrong there.
 type Source struct {
 	From, Episodes string // the From of answers from a title itself, and from its episodes
-	Prefix         string // "plex" or "jellyfin"
+	Prefix         string // "plex", "jellyfin" or "scrob"
 }
 
 var (
 	Plex     = Source{From: "plex", Episodes: "plex_episodes", Prefix: "plex"}
 	Jellyfin = Source{From: "jellyfin", Episodes: "jellyfin_episodes", Prefix: "jellyfin"}
+	Scrob    = Source{From: "scrob", Episodes: "scrob_episodes", Prefix: "scrob"}
 )
 
 // isOther says whether from is the From of an answer that another kind of media server made.

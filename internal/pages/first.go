@@ -28,7 +28,7 @@ func (s *Pages) first(p model.Profile, side string) bool {
 
 // fromServer says whether an answer came in from a media server, Plex or Jellyfin.
 func fromServer(from string) bool {
-	return slices.Contains([]string{"plex", "plex_episodes", "jellyfin", "jellyfin_episodes"}, from)
+	return slices.Contains([]string{"plex", "plex_episodes", "jellyfin", "jellyfin_episodes", "scrob", "scrob_episodes"}, from)
 }
 
 // offer says whether the page offers the list of the first visit again, because a side has too little to go on. With fewer

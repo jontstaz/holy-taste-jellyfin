@@ -21,6 +21,7 @@ import (
 	"taste/internal/media"
 	"taste/internal/model"
 	"taste/internal/plex"
+	"taste/internal/scrob"
 	"taste/internal/store"
 )
 
@@ -428,6 +429,106 @@ func (f *fakeJellyfin) Apply(p *model.Profile, read []media.Reading, now time.Ti
 	}
 }
 
+const scrobHome = "http://scrob:7330"
+
+// fakeScrob is a Scrob instance: one address unless it says more, a code that works, and what it read.
+type fakeScrob struct {
+	mu        sync.Mutex
+	addresses []string
+	session   scrob.Session // given once the code was approved
+	shows     []media.Show
+	err       error
+	reads     int
+	starts    int // codes asked for
+	refreshes int
+	noCode    error // why there is none
+
+	look    func(ctx context.Context, address string) error    // what Check gives, else all is well
+	check   func()                                             // runs while a code is being checked
+	read    func(ctx context.Context)                          // runs while the server is being read
+	each    func(address string) ([]media.Show, error)         // what a server says, else shows and err
+	eachK   func(key scrob.Key) ([]media.Show, error)          // the same, by the key it was read with
+	refresh func(address, token string) (scrob.Session, error) // what Refresh gives, else a new pair
+	keys    []scrob.Key                                        // what the servers were read with
+	apply   func(p *model.Profile)                             // what a reading changes besides
+}
+
+func (f *fakeScrob) Servers() []string {
+	if f.addresses == nil {
+		return []string{scrobHome}
+	}
+	return f.addresses
+}
+
+func (f *fakeScrob) Check(ctx context.Context, _ scrob.Identity, address string) error {
+	if f.look != nil {
+		return f.look(ctx, address)
+	}
+	return nil
+}
+
+func (f *fakeScrob) StartLink(context.Context, scrob.Identity, string) (scrob.Code, error) {
+	f.mu.Lock()
+	defer f.mu.Unlock()
+	f.starts++
+	return scrob.Code{Device: "SECRET-device", User: "ABCD-EFGH", Link: "http://scrob:7330/link?code=ABCD-EFGH", Interval: 5 * time.Second, Until: noon.Add(15 * time.Minute)}, f.noCode
+}
+
+func (f *fakeScrob) CheckLink(context.Context, scrob.Identity, string, scrob.Code) (scrob.Session, error) {
+	if f.check != nil {
+		f.check()
+	}
+	f.mu.Lock()
+	defer f.mu.Unlock()
+	return f.session, nil
+}
+
+func (f *fakeScrob) Refresh(_ context.Context, _ scrob.Identity, address, token string) (scrob.Session, error) {
+	f.mu.Lock()
+	f.refreshes++
+	refresh := f.refresh
+	f.mu.Unlock()
+	if refresh != nil {
+		return refresh(address, token)
+	}
+	return scrob.Session{Access: "SECRET-access-2", Refresh: "SECRET-refresh-2", Until: noon.Add(24 * time.Hour)}, nil
+}
+
+func (f *fakeScrob) Read(ctx context.Context, _ scrob.Identity, keys []scrob.Key) (out []media.Reading) {
+	if f.read != nil {
+		f.read(ctx)
+	}
+	f.mu.Lock()
+	defer f.mu.Unlock()
+	f.reads++
+	f.keys = append(f.keys, keys...)
+	for _, k := range keys {
+		r := media.Reading{Address: k.Address, Shows: f.shows, Err: f.err}
+		if f.each != nil {
+			r.Shows, r.Err = f.each(k.Address)
+		}
+		if f.eachK != nil {
+			r.Shows, r.Err = f.eachK(k)
+		}
+		out = append(out, r)
+	}
+	return out
+}
+
+// Apply is the real one, but a show's Total alone says that all of it was watched.
+func (f *fakeScrob) Apply(p *model.Profile, read []media.Reading, now time.Time) {
+	if scrob.Apply(p, read, now); f.apply != nil {
+		f.apply(p)
+	}
+	for _, r := range read {
+		for _, s := range r.Shows {
+			if s.Total > 0 {
+				p.Watched[s.TMDB] = model.Watched{Total: s.Total, Seen: s.Total, Last: now}
+			}
+		}
+	}
+}
+
 type fakeEarlier struct {
 	w    *importer.Waiting
 	done int
@@ -476,6 +577,7 @@ type bench struct {
 	shows    *fakeShows
 	plex     *fakePlex
 	jellyfin *fakeJellyfin
+	scrob    *fakeScrob
 	early    *fakeEarlier
 	rates    *fakeRatings
 	mu       sync.Mutex
@@ -488,7 +590,7 @@ type bench struct {
 
 // setup makes shows 1 to 60 and movies m1 to m60. Number n has n+20 and n+21 as similar ones.
 func setup(t *testing.T) *bench {
-	b := &bench{t: t, at: noon, plex: &fakePlex{}, jellyfin: &fakeJellyfin{}, early: &fakeEarlier{}, rates: &fakeRatings{all: map[string]float64{}, known: map[string]float64{}},
+	b := &bench{t: t, at: noon, plex: &fakePlex{}, jellyfin: &fakeJellyfin{}, scrob: &fakeScrob{}, early: &fakeEarlier{}, rates: &fakeRatings{all: map[string]float64{}, known: map[string]float64{}},
 		dir:   t.TempDir(),
 		shows: &fakeShows{full: map[string]model.Show{}, kept: map[string]model.Show{}, owned: map[string]bool{}, parts: model.Sides}}
 	for _, kind := range model.Sides {
@@ -510,7 +612,7 @@ func (b *bench) start() {
 	if err != nil {
 		b.t.Fatal(err)
 	}
-	b.Pages = New(Parts{Store: st, Shows: b.shows, Plex: b.plex, Jellyfin: b.jellyfin, Earlier: b.early, Ratings: b.rates, Data: b.dir, Images: "http://127.0.0.1:1"})
+	b.Pages = New(Parts{Store: st, Shows: b.shows, Plex: b.plex, Jellyfin: b.jellyfin, Scrob: b.scrob, Earlier: b.early, Ratings: b.rates, Data: b.dir, Images: "http://127.0.0.1:1"})
 	b.Pages.note, b.Pages.now, b.tick = simpleNote, b.clock, 5*time.Millisecond
 	b.Pages.pick = func(p model.Profile, side string, known map[string]model.Show, candidates []model.Show) ([]model.Card, []model.Row) {
 		b.gate.Lock()

@@ -1,7 +1,7 @@
 'use strict';
 // The first visit to a side, and the list of earlier ratings, which the Plex window shows too.
 taste.start(() => {
-  const {esc, t, tn, ts, visit} = taste, {button, status, look, nap} = visit, P = () => taste.state.plex, J = () => taste.state.jellyfin, FEW = 3, ORDER = ['loved', 'liked', 'disliked', 'dropped', 'not_for_me'];
+  const {esc, t, tn, ts, visit} = taste, {button, status, look, nap} = visit, P = () => taste.state.plex, J = () => taste.state.jellyfin, K = () => taste.state.scrob, FEW = 3, ORDER = ['loved', 'liked', 'disliked', 'dropped', 'not_for_me'];
   const h1 = key => `<h1 tabindex="-1">${esc(ts(key))}</h1>`;
 
   /** The offer to look at earlier ratings, or nothing when none wait. */
@@ -32,16 +32,16 @@ taste.start(() => {
   /** Someone else can't set a media server up, so without one configured nothing about it is offered. */
   const canPlex = () => taste.state.owner || P().configured;
   /** The media server this person is signed in to, or nothing. */
-  const conn = () => P().connected ? P() : J().connected ? J() : null;
+  const conn = () => P().connected ? P() : J().connected ? J() : K().connected ? K() : null;
   /** The kind of media server they use, which the texts about it begin with: "plex" or "jellyfin". */
-  const kind = () => J().connected ? 'jellyfin' : 'plex';
+  const kind = () => K().connected ? 'scrob' : J().connected ? 'jellyfin' : 'plex';
   /** A text about the media server they use, such as "first.rated": Jellyfin's own where it says something else. */
-  const mediaKey = key => kind() === 'jellyfin' ? 'jellyfin.' + key.replace(/^first\./, '') : key;
+  const mediaKey = key => kind() === 'plex' ? key : kind() + '.' + key.replace(/^first\./, '');
   /** A code waits to be typed in a media server, so the posters are not up yet. */
-  const pending = () => P().code || (J().servers ?? []).some(x => x.code);
+  const pending = () => P().code || (J().servers ?? []).some(x => x.code) || (K().servers ?? []).some(x => x.code);
 
   const reading = () => { const c = conn(); return !!c && !c.checked && !c.problem; }, seen = id => shows[id].seen > 0;
-  const rated = () => Object.entries(taste.state.answers).some(([id, a]) => taste.kind(id) === side && a.answer && (a.from.startsWith('plex') || a.from.startsWith('jellyfin')));
+  const rated = () => Object.entries(taste.state.answers).some(([id, a]) => taste.kind(id) === side && a.answer && (a.from.startsWith('plex') || a.from.startsWith('jellyfin') || a.from.startsWith('scrob')));
   const put = (e, text) => { if (e.textContent !== text) e.textContent = text; };
   const tile = id => `<button type="button" class="pc pickable" data-p="${esc(id)}" aria-pressed="${picked.has(id)}">${taste.picture(shows[id], 'w342')}<h3><bdi>${esc(taste.nameOf(shows[id]))}</bdi></h3>${taste.icon.tick}</button>`;
   const part = (name, ids) => `<section data-g="${name}"${ids.length || name === 'known' ? '' : ' hidden'}><h2 class="sub">${esc(ts('first.' + name))}</h2><div class="posters">${ids.map(tile).join('')}</div></section>`;
@@ -49,9 +49,9 @@ taste.start(() => {
   const others = () => offer.filter(id => !seen(id) && !known.includes(id) && !added.includes(id));
   const tail = () => !known.length ? `<p class="meta">${esc(ts('first.waiting'))}</p>` : others().length ? button('others', 'first.others') : `<p class="meta">${esc(ts('first.no_others'))}</p>`;
   const html = {
-    start: () => { const con = P().connected || J().connected, connects = con ? [] : [...(canPlex() ? ['plex'] : []), ...(J().configured ? ['jellyfin'] : [])], alone = con || !connects.length;
+    start: () => { const con = P().connected || J().connected || K().connected, connects = con ? [] : [...(canPlex() ? ['plex'] : []), ...(J().configured ? ['jellyfin'] : []), ...(K().configured ? ['scrob'] : [])], alone = con || !connects.length;
       return `${h1('first.title')}<p class="q">${esc(t(con || connects.length ? 'first.own' : 'first.tell'))}</p><div class="acts${alone ? ' one' : ''}">${connects.map(k => button(k === 'plex' ? 'connect' : 'connect-' + k, k + '.connect', 'main')).join('')}${button('skip', imported ? 'first.go' : alone ? 'first.on' : 'act.skip', alone ? 'main' : 'quiet')}</div>${status}<div id="earlier">${visit.earlierBox()}</div>`; },
-    earlier: visit.earlierStep, ...visit.linkSteps(), ...visit.jellyfin.linkSteps(),
+    earlier: visit.earlierStep, ...visit.linkSteps(), ...visit.jellyfin.linkSteps(), ...visit.scrob.linkSteps(),
     reading: () => `${h1('first.moment')}<p class="q">${esc(ts(mediaKey('first.reading')))}</p><div class="acts one">${button('now', 'first.now', 'quiet')}</div>${status}`,
     pick: () => `${h1('first.which')}<p class="q">${esc([conn()?.problem ? t(conn().problem) : rated() ? t(mediaKey('first.rated')) : '', ts('first.tap')].filter(Boolean).join(' '))}</p>
       <input type="search" maxlength="100" autocomplete="off" placeholder="${esc(ts('first.find'))}" aria-label="${esc(ts('first.find'))}">${late ? '<div class="late" role="status"></div>' : ''}
@@ -78,13 +78,14 @@ taste.start(() => {
   /** On to the posters. With Plex it waits a moment for what was watched, so that this can come first. */
   const enter = async alive => {
     if (imported) return finish();
-    if (!P().connected && !J().connected) return pick();
+    if (!P().connected && !J().connected && !K().connected) return pick();
     choosing = true; if (reading()) s.go('reading');
     await taste.send({do: 'place', place: taste.place(), quiet: true}); // from here on the program goes on offering shows, whatever Plex tells it
     for (const end = Date.now() + PATIENCE; alive(); await nap(1500)) { await look(); if (alive() && (!reading() || Date.now() > end)) return pick(); }
   };
   const connect = (alive, o) => visit.link((to, text) => to === 'done' ? enter(alive) : s.go(to, text, to === 'start'), alive, o);
   const connectJ = (alive, o) => visit.jellyfin.link((to, text) => to === 'done' ? enter(alive) : s.go(to, text, to === 'start'), alive, o);
+  const connectK = (alive, o) => visit.scrob.link((to, text) => to === 'done' ? enter(alive) : s.go(to, text, to === 'start'), alive, o);
   const leave = () => { choosing = false; taste.here.taps = []; if (taste.tab() !== 'first') return; taste.show('you'); if (!taste.state.day.cards.length) taste.send({do: 'place', place: taste.place()}); }; // the answer says what else there is to offer
   /** Shows the first picks as soon as they are there, and For you anyway after half a minute. */
   const finish = async () => {
@@ -117,9 +118,9 @@ taste.start(() => {
     at('.results').hidden = true; at('.choose').hidden = false; results('');
   };
 
-  const START = ['start', 'setup', 'code', 'out', 'jf-setup', 'jf-code', 'jf-out', 'earlier'];
+  const START = ['start', 'setup', 'code', 'out', 'jf-setup', 'jf-code', 'jf-out', 'sc-setup', 'sc-code', 'sc-out', 'earlier'];
   const steps = () => visit.steps({root, html, put: h => { root.innerHTML = `<div class="hello">${h}</div>`; taste.bare(START.includes(s.now())); if (taste.tab() === 'first') scrollTo(0, 0); }, act: {
-    connect: alive => { connect(alive, {told: s.now() === 'setup'}); }, 'connect-jellyfin': alive => { connectJ(alive, {told: s.now() === 'jf-setup'}); },
+    connect: alive => { connect(alive, {told: s.now() === 'setup'}); }, 'connect-jellyfin': alive => { connectJ(alive, {told: s.now() === 'jf-setup'}); }, 'connect-scrob': alive => { connectK(alive, {told: s.now() === 'sc-setup'}); },
     back: () => s.go('start'), later: () => s.go('start'), look: () => s.go('earlier'), skip: alive => { enter(alive); }, now: () => pick(),
     add: async () => { const r = await taste.send({do: 'import-add'}); if (!r.ok) return s.say(r.say, true); imported = true; s.go('start', t('import.added')); },
     others: () => {
@@ -162,7 +163,7 @@ taste.start(() => {
       const {filter, scroll, tab, words: had} = state.place; pick(Number(filter)); if (tab === 'first' && had) { at('input').value = had; typed(had); } scrollTo(0, scroll);
     }
     else if (!s.now() && again) { if (reading()) enter(s.begin()); else pick(); }
-    else if (!s.now()) { s.go('start'); if (P().code) connect(s.begin(), {resume: true}); else if (visit.shut()) connect(s.begin()); else if ((J().servers ?? []).some(x => x.code)) connectJ(s.begin(), {resume: true}); }
+    else if (!s.now()) { s.go('start'); if (P().code) connect(s.begin(), {resume: true}); else if (visit.shut()) connect(s.begin()); else if ((J().servers ?? []).some(x => x.code)) connectJ(s.begin(), {resume: true}); else if ((K().servers ?? []).some(x => x.code)) connectK(s.begin(), {resume: true}); }
     else if (s.now() === 'start') { const box = root.querySelector('#earlier'); if (!state.import !== !box.innerHTML) box.innerHTML = visit.earlierBox(); }
     else if (s.now() === 'pick') { if (state.first || state.offer || offer.length) refresh(); else finish(); } // answered in another tab meanwhile
     wait();
