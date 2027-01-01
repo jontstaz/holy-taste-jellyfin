@@ -271,9 +271,12 @@ type Profile struct {
 	Plex         Plex               `json:"plex"`
 	Jellyfin     Jellyfin           `json:"jellyfin"`
 	Scrob        Scrob              `json:"scrob"`
-	Done         []string           `json:"done"` // the last 500 action ids
-	Undo         *Undo              `json:"undo"`
-	Notice       string             `json:"notice"` // a text key shown once
+	// WatchedBy is what each kind of source last said of a title, by kind: "plex", "jellyfin" or "scrob". Watched is
+	// all of them joined: a title watched on one of them is watched, with as many episodes as the most of them saw.
+	WatchedBy map[string]map[string]Watched `json:"watched_by,omitempty"`
+	Done      []string                      `json:"done"` // the last 500 action ids
+	Undo      *Undo                         `json:"undo"`
+	Notice    string                        `json:"notice"` // a text key shown once
 }
 
 // On is what this person has on one side, "show" or "movie".

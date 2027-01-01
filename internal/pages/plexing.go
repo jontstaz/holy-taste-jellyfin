@@ -272,20 +272,11 @@ func (s *Pages) checkPlex(ctx context.Context, who string, p model.Profile) repl
 			x.Token, x.Way, x.Problem = "", "", ""
 			now.Plex.Servers[a] = x
 		}
-		now.Jellyfin = signedOutJellyfin(now.Jellyfin) // one media server at a time
-		now.Scrob = signedOutScrob(now.Scrob)
 	})
 	if !r.ok || !given {
 		return r
 	}
 	s.setLooked(who, nil)
-	s.setCodes(who, nil)
-	s.mu.Lock()
-	stopJellyfin, stopScrob := s.at(who).stopJellyfin, s.at(who).stopScrob
-	s.mu.Unlock()
-	stopJellyfin()
-	stopScrob()
-	s.setScrobCodes(who, nil)
 	if p, err = s.Store.Read(who); err == nil {
 		// What is wrong is good to know right away. Who only didn't answer in this short time is asked again below.
 		servers, why := s.openServers(cx, who, p)
@@ -308,7 +299,8 @@ func (s *Pages) isPin(who string, p *plex.Pin) bool {
 
 // disconnect forgets the sign-in: a code that is being checked no longer counts, and a reading ends. Of each server only the
 // titles stay that this account had watched or rated there. The next account may be another one, and only so its first
-// reading can tell what to take back.
+// reading can tell what to take back. The other kinds of source (Jellyfin, Scrob) are left alone: each is read beside the
+// others.
 func (s *Pages) disconnect(op, who string) reply {
 	s.setPin(who, nil)
 	s.setLooked(who, nil)

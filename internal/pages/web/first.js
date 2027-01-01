@@ -31,8 +31,8 @@ taste.start(() => {
   const place = taste.place; taste.place = () => ({...place(), ...(choosing && taste.tab() === 'first' && {tab: 'first', filter: String(known.length), words})});
   /** Someone else can't set a media server up, so without one configured nothing about it is offered. */
   const canPlex = () => taste.state.owner || P().configured;
-  /** The media server this person is signed in to, or nothing. */
-  const conn = () => P().connected ? P() : J().connected ? J() : K().connected ? K() : null;
+  /** The source this person is signed in to, or nothing: Scrob, which knows the most, else Jellyfin, else Plex. */
+  const conn = () => K().connected ? K() : J().connected ? J() : P().connected ? P() : null;
   /** The kind of media server they use, which the texts about it begin with: "plex" or "jellyfin". */
   const kind = () => K().connected ? 'scrob' : J().connected ? 'jellyfin' : 'plex';
   /** A text about the media server they use, such as "first.rated": Jellyfin's own where it says something else. */
@@ -40,7 +40,7 @@ taste.start(() => {
   /** A code waits to be typed in a media server, so the posters are not up yet. */
   const pending = () => P().code || (J().servers ?? []).some(x => x.code) || (K().servers ?? []).some(x => x.code);
 
-  const reading = () => { const c = conn(); return !!c && !c.checked && !c.problem; }, seen = id => shows[id].seen > 0;
+  const reading = () => [P(), J(), K()].some(c => c.connected && !c.checked && !c.problem), seen = id => shows[id].seen > 0;
   const rated = () => Object.entries(taste.state.answers).some(([id, a]) => taste.kind(id) === side && a.answer && (a.from.startsWith('plex') || a.from.startsWith('jellyfin') || a.from.startsWith('scrob')));
   const put = (e, text) => { if (e.textContent !== text) e.textContent = text; };
   const tile = id => `<button type="button" class="pc pickable" data-p="${esc(id)}" aria-pressed="${picked.has(id)}">${taste.picture(shows[id], 'w342')}<h3><bdi>${esc(taste.nameOf(shows[id]))}</bdi></h3>${taste.icon.tick}</button>`;
@@ -49,8 +49,9 @@ taste.start(() => {
   const others = () => offer.filter(id => !seen(id) && !known.includes(id) && !added.includes(id));
   const tail = () => !known.length ? `<p class="meta">${esc(ts('first.waiting'))}</p>` : others().length ? button('others', 'first.others') : `<p class="meta">${esc(ts('first.no_others'))}</p>`;
   const html = {
-    start: () => { const con = P().connected || J().connected || K().connected, connects = con ? [] : [...(canPlex() ? ['plex'] : []), ...(J().configured ? ['jellyfin'] : []), ...(K().configured ? ['scrob'] : [])], alone = con || !connects.length;
-      return `${h1('first.title')}<p class="q">${esc(t(con || connects.length ? 'first.own' : 'first.tell'))}</p><div class="acts${alone ? ' one' : ''}">${connects.map(k => button(k === 'plex' ? 'connect' : 'connect-' + k, k + '.connect', 'main')).join('')}${button('skip', imported ? 'first.go' : alone ? 'first.on' : 'act.skip', alone ? 'main' : 'quiet')}</div>${status}<div id="earlier">${visit.earlierBox()}</div>`; },
+    start: () => { // every source of their own that isn't connected yet, also beside one that is
+      const con = P().connected || J().connected || K().connected, connects = [...(P().connected || !canPlex() ? [] : ['plex']), ...(J().connected || !J().configured ? [] : ['jellyfin']), ...(K().connected || !K().configured ? [] : ['scrob'])], alone = !connects.length;
+      return `${h1('first.title')}<p class="q">${esc(t(con || connects.length ? 'first.own' : 'first.tell'))}</p><div class="acts${alone ? ' one' : ''}">${connects.map(k => button(k === 'plex' ? 'connect' : 'connect-' + k, k + '.connect', 'main')).join('')}${button('skip', imported ? 'first.go' : con || alone ? 'first.on' : 'act.skip', alone ? 'main' : 'quiet')}</div>${status}<div id="earlier">${visit.earlierBox()}</div>`; },
     earlier: visit.earlierStep, ...visit.linkSteps(), ...visit.jellyfin.linkSteps(), ...visit.scrob.linkSteps(),
     reading: () => `${h1('first.moment')}<p class="q">${esc(ts(mediaKey('first.reading')))}</p><div class="acts one">${button('now', 'first.now', 'quiet')}</div>${status}`,
     pick: () => `${h1('first.which')}<p class="q">${esc([conn()?.problem ? t(conn().problem) : rated() ? t(mediaKey('first.rated')) : '', ts('first.tap')].filter(Boolean).join(' '))}</p>

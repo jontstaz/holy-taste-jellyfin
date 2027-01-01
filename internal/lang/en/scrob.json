@@ -41,5 +41,5 @@
   "scrob.unread": "Scrob couldn't be read, so what you watched is missing here.",
   "scrob.unseen": "There is nothing here that you watched in Scrob.",
   "scrob.rated": "What you rated in Scrob counts already.",
-  "scrob.switch_plex": "Use Plex instead", "scrob.switch_jellyfin": "Use Jellyfin instead"
+  "scrob.open_plex": "Open Plex", "scrob.open_jellyfin": "Open Jellyfin"
 }

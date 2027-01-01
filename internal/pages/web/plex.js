@@ -111,7 +111,7 @@ taste.start(() => {
       const p = P(), n = p.unmatched, again = p.problem === SIGNIN || servers().some(s => s.problem === 'signin'), about = [checked(p.checked), n ? taste.tn('plex.unknown', n) : ''].filter(Boolean).join(' ');
       return `<h1 tabindex="-1">${esc(t('plex.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('plex.reads'))}</p>${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
         <div class="acts${p.connected ? '' : ' one'}">${p.connected && !again ? button('now', 'plex.check') : button('connect', again ? 'plex.reconnect' : 'plex.connect', 'main')}${p.connected ? button('disconnect', 'plex.disconnect', 'quiet') : ''}</div>
-        <p class="meta">${button('jellyfin', 'plex.switch', 'quiet')} ${button('scrob', 'plex.switch_scrob', 'quiet')}</p>${status}`;
+        <p class="meta">${button('jellyfin', 'plex.open_jellyfin', 'quiet')} ${button('scrob', 'plex.open_scrob', 'quiet')}</p>${status}`;
     };
     const s = steps({root: document.getElementById('win'), html: {start, help, earlier: taste.visit.earlierStep, ...linkSteps()},
       put: html => taste.window(`<div class="set">${html}</div>`, {label: t('plex.title'), onclick: e => s.press(e), onclose: () => s.end()}),

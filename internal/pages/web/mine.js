@@ -44,7 +44,10 @@ taste.start(() => {
     marks();
     if (back) { const p = back; back = null; if (p.open && !win.open && s.shows[p.open]) taste.mineWindow(p.open); scrollTo(0, p.scroll || 0); }
   };
-  /** Brings counts, small lines and the Plex button up to date, in place. */
+  /** Which source the button in My shows is about: one with something wrong, else one signed in to, else one set up, else Plex. */
+  const speaking = s => { const of = {plex: s.plex, jellyfin: s.jellyfin, scrob: s.scrob}, order = ['scrob', 'jellyfin', 'plex'];
+    return order.find(k => of[k].connected && of[k].problem) ?? order.find(k => of[k].connected) ?? order.find(k => of[k].configured) ?? 'plex'; };
+  /** Brings counts, small lines and the media server button up to date, in place. */
   const marks = () => {
     const s = taste.state, all = s.mine.map(rating), put = (e, text) => { if (e.textContent !== text) e.textContent = text; };
     for (const b of chips.children) { const k = b.dataset.f; put(b, `${t('mine.' + k)} ${taste.num(all.filter(GROUPS[k]).length)}`); b.setAttribute('aria-pressed', !here.words && k === here.filter); }
@@ -52,10 +55,9 @@ taste.start(() => {
       const id = e.dataset.mine, r = rating(id), mine = own.contains(e) && s.mine.includes(id), small = e.querySelector('small');
       put(small, mine ? t('mine.is.' + (r || 'unrated')) : taste.stateWord(id)); small.classList.toggle('new', mine && !r);
     }
-    // What waits for the person comes first, then what is wrong, then how things are. The media server is the one they
-    // are signed in to, else the first one set up, else Plex.
-    const p = s.plex, j = s.jellyfin, c = s.scrob, of = {plex: p, jellyfin: j, scrob: c},
-      kind = c.connected ? 'scrob' : j.connected ? 'jellyfin' : p.connected ? 'plex' : c.configured ? 'scrob' : j.configured ? 'jellyfin' : 'plex', on = of[kind], look = s.import ? 'import.waiting' : on.problem;
+    // What waits for the person comes first, then what is wrong, then how things are. The button speaks of the source it
+    // opens: one with something wrong if there is one, else one they are signed in to, else one set up, else Plex.
+    const p = s.plex, j = s.jellyfin, c = s.scrob, kind = speaking(s), on = {plex: p, jellyfin: j, scrob: c}[kind], look = s.import ? 'import.waiting' : on.problem;
     put(sync, t(look || (!on.connected ? `mine.${kind}_off` : on.checked ? `mine.${kind}_ok` : `mine.${kind}_new`))); sync.title = look ? sync.textContent : '';
     sync.style.visibility = s.owner || p.configured || j.configured || c.configured ? '' : 'hidden'; // only the owner can set a media server up
     sync.classList.toggle('look', !!look); sync.classList.toggle('off', !look && !(on.connected && on.checked));
@@ -77,8 +79,7 @@ taste.start(() => {
   for (const e of ['pointerdown', 'keydown', 'wheel']) addEventListener(e, () => { back = null; }, {passive: true, capture: true});
   find.addEventListener('input', () => { const w = find.value.trim(); if (w === here.words) return; here.words = w; build(); taste.moved(); });
   find.addEventListener('keydown', e => { if (e.key === 'Enter' && here.words && asked !== here.words) search(); });
-  sync.addEventListener('click', () => { const s = taste.state, c = s.scrob, j = s.jellyfin, p = s.plex;
-    if (c.connected || !j.connected && !p.connected && c.configured) taste.scrobWindow(); else if (j.connected || !p.connected && j.configured) taste.jellyfinWindow(); else taste.plexWindow(); });
+  sync.addEventListener('click', () => { const s = taste.state; ({plex: taste.plexWindow, jellyfin: taste.jellyfinWindow, scrob: taste.scrobWindow})[speaking(s)](); });
   box.addEventListener('click', e => {
     const f = e.target.closest('[data-f]')?.dataset.f, id = e.target.closest('[data-mine]')?.dataset.mine;
     if (f && (here.words || f !== here.filter)) { choose(f, ''); build(); taste.moved(); }
