@@ -1,6 +1,6 @@
 {
   "jellyfin.title": "Jellyfin",
-  "jellyfin.reads": "This version only reads from Jellyfin. It never changes anything there.",
+  "jellyfin.reads": "Jellyfin is only read here: what you watched and rated comes in, and nothing is ever changed in Jellyfin.",
   "jellyfin.seen": "Watched movies and episodes", "jellyfin.seen_is": "Come in from Jellyfin.",
   "jellyfin.ratings": "Favorites", "jellyfin.ratings_is": "Come in from Jellyfin. A favorite counts as loved. An answer you gave here stays.",
   "jellyfin.notes": "Answers and notes", "jellyfin.notes_is": "Stay in {app}.",

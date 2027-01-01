@@ -11,6 +11,7 @@ import (
 	"net/http/httptest"
 	"net/url"
 	"os"
+	"os"
 	"reflect"
 	"strconv"
 	"strings"
@@ -532,6 +533,27 @@ func TestApply(t *testing.T) {
 		t.Errorf("away: %+v", away.Jellyfin)
 	}
 	_ = watch.Episode{}
+}
+
+// Nothing that was asked with a secret writes it down.
+func TestTheLogHoldsNoSecret(t *testing.T) {
+	var said bytes.Buffer
+	log.SetOutput(&said)
+	defer log.SetOutput(os.Stderr)
+	p := start(t)
+	p.first = func(w http.ResponseWriter, r *http.Request) bool {
+		if r.URL.Path == "/QuickConnect/Connect" {
+			w.WriteHeader(503)
+			return true
+		}
+		return false
+	}
+	if _, err := jellyfin.CheckLink(ctx, p.URL, me, jellyfin.Code{Code: code, Secret: "SECRET-secret", Until: time.Now().Add(time.Minute)}); err != jellyfin.Away {
+		t.Fatalf("got %v, want Away", err)
+	}
+	if said.Len() == 0 || strings.Contains(said.String(), "SECRET-secret") {
+		t.Errorf("the log holds the secret, or nothing: %q", said.String())
+	}
 }
 
 // Nothing that was asked with a secret writes it down.

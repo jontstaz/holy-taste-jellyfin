@@ -57,7 +57,8 @@ taste.start(() => {
       const p = J(), n = p.unmatched, again = p.problem === SIGNIN || servers().some(s => s.problem === 'signin'), about = [checked(p.checked), n ? taste.tn('jellyfin.unknown', n) : ''].filter(Boolean).join(' ');
       // Without an address in the setting there is nothing to connect to: the owner is told where it goes, others whom to ask.
       if (!p.configured) return `<h1 tabindex="-1">${esc(t('jellyfin.title'))}</h1><p class="q">${esc(t(taste.state.owner ? 'jellyfin.setup_address' : 'jellyfin.not_set_up'))}</p>${taste.state.owner ? `<p class="q">${esc(t('jellyfin.setup_host'))}</p>` : ''}<p class="meta">${button('plex', 'jellyfin.open_plex', 'quiet')} ${button('scrob', 'jellyfin.open_scrob', 'quiet')}</p>${status}`;
-      return `<h1 tabindex="-1">${esc(t('jellyfin.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('jellyfin.reads'))}</p>${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
+      const also = [taste.state.plex.connected && t('plex.title'), taste.state.scrob.connected && t('scrob.title')].filter(Boolean);
+      return `<h1 tabindex="-1">${esc(t('jellyfin.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('jellyfin.reads'))}</p>${also.length ? `<p class="meta">${esc(t('media.also', {names: taste.list(also)}))}</p>` : ''}${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
         <div class="acts${p.connected ? '' : ' one'}">${p.connected && !again ? button('now', 'jellyfin.check') : button('connect', again ? 'jellyfin.reconnect' : 'jellyfin.connect', 'main')}${p.connected ? button('disconnect', 'jellyfin.disconnect', 'quiet') : ''}</div>
         <p class="meta">${button('plex', 'jellyfin.open_plex', 'quiet')} ${button('scrob', 'jellyfin.open_scrob', 'quiet')}</p>${status}`;
     };

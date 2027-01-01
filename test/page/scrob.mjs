@@ -8,7 +8,7 @@ const queue = [], test = (name, f) => queue.push(async () => { try { await f(); 
 const SVC = {configured: true, connected: false, problem: '', unmatched: 0, checked: '', servers: [{name: 'scrob:7330', allow: 'scrob:7330', problem: '', checked: ''}], allow: 'scrob:7330'};
 /** Opens the page and the Scrob window, as the button in My shows does. scrob: what the state says about Scrob. */
 const open = async (scrob = {}, o = {}, size = {}) => {
-  const state = {...example(), ...o.state}; Object.assign(state.scrob, SVC, scrob);
+  const state = {...example(), ...o.state}; Object.assign(state.scrob, structuredClone(SVC), scrob);
   const h = await fake({...o, state}), p = await br.page(h.url + (size.light ? '?theme=light' : ''), size); await real(p, size); await p.until('taste.tab()==="you"', F);
   const again = async () => { await p.ev('(()=>{let b=document.querySelector("#opener");if(!b){b=document.createElement("button");b.id="opener";document.body.append(b)}b.focus({preventScroll:true});taste.scrobWindow()})()', F); await nap(380); }; await again();
   return {h, p, again, ev: e => p.ev(e, F), until: async (e, ms) => { await p.until(e, F, ms); await nap(380); }, press: async (q, n) => { await p.click('#win ' + q, F, n); await nap(380); }, did: what => h.actions.filter(a => a.do === what), end: () => { const e = p.errors; p.close(); h.close(); assert.deepEqual(e, []); }};
@@ -17,7 +17,7 @@ const text = 'document.querySelector("#win").innerText', shown = q => `!!documen
 const srv = (name, problem = '', o = {}) => ({name, allow: name, problem, checked: problem ? '' : '2026-12-27T20:00:00Z', ...o});
 
 test('says what it reads, and connects with a code and a link as often as it is asked', async () => {
-  const v = await open({}); assert.match(await v.ev(text), /^Scrob\n[^]*only reads from Scrob[^]*Watched movies and episodes[^]*Ratings[^]*Connect Scrob/); assert.deepEqual((await v.ev(buttons)).slice(0, 1), ['Connect Scrob']);
+  const v = await open({}); assert.match(await v.ev(text), /^Scrob\n[^]*Scrob is only read here[^]*Watched movies and episodes[^]*Ratings[^]*Connect Scrob/); assert.deepEqual((await v.ev(buttons)).slice(0, 1), ['Connect Scrob']);
   await v.press('[data-h=connect]'); await v.until(`${code}==='ABCD-EFGH'`); assert.match(await v.ev(text), /Type this code in Scrob[^]*Link a device/);
   assert.equal(await v.ev('document.querySelector("#win [data-copy=ABCD-EFGH]").dataset.copy'), 'ABCD-EFGH'); assert.equal(await v.ev('document.querySelector("#win .paste b").textContent'), 'http://scrob:7330/link?code=ABCD-EFGH');
   await v.until(`${text}.includes('Scrob is connected')`, 12000); assert.deepEqual((await v.ev(buttons)).slice(-4, -2), ['Check now', 'Disconnect']); assert.equal(v.did('scrob-start').length, 1); v.end(); });
@@ -52,7 +52,7 @@ test('the window goes over to Plex and to Jellyfin, and back', async () => {
 
 test('on the first visit Connect Scrob is there too, and goes on to the code', async () => {
   const state = {...example(), first: true, popular: Object.keys(example().shows).slice(0, 6), answers: {}, mine: [], want: [], day: {cards: [], rows: [], cur: 0, skipped: [], fresh: false}};
-  Object.assign(state.plex, {configured: true, connected: false, code: '', problem: '', servers: []}); Object.assign(state.jellyfin, SVC); Object.assign(state.scrob, SVC);
+  Object.assign(state.plex, {configured: true, connected: false, code: '', problem: '', servers: []}); Object.assign(state.jellyfin, structuredClone(SVC)); Object.assign(state.scrob, structuredClone(SVC));
   const h = await fake({state}), p = await br.page(h.url); await real(p); await p.until('!!document.querySelector("#first [data-h=connect]")', F); await nap(300);
   assert.deepEqual(await p.ev('[...document.querySelectorAll("#first .btn")].filter(b=>b.offsetParent).map(b=>b.textContent)', F), ['Connect Plex', 'Connect Jellyfin', 'Connect Scrob', 'Not now']);
   await p.click('#first [data-h=connect-scrob]', F); await p.until('!!document.querySelector("#first .code")', F); assert.equal(await p.ev('document.querySelector("#first .code").textContent', F), 'ABCD-EFGH');
@@ -104,6 +104,11 @@ test('Scrob beside Jellyfin: both stay connected and what each knows joins', asy
     assert.deepEqual([s.shows['1399']?.seen, s.shows['1399']?.total], [1, 16]);
     assert.deepEqual(h.leaks(), []);
   } finally { await h.close(); for (const x of [jf, sc, out]) x.close(); fs.rmSync(dir, {recursive: true, force: true}); } });
+
+test('with Jellyfin connected too, the window says it counts as well', async () => {
+  const st = example(); Object.assign(st.plex, {connected: false, code: ''}); Object.assign(st.jellyfin, {configured: true, connected: true, checked: '2026-12-27T20:00:00Z', servers: [{name: 'jellyfin:8096', allow: 'jellyfin:8096', problem: '', checked: '2026-12-27T20:00:00Z'}]});
+  const v = await open({}, {state: st}); assert.match(await v.ev(text), /Also connected: Jellyfin\. What you watched there counts too\./); v.end(); });
+
 ;
 for (const t of queue) await t();
 await br.close(); process.exit(bad ? 1 : 0);

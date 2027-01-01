@@ -109,7 +109,8 @@ taste.start(() => {
     const help = () => { const s = servers()[which] ?? {}; return `<h1 tabindex="-1">${esc(t('plex.what'))}</h1>${s.problem ? fix(s) : ''}${s.checked ? `<p class="meta">${esc(checked(s.checked))}</p>` : ''}<div class="acts">${s.problem === 'signin' ? button('connect', 'plex.reconnect', 'main') : button('now', 'plex.check', 'main')}${button('back', 'act.back', 'quiet')}</div>${status}`; };
     const start = () => {
       const p = P(), n = p.unmatched, again = p.problem === SIGNIN || servers().some(s => s.problem === 'signin'), about = [checked(p.checked), n ? taste.tn('plex.unknown', n) : ''].filter(Boolean).join(' ');
-      return `<h1 tabindex="-1">${esc(t('plex.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('plex.reads'))}</p>${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
+      const also = [taste.state.jellyfin.connected && t('jellyfin.title'), taste.state.scrob.connected && t('scrob.title')].filter(Boolean);
+      return `<h1 tabindex="-1">${esc(t('plex.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('plex.reads'))}</p>${also.length ? `<p class="meta">${esc(t('media.also', {names: taste.list(also)}))}</p>` : ''}${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
         <div class="acts${p.connected ? '' : ' one'}">${p.connected && !again ? button('now', 'plex.check') : button('connect', again ? 'plex.reconnect' : 'plex.connect', 'main')}${p.connected ? button('disconnect', 'plex.disconnect', 'quiet') : ''}</div>
         <p class="meta">${button('jellyfin', 'plex.open_jellyfin', 'quiet')} ${button('scrob', 'plex.open_scrob', 'quiet')}</p>${status}`;
     };

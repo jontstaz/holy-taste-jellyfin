@@ -18,7 +18,7 @@ const srv = (name, problem = '', o = {}) => ({name, allow: name, problem, checke
 
 
   test('says what it reads, and connects with a code as often as it is asked', async () => {
-    const v = await open({}); assert.match(await v.ev(text), /^Jellyfin\n[^]*only reads from Jellyfin[^]*Watched movies and episodes[^]*Favorites[^]*Connect Jellyfin/); assert.deepEqual((await v.ev(buttons)).slice(0, 1), ['Connect Jellyfin']);
+    const v = await open({}); assert.match(await v.ev(text), /^Jellyfin\n[^]*Jellyfin is only read here[^]*Watched movies and episodes[^]*Favorites[^]*Connect Jellyfin/); assert.deepEqual((await v.ev(buttons)).slice(0, 1), ['Connect Jellyfin']);
     await v.press('[data-h=connect]'); await v.until(`${code}==='QK7QF'`); assert.match(await v.ev(text), /Type this code in Jellyfin[^]*Quick Connect/);
     assert.equal(await v.ev('document.querySelector("#win [data-copy=QK7QF]").dataset.copy'), 'QK7QF');
     await v.until(`${text}.includes('Jellyfin is connected')`, 8000); assert.deepEqual((await v.ev(buttons)).slice(-4, -2), ['Check now', 'Disconnect']); assert.equal(v.did('jellyfin-start').length, 1); v.end(); }),
