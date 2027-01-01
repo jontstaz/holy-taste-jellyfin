@@ -93,7 +93,7 @@ type Account struct {
 type Words struct{ Name, Overview string }
 
 // Entry is one person's answer to one show. From: "page", "plex", "plex_episodes", "jellyfin", "jellyfin_episodes",
-// "import" or "first_visit".
+// "scrob", "scrob_episodes", "import" or "first_visit".
 type Entry struct {
 	Answer Answer    `json:"answer"`
 	At     time.Time `json:"at"`
@@ -198,10 +198,12 @@ type Plex struct {
 // Server is one media server, Plex or Jellyfin, as far as this person's sign-in goes.
 type Server struct {
 	Token     string    `json:"token"`
-	User      string    `json:"user,omitempty"` // Jellyfin: the id of this person's user there
-	ID        string    `json:"id"`             // empty until it answered once
-	Way       string    `json:"way"`            // the address the token may go to: the one in the setting, or the server's own secure one
-	Name      string    `json:"name,omitempty"` // only of one that Plex named, as is Ways: all of its own addresses
+	User      string    `json:"user,omitempty"`    // Jellyfin: the id of this person's user there
+	Refresh   string    `json:"refresh,omitempty"` // Scrob: the token that gets a new one once Token runs out
+	Until     time.Time `json:"until,omitzero"`    // Scrob: when Token runs out, by our own clock
+	ID        string    `json:"id"`                // empty until it answered once
+	Way       string    `json:"way"`               // the address the token may go to: the one in the setting, or the server's own secure one
+	Name      string    `json:"name,omitempty"`    // only of one that Plex named, as is Ways: all of its own addresses
 	Ways      []string  `json:"ways,omitempty"`
 	Gone      bool      `json:"gone,omitempty"` // Plex doesn't name it any more. Only its Shows still count, as if it were away
 	Checked   time.Time `json:"checked"`
@@ -214,6 +216,14 @@ type Server struct {
 // Jellyfin is one person's own sign-in to their Jellyfin servers. Tokens never leave the program.
 type Jellyfin struct {
 	ClientID  string            `json:"client_id"`         // a device id, made once for a person
+	Servers   map[string]Server `json:"servers,omitempty"` // by the address in the setting
+	Checked   time.Time         `json:"checked"`           // when any of them was read last
+	Unmatched int               `json:"unmatched"`         // on all of them
+	Problem   string            `json:"problem"`           // a text key, empty when all is well
+}
+
+// Scrob is one person's own sign-in to their Scrob instances. Tokens never leave the program.
+type Scrob struct {
 	Servers   map[string]Server `json:"servers,omitempty"` // by the address in the setting
 	Checked   time.Time         `json:"checked"`           // when any of them was read last
 	Unmatched int               `json:"unmatched"`         // on all of them
@@ -255,10 +265,12 @@ type Profile struct {
 	// PlexSaid is the last rating (0 to 10) Plex gave for a show, whether or not it became the answer.
 	// Only a rating that differs from it is news, so an answer cleared on the page stays cleared.
 	PlexSaid map[string]float64 `json:"plex_said"`
-	// JellyfinSaid is the same for Jellyfin.
+	// JellyfinSaid is the same for Jellyfin, and ScrobSaid for Scrob.
 	JellyfinSaid map[string]float64 `json:"jellyfin_said"`
+	ScrobSaid    map[string]float64 `json:"scrob_said"`
 	Plex         Plex               `json:"plex"`
 	Jellyfin     Jellyfin           `json:"jellyfin"`
+	Scrob        Scrob              `json:"scrob"`
 	Done         []string           `json:"done"` // the last 500 action ids
 	Undo         *Undo              `json:"undo"`
 	Notice       string             `json:"notice"` // a text key shown once
@@ -275,5 +287,5 @@ func (p *Profile) On(kind string) *Side {
 // New is an empty profile with every map ready.
 func New() Profile {
 	side := func() Side { return Side{Day: Day{Skipped: map[string]bool{}}} }
-	return Profile{Format: Format, Shows: side(), Movies: side(), Entries: map[string]Entry{}, Watched: map[string]Watched{}, Rests: map[string]Rest{}, Requested: map[string]string{}, PlexSaid: map[string]float64{}, JellyfinSaid: map[string]float64{}}
+	return Profile{Format: Format, Shows: side(), Movies: side(), Entries: map[string]Entry{}, Watched: map[string]Watched{}, Rests: map[string]Rest{}, Requested: map[string]string{}, PlexSaid: map[string]float64{}, JellyfinSaid: map[string]float64{}, ScrobSaid: map[string]float64{}}
 }

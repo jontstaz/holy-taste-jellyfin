@@ -21,11 +21,11 @@ const srv = (name, problem = '', o = {}) => ({name, allow: name, problem, checke
     const v = await open({}); assert.match(await v.ev(text), /^Jellyfin\n[^]*only reads from Jellyfin[^]*Watched movies and episodes[^]*Favorites[^]*Connect Jellyfin/); assert.deepEqual((await v.ev(buttons)).slice(0, 1), ['Connect Jellyfin']);
     await v.press('[data-h=connect]'); await v.until(`${code}==='QK7QF'`); assert.match(await v.ev(text), /Type this code in Jellyfin[^]*Quick Connect/);
     assert.equal(await v.ev('document.querySelector("#win [data-copy=QK7QF]").dataset.copy'), 'QK7QF');
-    await v.until(`${text}.includes('Jellyfin is connected')`, 8000); assert.deepEqual((await v.ev(buttons)).slice(-3, -1), ['Check now', 'Disconnect']); assert.equal(v.did('jellyfin-start').length, 1); v.end(); }),
+    await v.until(`${text}.includes('Jellyfin is connected')`, 8000); assert.deepEqual((await v.ev(buttons)).slice(-4, -2), ['Check now', 'Disconnect']); assert.equal(v.did('jellyfin-start').length, 1); v.end(); }),
 
   test('no address in the setting: the owner is told where it goes, and others whom to ask', async () => {
     const v = await open({configured: false, servers: [], allow: ''}); const says = await v.ev(text);
-    assert.match(says, /In this addon's settings, enter your Jellyfin address[^]*jellyfin:8096[^]*Also allow your own server/); assert.deepEqual(await v.ev(buttons), ['Use Plex instead']); v.end();
+    assert.match(says, /In this addon's settings, enter your Jellyfin address[^]*jellyfin:8096[^]*Also allow your own server/); assert.deepEqual(await v.ev(buttons), ['Use Plex instead', 'Use Scrob instead']); v.end();
     const w = await open({configured: false, servers: [], allow: ''}, {who: 'p2'}); const told = await w.ev(text);
     assert.match(told, /Jellyfin isn't set up here yet\. Ask the owner of this server\./); assert.doesNotMatch(told, /settings|Choices|Also allow/); w.end(); }),
 
@@ -39,7 +39,7 @@ const srv = (name, problem = '', o = {}) => ({name, allow: name, problem, checke
   test('several servers: each with its name and state, and what to do about one that lost its sign-in', async () => {
     const v = await open({connected: true, checked: '2026-12-27T20:00:00Z', problem: 'jellyfin.problem.some', servers: [srv('jellyfin:8096'), srv('box:8096', 'away', {checked: '2026-12-26T20:00:00Z'}), srv('attic:8096', 'signin')]});
     assert.deepEqual(await v.ev('[...document.querySelectorAll("#win .list li")].map(l=>l.innerText.split(/\\s*\\n\\s*/).slice(0,2))'), [['jellyfin:8096', 'Up to date'], ['box:8096', "Can't be reached"], ['attic:8096', 'Sign-in ran out']]);
-    assert.deepEqual((await v.ev(buttons)).slice(-3, -1), ['Connect again', 'Disconnect']);
+    assert.deepEqual((await v.ev(buttons)).slice(-4, -2), ['Connect again', 'Disconnect']);
     await v.press('[data-h=help][data-n="1"]'); await v.until(`${text}.includes("box:8096 can't be reached")`); assert.match(await v.ev(text), /Last checked/); await v.press('[data-h=back]');
     await v.press('[data-h=help][data-n="2"]'); await v.until(`${text}.includes('no longer accepts the sign-in')`); assert.equal(await v.ev('document.querySelector("#win [data-h=connect]").textContent'), 'Connect again'); v.end(); }),
 

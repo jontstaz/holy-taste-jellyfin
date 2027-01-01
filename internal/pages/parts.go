@@ -11,6 +11,7 @@ import (
 	"taste/internal/media"
 	"taste/internal/model"
 	"taste/internal/plex"
+	"taste/internal/scrob"
 )
 
 // Store keeps the profiles: a *store.Store. The function given to Change must be quick and must not use the store.
@@ -60,6 +61,17 @@ type Jellyfin interface {
 	StartLink(ctx context.Context, id jellyfin.Identity, address string) (jellyfin.Code, error)
 	CheckLink(ctx context.Context, id jellyfin.Identity, address string, code jellyfin.Code) (jellyfin.Session, error)
 	Read(ctx context.Context, id jellyfin.Identity, keys []jellyfin.Key) []media.Reading
+	Apply(p *model.Profile, read []media.Reading, now time.Time)
+}
+
+// Scrob signs in and reads: a ScrobAt.
+type Scrob interface {
+	Servers() []string // the addresses in the setting
+	Check(ctx context.Context, id scrob.Identity, address string) error
+	StartLink(ctx context.Context, id scrob.Identity, address string) (scrob.Code, error)
+	CheckLink(ctx context.Context, id scrob.Identity, address string, code scrob.Code) (scrob.Session, error)
+	Refresh(ctx context.Context, id scrob.Identity, address, refresh string) (scrob.Session, error)
+	Read(ctx context.Context, id scrob.Identity, keys []scrob.Key) []media.Reading
 	Apply(p *model.Profile, read []media.Reading, now time.Time)
 }
 
@@ -126,6 +138,34 @@ func (a JellyfinAt) Read(ctx context.Context, id jellyfin.Identity, keys []jelly
 }
 func (a JellyfinAt) Apply(p *model.Profile, read []media.Reading, now time.Time) {
 	jellyfin.Apply(p, read, now)
+}
+
+// ScrobAt is the real Scrob: the person's instances at Addresses.
+type ScrobAt struct {
+	Addresses []string
+}
+
+// NewScrob takes the setting as the owner typed it: empty, or with one address or more.
+func NewScrob(setting string) Scrob { return ScrobAt{media.Addresses(setting)} }
+
+func (a ScrobAt) Servers() []string { return a.Addresses }
+func (a ScrobAt) Check(ctx context.Context, id scrob.Identity, address string) error {
+	return scrob.Check(ctx, address, id)
+}
+func (a ScrobAt) StartLink(ctx context.Context, id scrob.Identity, address string) (scrob.Code, error) {
+	return scrob.StartLink(ctx, address, id)
+}
+func (a ScrobAt) CheckLink(ctx context.Context, id scrob.Identity, address string, code scrob.Code) (scrob.Session, error) {
+	return scrob.CheckLink(ctx, address, id, code)
+}
+func (a ScrobAt) Refresh(ctx context.Context, id scrob.Identity, address, refresh string) (scrob.Session, error) {
+	return scrob.Refresh(ctx, address, id, refresh)
+}
+func (a ScrobAt) Read(ctx context.Context, id scrob.Identity, keys []scrob.Key) []media.Reading {
+	return scrob.Read(ctx, id, keys)
+}
+func (a ScrobAt) Apply(p *model.Profile, read []media.Reading, now time.Time) {
+	scrob.Apply(p, read, now)
 }
 
 // EarlierIn is the real importer, looking in Dir.

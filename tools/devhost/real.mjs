@@ -154,7 +154,7 @@ export async function real({theme, port, people, slow = 0, who = 'owner', accoun
     const no = over('the page'); if (no) return {status: no[0], body: no[1]};
     calls++; try { const own = await mine(); if (own) return own; const [status, body] = p === '/plugin-hooks/pages' ? [404, {error: 'no such job waiting'}] : p === '/explore/row-stats' ? [200, {days: 30, rows: []}] : accountsOf(m, u, b, a) ?? about(u); return {status, body}; } finally { calls--; }
   };
-  const child = spawn(plugin, {cwd: dir, stdio: ['ignore', 'pipe', 'pipe'], env: {PATH: process.env.PATH, HOME: dir, HOLYARRS_PLUGIN_TARGET: base, HOLYARRS_PLUGIN_TOKEN: token, HOLYARRS_PLUGIN_DATA: dir, HOLYARRS_PLUGIN_SETTING_PLEX_URL: '', HOLYARRS_PLUGIN_SETTING_JELLYFIN_URL: '', TASTE_IMAGE_BASE: base, TASTE_PLEXTV_BASE: base, TASTE_IMDB_BASE: base, ...env}});
+  const child = spawn(plugin, {cwd: dir, stdio: ['ignore', 'pipe', 'pipe'], env: {PATH: process.env.PATH, HOME: dir, HOLYARRS_PLUGIN_TARGET: base, HOLYARRS_PLUGIN_TOKEN: token, HOLYARRS_PLUGIN_DATA: dir, HOLYARRS_PLUGIN_SETTING_PLEX_URL: '', HOLYARRS_PLUGIN_SETTING_JELLYFIN_URL: '', HOLYARRS_PLUGIN_SETTING_SCROB_URL: '', TASTE_IMAGE_BASE: base, TASTE_PLEXTV_BASE: base, TASTE_IMDB_BASE: base, ...env}});
   for (const o of [child.stdout, child.stderr]) o.on('data', d => { log += d; }); const gone = new Promise(r => child.once('exit', r)), clean = () => { child.kill('SIGKILL'); fs.rmSync(dir, {recursive: true, force: true}); };
   child.on('error', e => { log += e.message; }); process.once('exit', clean);
   const outer = await host({program, theme, port, bridge: page});

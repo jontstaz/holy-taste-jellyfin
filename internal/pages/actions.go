@@ -261,6 +261,15 @@ func (s *Pages) do(ctx context.Context, op string, a action) reply {
 		return yes
 	case "jellyfin-disconnect":
 		return s.disconnectJellyfin(op, a.Who)
+	case "scrob-start":
+		return s.startScrob(ctx, a.Who, p)
+	case "scrob-check":
+		return s.checkScrob(ctx, a.Who, p)
+	case "scrob-now":
+		s.wantScrob(a.Who)
+		return yes
+	case "scrob-disconnect":
+		return s.disconnectScrob(op, a.Who)
 	}
 	return bad
 }

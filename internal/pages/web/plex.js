@@ -111,7 +111,7 @@ taste.start(() => {
       const p = P(), n = p.unmatched, again = p.problem === SIGNIN || servers().some(s => s.problem === 'signin'), about = [checked(p.checked), n ? taste.tn('plex.unknown', n) : ''].filter(Boolean).join(' ');
       return `<h1 tabindex="-1">${esc(t('plex.title'))}</h1>${taste.visit.earlierBox()}<p>${esc(t('plex.reads'))}</p>${facts()}${p.connected ? `${list(true)}<p class="meta">${esc(about)}</p>` : ''}
         <div class="acts${p.connected ? '' : ' one'}">${p.connected && !again ? button('now', 'plex.check') : button('connect', again ? 'plex.reconnect' : 'plex.connect', 'main')}${p.connected ? button('disconnect', 'plex.disconnect', 'quiet') : ''}</div>
-        <p class="meta">${button('jellyfin', 'plex.switch', 'quiet')}</p>${status}`;
+        <p class="meta">${button('jellyfin', 'plex.switch', 'quiet')} ${button('scrob', 'plex.switch_scrob', 'quiet')}</p>${status}`;
     };
     const s = steps({root: document.getElementById('win'), html: {start, help, earlier: taste.visit.earlierStep, ...linkSteps()},
       put: html => taste.window(`<div class="set">${html}</div>`, {label: t('plex.title'), onclick: e => s.press(e), onclose: () => s.end()}),
@@ -122,7 +122,7 @@ taste.start(() => {
         help: (alive, b) => { which = +b.dataset.n; if (shut() && ['blocked', 'lost'].includes(servers()[which].problem)) connect(alive); else s.go('help'); },
         now: alive => { check(alive); },
         disconnect: async alive => { const r = await taste.send({do: 'plex-disconnect'}); if (!alive()) return; if (r.ok) home(t('plex.disconnected')); else s.say(r.say, true); },
-        jellyfin: () => { s.end(); taste.jellyfinWindow(); },
+        jellyfin: () => { s.end(); taste.jellyfinWindow(); }, scrob: () => { s.end(); taste.scrobWindow(); },
       }});
     /** The first step again, with an answer to what was pressed, or else what is wrong with Plex. */
     const home = (text = '') => { const p = !text && P().problem; s.go('start', p ? t(p) : text, !!p); };
